@@ -1,10 +1,10 @@
 # Lake Verity
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/lake_verity/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/lake_verity/).
 
 
-Trainer                       | 1                                 | 2                                  | 3                                | 4                                  | 5
+Entrenador                       | 1                                 | 2                                  | 3                                | 4                                  | 5
 ---                           | ---                               | ---                                | ---                              | ---                                | ---
 Galactic Grunt                | ![][267]<br>[Beautifly]<br>Lv. 50 | ![][012]<br>[Butterfree]<br>Lv. 50 | &nbsp;                           | &nbsp;                             | &nbsp;
 Galactic Grunt                | ![][269]<br>[Dustox]<br>Lv. 50    | ![][015]<br>[Beedrill]<br>Lv. 50   | &nbsp;                           | &nbsp;                             | &nbsp;
@@ -12,9 +12,9 @@ Galactic Grunt                | ![][033]<br>[Nidorino]<br>Lv. 49  | ![][042]<br>
 Galactic Grunt                | ![][030]<br>[Nidorina]<br>Lv. 49  | ![][042]<br>[Golbat]<br>Lv. 49     | ![][414]<br>[Mothim]<br>Lv. 49   | &nbsp;                             | &nbsp;
 [Commander Mars]<br>![][mars] | ![][169]<br>[Crobat]<br>Lv. 52    | ![][469]<br>[Yanmega]<br>Lv. 52    | ![][437]<br>[Bronzong]<br>Lv. 52 | ![][115]<br>[Kangaskhan]<br>Lv. 52 | ![][432]<br>[Purugly]<br>Lv. 53
 
-## Commander Mars
+## Comandante Mars {: #commander-mars }
 
-![][mars]                          | Item                                | Nature | Ability     | Moves
+![][mars]                          | Objeto                                | Naturaleza | Habilidad     | Movimientos
 ---                                | ---                                 | ---    | ---         | ---
 ![][169]<br>[Crobat]<br>Lv. 52     | ![][bright-powder]<br>Bright Powder | ?      | Inner Focus | <ul><li>Brave Bird</li><li>Hypnosis</li><li>Double Team</li><li>Giga Drain</li></ul>
 ![][469]<br>[Yanmega]<br>Lv. 52    | ![][wise-glasses]<br>Wise Glasses   | ?      | Speed Boost | <ul><li>Bug Buzz</li><li>Air Slash</li><li>Psychic</li><li>Detect</li></ul>

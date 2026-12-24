@@ -1,10 +1,10 @@
-# Route 227
+# Ruta 227 {: #route-227 }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_227/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_227/).
 
 
-Trainer                                 | 1                                | 2                                  | 3                                 | 4                                | 5                                 | 6
+Entrenador                                 | 1                                | 2                                  | 3                                 | 4                                | 5                                 | 6
 ---                                     | ---                              | ---                                | ---                               | ---                              | ---                               | ---
 :repeat: [Ace Trainer Saul](#rematches) | ![][128]<br>[Tauros]<br>Lv. 78   | &nbsp;                             | &nbsp;                            | &nbsp;                           | &nbsp;                            | &nbsp;
 PKMN Ranger Felicia                     | ![][189]<br>[Jumpluff]<br>Lv. 76 | ![][428]<br>[Lopunny]<br>Lv. 76    | &nbsp;                            | &nbsp;                           | &nbsp;                            | &nbsp;
@@ -16,9 +16,9 @@ Ace Trainer Mikayla                     | ![][336]<br>[Seviper]<br>Lv. 76  | ![]
 ## Ace Trainer Slythe
 
 !!! note
-    This trainer needs to be beaten to advance into Stark Mountain
+    Hay que vencer a este entrenador para avanzar en Stark Mountain
 
-![][ace_f_2]                       | Item                              | Nature | Ability      | Moves
+![][ace_f_2]                       | Objeto                              | Naturaleza | Habilidad      | Movimientos
 ---                                | ---                               | ---    | ---          | ---
 ![][094]<br>[Gengar]<br>Lv. 76     | ![][wide-lens]<br>Wide Lens       | ?      | Levitate     | <ul><li>Sludge Bomb</li><li> Shadow Ball</li><li>Focus Blast</li><li> Thunder</li></ul>
 ![][073]<br>[Tentacruel]<br>Lv. 76 | ![][black-sludge]<br>Black Sludge | ?      | Clear Body   | <ul><li>Sludge Bomb</li><li> Muddy Water</li><li>Ice Beam</li><li>Toxic Spikes</li></ul>
@@ -29,7 +29,7 @@ Ace Trainer Mikayla                     | ![][336]<br>[Seviper]<br>Lv. 76  | ![]
 
 ## PKMN Trainer Buck
 
-![][buck]                        | Item                              | Nature | Ability        | Moves
+![][buck]                        | Objeto                              | Naturaleza | Habilidad        | Movimientos
 ---                              | ---                               | ---    | ---            | ---
 ![][324]<br>[Torkoal]<br>Lv. 77  | ![][shuca-berry]<br>Shuca Berry   | ?      | Drought        | <ul><li>Fire Blast</li><li>Earth Power</li><li>Solar Beam</li><li>Stealth Rock</li></ul>
 ![][213]<br>[Shuckle]<br>Lv. 77  | ![][lum-berry]<br>Lum Berry       | ?      | Sturdy         | <ul><li>Toxic</li><li>Encore</li><li>Rest</li><li>Protect</li></ul>
@@ -38,9 +38,9 @@ Ace Trainer Mikayla                     | ![][336]<br>[Seviper]<br>Lv. 76  | ![]
 ![][091]<br>[Cloyster]<br>Lv. 77 | ![][expert-belt]<br>Expert Belt   | ?      | Skill Link     | <ul><li>Icicle Spear</li><li>Hydro Pump</li><li>Spikes</li><li>Toxic Spikes</li></ul>
 ![][344]<br>[Claydol]<br>Lv. 78  | ![][leftovers]<br>Leftovers       | ?      | Levitate       | <ul><li>Earth Power</li><li>Psychic</li><li>Ice Beam</li><li>Calm Mind</li></ul>
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                            | 1
+Entrenador                                            | 1
 ---                                                | ---
 Ace Trainer Saul :material-alpha-s-circle-outline: | ![][128]<br>[Tauros]<br>Lv. 80
 

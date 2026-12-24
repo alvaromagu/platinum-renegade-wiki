@@ -2,11 +2,11 @@
 
 Area                   | Pokémon                      | &nbsp;                       | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
 ---                    | ---                          | ---                          | ---                           | ---                           | ---                           | ---
-🌅<br>Morning<br>Lv. 59 | ![][067]<br>[Machoke]<br>20% | ![][042]<br>[Golbat]<br>20%  | ![][075]<br>[Graveler]<br>10% | ![][308]<br>[Medicham]<br>10% | ![][297]<br>[Hariyama]<br>10% | ![][444]<br>[Gabite]<br>10%
+🌅<br>Mañana<br>Lv. 59 | ![][067]<br>[Machoke]<br>20% | ![][042]<br>[Golbat]<br>20%  | ![][075]<br>[Graveler]<br>10% | ![][308]<br>[Medicham]<br>10% | ![][297]<br>[Hariyama]<br>10% | ![][444]<br>[Gabite]<br>10%
 &nbsp;                 | ![][112]<br>[Rhydon]<br>10%  | ![][208]<br>[Steelix]<br>10% | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
-🌞<br>Day<br>Lv. 59     | ![][067]<br>[Machoke]<br>20% | ![][042]<br>[Golbat]<br>20%  | ![][075]<br>[Graveler]<br>10% | ![][308]<br>[Medicham]<br>10% | ![][297]<br>[Hariyama]<br>10% | ![][444]<br>[Gabite]<br>10%
+🌞<br>Día<br>Lv. 59     | ![][067]<br>[Machoke]<br>20% | ![][042]<br>[Golbat]<br>20%  | ![][075]<br>[Graveler]<br>10% | ![][308]<br>[Medicham]<br>10% | ![][297]<br>[Hariyama]<br>10% | ![][444]<br>[Gabite]<br>10%
 &nbsp;                 | ![][112]<br>[Rhydon]<br>10%  | ![][208]<br>[Steelix]<br>10% | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
-🌙<br>Night<br>Lv. 59   | ![][067]<br>[Machoke]<br>20% | ![][042]<br>[Golbat]<br>20%  | ![][075]<br>[Graveler]<br>10% | ![][308]<br>[Medicham]<br>10% | ![][297]<br>[Hariyama]<br>10% | ![][444]<br>[Gabite]<br>10%
+🌙<br>Noche<br>Lv. 59   | ![][067]<br>[Machoke]<br>20% | ![][042]<br>[Golbat]<br>20%  | ![][075]<br>[Graveler]<br>10% | ![][308]<br>[Medicham]<br>10% | ![][297]<br>[Hariyama]<br>10% | ![][444]<br>[Gabite]<br>10%
 &nbsp;                 | ![][112]<br>[Rhydon]<br>10%  | ![][208]<br>[Steelix]<br>10% | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
 
 [Golbat]: ../../pokemons/042/

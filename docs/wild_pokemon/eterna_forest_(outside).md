@@ -2,7 +2,7 @@
 
 Area                               | Pokémon
 ---                                | ---
-![][honey]<br>Honey Tree<br>Lv. 15 | ![][015]<br>[Beedrill]<br>100%
+![][honey]<br>Árbol de miel<br>Lv. 15 | ![][015]<br>[Beedrill]<br>100%
 
 [Beedrill]: ../../pokemons/015/
 [honey]: ../img/items/honey.png

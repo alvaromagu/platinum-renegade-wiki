@@ -1,9 +1,9 @@
 # Oreburgh Mine ~ 1F
 Area                       | Pokémon                      | &nbsp;                     | &nbsp;                       | &nbsp;                    | &nbsp;                    | &nbsp;
 ---                        | ---                          | ---                        | ---                          | ---                       | ---                       | ---
-🌅<br>Morning<br>Lv. 9 - 10 | ![][074]<br>[Geodude]<br>25% | ![][041]<br>[Zubat]<br>25% | ![][293]<br>[Whismur]<br>20% | ![][304]<br>[Aron]<br>10% | ![][095]<br>[Onix]<br>10% | ![][328]<br>[Trapinch]<br>10%
-🌞<br>Day<br>Lv. 9 - 10     | ![][074]<br>[Geodude]<br>25% | ![][041]<br>[Zubat]<br>25% | ![][293]<br>[Whismur]<br>20% | ![][304]<br>[Aron]<br>10% | ![][095]<br>[Onix]<br>10% | ![][328]<br>[Trapinch]<br>10%
-🌙<br>Night<br>Lv. 9 - 10   | ![][074]<br>[Geodude]<br>25% | ![][041]<br>[Zubat]<br>25% | ![][293]<br>[Whismur]<br>20% | ![][304]<br>[Aron]<br>10% | ![][095]<br>[Onix]<br>10% | ![][328]<br>[Trapinch]<br>10%
+🌅<br>Mañana<br>Lv. 9 - 10 | ![][074]<br>[Geodude]<br>25% | ![][041]<br>[Zubat]<br>25% | ![][293]<br>[Whismur]<br>20% | ![][304]<br>[Aron]<br>10% | ![][095]<br>[Onix]<br>10% | ![][328]<br>[Trapinch]<br>10%
+🌞<br>Día<br>Lv. 9 - 10     | ![][074]<br>[Geodude]<br>25% | ![][041]<br>[Zubat]<br>25% | ![][293]<br>[Whismur]<br>20% | ![][304]<br>[Aron]<br>10% | ![][095]<br>[Onix]<br>10% | ![][328]<br>[Trapinch]<br>10%
+🌙<br>Noche<br>Lv. 9 - 10   | ![][074]<br>[Geodude]<br>25% | ![][041]<br>[Zubat]<br>25% | ![][293]<br>[Whismur]<br>20% | ![][304]<br>[Aron]<br>10% | ![][095]<br>[Onix]<br>10% | ![][328]<br>[Trapinch]<br>10%
 
 [Zubat]: ../../pokemons/041/
 [Geodude]: ../../pokemons/074/

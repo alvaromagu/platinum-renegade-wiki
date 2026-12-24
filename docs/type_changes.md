@@ -1,45 +1,45 @@
-# Type Changes
+# Cambios de tipos {: #type-changes }
 
-## General Changes
+## Cambios generales {: #general-changes }
 
-- fairy-type is now in the game, replacing what was previously the ??? type.
-- All Pokémon that are fairy-type in Gen VI onwards are also fairy-type in Renegade Platinum. This is true for the Complete and the Classic versions.
-- Rotom's five alternate forms take the secondary type that they have in the Gen V games and onward (i.e. they are not ghost-type like the normal Platinum).
-- For other type changes, they are only present in the Complete version of the hack. If you don't like these changes, use the Classic version patch instead.
+- El tipo Hada está ahora en el juego y sustituye al antiguo tipo ???.
+- Todos los Pokémon de tipo Hada a partir de la 6.ª generación lo son también en Renegade Platinum, tanto en la versión Complete como en la Classic.
+- Las cinco formas alternativas de Rotom tienen el tipo secundario de la 5.ª generación en adelante (no son de tipo Fantasma como en el Platino normal).
+- El resto de cambios de tipo solo están en la versión Complete. Si no te gustan, usa el parche de la versión Classic.
 
-## Pokémon Type Changes (Complete version only)
+## Cambios de tipo de Pokémon (solo versión Complete) {: #pokemon-type-changes-complete-version-only }
 
 Pokémon                  | Old Type                  | New Type                    | Justification
 ---                      | ---                       | ---                         | ---
-![][006]<br>[Charizard]  | ![][fire]  ![][flying]    | ![][fire]  ![][dragon]      | Inherited from Mega form; draconic appearance.
-![][038]<br>[Ninetales]  | ![][fire]                 | ![][fire]  ![][fairy]       | Inherited from Alola form; generally quite 'mystical' in appearance.
-![][055]<br>[Golduck]    | ![][water]                | ![][water]  ![][psychic]    | Canonically uses psychic-type moves; commonly mistaken as a psychic type.
-![][083]<br>[Farfetch'd] | ![][normal]  ![][flying]  | ![][fighting]  ![][flying]  | Able to attack using leek as a weapon; gives it a niche over normal/flying Pokémon.
-![][154]<br>[Meganium]   | ![][grass]                | ![][grass]  ![][fairy]      | Heavy on the flower aesthetic; heavily voted for by community.
-![][160]<br>[Feraligatr] | ![][water]                | ![][water]  ![][dark]       | Looks intimidating; Pokédex claims it to be savage; voted for by the community.
-![][164]<br>[Noctowl]    | ![][normal]  ![][flying]  | ![][psychic]  ![][flying]   | Canonically uses psychic-type moves; commonly thought that it should be a psychic type.
-![][181]<br>[Ampharos]   | ![][electric]             | ![][electric]  ![][dragon]  | Inherited from Mega form; Japanese name means "electric dragon"; was dragon in early G/S development.
-![][200]<br>[Misdreavus] | ![][ghost]                | ![][ghost]  ![][fairy]      | Design inspiration from mythological creatures; mischevious nature; evolved form has a witch aesthetic.
-![][254]<br>[Sceptile]   | ![][grass]                | ![][grass]  ![][dragon]     | Inherited from Mega form; commonly requested.
-![][284]<br>[Masquerain] | ![][bug]      ![][flying] | ![][bug]  ![][water]        | Pre-evolution has water type; bug water is a fairly unique type combo; still looks a lot like Surskit.
-![][313]<br>[Volbeat]    | ![][bug]                  | ![][bug]  ![][electric]     | Learns a lot of electric attacks; has illumination powers; design looks fitting for electric.
-![][314]<br>[Illumise]   | ![][bug]                  | ![][bug]  ![][fairy]        | Firefly lights look similar to how other games display the fairy-type; counterpart to Volbeat.
-![][328]<br>[Trapinch]   | ![][ground]               | ![][bug]  ![][ground]       | Based on an insect; is in the bug Egg group; evolved forms also look very bug-like.
-![][329]<br>[Vibrava]    | ![][ground]  ![][dragon]  | ![][bug]  ![][dragon]       | Based on an insect; in bug Egg group; aesthetic is very bug-like; learns bug-type moves; unique type combo.
-![][330]<br>[Flygon]     | ![][ground]  ![][dragon]  | ![][bug]  ![][dragon]       | Based on an insect; in bug Egg group; has bug-like features; learns bug-type moves; unique type combo.
-![][333]<br>[Swablu]     | ![][normal]  ![][flying]  | ![][fairy]  ![][flying]     | Inherited from Altaria's Mega form; fluffy cloud appearance fits with fairy.
-![][334]<br>[Altaria]    | ![][dragon]  ![][flying]  | ![][dragon]  ![][fairy]     | Inherited from Mega form; fluffy cloud appearance fits with fairy; common request by community.
-![][336]<br>[Seviper]    | ![][poison]               | ![][poison]  ![][dark]      | Evil and intimidating looking; gives it more of a niche; common request by community.
-![][350]<br>[Milotic]    | ![][water]                | ![][water]  ![][fairy]      | Elegant aesthetic and mythological mermaid inspiration fit with fairy-type; heavily voted for by community.
-![][362]<br>[Glalie]     | ![][ice]                  | ![][ice]  ![][rock]         | Pokédex entries state Glalie has a body made of rock with ice on top; unique type combo.
-![][370]<br>[Luvdisc]    | ![][water]                | ![][water]  ![][fairy]      | Heart and love aesthetic fits with fairy-type; makes it just a little more noticeable.
-![][405]<br>[Luxray]     | ![][electric]             | ![][electric]  ![][dark]    | Intimidating look and general dark coloured aesthetic fit with dark-type; unique type combo.
-![][428]<br>[Lopunny]    | ![][normal]               | ![][normal]  ![][fighting]  | Inherited from Mega form; has a humanoid appearance and learns lots of fighting-type moves naturally.
-![][429]<br>[Mismagius]  | ![][ghost]                | ![][ghost]  ![][fairy]      | Inspired by witches and mages from fairy tales; unique type combo; gives it a specific niche.
-![][466]<br>[Electivire] | ![][electric]             | ![][electric] ![][fighting] | Stats are physically focused; learns lots of fighting moves naturally; Pokédex states it uses fists.
-![][480]<br>[Uxie]       | ![][psychic]              | ![][psychic]  ![][fairy]    | Likely inspired by a pixie, a mythlogical creature.
-![][481]<br>[Mesprit]    | ![][psychic]              | ![][psychic]  ![][fairy]    | Likely inspired by a sprite, a mythological creature.
-![][482]<br>[Azelf]      | ![][psychic]              | ![][psychic]  ![][fairy]    | Likely inspired by a pixie (possibly a gnome..?), a mythlogical creature.
+![][006]<br>[Charizard]  | ![][fire]  ![][flying]    | ![][fire]  ![][dragon]      | Heredado de la megaevolución; aspecto dracónico.
+![][038]<br>[Ninetales]  | ![][fire]                 | ![][fire]  ![][fairy]       | Heredado de la forma de Alola; aspecto bastante 'místico'.
+![][055]<br>[Golduck]    | ![][water]                | ![][water]  ![][psychic]    | Usa movimientos psíquicos en el canon; a menudo se le toma por tipo Psíquico.
+![][083]<br>[Farfetch'd] | ![][normal]  ![][flying]  | ![][fighting]  ![][flying]  | Puede atacar con el puerro; le da un hueco frente a los Normal/Volador.
+![][154]<br>[Meganium]   | ![][grass]                | ![][grass]  ![][fairy]      | Estética muy floral; muy votado por la comunidad.
+![][160]<br>[Feraligatr] | ![][water]                | ![][water]  ![][dark]       | Aspecto intimidante; la Pokédex lo describe como salvaje; votado por la comunidad.
+![][164]<br>[Noctowl]    | ![][normal]  ![][flying]  | ![][psychic]  ![][flying]   | Usa movimientos psíquicos en el canon; muchos creen que debería ser de tipo Psíquico.
+![][181]<br>[Ampharos]   | ![][electric]             | ![][electric]  ![][dragon]  | Heredado de la megaevolución; su nombre japonés significa "dragón eléctrico"; era de tipo Dragón en el desarrollo de Oro y Plata.
+![][200]<br>[Misdreavus] | ![][ghost]                | ![][ghost]  ![][fairy]      | Diseño inspirado en criaturas mitológicas; carácter travieso; su evolución tiene estética de bruja.
+![][254]<br>[Sceptile]   | ![][grass]                | ![][grass]  ![][dragon]     | Heredado de la megaevolución; muy pedido.
+![][284]<br>[Masquerain] | ![][bug]      ![][flying] | ![][bug]  ![][water]        | Su preevolución es de tipo Agua; Bicho y Agua es una combinación poco común; sigue pareciéndose mucho a Surskit.
+![][313]<br>[Volbeat]    | ![][bug]                  | ![][bug]  ![][electric]     | Aprende muchos ataques eléctricos; tiene poderes de iluminación; su diseño encaja con el tipo Eléctrico.
+![][314]<br>[Illumise]   | ![][bug]                  | ![][bug]  ![][fairy]        | Sus luces de luciérnaga recuerdan a cómo otros juegos muestran el tipo Hada; pareja de Volbeat.
+![][328]<br>[Trapinch]   | ![][ground]               | ![][bug]  ![][ground]       | Basado en un insecto; está en el grupo huevo Bicho; sus evoluciones también parecen bichos.
+![][329]<br>[Vibrava]    | ![][ground]  ![][dragon]  | ![][bug]  ![][dragon]       | Basado en un insecto; grupo huevo Bicho; estética de bicho; aprende movimientos de tipo Bicho; combinación única.
+![][330]<br>[Flygon]     | ![][ground]  ![][dragon]  | ![][bug]  ![][dragon]       | Basado en un insecto; grupo huevo Bicho; rasgos de bicho; aprende movimientos de tipo Bicho; combinación única.
+![][333]<br>[Swablu]     | ![][normal]  ![][flying]  | ![][fairy]  ![][flying]     | Heredado de la megaevolución de Altaria; su aspecto de nube esponjosa encaja con Hada.
+![][334]<br>[Altaria]    | ![][dragon]  ![][flying]  | ![][dragon]  ![][fairy]     | Heredado de la megaevolución; su aspecto de nube esponjosa encaja con Hada; muy pedido.
+![][336]<br>[Seviper]    | ![][poison]               | ![][poison]  ![][dark]      | Aspecto malvado e intimidante; le da un hueco propio; muy pedido.
+![][350]<br>[Milotic]    | ![][water]                | ![][water]  ![][fairy]      | Su elegancia y su inspiración en las sirenas encajan con Hada; muy votado por la comunidad.
+![][362]<br>[Glalie]     | ![][ice]                  | ![][ice]  ![][rock]         | La Pokédex dice que Glalie tiene un cuerpo de roca cubierto de hielo; combinación única.
+![][370]<br>[Luvdisc]    | ![][water]                | ![][water]  ![][fairy]      | La estética de corazón y amor encaja con Hada; lo hace destacar un poco más.
+![][405]<br>[Luxray]     | ![][electric]             | ![][electric]  ![][dark]    | Aspecto intimidante y tonos oscuros que encajan con Siniestro; combinación única.
+![][428]<br>[Lopunny]    | ![][normal]               | ![][normal]  ![][fighting]  | Heredado de la megaevolución; aspecto humanoide y aprende muchos movimientos de lucha.
+![][429]<br>[Mismagius]  | ![][ghost]                | ![][ghost]  ![][fairy]      | Inspirado en las brujas y magos de los cuentos; combinación única; le da un papel propio.
+![][466]<br>[Electivire] | ![][electric]             | ![][electric] ![][fighting] | Características centradas en lo físico; aprende muchos movimientos de lucha; la Pokédex dice que usa los puños.
+![][480]<br>[Uxie]       | ![][psychic]              | ![][psychic]  ![][fairy]    | Probablemente inspirado en un duendecillo mitológico.
+![][481]<br>[Mesprit]    | ![][psychic]              | ![][psychic]  ![][fairy]    | Probablemente inspirado en un hada o espíritu mitológico.
+![][482]<br>[Azelf]      | ![][psychic]              | ![][psychic]  ![][fairy]    | Probablemente inspirado en un duendecillo (¿quizá un gnomo?) mitológico.
 
 [Charizard]: ../pokemons/006/
 [Ninetales]: ../pokemons/038/

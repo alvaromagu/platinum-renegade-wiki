@@ -2,9 +2,9 @@
 
 Area                      | Pokémon                    | &nbsp;                       | &nbsp;                       | &nbsp;
 ---                       | ---                        | ---                          | ---                          | ---
-🌅<br>Morning<br>Lv. 7 - 9 | ![][041]<br>[Zubat]<br>35% | ![][074]<br>[Geodude]<br>35% | ![][050]<br>[Diglett]<br>20% | ![][447]<br>[Riolu]<br>10%
-🌞<br>Day<br>Lv. 7 - 9     | ![][041]<br>[Zubat]<br>35% | ![][074]<br>[Geodude]<br>35% | ![][050]<br>[Diglett]<br>20% | ![][447]<br>[Riolu]<br>10%
-🌙<br>Night<br>Lv. 7 - 9   | ![][041]<br>[Zubat]<br>35% | ![][074]<br>[Geodude]<br>35% | ![][050]<br>[Diglett]<br>20% | ![][447]<br>[Riolu]<br>10%
+🌅<br>Mañana<br>Lv. 7 - 9 | ![][041]<br>[Zubat]<br>35% | ![][074]<br>[Geodude]<br>35% | ![][050]<br>[Diglett]<br>20% | ![][447]<br>[Riolu]<br>10%
+🌞<br>Día<br>Lv. 7 - 9     | ![][041]<br>[Zubat]<br>35% | ![][074]<br>[Geodude]<br>35% | ![][050]<br>[Diglett]<br>20% | ![][447]<br>[Riolu]<br>10%
+🌙<br>Noche<br>Lv. 7 - 9   | ![][041]<br>[Zubat]<br>35% | ![][074]<br>[Geodude]<br>35% | ![][050]<br>[Diglett]<br>20% | ![][447]<br>[Riolu]<br>10%
 
 [Zubat]: ../../pokemons/041/
 [Diglett]: ../../pokemons/050/

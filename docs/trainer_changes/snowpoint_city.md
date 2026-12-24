@@ -1,15 +1,15 @@
 # Snowpoint City
 
-Trainer              | 1                                 | 2                                  | 3
+Entrenador              | 1                                 | 2                                  | 3
 ---                  | ---                               | ---                                | ---
 Ace Trainer Aran     | ![][214]<br>[Heracross]<br>Lv. 54 | ![][157]<br>[Typhlosion]<br>Lv. 54 | ![][248]<br>[Tyranitar]<br>Lv. 54
 Ace Trainer Nephenee | ![][242]<br>[Blissey]<br>Lv. 54   | ![][154]<br>[Meganium]<br>Lv. 54   | ![][160]<br>[Feraligatr]<br>Lv. 54
 
-## Master Trainer
+## Maestro de tipo {: #master-trainer }
 
-Ace Trainer ???<br>![][ace_f]   | Item | Nature | Ability | Moves
+Ace Trainer ???<br>![][ace_f]   | Objeto | Naturaleza | Habilidad | Movimientos
 ---                             | ---  | ---    | ---     | ---
-![][461]<br>[Weavile]<br>Lv. 85 | None | ?      | ?       | <ul><li>Low Kick</li><li>Night Slash</li><li>Quick Attack</li><li>X-Scissor</li></ul>
+![][461]<br>[Weavile]<br>Lv. 85 | Ninguno | ?      | ?       | <ul><li>Low Kick</li><li>Night Slash</li><li>Quick Attack</li><li>X-Scissor</li></ul>
 
 [Meganium]: ../../pokemons/154/
 [Typhlosion]: ../../pokemons/157/

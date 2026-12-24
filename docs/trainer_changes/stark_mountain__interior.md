@@ -1,6 +1,6 @@
 # Stark Mountain ~ Interior
 
-Trainer               | 1                                  | 2                                 | 3
+Entrenador               | 1                                  | 2                                 | 3
 ---                   | ---                                | ---                               | ---
 Ace Trainer Keenan    | ![][057]<br>[Primeape]<br>Lv. 78   | ![][354]<br>[Banette]<br>Lv. 78   | ![][466]<br>[Electivire]<br>Lv. 78
 Ace Trainer Kassandra | ![][189]<br>[Jumpluff]<br>Lv. 78   | ![][181]<br>[Ampharos]<br>Lv. 78  | ![][208]<br>[Steelix]<br>Lv. 78

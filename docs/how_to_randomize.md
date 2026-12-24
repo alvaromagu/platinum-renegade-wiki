@@ -1,35 +1,33 @@
-# How to Randomize
+# Cómo randomizar {: #how-to-randomize }
 
-Please note that you **cannot** randomize everything due to how the hack has changed things.
+Ten en cuenta que **no** se puede randomizar todo por cómo el hack ha cambiado las cosas.
 
-Trainer battles, gift Pokémon, TMs, field items and static encounters (legendaries) are off limits - you'll probably end up with crashes in places if you try to import these.
+Los combates de entrenadores, Pokémon de regalo, MT, objetos del mapa y encuentros fijos (legendarios) quedan fuera: probablemente haya cuelgues si intentas importarlos.
 
-You will also be unable to carry any text changes the randomizer makes across, so you may have issues in some cases where the text change is near essential (e.g. starters, in-game trades).
+Tampoco podrás traspasar los cambios de texto del randomizador, lo que puede dar problemas cuando ese texto es casi imprescindible (p. ej., iniciales e intercambios).
 
-This process requires the use of a computer (not a phone). This will work on Windows, I'm not sure about Mac or Linux (but if you can find an alternative to crystaltile2, that might work).
+El proceso requiere un ordenador (no un móvil). Funciona en Windows; no sé en Mac o Linux (quizá con una alternativa a crystaltile2).
 
-## Tools
-You need the following things:
+## Herramientas {: #tools }
+Necesitas lo siguiente:
 
-- A vanilla Platinum ROM
-- A Renegade Platinum ROM
-- The Universal Pokémon Randomizer (available here: https://pokehacks.dabomstew.com/randomizer/)
-- crysatltile2 (available here: https://www.romhacking.net/utilities/818/)
+- Una ROM de Platino sin modificar
+- Una ROM de Renegade Platinum
+- Universal Pokémon Randomizer (disponible aquí: https://pokehacks.dabomstew.com/randomizer/)
+- crystaltile2 (disponible aquí: https://www.romhacking.net/utilities/818/)
 
-## Steps
+## Pasos {: #steps }
 
-1. Randomize your Platinum ROM using the Universal Randomzier as normal and save it.
+1. Randomiza tu ROM de Platino con Universal Randomizer como siempre y guárdala.
 
-2. Open your now randomized Platinum ROM in crystaltile2.
+2. Abre la ROM randomizada en crystaltile2.
 
-3. Click the icon near the top that looks like a DS (two left of the ? button in the blue circle) to open up the file explorer for the ROM.
+3. Pulsa el icono de arriba con forma de DS (dos a la izquierda del botón ? del círculo azul) para abrir el explorador de archivos de la ROM.
 
-4. On any of these files, you are able to right click them and select "Export" to save the file to your PC.
-At this point, you'll want to export the files corresponding to the elements you've randomized.
-So again - find the relevant file in the list, right click it, select "Export" and save the file.
-The files are as follows:
-
-
+4. Haz clic derecho en cualquiera de estos archivos y elige "Export" para guardarlo en tu PC.
+Ahora exporta los archivos de los elementos que hayas randomizado.
+De nuevo: busca el archivo en la lista, clic derecho, "Export" y guárdalo.
+Los archivos son:
 
 
 
@@ -39,22 +37,24 @@ The files are as follows:
 
 
 
-5. Next, open your Renegade Platinum ROM with crystaltile2. Again, hit the DS icon to bring up the file explorer for the ROM.
 
-6. When right clicking the files, you should also see an "Import" button as well as the "Export" we used earlier. Simply right click on the files corresponding to the stuff you want to pull from the randomizer (the names are identical to the ones listed above), click "Import" and select the .narc you exported for that file, and that should insert it to the ROM.
 
-7. After you've imported whatever you like, you should be able to just close crystaltile2. In my experience, it seems to save the ROM automatically, despite the message that pops up confirming shut down. Just close crystaltile2 and hit "Yes" to the prompt about being shut down.
+5. Abre tu ROM de Renegade Platinum con crystaltile2 y pulsa otra vez el icono de la DS.
 
-8. Pop open the Renegade Platinum ROM you just edited in crystaltile2 in whatever emulator you use and your randomized changes should be active.
+6. Al hacer clic derecho verás también "Import". Haz clic derecho en los archivos que quieras traer del randomizador (los nombres son los de arriba), pulsa "Import", elige el .narc que exportaste y se insertará en la ROM.
 
-## Caveats
-- As explained above, text changes will not carry across as Renegade Platinum adds a LOT of extra text strings as well as changing existing ones (move names, Pokémon names etc) so it isn't feasible to do so.
+7. Cuando hayas importado lo que quieras, cierra crystaltile2. En mi experiencia guarda la ROM solo, pese al mensaje de confirmación; responde "Yes".
 
-- If you've randomized the starters, you will find that the pictures when selecting them in Rowan's briefcase will not have changed - the randomizer doesn't know how to do this. It does normally change the cries and text, but as we retain the original text, it means you're reliant on the cries alone to figure out what the new starters are. Good luck!
+8. Abre la ROM editada en tu emulador y los cambios deberían estar activos.
 
-- If you've randomized the requested Pokémon on the In-Game trades, then you'll probably have an extremely hard time figuring out what they want, as the text will still reflect what the trade originally was.
+## Limitaciones {: #caveats }
+- Los cambios de texto no se traspasan porque Renegade Platinum añade MUCHAS cadenas nuevas y cambia las existentes (nombres de movimientos, de Pokémon, etc.).
 
-- If you've randomized wild Pokémon, the levels of the wild Pokémon will still be those of the original Platinum, instead of the boosted levels you get in Renegade Platinum. If this is a problem, you can instead use this AR code to get almost entirely random Pokémon on each wild encounter:
+- Si randomizas los iniciales, las imágenes del maletín de Rowan no cambiarán. El texto tampoco, así que solo tendrás los gritos para saber cuáles son. ¡Suerte!
+
+- Si randomizas los Pokémon pedidos en los intercambios, te costará mucho saber qué quieren, porque el texto seguirá siendo el original.
+
+- Si randomizas los Pokémon salvajes, sus niveles serán los del Platino original y no los aumentados. Si te supone un problema, puedes usar este código AR para que salgan Pokémon casi totalmente aleatorios:
 
 ```
 B2101D40 00000000

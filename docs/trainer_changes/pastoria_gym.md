@@ -1,6 +1,6 @@
 # Pastoria Gym
 
-Trainer                    | 1                                 | 2                                  | 3                                 | 4                                | 5                                | 6
+Entrenador                    | 1                                 | 2                                  | 3                                 | 4                                | 5                                | 6
 ---                        | ---                               | ---                                | ---                               | ---                              | ---                              | ---
 Tuber Jacky                | ![][400]<br>[Bibarel]<br>Lv. 39   | ![][008]<br>[Wartortle]<br>Lv. 39  | ![][364]<br>[Sealeo]<br>Lv. 39    | &nbsp;                           | &nbsp;                           | &nbsp;
 Fisherman Walter           | ![][340]<br>[Whiscash]<br>Lv. 39  | ![][171]<br>[Lanturn]<br>Lv. 39    | ![][119]<br>[Seaking]<br>Lv. 39   | &nbsp;                           | &nbsp;                           | &nbsp;
@@ -10,9 +10,9 @@ Fisherman Erick            | ![][457]<br>[Lumineon]<br>Lv. 39  | ![][073]<br>[Te
 Sailor Samson              | ![][080]<br>[Slowbro]<br>Lv. 39   | ![][423]<br>[Gastrodon]<br>Lv. 39  | ![][226]<br>[Mantine]<br>Lv. 39   | &nbsp;                           | &nbsp;                           | &nbsp;
 [Leader Wake]<br>![][wake] | ![][195]<br>[Quagsire]<br>Lv. 43  | ![][130]<br>[Gyarados]<br>Lv. 43   | ![][062]<br>[Poliwrath]<br>Lv. 43 | ![][272]<br>[Ludicolo]<br>Lv. 43 | ![][319]<br>[Sharpedo]<br>Lv. 43 | ![][419]<br>[Floatzel]<br>Lv. 44
 
-## Leader Wake
+## Líder Wake {: #leader-wake }
 
-![][wake]                         | Item                              | Nature  | Ability      | Moves
+![][wake]                         | Objeto                              | Naturaleza  | Habilidad      | Movimientos
 ---                               | ---                               | ---     | ---          | ---
 ![][195]<br>[Quagsire]<br>Lv. 43  | ![][rindo-berry]<br>Rindo Berry   | Adamant | Water Absorb | <ul><li>Aqua Tail</li><li>Earthquake</li><li>Recover</li><li>Ice Punch</li></ul>
 ![][130]<br>[Gyarados]<br>Lv. 43  | ![][wacan-berry]<br>Wacan Berry   | Jolly   | Intimidate   | <ul><li>Aqua Tail</li><li>Ice Fang</li><li>Crunch</li><li>Dragon Dance</li></ul>

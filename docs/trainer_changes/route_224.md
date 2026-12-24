@@ -1,10 +1,10 @@
-# Route 224
+# Ruta 224 {: #route-224 }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_224/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_224/).
 
 
-Trainer                                    | 1                                  | 2                                 | 3                                  | 4
+Entrenador                                    | 1                                  | 2                                 | 3                                  | 4
 ---                                        | ---                                | ---                               | ---                                | ---
 Ace Trainer Ruben                          | ![][275]<br>[Shiftry]<br>Lv. 67    | ![][130]<br>[Gyarados]<br>Lv. 67  | ![][186]<br>[Politoed]<br>Lv. 67   | ![][470]<br>[Leafeon]<br>Lv. 67
 Psychic Brittney                           | ![][097]<br>[Hypno]<br>Lv. 66      | ![][065]<br>[Alakazam]<br>Lv. 66  | ![][308]<br>[Medicham]<br>Lv. 66   | ![][337]<br>[Lunatone]<br>Lv. 66
@@ -16,38 +16,38 @@ Ace Trainer Jamie                          | ![][134]<br>[Vaporeon]<br>Lv. 67   
 :repeat: [Dragon Tamer Hayden](#rematches) | ![][334]<br>[Altaria]<br>Lv. 67    | ![][373]<br>[Salamence]<br>Lv. 67 | ![][230]<br>[Kingdra]<br>Lv. 67    | ![][149]<br>[Dragonite]<br>Lv. 67
 
 === "Lucas"
-    === "Grass"
-        Trainer                            | 1                                | 2                                 | 3                                | 4                                  | 5                               | 6
+    === "Planta"
+        Entrenador                            | 1                                | 2                                 | 3                                | 4                                  | 5                               | 6
         ---                                | ---                              | ---                               | ---                              | ---                                | ---                             | ---
         [PKMN Trainer Lucas]<br>![][lucas] | ![][065]<br>[Alakazam]<br>Lv. 69 | ![][473]<br>[Mamoswine]<br>Lv. 69 | ![][210]<br>[Granbull]<br>Lv. 69 | ![][463]<br>[Lickilicky]<br>Lv. 69 | ![][136]<br>[Flareon]<br>Lv. 69 | ![][395]<br>[Empoleon]<br>Lv. 70
-    === "Fire"
-        Trainer                            | 1                                | 2                                 | 3                                | 4                                  | 5                                | 6
+    === "Fuego"
+        Entrenador                            | 1                                | 2                                 | 3                                | 4                                  | 5                                | 6
         ---                                | ---                              | ---                               | ---                              | ---                                | ---                              | ---
         [PKMN Trainer Lucas]<br>![][lucas] | ![][065]<br>[Alakazam]<br>Lv. 69 | ![][473]<br>[Mamoswine]<br>Lv. 69 | ![][210]<br>[Granbull]<br>Lv. 69 | ![][463]<br>[Lickilicky]<br>Lv. 69 | ![][134]<br>[Vaporeon]<br>Lv. 69 | ![][389]<br>[Torterra]<br>Lv. 70
-    === "Water"
-        Trainer                            | 1                                | 2                                 | 3                                | 4                                  | 5                               | 6
+    === "Agua"
+        Entrenador                            | 1                                | 2                                 | 3                                | 4                                  | 5                               | 6
         ---                                | ---                              | ---                               | ---                              | ---                                | ---                             | ---
         [PKMN Trainer Lucas]<br>![][lucas] | ![][065]<br>[Alakazam]<br>Lv. 69 | ![][473]<br>[Mamoswine]<br>Lv. 69 | ![][210]<br>[Granbull]<br>Lv. 69 | ![][463]<br>[Lickilicky]<br>Lv. 69 | ![][135]<br>[Jolteon]<br>Lv. 69 | ![][392]<br>[Infernape]<br>Lv. 70
 
 === "Dawn"
-    === "Grass"
-        Trainer                          | 1                                | 2                                 | 3                                | 4                               | 5                               | 6
+    === "Planta"
+        Entrenador                          | 1                                | 2                                 | 3                                | 4                               | 5                               | 6
         ---                              | ---                              | ---                               | ---                              | ---                             | ---                             | ---
         [PKMN Trainer Dawn]<br>![][dawn] | ![][065]<br>[Alakazam]<br>Lv. 69 | ![][473]<br>[Mamoswine]<br>Lv. 69 | ![][036]<br>[Clefable]<br>Lv. 69 | ![][428]<br>[Lopunny]<br>Lv. 69 | ![][136]<br>[Flareon]<br>Lv. 69 | ![][395]<br>[Empoleon]<br>Lv. 70
-    === "Fire"
-        Trainer                          | 1                                | 2                                 | 3                                | 4                               | 5                                | 6
+    === "Fuego"
+        Entrenador                          | 1                                | 2                                 | 3                                | 4                               | 5                                | 6
         ---                              | ---                              | ---                               | ---                              | ---                             | ---                              | ---
         [PKMN Trainer Dawn]<br>![][dawn] | ![][065]<br>[Alakazam]<br>Lv. 69 | ![][473]<br>[Mamoswine]<br>Lv. 69 | ![][036]<br>[Clefable]<br>Lv. 69 | ![][428]<br>[Lopunny]<br>Lv. 69 | ![][134]<br>[Vaporeon]<br>Lv. 69 | ![][389]<br>[Torterra]<br>Lv. 70
-    === "Water"
-        Trainer                          | 1                                | 2                                 | 3                                | 4                               | 5                               | 6
+    === "Agua"
+        Entrenador                          | 1                                | 2                                 | 3                                | 4                               | 5                               | 6
         ---                              | ---                              | ---                               | ---                              | ---                             | ---                             | ---
         [PKMN Trainer Dawn]<br>![][dawn] | ![][065]<br>[Alakazam]<br>Lv. 69 | ![][473]<br>[Mamoswine]<br>Lv. 69 | ![][036]<br>[Clefable]<br>Lv. 69 | ![][428]<br>[Lopunny]<br>Lv. 69 | ![][135]<br>[Jolteon]<br>Lv. 69 | ![][392]<br>[Infernape]<br>Lv. 70
 
 ## PKMN Trainer Dawn
 
 
-=== "Grass"
-    ![][dawn]                         | Item                              | Nature | Ability     | Moves
+=== "Planta"
+    ![][dawn]                         | Objeto                              | Naturaleza | Habilidad     | Movimientos
     ---                               | ---                               | ---    | ---         | ---
     ![][065]<br>[Alakazam]<br>Lv. 69  | ![][life-orb]<br>Life Orb         | ?      | Magic Guard | <ul><li>Psychic</li><li>Shadow Ball</li><li>Aura Sphere</li><li>Dazzling Gleam</li></ul>
     ![][473]<br>[Mamoswine]<br>Lv. 69 | ![][choice-band]<br>Choice Band   | ?      | Thick Fat   | <ul><li>Earthquake</li><li>Icicle Crash</li><li>Stone Edge</li><li>Superpower</li></ul>
@@ -56,8 +56,8 @@ Ace Trainer Jamie                          | ![][134]<br>[Vaporeon]<br>Lv. 67   
     ![][136]<br>[Flareon]<br>Lv. 69   | ![][passho-berry]<br>Passho Berry | ?      | Flash Fire  | <ul><li>Flare Blitz</li><li>Play Rough</li><li>Close Combat</li><li>Wild Charge</li></ul>
     ![][395]<br>[Empoleon]<br>Lv. 70  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Torrent     | <ul><li>Hydro Cannon</li><li>Flash Cannon</li><li>Grass Knot</li><li>Ice Beam</li></ul>
 
-=== "Fire"
-    ![][dawn]                         | Item                              | Nature | Ability      | Moves
+=== "Fuego"
+    ![][dawn]                         | Objeto                              | Naturaleza | Habilidad      | Movimientos
     ---                               | ---                               | ---    | ---          | ---
     ![][065]<br>[Alakazam]<br>Lv. 69  | ![][life-orb]<br>Life Orb         | ?      | Magic Guard  | <ul><li>Psychic</li><li>Shadow Ball</li><li>Aura Sphere</li><li>Dazzling Gleam</li></ul>
     ![][473]<br>[Mamoswine]<br>Lv. 69 | ![][choice-band]<br>Choice Band   | ?      | Thick Fat    | <ul><li>Earthquake</li><li>Icicle Crash</li><li>Stone Edge</li><li>Superpower</li></ul>
@@ -66,8 +66,8 @@ Ace Trainer Jamie                          | ![][134]<br>[Vaporeon]<br>Lv. 67   
     ![][134]<br>[Vaporeon]<br>Lv. 69  | ![][wacan-berry]<br>Wacan Berry   | ?      | Water Absorb | <ul><li>Muddy Water</li><li>Ice Beam</li><li>Rest</li><li>Sleep Talk</li></ul>
     ![][389]<br>[Torterra]<br>Lv. 70  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Overgrow     | <ul><li>Frenzy Plant</li><li>Earthquake</li><li>Stone Edge</li><li>Iron Head</li></ul>
 
-=== "Water"
-    ![][dawn]                         | Item                              | Nature | Ability     | Moves
+=== "Agua"
+    ![][dawn]                         | Objeto                              | Naturaleza | Habilidad     | Movimientos
     ---                               | ---                               | ---    | ---         | ---
     ![][065]<br>[Alakazam]<br>Lv. 69  | ![][life-orb]<br>Life Orb         | ?      | Magic Guard | <ul><li>Psychic</li><li>Shadow Ball</li><li>Aura Sphere</li><li>Dazzling Gleam</li></ul>
     ![][473]<br>[Mamoswine]<br>Lv. 69 | ![][choice-band]<br>Choice Band   | ?      | Thick Fat   | <ul><li>Earthquake</li><li>Icicle Crash</li><li>Stone Edge</li><li>Superpower</li></ul>
@@ -79,8 +79,8 @@ Ace Trainer Jamie                          | ![][134]<br>[Vaporeon]<br>Lv. 67   
 ## PKMN Trainer Lucas
 
 
-=== "Grass"
-    ![][lucas]                         | Item                              | Nature | Ability     | Moves
+=== "Planta"
+    ![][lucas]                         | Objeto                              | Naturaleza | Habilidad     | Movimientos
     ---                                | ---                               | ---    | ---         | ---
     ![][065]<br>[Alakazam]<br>Lv. 69   | ![][life-orb]<br>Life Orb         | ?      | Magic Guard | <ul><li>Psychic</li><li>Shadow Ball</li><li>Aura Sphere</li><li>Dazzling Gleam</li></ul>
     ![][473]<br>[Mamoswine]<br>Lv. 69  | ![][choice-band]<br>Choice Band   | ?      | Thick Fat   | <ul><li>Earthquake</li><li>Icicle Crash</li><li>Stone Edge</li><li>Superpower</li></ul>
@@ -89,8 +89,8 @@ Ace Trainer Jamie                          | ![][134]<br>[Vaporeon]<br>Lv. 67   
     ![][136]<br>[Flareon]<br>Lv. 69    | ![][passho-berry]<br>Passho Berry | ?      | Flash Fire  | <ul><li>Flare Blitz</li><li>Play Rough</li><li>Close Combat</li><li>Wild Charge</li></ul>
     ![][395]<br>[Empoleon]<br>Lv. 70   | ![][sitrus-berry]<br>Sitrus Berry | ?      | Torrent     | <ul><li>Hydro Cannon</li><li>Flash Cannon</li><li>Grass Knot</li><li>Ice Beam</li></ul>
 
-=== "Fire"
-    ![][lucas]                         | Item                              | Nature | Ability      | Moves
+=== "Fuego"
+    ![][lucas]                         | Objeto                              | Naturaleza | Habilidad      | Movimientos
     ---                                | ---                               | ---    | ---          | ---
     ![][065]<br>[Alakazam]<br>Lv. 69   | ![][life-orb]<br>Life Orb         | ?      | Magic Guard  | <ul><li>Psychic</li><li>Shadow Ball</li><li>Aura Sphere</li><li>Dazzling Gleam</li></ul>
     ![][473]<br>[Mamoswine]<br>Lv. 69  | ![][choice-band]<br>Choice Band   | ?      | Thick Fat    | <ul><li>Earthquake</li><li>Icicle Crash</li><li>Stone Edge</li><li>Superpower</li></ul>
@@ -99,8 +99,8 @@ Ace Trainer Jamie                          | ![][134]<br>[Vaporeon]<br>Lv. 67   
     ![][134]<br>[Vaporeon]<br>Lv. 69   | ![][wacan-berry]<br>Wacan Berry   | ?      | Water Absorb | <ul><li>Muddy Water</li><li>Ice Beam</li><li>Rest</li><li>Sleep Talk</li></ul>
     ![][389]<br>[Torterra]<br>Lv. 70   | ![][sitrus-berry]<br>Sitrus Berry | ?      | Overgrow     | <ul><li>Frenzy Plant</li><li>Earthquake</li><li>Stone Edge</li><li>Iron Head</li></ul>
 
-=== "Water"
-    ![][lucas]                         | Item                              | Nature | Ability     | Moves
+=== "Agua"
+    ![][lucas]                         | Objeto                              | Naturaleza | Habilidad     | Movimientos
     ---                                | ---                               | ---    | ---         | ---
     ![][065]<br>[Alakazam]<br>Lv. 69   | ![][life-orb]<br>Life Orb         | ?      | Magic Guard | <ul><li>Psychic</li><li>Shadow Ball</li><li>Aura Sphere</li><li>Dazzling Gleam</li></ul>
     ![][473]<br>[Mamoswine]<br>Lv. 69  | ![][choice-band]<br>Choice Band   | ?      | Thick Fat   | <ul><li>Earthquake</li><li>Icicle Crash</li><li>Stone Edge</li><li>Superpower</li></ul>
@@ -109,9 +109,9 @@ Ace Trainer Jamie                          | ![][134]<br>[Vaporeon]<br>Lv. 67   
     ![][135]<br>[Jolteon]<br>Lv. 69    | ![][shuca-berry]<br>Shuca Berry   | ?      | Volt Absorb | <ul><li>Thunderbolt</li><li>Grass Knot</li><li>Shadow Ball</li><li>Thunder Wave</li></ul>
     ![][392]<br>[Infernape]<br>Lv. 70  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Iron Fist   | <ul><li>Blast Burn</li><li>Close Combat</li><li>Stone Edge</li><li>Thunder Punch</li></ul>
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                               | 1                               | 2                                 | 3                                  | 4
+Entrenador                                               | 1                               | 2                                 | 3                                  | 4
 ---                                                   | ---                             | ---                               | ---                                | ---
 Veteran Armando :material-alpha-s-circle-outline:     | ![][089]<br>[Muk]<br>Lv. 77     | ![][262]<br>[Mightyena]<br>Lv. 77 | ![][463]<br>[Lickilicky]<br>Lv. 77 | ![][279]<br>[Pelipper]<br>Lv. 77
 Dragon Tamer Hayden :material-alpha-s-circle-outline: | ![][334]<br>[Altaria]<br>Lv. 77 | ![][373]<br>[Salamence]<br>Lv. 77 | ![][230]<br>[Kingdra]<br>Lv. 77    | ![][149]<br>[Dragonite]<br>Lv. 77

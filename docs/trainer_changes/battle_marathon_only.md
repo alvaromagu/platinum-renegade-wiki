@@ -1,6 +1,6 @@
-# Battle Marathon Only
+# Solo en Battle Marathon {: #battle-marathon-only }
 
-Trainer                           | 1                                | 2                                 | 3                                | 4                                  | 5                                  | 6
+Entrenador                           | 1                                | 2                                 | 3                                | 4                                  | 5                                  | 6
 ---                               | ---                              | ---                               | ---                              | ---                                | ---                                | ---
 Commander Mars<br>![][mars]       | ![][169]<br>[Crobat]<br>Lv. 81   | ![][469]<br>[Yanmega]<br>Lv. 81   | ![][437]<br>[Bronzong]<br>Lv. 81 | ![][466]<br>[Electivire]<br>Lv. 81 | ![][115]<br>[Kangaskhan]<br>Lv. 81 | ![][432]<br>[Purugly]<br>Lv. 82
 Commander Jupiter<br>![][jupiter] | ![][437]<br>[Bronzong]<br>Lv. 81 | ![][302]<br>[Sableye]<br>Lv. 81   | ![][169]<br>[Crobat]<br>Lv. 81   | ![][465]<br>[Tangrowth]<br>Lv. 81  | ![][423]<br>[Gastrodon]<br>Lv. 81  | ![][435]<br>[Skuntank]<br>Lv. 82

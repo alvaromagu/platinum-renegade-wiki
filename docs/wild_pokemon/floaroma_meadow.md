@@ -1,12 +1,12 @@
 # Floaroma Meadow
 
 !!! note
-    There are trainer on this route. You can find out more [here](../../trainer_changes/floaroma_meadow/).
+    En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/floaroma_meadow/).
 
 
 Area                               | Pokémon                      | &nbsp;                         | &nbsp;                         | &nbsp;                      | &nbsp;
 ---                                | ---                          | ---                            | ---                            | ---                         | ---
-![][honey]<br>Honey Tree<br>Lv. 12 | ![][420]<br>[Cherubi]<br>30% | ![][285]<br>[Shroomish]<br>20% | ![][102]<br>[Exeggcute]<br>20% | ![][273]<br>[Seedot]<br>20% | ![][114]<br>[Tangela]<br>10%
+![][honey]<br>Árbol de miel<br>Lv. 12 | ![][420]<br>[Cherubi]<br>30% | ![][285]<br>[Shroomish]<br>20% | ![][102]<br>[Exeggcute]<br>20% | ![][273]<br>[Seedot]<br>20% | ![][114]<br>[Tangela]<br>10%
 
 [Exeggcute]: ../../pokemons/102/
 [Tangela]: ../../pokemons/114/

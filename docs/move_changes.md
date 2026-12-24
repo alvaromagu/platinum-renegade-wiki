@@ -1,17 +1,17 @@
-# Move Changes
+# Cambios de movimientos {: #move-changes }
 
-## General Changes
+## Cambios generales {: #general-changes }
 
-- The numbers of all moves (power, accuracy, PP, effect chance, priority) are updated to match Ultra Sun and Ultra Moon.
-- Curse is now a Ghost-type move as in Ultra Sun and Ultra Moon.
-- Charm, Moonlight and Sweet Kiss are now Fairy-type as in Ultra Sun and Ultra Moon.
+- Las cifras de todos los movimientos (potencia, precisión, PP, probabilidad de efecto y prioridad) se han actualizado a Ultra Sun y Ultra Moon.
+- Curse es ahora de tipo Fantasma, como en Ultra Sun y Ultra Moon.
+- Charm, Moonlight y Sweet Kiss son ahora de tipo Hada, como en Ultra Sun y Ultra Moon.
 
-## Move Replacements
+## Movimientos sustituidos {: #move-replacements }
 
-The following moves have been replaced with moves from later generations.
-Moves under the "Old Move" column are now unavailable.
+Estos movimientos se han sustituido por movimientos de generaciones posteriores.
+Los movimientos de la columna "Movimiento antiguo" ya no están disponibles.
 
-Old Move     | New Move
+Movimiento antiguo     | Movimiento nuevo
 ---------    | ---------
 Barrage      | Draining Kiss
 Brine        | Scald
@@ -25,141 +25,141 @@ Submission   | Play Rough
 Twister      | Hurricane
 Volt Tackle  | Wild Charge
 
-## Move Modifications
+## Movimientos modificados {: #move-modifications }
 
-Some moves have had changes to their numerical values.
-There are also some cases where moves have lost effects because it can't be replicated in the Gen IV engine.
+Algunos movimientos han cambiado sus cifras.
+En otros casos han perdido efectos que no se pueden reproducir en el motor de la 4.ª generación.
 
 ### Aurora Beam
-Change                            | Old | New
+Cambio                            | Antes | Ahora
 ---                               | --- | ---
-Power:material-chevron-double-up: | 65  | 75
+Potencia:material-chevron-double-up: | 65  | 75
 PP:material-chevron-double-down:  | 20  | 15
 
 ### Blaze Kick
-Change                               | Old | New
+Cambio                               | Antes | Ahora
 ---                                  | --- | ---
-Power:material-chevron-double-up:    | 85  | 90
-Accuracy:material-chevron-double-up: | 90  | 100
+Potencia:material-chevron-double-up:    | 85  | 90
+Precisión:material-chevron-double-up: | 90  | 100
 
 ### Bubble Beam
-Change                            | Old | New
+Cambio                            | Antes | Ahora
 ---                               | --- | ---
-Power:material-chevron-double-up: | 65  | 75
+Potencia:material-chevron-double-up: | 65  | 75
 PP:material-chevron-double-down:  | 20  | 15
 
 ### Chatter
-Change                            | Old | New
+Cambio                            | Antes | Ahora
 ---                               | --- | ---
-Power:material-chevron-double-up: | 65  | 90
+Potencia:material-chevron-double-up: | 65  | 90
 PP:material-chevron-double-down:  | 20  | 15
 
 ### Cross Poison
-Change                            | Old | New
+Cambio                            | Antes | Ahora
 ---                               | --- | ---
-Power:material-chevron-double-up: | 70  | 90
+Potencia:material-chevron-double-up: | 70  | 90
 PP:material-chevron-double-down:  | 20  | 15
 
 ### Cut
-Change                               | Old         | New
+Cambio                               | Antes         | Ahora
 ---                                  | ---         | ---
-Power:material-chevron-double-up:    | 50          | 60
-Accuracy:material-chevron-double-up: | 95%         | 100%
+Potencia:material-chevron-double-up:    | 50          | 60
+Precisión:material-chevron-double-up: | 95%         | 100%
 PP:material-chevron-double-down:     | 30          | 25
-Type                                 | ![][normal] | ![][grass]
-Effect:material-chevron-double-up:   | No Effect   | High Critical Ratio
+Tipo                                 | ![][normal] | ![][grass]
+Efecto:material-chevron-double-up:   | Sin efecto   | Alta probabilidad de crítico
 
 ### Disarming Voice
-Change                            | Old | New
+Cambio                            | Antes | Ahora
 ---                               | --- | ---
-Power:material-chevron-double-up: | 40  | 50
+Potencia:material-chevron-double-up: | 40  | 50
 
 ### Draining Kiss
-Change                                 | Old | New
+Cambio                                 | Antes | Ahora
 ---                                    | --- | ---
-Power:material-chevron-double-up:      | 50  | 75
-Recovery:material-chevron-double-down: | 75% | 50% (Engine limitation)
+Potencia:material-chevron-double-up:      | 50  | 75
+Recuperación:material-chevron-double-down: | 75% | 50 % (limitación del motor)
 
 ### Flame Wheel
-Change                            | Old | New
+Cambio                            | Antes | Ahora
 ---                               | --- | ---
-Power:material-chevron-double-up: | 60  | 75
+Potencia:material-chevron-double-up: | 60  | 75
 PP:material-chevron-double-down:  | 25  | 15
 
 ### Fly
-Change                               | Old | New
+Cambio                               | Antes | Ahora
 ---                                  | --- | ---
-Power:material-chevron-double-up:    | 90  | 100
-Accuracy:material-chevron-double-up: | 95% | 100%
+Potencia:material-chevron-double-up:    | 90  | 100
+Precisión:material-chevron-double-up: | 95% | 100%
 
 ### Hurricane
-Change                               | Old             | New
+Cambio                               | Antes             | Ahora
 ---                                  | ---             | ---
-Effect:material-chevron-double-down: | Confusion (30%) | No Effect (Engine limitation)
+Efecto:material-chevron-double-down: | Confusión (30 %) | Sin efecto (limitación del motor)
 
 ### Needle Arm
-Change                            | Old | New
+Cambio                            | Antes | Ahora
 ---                               | --- | ---
-Power:material-chevron-double-up: | 60  | 90
+Potencia:material-chevron-double-up: | 60  | 90
 
 ### Poison Fang
-Change                                 | Old | New
+Cambio                                 | Antes | Ahora
 ---                                    | --- | ---
-Power:material-chevron-double-up:      | 50  | 65
-Accuracy:material-chevron-double-down: | 100 | 95
+Potencia:material-chevron-double-up:      | 50  | 65
+Precisión:material-chevron-double-down: | 100 | 95
 
 ### Poison Tail
-Change                            | Old | New
+Cambio                            | Antes | Ahora
 ---                               | --- | ---
-Power:material-chevron-double-up: | 50  | 90
+Potencia:material-chevron-double-up: | 50  | 90
 PP:material-chevron-double-down:  | 25  | 15
 
 ### Rock Climb
-Change                               | Old         | New
+Cambio                               | Antes         | Ahora
 ---                                  | ---         | ---
-Power:material-chevron-double-down:  | 90          | 80
-Accuracy:material-chevron-double-up: | 85%         | 95%
+Potencia:material-chevron-double-down:  | 90          | 80
+Precisión:material-chevron-double-up: | 85%         | 95%
 PP:material-chevron-double-down:     | 20          | 10
-Type                                 | ![][normal] | ![][rock]
+Tipo                                 | ![][normal] | ![][rock]
 
 ### Rock Smash
-Change                            | Old | New
+Cambio                            | Antes | Ahora
 ---                               | --- | ---
-Power:material-chevron-double-up: | 40  | 60
+Potencia:material-chevron-double-up: | 40  | 60
 
 ### Scald
-Change                             | Old                                                | New
+Cambio                             | Antes                                                | Ahora
 ---                                | ---                                                | ---
-Effect:material-chevron-double-up: | Burn (30%) + Self thaw + Thaw enemy frozen Pokémon | Burn (30%) + Self thaw (Engine limitation)
+Efecto:material-chevron-double-up: | Quema (30 %) + se descongela + descongela al rival | Quema (30 %) + se descongela (limitación del motor)
 
 ### Shadow Claw
-Change                            | Old | New
+Cambio                            | Antes | Ahora
 ---                               | --- | ---
-Power:material-chevron-double-up: | 65  | 80
+Potencia:material-chevron-double-up: | 65  | 80
 PP                                | 15  | 15
 
 ### Shadow Punch
-Change                            | Old | New
+Cambio                            | Antes | Ahora
 ---                               | --- | ---
-Power:material-chevron-double-up: | 60  | 80
+Potencia:material-chevron-double-up: | 60  | 80
 PP:material-chevron-double-down:  | 20  | 15
 
 ### Sludge
-Change                            | Old | New
+Cambio                            | Antes | Ahora
 ---                               | --- | ---
-Power:material-chevron-double-up: | 65  | 75
+Potencia:material-chevron-double-up: | 65  | 75
 PP:material-chevron-double-down:  | 20  | 15
 
 ### Strength
-Change                             | Old       | New
+Cambio                             | Antes       | Ahora
 ---                                | ---       | ---
-Power:material-chevron-double-up:  | 80        | 100
-Effect:material-chevron-double-up: | No Effect | May Raise Attack (10%)
+Potencia:material-chevron-double-up:  | 80        | 100
+Efecto:material-chevron-double-up: | Sin efecto | Puede subir el Ataque (10 %)
 
 ### Wild Charge
-Change                            | Old | New
+Cambio                            | Antes | Ahora
 ---                               | --- | ---
-Power:material-chevron-double-up: | 90  | 100
+Potencia:material-chevron-double-up: | 90  | 100
 
 [normal]: ./img/types/normal.png
 [grass]: ./img/types/grass.png

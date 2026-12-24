@@ -1,70 +1,70 @@
-# Frequently Asked Questions
+# Preguntas frecuentes {: #frequently-asked-questions }
 
-## Why is the patching not working?
+## ¿Por qué no funciona el parcheo? {: #why-is-the-patching-not-working }
 
-- Make sure you're using the correct patch for the Platinum ROM you've obtained.
-- If using a dump made from your own American cartridge, copies purchased near Platinum's original release should use the 3541 patch. Otherwise, the 4997 patch should hopefully do the job.
-- Make sure you're trying to apply the patch to an .nds file (that should be 128 MB). It should not still be compressed in a .zip or .7z, and it definitely should not be an .exe!
-- The patch to turn Platinum into Renegade Platinum should work without needing to uncheck the "Checksum validation" option. If you do this to force it through, it'll likely freeze in battles.
-- If you are on Mac, consider using a program called MultiPatch instead (easy to find on Google). The Delta Patcher Lite tool will probably not work for you.
-- Patching is a bit unreliable on mobile phones. I can't really help with problems there. You can search for prepatched ROMs online or use a PC then transfer the patched ROM to your phone.
+- Asegúrate de usar el parche correcto para tu ROM de Platino.
+- Si usas un volcado de tu propio cartucho americano, las copias compradas cerca del lanzamiento de Platino deberían usar el parche 3541. Si no, el 4997 debería servir.
+- Asegúrate de aplicar el parche a un archivo .nds (de 128 MB). No debe seguir comprimido en .zip o .7z y, desde luego, no debe ser un .exe.
+- El parche que convierte Platino en Renegade Platinum debería funcionar sin desmarcar "Checksum validation". Si la desmarcas para forzarlo, probablemente se cuelgue en los combates.
+- Si usas Mac, prueba el programa MultiPatch (es fácil de encontrar en Google). Delta Patcher Lite probablemente no te funcione.
+- Parchear en el móvil es poco fiable y no puedo ayudar con eso. Puedes buscar ROM ya parcheadas o usar un PC y pasar la ROM al teléfono.
 
-## Why has my game frozen when trying to start the first rival battle?
-- This means you've likely used the wrong ROM base. Try the patch for the other ROM base.
-- If you try to force the patch through by unchecking "checksum validation" in Delta Patcher Lite, you will probably also end up with this issue.
-- If you have the correct ROM base, you won't need to uncheck the "checksum validation".
+## ¿Por qué se cuelga el juego al empezar el primer combate contra el rival? {: #why-has-my-game-frozen-when-trying-to-start-the-first-rival-battle }
+- Seguramente has usado la ROM base equivocada. Prueba el parche de la otra ROM base.
+- Si fuerzas el parche desmarcando "checksum validation" en Delta Patcher Lite, probablemente también te pase.
+- Si tienes la ROM base correcta, no necesitas desmarcar "checksum validation".
 
-##  How can I update my Renegade Platinum to a newer version?
-- Renegade Platinum save files are compatible between each version, so this should be possible.
-- Most emulators link the ROM name and the save file together, e.g. RenegadePlatinum.nds would have a corresponding save file RenegadePlatinum.sav.
-- Please note I am referring to battery (normal) saves here done by the save menu in game. ** Save states will NOT work if you change the ROM version! **
-- First, get an .nds copy of the newest Renegade Platinum. The patches must always be applied to a vanilla Platinum ROM.
+## ¿Cómo actualizo mi Renegade Platinum a una versión más nueva? {: #how-can-i-update-my-renegade-platinum-to-a-newer-version }
+- Las partidas guardadas son compatibles entre versiones, así que se puede.
+- La mayoría de emuladores vinculan el nombre de la ROM con la partida; p. ej., RenegadePlatinum.nds usa RenegadePlatinum.sav.
+- Me refiero a las partidas guardadas con el menú del juego. **¡Los estados de guardado NO funcionan si cambias de versión de ROM!**
+- Primero, consigue un .nds de la versión más nueva. Los parches se aplican siempre a una ROM de Platino sin modificar.
 
-### Export / Import Battery Saves (DeSmuME)
+### Exportar e importar partidas (DeSmuME) {: #export-import-battery-saves-desmume }
 
-- If using DeSmuME, you can export your current battery save by going to File -> Export Backup Memory in DeSmuME to produce a .sav file. Do this while playing the old Renegade Platinum with your current save file loaded.
-- Open the new ROM, then do File -> Import Backup Memory and select the .sav you just exported. Your save file should now be active.
+- En DeSmuME puedes exportar la partida con File -> Export Backup Memory, que genera un archivo .sav. Hazlo con la versión antigua y tu partida cargada.
+- Abre la ROM nueva, usa File -> Import Backup Memory y elige el .sav exportado. Tu partida ya estará activa.
 
-### The Filename Switch Method
+### El método de cambiar el nombre {: #the-filename-switch-method }
 
-- Rename the new version of the Renegade Platinum ROM have the same filename as whatever your now old version file is.
-- For example, if you were playing RenegadePlatinumX.nds on your emulator, and your new version is now RenegadePlatinumY.nds, you could rename that newer version from RenegadePlatinumY.nds -> RenegadePlatinumX.nds.
-- Replace your old ROM with the new ROM.
-- Boot up the new ROM on the emulator and hopefully your save file should be there.
+- Pon a la ROM nueva el mismo nombre de archivo que la antigua.
+- Por ejemplo, si jugabas a RenegadePlatinumX.nds y la nueva es RenegadePlatinumY.nds, renómbrala a RenegadePlatinumX.nds.
+- Sustituye la ROM antigua por la nueva.
+- Arranca la ROM nueva en el emulador y tu partida debería estar ahí.
 
-- Please note that if you are updating from v1.0.0, v1.0.1, v1.0.2 or v1.0.3 to any newer version while keeping your save file, you will need to talk to the NPC found in any of the Pokémon Centers in Jubilife, Eterna, Hearthome or Veilstone to get everything in place in your save.
+- Si actualizas desde la v1.0.0, v1.0.1, v1.0.2 o v1.0.3 conservando la partida, tienes que hablar con el PNJ de cualquier Centro Pokémon de Jubilife, Eterna, Hearthome o Veilstone para que todo quede en su sitio.
 
-## Can I randomise Renegade Platinum?
+## ¿Puedo randomizar Renegade Platinum? {: #can-i-randomise-renegade-platinum }
 
-- No, this is not possible via the Universal Pokémon Randomizer.
-- Expanded files mean the internal file locations are different to normal, and the Universal Pokémon Randomizer is unable to handle this.
-- This is impossible to add support for.
-- You can however do it manually by transplanting files across from a randomised ordinary Platinum. Please see the [How to randomize](how_to_randomize.md) document for instructions.
+- No, no se puede con Universal Pokémon Randomizer.
+- Los archivos ampliados hacen que sus posiciones internas sean distintas, y el programa no puede manejarlo.
+- Es imposible añadir soporte.
+- Sí puedes hacerlo a mano trasplantando archivos desde un Platino randomizado. Consulta [Cómo randomizar](how_to_randomize.md).
 
-## Does the boost to the shiny rate affect the Poké Radar shiny patches?
+## ¿La mayor probabilidad de variocolor afecta a la hierba brillante del Poké Radar? {: #does-the-boost-to-the-shiny-rate-affect-the-poke-radar-shiny-patches }
 
-- No, the Poké Radar works off its own RNG system that will force a shiny patch when it rolls the correct number. The shiny rate change in this game doesn't affect this.
+- No, el Poké Radar usa su propio generador aleatorio y este cambio no le afecta.
 
-## Can I get <Pokémon name here> as a shiny?
+## ¿Puedo conseguir <nombre del Pokémon> variocolor? {: #can-i-get-pokemon-name-here-as-a-shiny }
 
-- Yes, all Pokémon are available as shiny at whatever rate the version you're playing has (1/512 with shiny boost, 1/8192 if not).
-- You need to soft reset to try to get shinies for static encounters; save states don't reroll the RNG so you'll get the same Pokémon every time.
+- Sí, todos pueden salir variocolor con la probabilidad de tu versión (1/512 con el aumento, 1/8192 sin él).
+- En los encuentros fijos hay que reiniciar; los estados de guardado no vuelven a tirar los números y saldrá siempre el mismo Pokémon.
 
-## I'm seeing graphical distortion when walking in grass sometimes. Is this a bug?
+## A veces veo distorsiones gráficas al andar por la hierba. ¿Es un error? {: #im-seeing-graphical-distortion-when-walking-in-grass-sometimes-is-this-a-bug }
 
-- This is a bug, but not with the hack; it's a problem with the emulator (specifically DeSmuME that I know of).
-- The graphical distortion is harmless and will go away when the screen is refreshed.
-- This problem also happens with the original Platinum.
+- Es un error, pero no del hack, sino del emulador (que yo sepa, DeSmuME).
+- Es inofensivo y desaparece al refrescarse la pantalla.
+- También pasa en el Platino original.
 
-## I finished the Galactic events in Eterna City and am now stuck. What do I do?
+## He terminado los eventos Galaxia de Eterna City y estoy atascado. ¿Qué hago? {: #i-finished-the-galactic-events-in-eterna-city-and-am-now-stuck-what-do-i-do }
 
-- Go to the Bike Shop in Eterna City and talk to the owner. After this, you should be able to progress past Route 206.
+- Ve a la tienda de bicis de Eterna City y habla con el dueño. Después podrás pasar de la Ruta 206.
 
-## Why can't I get into Canalave City? Where am I meant to go?
+## ¿Por qué no puedo entrar en Canalave City? ¿Adónde tengo que ir? {: #why-cant-i-get-into-canalave-city-where-am-i-meant-to-go }
 
-- You must now visit Pal Park before you can continue into Canalave City.
-- Be sure to talk to all of the NPCs at Pal Park. You're after a specific item to get past the guard blocking you!
+- Ahora hay que visitar el Parque Compi antes de entrar en Canalave City.
+- Habla con todos los PNJ del Parque Compi. Buscas un objeto concreto para pasar al guardia que te bloquea.
 
-## Where can I find the ROM base for Renegade Platinum?
-- Can't give you a link here, unfortunately. But they do exist on the Internet.
+## ¿Dónde encuentro la ROM base? {: #where-can-i-find-the-rom-base-for-renegade-platinum }
+- Lamentablemente no puedo darte un enlace, pero existen en Internet.
 

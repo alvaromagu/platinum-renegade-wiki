@@ -1,6 +1,6 @@
-# Battleground
+# Campo de Batalla {: #battleground }
 
-Trainer                            | 1                                 | 2                                 | 3                                 | 4                                  | 5                                 | 6
+Entrenador                            | 1                                 | 2                                 | 3                                 | 4                                  | 5                                 | 6
 ---                                | ---                               | ---                               | ---                               | ---                                | ---                               | ---
 Leader Roark<br>![][roark]         | ![][185]<br>[Sudowoodo]<br>Lv. 81 | ![][476]<br>[Probopass]<br>Lv. 81 | ![][076]<br>[Golem]<br>Lv. 81     | ![][142]<br>[Aerodactyl]<br>Lv. 81 | ![][248]<br>[Tyranitar]<br>Lv. 81 | ![][409]<br>[Rampardos]<br>Lv. 82
 Leader Gardenia<br>![][gardenia]   | ![][421]<br>[Cherrim]<br>Lv. 81   | ![][465]<br>[Tangrowth]<br>Lv. 81 | ![][182]<br>[Bellossom]<br>Lv. 81 | ![][389]<br>[Torterra]<br>Lv. 81   | ![][286]<br>[Breloom]<br>Lv. 81   | ![][407]<br>[Roserade]<br>Lv. 82
@@ -17,44 +17,44 @@ PKMN Trainer Marley<br>![][marley] | ![][121]<br>[Starmie]<br>Lv. 81   | ![][101
 PKMN Trainer Buck<br>![][buck]     | ![][324]<br>[Torkoal]<br>Lv. 81   | ![][213]<br>[Shuckle]<br>Lv. 81   | ![][197]<br>[Umbreon]<br>Lv. 81   | ![][477]<br>[Dusknoir]<br>Lv. 81   | ![][091]<br>[Cloyster]<br>Lv. 81  | ![][344]<br>[Claydol]<br>Lv. 82
 
 
-=== "Grass"
-    Trainer                          | 1                                 | 2                                 | 3                               | 4                                 | 5                               | 6
+=== "Planta"
+    Entrenador                          | 1                                 | 2                                 | 3                               | 4                                 | 5                               | 6
     ---                              | ---                               | ---                               | ---                             | ---                               | ---                             | ---
     PKMN Trainer Barry<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 84 | ![][214]<br>[Heracross]<br>Lv. 84 | ![][143]<br>[Snorlax]<br>Lv. 84 | ![][184]<br>[Azumarill]<br>Lv. 84 | ![][286]<br>[Breloom]<br>Lv. 84 | ![][392]<br>[Infernape]<br>Lv. 85
-=== "Fire"
-    Trainer                          | 1                                 | 2                                 | 3                               | 4                               | 5                                | 6
+=== "Fuego"
+    Entrenador                          | 1                                 | 2                                 | 3                               | 4                               | 5                                | 6
     ---                              | ---                               | ---                               | ---                             | ---                             | ---                              | ---
     PKMN Trainer Barry<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 84 | ![][214]<br>[Heracross]<br>Lv. 84 | ![][143]<br>[Snorlax]<br>Lv. 84 | ![][286]<br>[Breloom]<br>Lv. 84 | ![][059]<br>[Arcanine]<br>Lv. 84 | ![][395]<br>[Empoleon]<br>Lv. 85
-=== "Water"
-    Trainer                          | 1                                 | 2                                 | 3                               | 4                                 | 5                                | 6
+=== "Agua"
+    Entrenador                          | 1                                 | 2                                 | 3                               | 4                                 | 5                                | 6
     ---                              | ---                               | ---                               | ---                             | ---                               | ---                              | ---
     PKMN Trainer Barry<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 84 | ![][214]<br>[Heracross]<br>Lv. 84 | ![][143]<br>[Snorlax]<br>Lv. 84 | ![][184]<br>[Azumarill]<br>Lv. 84 | ![][059]<br>[Arcanine]<br>Lv. 84 | ![][389]<br>[Torterra]<br>Lv. 85
 
 ===! "Lucas"
-    === "Grass"
-        Trainer                          | 1                                | 2                                 | 3                                | 4                                  | 5                               | 6
+    === "Planta"
+        Entrenador                          | 1                                | 2                                 | 3                                | 4                                  | 5                               | 6
         ---                              | ---                              | ---                               | ---                              | ---                                | ---                             | ---
         PKMN Trainer Lucas<br>![][lucas] | ![][065]<br>[Alakazam]<br>Lv. 83 | ![][473]<br>[Mamoswine]<br>Lv. 83 | ![][210]<br>[Granbull]<br>Lv. 83 | ![][463]<br>[Lickilicky]<br>Lv. 83 | ![][136]<br>[Flareon]<br>Lv. 83 | ![][395]<br>[Empoleon]<br>Lv. 84
-    === "Fire"
-        Trainer                          | 1                                | 2                                 | 3                                | 4                                  | 5                                | 6
+    === "Fuego"
+        Entrenador                          | 1                                | 2                                 | 3                                | 4                                  | 5                                | 6
         ---                              | ---                              | ---                               | ---                              | ---                                | ---                              | ---
         PKMN Trainer Lucas<br>![][lucas] | ![][065]<br>[Alakazam]<br>Lv. 83 | ![][473]<br>[Mamoswine]<br>Lv. 83 | ![][210]<br>[Granbull]<br>Lv. 83 | ![][463]<br>[Lickilicky]<br>Lv. 83 | ![][134]<br>[Vaporeon]<br>Lv. 83 | ![][389]<br>[Torterra]<br>Lv. 84
-    === "Water"
-        Trainer                          | 1                                | 2                                 | 3                                | 4                                  | 5                               | 6
+    === "Agua"
+        Entrenador                          | 1                                | 2                                 | 3                                | 4                                  | 5                               | 6
         ---                              | ---                              | ---                               | ---                              | ---                                | ---                             | ---
         PKMN Trainer Lucas<br>![][lucas] | ![][065]<br>[Alakazam]<br>Lv. 83 | ![][473]<br>[Mamoswine]<br>Lv. 83 | ![][210]<br>[Granbull]<br>Lv. 83 | ![][463]<br>[Lickilicky]<br>Lv. 83 | ![][135]<br>[Jolteon]<br>Lv. 83 | ![][392]<br>[Infernape]<br>Lv. 84
 
 === "Dawn"
-    === "Grass"
-        Trainer                        | 1                                | 2                                 | 3                                | 4                               | 5                               | 6
+    === "Planta"
+        Entrenador                        | 1                                | 2                                 | 3                                | 4                               | 5                               | 6
         ---                            | ---                              | ---                               | ---                              | ---                             | ---                             | ---
         PKMN Trainer Dawn<br>![][dawn] | ![][065]<br>[Alakazam]<br>Lv. 83 | ![][473]<br>[Mamoswine]<br>Lv. 83 | ![][036]<br>[Clefable]<br>Lv. 83 | ![][428]<br>[Lopunny]<br>Lv. 83 | ![][136]<br>[Flareon]<br>Lv. 83 | ![][395]<br>[Empoleon]<br>Lv. 84
-    === "Fire"
-        Trainer                        | 1                                | 2                                 | 3                                | 4                               | 5                                | 6
+    === "Fuego"
+        Entrenador                        | 1                                | 2                                 | 3                                | 4                               | 5                                | 6
         ---                            | ---                              | ---                               | ---                              | ---                             | ---                              | ---
         PKMN Trainer Dawn<br>![][dawn] | ![][065]<br>[Alakazam]<br>Lv. 83 | ![][473]<br>[Mamoswine]<br>Lv. 83 | ![][036]<br>[Clefable]<br>Lv. 83 | ![][428]<br>[Lopunny]<br>Lv. 83 | ![][134]<br>[Vaporeon]<br>Lv. 83 | ![][389]<br>[Torterra]<br>Lv. 84
-    === "Water"
-        Trainer                        | 1                                | 2                                 | 3                                | 4                               | 5                               | 6
+    === "Agua"
+        Entrenador                        | 1                                | 2                                 | 3                                | 4                               | 5                               | 6
         ---                            | ---                              | ---                               | ---                              | ---                             | ---                             | ---
         PKMN Trainer Dawn<br>![][dawn] | ![][065]<br>[Alakazam]<br>Lv. 83 | ![][473]<br>[Mamoswine]<br>Lv. 83 | ![][036]<br>[Clefable]<br>Lv. 83 | ![][428]<br>[Lopunny]<br>Lv. 83 | ![][135]<br>[Jolteon]<br>Lv. 83 | ![][392]<br>[Infernape]<br>Lv. 84
 

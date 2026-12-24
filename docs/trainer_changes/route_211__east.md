@@ -1,19 +1,19 @@
-# Route 211 ~ East
+# Ruta 211 ~ East {: #route-211-east }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_211__east/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_211__east/).
 
 
-Trainer                | 1
+Entrenador                | 1
 ---                    | ---
 Bird Keeper Katherine  | ![][164]<br>[Noctowl]<br>Lv. 22
 Ninja Boy Nick         | ![][291]<br>[Ninjask]<br>Lv. 20
 Black Belt Sean        | ![][214]<br>[Heracross]<br>Lv. 22
 Ruin Maniac Harry [^1] | ![][142]<br>[Aerodactyl]<br>Lv. 21
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                               | 1
+Entrenador                                               | 1
 ---                                                   | ---
 Ruin Maniac Harry :material-numeric-8-circle-outline: | ![][142]<br>[Aerodactyl]<br>Lv. 61
 Ruin Maniac Harry :material-alpha-c-circle-outline:   | ![][142]<br>[Aerodactyl]<br>Lv. 72

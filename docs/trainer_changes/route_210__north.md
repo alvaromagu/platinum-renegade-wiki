@@ -1,10 +1,10 @@
-# Route 210 ~ North
+# Ruta 210 ~ North {: #route-210-north }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_210__north/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_210__north/).
 
 
-Trainer                                     | 1                                 | 2                                | 3                                  | 4                                  | 5                                | 6
+Entrenador                                     | 1                                 | 2                                | 3                                  | 4                                  | 5                                | 6
 ---                                         | ---                               | ---                              | ---                                | ---                                | ---                              | ---
 Ninja Boy Fabian                            | ![][454]<br>[Toxicroak]<br>Lv. 41 | &nbsp;                           | &nbsp;                             | &nbsp;                             | &nbsp;                           | &nbsp;
 Ninja Boy Brennan                           | ![][291]<br>[Ninjask]<br>Lv. 41   | &nbsp;                           | &nbsp;                             | &nbsp;                             | &nbsp;                           | &nbsp;
@@ -21,37 +21,37 @@ Ninja Boy Nathan                            | ![][317]<br>[Swalot]<br>Lv. 39    
 :repeat: [Dragon Tamer Patrick](#rematches) | ![][444]<br>[Gabite]<br>Lv. 41    | ![][372]<br>[Shelgon]<br>Lv. 41  | ![][329]<br>[Vibrava]<br>Lv. 41    | ![][148]<br>[Dragonair]<br>Lv. 41  | &nbsp;                           | &nbsp;
 
 === "Lucas"
-    === "Grass"
-        Trainer                            | 1                                | 2                                 | 3                                | 4                                  | 5                               | 6
+    === "Planta"
+        Entrenador                            | 1                                | 2                                 | 3                                | 4                                  | 5                               | 6
         ---                                | ---                              | ---                               | ---                              | ---                                | ---                             | ---
         [PKMN Trainer Lucas]<br>![][lucas] | ![][065]<br>[Alakazam]<br>Lv. 44 | ![][473]<br>[Mamoswine]<br>Lv. 44 | ![][210]<br>[Granbull]<br>Lv. 44 | ![][463]<br>[Lickilicky]<br>Lv. 44 | ![][136]<br>[Flareon]<br>Lv. 44 | ![][395]<br>[Empoleon]<br>Lv. 45
-    === "Fire"
-        Trainer                            | 1                                | 2                                 | 3                                | 4                                  | 5                                | 6
+    === "Fuego"
+        Entrenador                            | 1                                | 2                                 | 3                                | 4                                  | 5                                | 6
         ---                                | ---                              | ---                               | ---                              | ---                                | ---                              | ---
         [PKMN Trainer Lucas]<br>![][lucas] | ![][065]<br>[Alakazam]<br>Lv. 44 | ![][473]<br>[Mamoswine]<br>Lv. 44 | ![][210]<br>[Granbull]<br>Lv. 44 | ![][463]<br>[Lickilicky]<br>Lv. 44 | ![][134]<br>[Vaporeon]<br>Lv. 44 | ![][389]<br>[Torterra]<br>Lv. 45
-    === "Water"
-        Trainer                            | 1                                | 2                                 | 3                                | 4                                  | 5                               | 6
+    === "Agua"
+        Entrenador                            | 1                                | 2                                 | 3                                | 4                                  | 5                               | 6
         ---                                | ---                              | ---                               | ---                              | ---                                | ---                             | ---
         [PKMN Trainer Lucas]<br>![][lucas] | ![][065]<br>[Alakazam]<br>Lv. 44 | ![][473]<br>[Mamoswine]<br>Lv. 44 | ![][210]<br>[Granbull]<br>Lv. 44 | ![][463]<br>[Lickilicky]<br>Lv. 44 | ![][135]<br>[Jolteon]<br>Lv. 44 | ![][392]<br>[Infernape]<br>Lv. 45
 
 === "Dawn"
-    === "Grass"
-        Trainer                          | 1                                | 2                                 | 3                                | 4                               | 5                               | 6
+    === "Planta"
+        Entrenador                          | 1                                | 2                                 | 3                                | 4                               | 5                               | 6
         ---                              | ---                              | ---                               | ---                              | ---                             | ---                             | ---
         [PKMN Trainer Dawn]<br>![][dawn] | ![][065]<br>[Alakazam]<br>Lv. 44 | ![][473]<br>[Mamoswine]<br>Lv. 44 | ![][036]<br>[Clefable]<br>Lv. 44 | ![][428]<br>[Lopunny]<br>Lv. 44 | ![][136]<br>[Flareon]<br>Lv. 44 | ![][395]<br>[Empoleon]<br>Lv. 45
-    === "Fire"
-        Trainer                          | 1                                | 2                                 | 3                                | 4                               | 5                                | 6
+    === "Fuego"
+        Entrenador                          | 1                                | 2                                 | 3                                | 4                               | 5                                | 6
         ---                              | ---                              | ---                               | ---                              | ---                             | ---                              | ---
         [PKMN Trainer Dawn]<br>![][dawn] | ![][065]<br>[Alakazam]<br>Lv. 44 | ![][473]<br>[Mamoswine]<br>Lv. 44 | ![][036]<br>[Clefable]<br>Lv. 44 | ![][428]<br>[Lopunny]<br>Lv. 44 | ![][134]<br>[Vaporeon]<br>Lv. 44 | ![][389]<br>[Torterra]<br>Lv. 45
-    === "Water"
-        Trainer                          | 1                                | 2                                 | 3                                | 4                               | 5                               | 6
+    === "Agua"
+        Entrenador                          | 1                                | 2                                 | 3                                | 4                               | 5                               | 6
         ---                              | ---                              | ---                               | ---                              | ---                             | ---                             | ---
         [PKMN Trainer Dawn]<br>![][dawn] | ![][065]<br>[Alakazam]<br>Lv. 44 | ![][473]<br>[Mamoswine]<br>Lv. 44 | ![][036]<br>[Clefable]<br>Lv. 44 | ![][428]<br>[Lopunny]<br>Lv. 44 | ![][135]<br>[Jolteon]<br>Lv. 44 | ![][392]<br>[Infernape]<br>Lv. 45
 
 ## PKMN Trainer Dawn
 
-=== "Grass"
-    ![][dawn]                         | Item                              | Nature | Ability      | Moves
+=== "Planta"
+    ![][dawn]                         | Objeto                              | Naturaleza | Habilidad      | Movimientos
     ---                               | ---                               | ---    | ---          | ---
     ![][065]<br>[Alakazam]<br>Lv. 44  | ![][life-orb]<br>Life Orb         | ?      | Magic Guard  | <ul><li>Psychic</li><li>Shadow Ball</li><li>Energy Ball</li><li>Dazzling Gleam</li></ul>
     ![][473]<br>[Mamoswine]<br>Lv. 44 | ![][passho-berry]<br>Passho Berry | ?      | Thick Fat    | <ul><li>Earthquake</li><li>Avalanche</li><li>Stone Edge</li><li>Ice Shard</li></ul>
@@ -60,8 +60,8 @@ Ninja Boy Nathan                            | ![][317]<br>[Swalot]<br>Lv. 39    
     ![][136]<br>[Flareon]<br>Lv. 44   | ![][muscle-band]<br>Muscle Band   | ?      | Flash Fire   | <ul><li>Flare Blitz</li><li>Play Rough</li><li>Close Combat</li><li>Will-O-Wisp</li></ul>
     ![][395]<br>[Empoleon]<br>Lv. 45  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Torrent      | <ul><li>Surf</li><li>Flash Cannon</li><li>Grass Knot</li><li>Featherdance</li></ul>
 
-=== "Fire"
-    ![][dawn]                         | Item                              | Nature | Ability      | Moves
+=== "Fuego"
+    ![][dawn]                         | Objeto                              | Naturaleza | Habilidad      | Movimientos
     ---                               | ---                               | ---    | ---          | ---
     ![][065]<br>[Alakazam]<br>Lv. 44  | ![][life-orb]<br>Life Orb         | ?      | Magic Guard  | <ul><li>Psychic</li><li>Shadow Ball</li><li>Energy Ball</li><li>Dazzling Gleam</li></ul>
     ![][473]<br>[Mamoswine]<br>Lv. 44 | ![][passho-berry]<br>Passho Berry | ?      | Thick Fat    | <ul><li>Earthquake</li><li>Avalanche</li><li>Stone Edge</li><li>Ice Shard</li></ul>
@@ -70,8 +70,8 @@ Ninja Boy Nathan                            | ![][317]<br>[Swalot]<br>Lv. 39    
     ![][134]<br>[Vaporeon]<br>Lv. 44  | ![][wise-glasses]<br>Wise Glasses | ?      | Water Absorb | <ul><li>Hydro Pump</li><li>Ice Beam</li><li>Extrasensory</li><li>Aqua Ring</li></ul>
     ![][389]<br>[Torterra]<br>Lv. 45  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Overgrow     | <ul><li>Wood Hammer</li><li>Earthquake</li><li>Iron Head</li><li>Rock Slide</li></ul>
 
-=== "Water"
-    ![][dawn]                         | Item                              | Nature | Ability      | Moves
+=== "Agua"
+    ![][dawn]                         | Objeto                              | Naturaleza | Habilidad      | Movimientos
     ---                               | ---                               | ---    | ---          | ---
     ![][065]<br>[Alakazam]<br>Lv. 44  | ![][life-orb]<br>Life Orb         | ?      | Magic Guard  | <ul><li>Psychic</li><li>Shadow Ball</li><li>Energy Ball</li><li>Dazzling Gleam</li></ul>
     ![][473]<br>[Mamoswine]<br>Lv. 44 | ![][passho-berry]<br>Passho Berry | ?      | Thick Fat    | <ul><li>Earthquake</li><li>Avalanche</li><li>Stone Edge</li><li>Ice Shard</li></ul>
@@ -82,8 +82,8 @@ Ninja Boy Nathan                            | ![][317]<br>[Swalot]<br>Lv. 39    
 
 ## PKMN Trainer Lucas
 
-=== "Grass"
-    ![][lucas]                         | Item                              | Nature | Ability     | Moves
+=== "Planta"
+    ![][lucas]                         | Objeto                              | Naturaleza | Habilidad     | Movimientos
     ---                                | ---                               | ---    | ---         | ---
     ![][065]<br>[Alakazam]<br>Lv. 44   | ![][life-orb]<br>Life Orb         | ?      | Magic Guard | <ul><li>Psychic</li><li>Shadow Ball</li><li>Energy Ball</li><li>Dazzling Gleam</li></ul>
     ![][473]<br>[Mamoswine]<br>Lv. 44  | ![][passho-berry]<br>Passho Berry | ?      | Thick Fat   | <ul><li>Earthquake</li><li>Avalanche</li><li>Stone Edge</li><li>Ice Shard</li></ul>
@@ -92,8 +92,8 @@ Ninja Boy Nathan                            | ![][317]<br>[Swalot]<br>Lv. 39    
     ![][136]<br>[Flareon]<br>Lv. 44    | ![][muscle-band]<br>Muscle Band   | ?      | Flash Fire  | <ul><li>Flare Blitz</li><li>Play Rough</li><li>Close Combat</li><li>Will-O-Wisp</li></ul>
     ![][395]<br>[Empoleon]<br>Lv. 45   | ![][sitrus-berry]<br>Sitrus Berry | ?      | Torrent     | <ul><li>Surf</li><li>Flash Cannon</li><li>Grass Knot</li><li>Featherdance</li></ul>
 
-=== "Fire"
-    ![][lucas]                         | Item                              | Nature | Ability      | Moves
+=== "Fuego"
+    ![][lucas]                         | Objeto                              | Naturaleza | Habilidad      | Movimientos
     ---                                | ---                               | ---    | ---          | ---
     ![][065]<br>[Alakazam]<br>Lv. 44   | ![][life-orb]<br>Life Orb         | ?      | Magic Guard  | <ul><li>Psychic</li><li>Shadow Ball</li><li>Energy Ball</li><li>Dazzling Gleam</li></ul>
     ![][473]<br>[Mamoswine]<br>Lv. 44  | ![][passho-berry]<br>Passho Berry | ?      | Thick Fat    | <ul><li>Earthquake</li><li>Avalanche</li><li>Stone Edge</li><li>Ice Shard</li></ul>
@@ -102,8 +102,8 @@ Ninja Boy Nathan                            | ![][317]<br>[Swalot]<br>Lv. 39    
     ![][134]<br>[Vaporeon]<br>Lv. 44   | ![][wise-glasses]<br>Wise Glasses | ?      | Water Absorb | <ul><li>Hydro Pump</li><li>Ice Beam</li><li>Extrasensory</li><li>Aqua Ring</li></ul>
     ![][389]<br>[Torterra]<br>Lv. 45   | ![][sitrus-berry]<br>Sitrus Berry | ?      | Overgrow     | <ul><li>Wood Hammer</li><li>Earthquake</li><li>Iron Head</li><li>Rock Slide</li></ul>
 
-=== "Water"
-    ![][lucas]                         | Item                              | Nature | Ability     | Moves
+=== "Agua"
+    ![][lucas]                         | Objeto                              | Naturaleza | Habilidad     | Movimientos
     ---                                | ---                               | ---    | ---         | ---
     ![][065]<br>[Alakazam]<br>Lv. 44   | ![][life-orb]<br>Life Orb         | ?      | Magic Guard | <ul><li>Psychic</li><li>Shadow Ball</li><li>Energy Ball</li><li>Dazzling Gleam</li></ul>
     ![][473]<br>[Mamoswine]<br>Lv. 44  | ![][passho-berry]<br>Passho Berry | ?      | Thick Fat   | <ul><li>Earthquake</li><li>Avalanche</li><li>Stone Edge</li><li>Ice Shard</li></ul>
@@ -112,9 +112,9 @@ Ninja Boy Nathan                            | ![][317]<br>[Swalot]<br>Lv. 39    
     ![][135]<br>[Jolteon]<br>Lv. 44    | ![][wise-glasses]<br>Wise Glasses | ?      | Volt Absorb | <ul><li>Thunder</li><li>Shadow Ball</li><li>Extrasensory</li><li>Thunder Wave</li></ul>
     ![][392]<br>[Infernape]<br>Lv. 45  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Iron Fist   | <ul><li>Fire Blast</li><li>Close Combat</li><li>Thunder Punch</li><li>Rock Slide</li></ul>
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                                  | 1                                 | 2                                 | 3                                  | 4
+Entrenador                                                  | 1                                 | 2                                 | 3                                  | 4
 ---                                                      | ---                               | ---                               | ---                                | ---
 Bird Keeper Brianna :material-numeric-8-circle-outline:  | ![][085]<br>[Dodrio]<br>Lv. 60    | ![][018]<br>[Pidgeot]<br>Lv. 60   | ![][227]<br>[Skarmory]<br>Lv. 60   | &nbsp;
 Bird Keeper Brianna :material-alpha-c-circle-outline:    | ![][085]<br>[Dodrio]<br>Lv. 71    | ![][018]<br>[Pidgeot]<br>Lv. 71   | ![][227]<br>[Skarmory]<br>Lv. 71   | &nbsp;

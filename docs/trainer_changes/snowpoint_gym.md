@@ -1,6 +1,6 @@
 # Snowpoint Gym
 
-Trainer                          | 1                                 | 2                                 | 3                                 | 4                               | 5                                 | 6
+Entrenador                          | 1                                 | 2                                 | 3                                 | 4                               | 5                                 | 6
 ---                              | ---                               | ---                               | ---                               | ---                             | ---                               | ---
 Ace Trainer Anton                | ![][361]<br>[Snorunt]<br>Lv. 51   | ![][362]<br>[Glalie]<br>Lv. 54    | ![][362]<br>[Glalie]<br>Lv. 54    | &nbsp;                          | &nbsp;                            | &nbsp;
 Ace Trainer Savannah             | ![][086]<br>[Seel]<br>Lv. 51      | ![][124]<br>[Jynx]<br>Lv. 54      | ![][087]<br>[Dewgong]<br>Lv. 54   | &nbsp;                          | &nbsp;                            | &nbsp;
@@ -10,9 +10,9 @@ Ace Trainer Brenna               | ![][087]<br>[Dewgong]<br>Lv. 53   | ![][091]<
 Ace Trainer Sergio               | ![][220]<br>[Swinub]<br>Lv. 51    | ![][221]<br>[Piloswine]<br>Lv. 53 | ![][473]<br>[Mamoswine]<br>Lv. 55 | &nbsp;                          | &nbsp;                            | &nbsp;
 [Leader Candice]<br>![][candice] | ![][460]<br>[Abomasnow]<br>Lv. 55 | ![][461]<br>[Weavile]<br>Lv. 55   | ![][471]<br>[Glaceon]<br>Lv. 55   | ![][365]<br>[Walrein]<br>Lv. 55 | ![][473]<br>[Mamoswine]<br>Lv. 55 | ![][478]<br>[Froslass]<br>Lv. 56
 
-## Leader Candice
+## Líder Candice {: #leader-candice }
 
-![][candice]                      | Item                                | Nature  | Ability         | Moves
+![][candice]                      | Objeto                                | Naturaleza  | Habilidad         | Movimientos
 ---                               | ---                                 | ---     | ---             | ---
 ![][460]<br>[Abomasnow]<br>Lv. 55 | ![][expert-belt]<br>Expert Belt     | Brave   | Snow Warning    | <ul><li>Wood Hammer</li><li>Earthquake</li><li>Blizzard</li><li>Ice Shard</li></ul>
 ![][461]<br>[Weavile]<br>Lv. 55   | ![][focus-sash]<br>Focus Sash       | Naughty | Technician [^1] | <ul><li>Crunch</li><li>Icicle Crash</li><li>Aerial Ace</li><li>Swords Dance</li></ul>

@@ -1,10 +1,10 @@
-# Route 230
+# Ruta 230 {: #route-230 }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_230/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_230/).
 
 
-Trainer                               | 1                                  | 2                                 | 3                                 | 4                                 | 5                              | 6
+Entrenador                               | 1                                  | 2                                 | 3                                 | 4                                 | 5                              | 6
 ---                                   | ---                                | ---                               | ---                               | ---                               | ---                            | ---
 :repeat: [Swimmer Glenn](#rematches)  | ![][224]<br>[Octillery]<br>Lv. 73  | ![][186]<br>[Politoed]<br>Lv. 73  | &nbsp;                            | &nbsp;                            | &nbsp;                         | &nbsp;
 :repeat: [Swimmer Joanna](#rematches) | ![][370]<br>[Luvdisc]<br>Lv. 72    | ![][222]<br>[Corsola]<br>Lv. 72   | ![][134]<br>[Vaporeon]<br>Lv. 72  | &nbsp;                            | &nbsp;                         | &nbsp;
@@ -17,9 +17,9 @@ Swimmer Mallory                       | ![][284]<br>[Masquerain]<br>Lv. 73 | ![]
 ## Ace Trainer Luna
 
 !!! note
-    This trainer needs to be beaten to advance into Stark Mountain
+    Hay que vencer a este entrenador para avanzar en Stark Mountain
 
-![][ace_f_2]                       | Item                            | Nature | Ability         | Moves
+![][ace_f_2]                       | Objeto                            | Naturaleza | Habilidad         | Movimientos
 ---                                | ---                             | ---    | ---             | ---
 ![][040]<br>[Wigglytuff]<br>Lv. 76 | ![][expert-belt]<br>Expert Belt | ?      | Cute Charm      | <ul><li>Moonblast</li><li>Thunderbolt</li><li>Ice Beam</li><li>Flamethrower</li></ul>
 ![][036]<br>[Clefable]<br>Lv. 76   | ![][leftovers]<br>Leftovers     | ?      | Cute Charm      | <ul><li>Moonblast</li><li>Soft-Boiled</li><li>Focus Blast</li><li>Reflect</li></ul>
@@ -28,9 +28,9 @@ Swimmer Mallory                       | ![][284]<br>[Masquerain]<br>Lv. 73 | ![]
 ![][303]<br>[Mawile]<br>Lv. 76     | ![][focus-sash]<br>Focus Sash   | ?      | Huge Power [^1] | <ul><li>Play Rough</li><li>Iron Head</li><li>Sucker Punch</li><li>Swords Dance</li></ul>
 ![][282]<br>[Gardevoir]<br>Lv. 77  | ![][life-orb]<br>Life Orb       | ?      | Synchronize     | <ul><li>Moonblast</li><li>Psychic</li><li>Thunderbolt</li><li>Aura Sphere</li></ul>
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                          | 1                                 | 2                                | 3
+Entrenador                                          | 1                                 | 2                                | 3
 ---                                              | ---                               | ---                              | ---
 Swimmer Glenn :material-alpha-s-circle-outline:  | ![][224]<br>[Octillery]<br>Lv. 76 | ![][186]<br>[Politoed]<br>Lv. 76 | &nbsp;
 Swimmer Joanna :material-alpha-s-circle-outline: | ![][370]<br>[Luvdisc]<br>Lv. 75   | ![][222]<br>[Corsola]<br>Lv. 75  | ![][134]<br>[Vaporeon]<br>Lv. 75

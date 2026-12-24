@@ -1,10 +1,10 @@
-# Route 217
+# Ruta 217 {: #route-217 }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_217/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_217/).
 
 
-Trainer                                   | 1                                 | 2                                 | 3
+Entrenador                                   | 1                                 | 2                                 | 3
 ---                                       | ---                               | ---                               | ---
 :repeat: [Ace Trainer Dalton](#rematches) | ![][467]<br>[Magmortar]<br>Lv. 52 | ![][003]<br>[Venusaur]<br>Lv. 52  | ![][230]<br>[Kingdra]<br>Lv. 52
 Skier Shawn                               | ![][459]<br>[Snover]<br>Lv. 49    | ![][459]<br>[Snover]<br>Lv. 49    | ![][460]<br>[Abomasnow]<br>Lv. 52
@@ -16,9 +16,9 @@ Skier Lexie                               | ![][087]<br>[Dewgong]<br>Lv. 51   | 
 Black Belt Luke                           | ![][068]<br>[Machamp]<br>Lv. 51   | ![][454]<br>[Toxicroak]<br>Lv. 51 | ![][448]<br>[Lucario]<br>Lv. 51
 :repeat: [Ace Trainer Olivia](#rematches) | ![][275]<br>[Shiftry]<br>Lv. 52   | ![][334]<br>[Altaria]<br>Lv. 52   | ![][242]<br>[Blissey]<br>Lv. 52
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                              | 1                                 | 2                                 | 3
+Entrenador                                              | 1                                 | 2                                 | 3
 ---                                                  | ---                               | ---                               | ---
 Ace Trainer Dalton :material-alpha-c-circle-outline: | ![][467]<br>[Magmortar]<br>Lv. 72 | ![][003]<br>[Venusaur]<br>Lv. 72  | ![][230]<br>[Kingdra]<br>Lv. 72
 Skier Madison :material-numeric-8-circle-outline:    | ![][124]<br>[Jynx]<br>Lv. 59      | ![][478]<br>[Froslass]<br>Lv. 59  | ![][124]<br>[Jynx]<br>Lv. 59

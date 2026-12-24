@@ -1,16 +1,16 @@
-# Issues
+# Problemas {: #issues }
 
-## Known Issues - Easy to fix
+## Problemas conocidos: fáciles de arreglar {: #known-issues-easy-to-fix }
 
 None currently known.
 
-## Known Issues - Difficult to fix
+## Problemas conocidos: difíciles de arreglar {: #known-issues-difficult-to-fix }
 
-- The Union Room lady in the top floor of the Pokémon Center has no text.
-- Moonblast will not be usable if the user gets hit by Heal Block.
-- Evolving a Wailmer into Wailord while in an area connecting to a Regi room will disable the warp into the Regi room until the map reloads.
-- Gengar's mini sprite looks a bit strange on the Pokétch.
-- Some Trainer names may appear a little odd (double battles or the actual Frontier Brain battles in the Battle Frontier).
-- Some trainers in the game (notably Dawn/Lucas) give you $0 upon victory.
-- The event with Rowan's briefcase in his lab might act a bit strangely if you do it just after the Distortion World is completed.
+- La chica de la Sala Unión, en la planta alta del Centro Pokémon, no tiene texto.
+- Moonblast no se puede usar si el usuario recibe Heal Block.
+- Si un Wailmer evoluciona a Wailord en una zona conectada con una sala de los Regi, la entrada a la sala se desactiva hasta recargar el mapa.
+- El minisprite de Gengar se ve algo raro en el Pokétch.
+- Algunos nombres de entrenadores pueden verse raros (combates dobles o los Ases del Frente Batalla).
+- Algunos entrenadores (sobre todo Dawn/Lucas) dan 0 $ al vencerlos.
+- El evento del maletín de Rowan puede fallar un poco si lo haces justo después del Mundo Distorsión.
 

@@ -1,22 +1,22 @@
 # Fight Area
 
-Trainer                        | 1                                | 2                               | 3
+Entrenador                        | 1                                | 2                               | 3
 ---                            | ---                              | ---                             | ---
 Leader Volkner<br>![][volkner] | ![][026]<br>[Raichu]<br>Lv. 74   | ![][135]<br>[Jolteon]<br>Lv. 74 | ![][466]<br>[Electivire]<br>Lv. 75
 Elite Four Flint<br>![][flint] | ![][059]<br>[Arcanine]<br>Lv. 74 | ![][136]<br>[Flareon]<br>Lv. 74 | ![][467]<br>[Magmortar]<br>Lv. 75
 
-=== "Grass"
-    Trainer                          | 1                                 | 2                                 | 3                               | 4                                 | 5                               | 6
+=== "Planta"
+    Entrenador                          | 1                                 | 2                                 | 3                               | 4                                 | 5                               | 6
     ---                              | ---                               | ---                               | ---                             | ---                               | ---                             | ---
     PKMN Trainer Barry<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 74 | ![][214]<br>[Heracross]<br>Lv. 74 | ![][143]<br>[Snorlax]<br>Lv. 74 | ![][184]<br>[Azumarill]<br>Lv. 74 | ![][286]<br>[Breloom]<br>Lv. 74 | ![][392]<br>[Infernape]<br>Lv. 75
 
-=== "Fire"
-    Trainer                          | 1                                 | 2                                 | 3                               | 4                               | 5                                | 6
+=== "Fuego"
+    Entrenador                          | 1                                 | 2                                 | 3                               | 4                               | 5                                | 6
     ---                              | ---                               | ---                               | ---                             | ---                             | ---                              | ---
     PKMN Trainer Barry<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 74 | ![][214]<br>[Heracross]<br>Lv. 74 | ![][143]<br>[Snorlax]<br>Lv. 74 | ![][286]<br>[Breloom]<br>Lv. 74 | ![][059]<br>[Arcanine]<br>Lv. 74 | ![][395]<br>[Empoleon]<br>Lv. 75
 
-=== "Water"
-    Trainer                          | 1                                 | 2                                 | 3                               | 4                                 | 5                                | 6
+=== "Agua"
+    Entrenador                          | 1                                 | 2                                 | 3                               | 4                                 | 5                                | 6
     ---                              | ---                               | ---                               | ---                             | ---                               | ---                              | ---
     PKMN Trainer Barry<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 74 | ![][214]<br>[Heracross]<br>Lv. 74 | ![][143]<br>[Snorlax]<br>Lv. 74 | ![][184]<br>[Azumarill]<br>Lv. 74 | ![][059]<br>[Arcanine]<br>Lv. 74 | ![][389]<br>[Torterra]<br>Lv. 75
 

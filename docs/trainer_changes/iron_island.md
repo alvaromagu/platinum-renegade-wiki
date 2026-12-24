@@ -1,6 +1,6 @@
 # Iron Island
 
-Trainer                            | 1                                  | 2                                 | 3                                 | 4                                 | 5                               | 6
+Entrenador                            | 1                                  | 2                                 | 3                                 | 4                                 | 5                               | 6
 ---                                | ---                                | ---                               | ---                               | ---                               | ---                             | ---
 [PKMN Trainer Riley]<br>![][riley] | ![][359]<br>[Absol]<br>Lv. 49      | ![][217]<br>[Ursaring]<br>Lv. 49  | ![][376]<br>[Metagross]<br>Lv. 49 | ![][373]<br>[Salamence]<br>Lv. 49 | ![][289]<br>[Slaking]<br>Lv. 49 | ![][448]<br>[Lucario]<br>Lv. 50
 Camper Lawrence                    | ![][005]<br>[Charmeleon]<br>Lv. 46 | ![][424]<br>[Ambipom]<br>Lv. 46   | ![][419]<br>[Floatzel]<br>Lv. 46  | &nbsp;                            | &nbsp;                          | &nbsp;
@@ -20,7 +20,7 @@ Galactic Grunt                     | ![][432]<br>[Purugly]<br>Lv. 46    | ![][45
 
 ## PKMN Trainer Riley
 
-![][riley]                        | Item                              | Nature | Ability      | Moves
+![][riley]                        | Objeto                              | Naturaleza | Habilidad      | Movimientos
 ---                               | ---                               | ---    | ---          | ---
 ![][359]<br>[Absol]<br>Lv. 49     | ![][scope-lens]<br>Scope Lens     | ?      | Super Luck   | <ul><li>Night Slash</li><li>Psycho Cut</li><li>Megahorn</li><li>Play Rough</li></ul>
 ![][217]<br>[Ursaring]<br>Lv. 49  | ![][flame-orb]<br>Flame Orb       | ?      | Guts         | <ul><li>Strength</li><li>Close Combat</li><li>Play Rough</li><li>Protect</li></ul>
@@ -29,11 +29,11 @@ Galactic Grunt                     | ![][432]<br>[Purugly]<br>Lv. 46    | ![][45
 ![][289]<br>[Slaking]<br>Lv. 49   | ![][sitrus-berry]<br>Sitrus Berry | ?      | Truant       | <ul><li>Body Slam</li><li>Hammer Arm</li><li>Play Rough</li><li>Slack Off</li></ul>
 ![][448]<br>[Lucario]<br>Lv. 50   | ![][life-orb]<br>Life Orb         | ?      | Adaptability | <ul><li>High Jump Kick</li><li>Meteor Mash</li><li>Blaze Kick</li><li>Bullet Punch</li></ul>
 
-## Master Trainer
+## Maestro de tipo {: #master-trainer }
 
-Scientist Julian<br>![][scientist] | Item | Nature | Ability | Moves
+Scientist Julian<br>![][scientist] | Objeto | Naturaleza | Habilidad | Movimientos
 ---                                | ---  | ---    | ---     | ---
-![][448]<br>[Lucario]<br>Lv. 85    | None | ?      | ?       | <ul><li>Close Combat</li><li>Blaze Kick</li><li>Earthquake</li><li>-</li></ul>
+![][448]<br>[Lucario]<br>Lv. 85    | Ninguno | ?      | ?       | <ul><li>Close Combat</li><li>Blaze Kick</li><li>Earthquake</li><li>-</li></ul>
 
 --8<-- "includes/abilities.md"
 

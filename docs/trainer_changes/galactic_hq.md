@@ -1,6 +1,6 @@
-# Galactic HQ
+# Sede Galaxia {: #galactic-hq }
 
-Trainer                             | 1                                  | 2                                 | 3                                 | 4                                 | 5                                 | 6
+Entrenador                             | 1                                  | 2                                 | 3                                 | 4                                 | 5                                 | 6
 ---                                 | ---                                | ---                               | ---                               | ---                               | ---                               | ---
 Galactic Grunt                      | ![][042]<br>[Golbat]<br>Lv. 53     | ![][269]<br>[Dustox]<br>Lv. 53    | ![][047]<br>[Parasect]<br>Lv. 53  | &nbsp;                            | &nbsp;                            | &nbsp;
 Galactic Grunt                      | ![][198]<br>[Murkrow]<br>Lv. 54    | ![][229]<br>[Houndoom]<br>Lv. 54  | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;
@@ -17,9 +17,9 @@ Galactic Grunt                      | ![][205]<br>[Forretress]<br>Lv. 53 | ![][3
 [Galactic Boss Cyrus]<br>![][cyrus] | ![][169]<br>[Crobat]<br>Lv. 57     | ![][430]<br>[Honchkrow]<br>Lv. 57 | ![][229]<br>[Houndoom]<br>Lv. 57  | ![][462]<br>[Magnezone]<br>Lv. 57 | ![][461]<br>[Weavile]<br>Lv. 58   | &nbsp;
 [Commander Saturn]<br>![][saturn]   | ![][437]<br>[Bronzong]<br>Lv. 56   | ![][224]<br>[Octillery]<br>Lv. 56 | ![][065]<br>[Alakazam]<br>Lv. 56  | ![][464]<br>[Rhyperior]<br>Lv. 56 | ![][467]<br>[Magmortar]<br>Lv. 56 | ![][454]<br>[Toxicroak]<br>Lv. 57
 
-## Galactic Boss Cyrus
+## Jefe Galaxia Cyrus {: #galactic-boss-cyrus }
 
-![][cyrus]                        | Item                              | Nature | Ability         | Moves
+![][cyrus]                        | Objeto                              | Naturaleza | Habilidad         | Movimientos
 ---                               | ---                               | ---    | ---             | ---
 ![][169]<br>[Crobat]<br>Lv. 57    | ![][choice-band]<br>Choice Band   | ?      | Inner Focus     | <ul><li>Brave Bird</li><li>U-turn</li><li>Cross Poison</li><li>Zen Headbutt</li></ul>
 ![][430]<br>[Honchkrow]<br>Lv. 57 | ![][scope-lens]<br>Scope Lens     | ?      | Super Luck      | <ul><li>Brave Bird</li><li>Night Slash</li><li>Thunder Wave</li><li>Heat Wave</li></ul>
@@ -27,9 +27,9 @@ Galactic Grunt                      | ![][205]<br>[Forretress]<br>Lv. 53 | ![][3
 ![][462]<br>[Magnezone]<br>Lv. 57 | ![][wise-glasses]<br>Wise Glasses | ?      | Magnet Pull     | <ul><li>Thunderbolt</li><li>Flash Cannon</li><li>Signal Beam</li><li>Mirror Coat</li></ul>
 ![][461]<br>[Weavile]<br>Lv. 58   | ![][expert-belt]<br>Expert Belt   | ?      | Technican [^1]  | <ul><li>Crunch</li><li>Icicle Crash</li><li>Aerial Ace</li><li>X-Scissor</li></ul>
 
-## Commander Saturn
+## Comandante Saturn {: #commander-saturn }
 
-![][saturn]                       | Item                              | Nature | Ability      | Moves
+![][saturn]                       | Objeto                              | Naturaleza | Habilidad      | Movimientos
 ---                               | ---                               | ---    | ---          | ---
 ![][437]<br>[Bronzong]<br>Lv. 56  | ![][light-clay]<br>Light Clay     | ?      | Levitate     | <ul><li>Zen Headbutt</li><li>Gyro Ball</li><li>Reflect</li><li>Light Screen</li></ul>
 ![][224]<br>[Octillery]<br>Lv. 56 | ![][expert-belt]<br>Expert Belt   | ?      | Suction Cups | <ul><li>Hydro Pump</li><li>Blizzard</li><li>Fire Blast</li><li>Energy Ball</li></ul>

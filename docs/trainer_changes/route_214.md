@@ -1,10 +1,10 @@
-# Route 214
+# Ruta 214 {: #route-214 }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_214/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_214/).
 
 
-Trainer                                 | 1                                  | 2                                | 3
+Entrenador                                 | 1                                  | 2                                | 3
 ---                                     | ---                                | ---                              | ---
 :repeat: [PI Carlos](#rematches)        | ![][051]<br>[Dugtrio]<br>Lv. 36    | &nbsp;                           | &nbsp;
 Collector Douglas                       | ![][135]<br>[Jolteon]<br>Lv. 33    | ![][134]<br>[Vaporeon]<br>Lv. 33 | ![][136]<br>[Flareon]<br>Lv. 33
@@ -16,9 +16,9 @@ Beauty Devon                            | ![][413]<br>[Wormadam]<br>Lv. 33   | !
 :repeat: [Psychic Mitchell](#rematches) | ![][064]<br>[Kadabra]<br>Lv. 34    | ![][326]<br>[Grumpig]<br>Lv. 34  | ![][097]<br>[Hypno]<br>Lv. 34
 :repeat: [Psychic Abigail](#rematches)  | ![][281]<br>[Kirlia]<br>Lv. 34     | ![][358]<br>[Chimecho]<br>Lv. 34 | ![][203]<br>[Girafarig]<br>Lv. 34
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                              | 1                                 | 2                                | 3
+Entrenador                                              | 1                                 | 2                                | 3
 ---                                                  | ---                               | ---                              | ---
 PI Carlos :material-numeric-8-circle-outline:        | ![][051]<br>[Dugtrio]<br>Lv. 62   | &nbsp;                           | &nbsp;
 PI Carlos :material-alpha-c-circle-outline:          | ![][051]<br>[Dugtrio]<br>Lv. 70   | ![][131]<br>[Lapras]<br>Lv. 70   | ![][099]<br>[Kingler]<br>Lv. 70

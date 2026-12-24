@@ -1,16 +1,16 @@
 # Sunyshore City
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/sunyshore_city/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/sunyshore_city/).
 
 
-Trainer                             | 1                                | 2                                | 3                                | 4                                | 5                                | 6
+Entrenador                             | 1                                | 2                                | 3                                | 4                                | 5                                | 6
 ---                                 | ---                              | ---                              | ---                              | ---                              | ---                              | ---
 [Arcade Star Dahlia]<br>![][dahlia] | ![][257]<br>[Blaziken]<br>Lv. 63 | ![][477]<br>[Dusknoir]<br>Lv. 63 | ![][308]<br>[Medicham]<br>Lv. 63 | ![][468]<br>[Togekiss]<br>Lv. 63 | ![][272]<br>[Ludicolo]<br>Lv. 63 | ![][145]<br>[Zapdos]<br>Lv. 63
 
 ## Arcade Star Dahlia
 
-![][dahlia]                      | Item                              | Nature | Ability        | Moves
+![][dahlia]                      | Objeto                              | Naturaleza | Habilidad        | Movimientos
 ---                              | ---                               | ---    | ---            | ---
 ![][257]<br>[Blaziken]<br>Lv. 63 | ![][focus-sash]<br>Focus Sash     | ?      | Speed Boost    | <ul><li>Swords Dance</li><li>Baton Pass</li><li>High Jump Kick</li><li>Blaze Kick</li></ul>
 ![][477]<br>[Dusknoir]<br>Lv. 63 | ![][lum-berry]<br>Lum Berry       | ?      | Iron Fist [^1] | <ul><li>Shadow Punch</li><li>Thunder Punch</li><li>Ice Punch</li><li>Drain Punch</li></ul>
@@ -20,11 +20,11 @@ Trainer                             | 1                                | 2      
 ![][145]<br>[Zapdos]<br>Lv. 63   | ![][sitrus-berry]<br>Sitrus Berry | ?      | Pressure       | <ul><li>Thunderbolt</li><li>Heat Wave</li><li>Drill Peck</li><li>Light Screen</li></ul>
 
 
-## Master Trainer
+## Maestro de tipo {: #master-trainer }
 
-Guitarist ???<br>![][guitarist]    | Item | Nature | Ability | Moves
+Guitarist ???<br>![][guitarist]    | Objeto | Naturaleza | Habilidad | Movimientos
 ---                                | ---  | ---    | ---     | ---
-![][466]<br>[Electivire]<br>Lv. 85 | None | ?      | ?       | <ul><li>Earthquake</li><li>Close Combat</li><li>Ice Punch</li></ul>
+![][466]<br>[Electivire]<br>Lv. 85 | Ninguno | ?      | ?       | <ul><li>Earthquake</li><li>Close Combat</li><li>Ice Punch</li></ul>
 
 --8<-- "includes/abilities.md"
 

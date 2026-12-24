@@ -3,9 +3,9 @@
 Area                                  | Pokémon                       | &nbsp;                         | &nbsp;
 ---                                   | ---                           | ---                            | ---
 🌊<br>Surf<br>Lv. 20 - 40              | ![][054]<br>[Psyduck]<br>90%  | ![][055]<br>[Golduck]<br>10%   | &nbsp;
-![][old-rod]<br>Old Rod<br>Lv. 10     | ![][129]<br>[Magikarp]<br>60% | ![][060]<br>[Poliwag]<br>30%   | ![][147]<br>[Dratini]<br>10%
-![][good-rod]<br>Good Rod<br>Lv. 25   | ![][129]<br>[Magikarp]<br>60% | ![][060]<br>[Poliwag]<br>30%   | ![][147]<br>[Dratini]<br>10%
-![][super-rod]<br>Super Rod<br>Lv. 50 | ![][130]<br>[Gyarados]<br>60% | ![][061]<br>[Poliwhirl]<br>30% | ![][148]<br>[Dragonair]<br>10%
+![][old-rod]<br>Caña Vieja<br>Lv. 10     | ![][129]<br>[Magikarp]<br>60% | ![][060]<br>[Poliwag]<br>30%   | ![][147]<br>[Dratini]<br>10%
+![][good-rod]<br>Caña Buena<br>Lv. 25   | ![][129]<br>[Magikarp]<br>60% | ![][060]<br>[Poliwag]<br>30%   | ![][147]<br>[Dratini]<br>10%
+![][super-rod]<br>Supercaña<br>Lv. 50 | ![][130]<br>[Gyarados]<br>60% | ![][061]<br>[Poliwhirl]<br>30% | ![][148]<br>[Dragonair]<br>10%
 
 [Psyduck]: ../../pokemons/054/
 [Golduck]: ../../pokemons/055/

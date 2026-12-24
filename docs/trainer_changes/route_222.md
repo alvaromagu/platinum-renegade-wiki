@@ -1,10 +1,10 @@
-# Route 222
+# Ruta 222 {: #route-222 }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_222/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_222/).
 
 
-Trainer                               | 1                                 | 2                                 | 3                                 | 4
+Entrenador                               | 1                                 | 2                                 | 3                                 | 4
 ---                                   | ---                               | ---                               | ---                               | ---
 :repeat: [Rich Boy Trey](#rematches)  | ![][405]<br>[Luxray]<br>Lv. 57    | ![][254]<br>[Sceptile]<br>Lv. 57  | ![][264]<br>[Linoone]<br>Lv. 57   | &nbsp;
 Beauty Nicola                         | ![][428]<br>[Lopunny]<br>Lv. 57   | ![][136]<br>[Flareon]<br>Lv. 57   | ![][154]<br>[Meganium]<br>Lv. 57  | &nbsp;
@@ -19,9 +19,9 @@ Fisherman Cole                        | ![][119]<br>[Seaking]<br>Lv. 57   | ![][
 Tuber Holly                           | ![][184]<br>[Azumarill]<br>Lv. 58 | &nbsp;                            | &nbsp;                            | &nbsp;
 Poké Kid Janet                        | ![][025]<br>[Pikachu]<br>Lv. 57   | ![][025]<br>[Pikachu]<br>Lv. 57   | &nbsp;                            | &nbsp;
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                          | 1                                | 2                                | 3
+Entrenador                                          | 1                                | 2                                | 3
 ---                                              | ---                              | ---                              | ---
 Rich Boy Trey :material-alpha-c-circle-outline:  | ![][405]<br>[Luxray]<br>Lv. 70   | ![][254]<br>[Sceptile]<br>Lv. 70 | ![][264]<br>[Linoone]<br>Lv. 70
 Rich Boy Trey :material-alpha-s-circle-outline:  | ![][405]<br>[Luxray]<br>Lv. 75   | ![][254]<br>[Sceptile]<br>Lv. 75 | ![][264]<br>[Linoone]<br>Lv. 75

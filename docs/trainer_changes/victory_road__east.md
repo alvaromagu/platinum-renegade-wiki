@@ -1,6 +1,6 @@
 # Victory Road ~ East
 
-Trainer                              | 1                                  | 2                                  | 3                                 | 4                              | 5                               | 6
+Entrenador                              | 1                                  | 2                                  | 3                                 | 4                              | 5                               | 6
 ---                                  | ---                                | ---                                | ---                               | ---                            | ---                             | ---
 [PKMN Trainer Marley]<br>![][marley] | ![][121]<br>[Starmie]<br>Lv. 65    | ![][101]<br>[Electrode]<br>Lv. 65  | ![][254]<br>[Sceptile]<br>Lv. 65  | ![][169]<br>[Crobat]<br>Lv. 65 | ![][461]<br>[Weavile]<br>Lv. 65 | ![][059]<br>[Arcanine]<br>Lv. 66
 Ace Trainer Micah                    | ![][376]<br>[Metagross]<br>Lv. 65  | ![][272]<br>[Ludicolo]<br>Lv. 65   | ![][257]<br>[Blaziken]<br>Lv. 65  | &nbsp;                         | &nbsp;                          | &nbsp;
@@ -20,7 +20,7 @@ Ace Trainer Clarice                  | ![][317]<br>[Swalot]<br>Lv. 64     | ![][
 
 ## PKMN Trainer Marley
 
-![][marley]                       | Item                                | Nature | Ability     | Moves
+![][marley]                       | Objeto                                | Naturaleza | Habilidad     | Movimientos
 ---                               | ---                                 | ---    | ---         | ---
 ![][121]<br>[Starmie]<br>Lv. 65   | ![][expert-belt]<br>Expert Belt     | ?      | Illuminate  | <ul><li>Hydro Pump</li><li>Blizzard</li><li>Thunder</li><li>Psychic</li></ul>
 ![][101]<br>[Electrode]<br>Lv. 65 | ![][light-clay]<br>Light Clay       | ?      | Soundproof  | <ul><li>Thunderbolt</li><li>Thunder Wave</li><li>Light Screen</li><li>Explosion</li></ul>

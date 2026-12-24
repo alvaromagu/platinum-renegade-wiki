@@ -1,6 +1,6 @@
 # Seven Stars Restaurant
 
-Trainer                | 1
+Entrenador                | 1
 ---                    | ---
 Artist Ismael          | ![][235]<br>[Smeargle]<br>Lv. 37
 Beauty Harley          | ![][055]<br>[Golduck]<br>Lv. 37

@@ -1,131 +1,131 @@
-# Pokémon League
+# Liga Pokémon {: #pokemon-league }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/pokemon_league/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/pokemon_league/).
 
 
 !!! note
-    In the first round, each Elite Four member will use a random team out of the four listed when challenged.
+    En la primera ronda, cada miembro del Alto Mando usa al azar uno de los cuatro equipos indicados.
 
-=== "Grass"
-    Trainer                            | 1                                 | 2                                 | 3                               | 4                                 | 5                               | 6
+=== "Planta"
+    Entrenador                            | 1                                 | 2                                 | 3                               | 4                                 | 5                               | 6
     ---                                | ---                               | ---                               | ---                             | ---                               | ---                             | ---
     [PKMN Trainer Barry]<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 70 | ![][214]<br>[Heracross]<br>Lv. 70 | ![][143]<br>[Snorlax]<br>Lv. 70 | ![][184]<br>[Azumarill]<br>Lv. 70 | ![][286]<br>[Breloom]<br>Lv. 70 | ![][392]<br>[Infernape]<br>Lv. 71
 
-=== "Fire"
-    Trainer                            | 1                                 | 2                                 | 3                               | 4                               | 5                                | 6
+=== "Fuego"
+    Entrenador                            | 1                                 | 2                                 | 3                               | 4                               | 5                                | 6
     ---                                | ---                               | ---                               | ---                             | ---                             | ---                              | ---
     [PKMN Trainer Barry]<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 70 | ![][214]<br>[Heracross]<br>Lv. 70 | ![][143]<br>[Snorlax]<br>Lv. 70 | ![][286]<br>[Breloom]<br>Lv. 70 | ![][059]<br>[Arcanine]<br>Lv. 70 | ![][395]<br>[Empoleon]<br>Lv. 71
 
-=== "Water"
-    Trainer                            | 1                                 | 2                                 | 3                               | 4                                 | 5                                | 6
+=== "Agua"
+    Entrenador                            | 1                                 | 2                                 | 3                               | 4                                 | 5                                | 6
     ---                                | ---                               | ---                               | ---                             | ---                               | ---                              | ---
     [PKMN Trainer Barry]<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 70 | ![][214]<br>[Heracross]<br>Lv. 70 | ![][143]<br>[Snorlax]<br>Lv. 70 | ![][184]<br>[Azumarill]<br>Lv. 70 | ![][059]<br>[Arcanine]<br>Lv. 70 | ![][389]<br>[Torterra]<br>Lv. 71
 
-## Round 1
+## Ronda 1 {: #round-1 }
 
 === "A1"
-    Trainer                                                | 1                               | 2                              | 3                                 | 4                                 | 5                               | 6
+    Entrenador                                                | 1                               | 2                              | 3                                 | 4                                 | 5                               | 6
     ---                                                    | ---                             | ---                            | ---                               | ---                               | ---                             | ---
     [Elite Four Aaron](#elite-four-aaron-r1)<br>![][aaron] | ![][469]<br>[Yanmega]<br>Lv. 71 | ![][212]<br>[Scizor]<br>Lv. 71 | ![][214]<br>[Heracross]<br>Lv. 71 | ![][416]<br>[Vespiquen]<br>Lv. 71 | ![][348]<br>[Armaldo]<br>Lv. 71 | ![][452]<br>[Drapion]<br>Lv. 72
 
 === "A2"
-    Trainer                                                | 1                                | 2                               | 3                              | 4                                  | 5                               | 6
+    Entrenador                                                | 1                                | 2                               | 3                              | 4                                  | 5                               | 6
     ---                                                    | ---                              | ---                             | ---                            | ---                                | ---                             | ---
     [Elite Four Aaron](#elite-four-aaron-r1)<br>![][aaron] | ![][049]<br>[Venomoth]<br>Lv. 71 | ![][123]<br>[Scyther]<br>Lv. 71 | ![][127]<br>[Pinsir]<br>Lv. 71 | ![][205]<br>[Forretress]<br>Lv. 71 | ![][348]<br>[Armaldo]<br>Lv. 71 | ![][452]<br>[Drapion]<br>Lv. 72
 
 === "A3"
-    Trainer                                                | 1                                  | 2                                 | 3                                 | 4                              | 5                              | 6
+    Entrenador                                                | 1                                  | 2                                 | 3                                 | 4                              | 5                              | 6
     ---                                                    | ---                                | ---                               | ---                               | ---                            | ---                            | ---
     [Elite Four Aaron](#elite-four-aaron-r1)<br>![][aaron] | ![][284]<br>[Masquerain]<br>Lv. 71 | ![][267]<br>[Beautifly]<br>Lv. 71 | ![][214]<br>[Heracross]<br>Lv. 71 | ![][212]<br>[Scizor]<br>Lv. 71 | ![][269]<br>[Dustox]<br>Lv. 71 | ![][452]<br>[Drapion]<br>Lv. 72
 
 === "A4"
-    Trainer                                                | 1                               | 2                               | 3                              | 4                              | 5                              | 6
+    Entrenador                                                | 1                               | 2                               | 3                              | 4                              | 5                              | 6
     ---                                                    | ---                             | ---                             | ---                            | ---                            | ---                            | ---
     [Elite Four Aaron](#elite-four-aaron-r1)<br>![][aaron] | ![][123]<br>[Scyther]<br>Lv. 71 | ![][469]<br>[Yanmega]<br>Lv. 71 | ![][127]<br>[Pinsir]<br>Lv. 71 | ![][212]<br>[Scizor]<br>Lv. 71 | ![][330]<br>[Flygon]<br>Lv. 71 | ![][452]<br>[Drapion]<br>Lv. 72
 
 ===! "B1"
-    Trainer                                                   | 1                                 | 2                                | 3                               | 4                             | 5                               | 6
+    Entrenador                                                   | 1                                 | 2                                | 3                               | 4                             | 5                               | 6
     ---                                                       | ---                               | ---                              | ---                             | ---                           | ---                             | ---
     [Elite Four Bertha](#elite-four-bertha-r1)<br>![][bertha] | ![][450]<br>[Hippowdon]<br>Lv. 72 | ![][340]<br>[Whiscash]<br>Lv. 72 | ![][472]<br>[Gliscor]<br>Lv. 72 | ![][076]<br>[Golem]<br>Lv. 72 | ![][232]<br>[Donphan]<br>Lv. 72 | ![][464]<br>[Rhyperior]<br>Lv. 73
 
 === "B2"
-    Trainer                                                   | 1                                 | 2                                 | 3                               | 4                                | 5                                | 6
+    Entrenador                                                   | 1                                 | 2                                 | 3                               | 4                                | 5                                | 6
     ---                                                       | ---                               | ---                               | ---                             | ---                              | ---                              | ---
     [Elite Four Bertha](#elite-four-bertha-r1)<br>![][bertha] | ![][450]<br>[Hippowdon]<br>Lv. 72 | ![][185]<br>[Sudowoodo]<br>Lv. 72 | ![][472]<br>[Gliscor]<br>Lv. 72 | ![][389]<br>[Torterra]<br>Lv. 72 | ![][323]<br>[Camerupt]<br>Lv. 72 | ![][464]<br>[Rhyperior]<br>Lv. 73
 
 === "B3"
-    Trainer                                                   | 1                                 | 2                                | 3                               | 4                                 | 5                               | 6
+    Entrenador                                                   | 1                                 | 2                                | 3                               | 4                                 | 5                               | 6
     ---                                                       | ---                               | ---                              | ---                             | ---                               | ---                             | ---
     [Elite Four Bertha](#elite-four-bertha-r1)<br>![][bertha] | ![][248]<br>[Tyranitar]<br>Lv. 72 | ![][260]<br>[Swampert]<br>Lv. 72 | ![][051]<br>[Dugtrio]<br>Lv. 72 | ![][473]<br>[Mamoswine]<br>Lv. 72 | ![][344]<br>[Claydol]<br>Lv. 72 | ![][464]<br>[Rhyperior]<br>Lv. 73
 
 === "B4"
-    Trainer                                                   | 1                                 | 2                                | 3                                 | 4                               | 5                                | 6
+    Entrenador                                                   | 1                                 | 2                                | 3                                 | 4                               | 5                                | 6
     ---                                                       | ---                               | ---                              | ---                               | ---                             | ---                              | ---
     [Elite Four Bertha](#elite-four-bertha-r1)<br>![][bertha] | ![][248]<br>[Tyranitar]<br>Lv. 72 | ![][195]<br>[Quagsire]<br>Lv. 72 | ![][473]<br>[Mamoswine]<br>Lv. 72 | ![][051]<br>[Dugtrio]<br>Lv. 72 | ![][389]<br>[Torterra]<br>Lv. 72 | ![][464]<br>[Rhyperior]<br>Lv. 73
 
 ===! "F1"
-    Trainer                                                | 1                                 | 2                                | 3                               | 4                                | 5                                 | 6
+    Entrenador                                                | 1                                 | 2                                | 3                               | 4                                | 5                                 | 6
     ---                                                    | ---                               | ---                              | ---                             | ---                              | ---                               | ---
     [Elite Four Flint](#elite-four-flint-r1)<br>![][flint] | ![][038]<br>[Ninetales]<br>Lv. 73 | ![][229]<br>[Houndoom]<br>Lv. 73 | ![][136]<br>[Flareon]<br>Lv. 73 | ![][078]<br>[Rapidash]<br>Lv. 73 | ![][392]<br>[Infernape]<br>Lv. 73 | ![][467]<br>[Magmortar]<br>Lv. 74
 === "F2"
-    Trainer                                                | 1                                | 2                               | 3                                | 4                               | 5                                 | 6
+    Entrenador                                                | 1                                | 2                               | 3                                | 4                               | 5                                 | 6
     ---                                                    | ---                              | ---                             | ---                              | ---                             | ---                               | ---
     [Elite Four Flint](#elite-four-flint-r1)<br>![][flint] | ![][078]<br>[Rapidash]<br>Lv. 73 | ![][428]<br>[Lopunny]<br>Lv. 73 | ![][426]<br>[Drifblim]<br>Lv. 73 | ![][208]<br>[Steelix]<br>Lv. 73 | ![][392]<br>[Infernape]<br>Lv. 73 | ![][467]<br>[Magmortar]<br>Lv. 74
 
 === "F3"
-    Trainer                                                | 1                                 | 2                                | 3                                | 4                               | 5                                 | 6
+    Entrenador                                                | 1                                 | 2                                | 3                                | 4                               | 5                                 | 6
     ---                                                    | ---                               | ---                              | ---                              | ---                             | ---                               | ---
     [Elite Four Flint](#elite-four-flint-r1)<br>![][flint] | ![][038]<br>[Ninetales]<br>Lv. 73 | ![][059]<br>[Arcanine]<br>Lv. 73 | ![][219]<br>[Magcargo]<br>Lv. 73 | ![][428]<br>[Lopunny]<br>Lv. 73 | ![][006]<br>[Charizard]<br>Lv. 73 | ![][467]<br>[Magmortar]<br>Lv. 74
 
 === "F4"
-    Trainer                                                | 1                               | 2                                | 3                                | 4                                | 5                                  | 6
+    Entrenador                                                | 1                               | 2                                | 3                                | 4                                | 5                                  | 6
     ---                                                    | ---                             | ---                              | ---                              | ---                              | ---                                | ---
     [Elite Four Flint](#elite-four-flint-r1)<br>![][flint] | ![][324]<br>[Torkoal]<br>Lv. 73 | ![][229]<br>[Houndoom]<br>Lv. 73 | ![][059]<br>[Arcanine]<br>Lv. 73 | ![][426]<br>[Drifblim]<br>Lv. 73 | ![][157]<br>[Typhlosion]<br>Lv. 73 | ![][467]<br>[Magmortar]<br>Lv. 74
 
 ===! "L1"
-    Trainer                                                   | 1                                | 2                              | 3                                | 4                                | 5                                 | 6
+    Entrenador                                                   | 1                                | 2                              | 3                                | 4                                | 5                                 | 6
     ---                                                       | ---                              | ---                            | ---                              | ---                              | ---                               | ---
     [Elite Four Lucian](#elite-four-lucian-r1)<br>![][lucian] | ![][122]<br>[Mr. Mime]<br>Lv. 74 | ![][196]<br>[Espeon]<br>Lv. 74 | ![][437]<br>[Bronzong]<br>Lv. 74 | ![][065]<br>[Alakazam]<br>Lv. 74 | ![][376]<br>[Metagross]<br>Lv. 74 | ![][475]<br>[Gallade]<br>Lv. 75
 
 === "L2"
-    Trainer                                                   | 1                              | 2                                 | 3                                | 4                               | 5                                 | 6
+    Entrenador                                                   | 1                              | 2                                 | 3                                | 4                               | 5                                 | 6
     ---                                                       | ---                            | ---                               | ---                              | ---                             | ---                               | ---
     [Elite Four Lucian](#elite-four-lucian-r1)<br>![][lucian] | ![][196]<br>[Espeon]<br>Lv. 74 | ![][203]<br>[Girafarig]<br>Lv. 74 | ![][308]<br>[Medicham]<br>Lv. 74 | ![][121]<br>[Starmie]<br>Lv. 74 | ![][103]<br>[Exeggutor]<br>Lv. 74 | ![][475]<br>[Gallade]<br>Lv. 75
 
 === "L3"
-    Trainer                                                   | 1                             | 2                               | 3                                 | 4                            | 5                                | 6
+    Entrenador                                                   | 1                             | 2                               | 3                                 | 4                            | 5                                | 6
     ---                                                       | ---                           | ---                             | ---                               | ---                          | ---                              | ---
     [Elite Four Lucian](#elite-four-lucian-r1)<br>![][lucian] | ![][097]<br>[Hypno]<br>Lv. 74 | ![][080]<br>[Slowbro]<br>Lv. 74 | ![][282]<br>[Gardevoir]<br>Lv. 74 | ![][124]<br>[Jynx]<br>Lv. 74 | ![][437]<br>[Bronzong]<br>Lv. 74 | ![][475]<br>[Gallade]<br>Lv. 75
 
 === "L4"
-    Trainer                                                   | 1                                | 2                                 | 3                                 | 4                               | 5                                 | 6
+    Entrenador                                                   | 1                                | 2                                 | 3                                 | 4                               | 5                                 | 6
     ---                                                       | ---                              | ---                               | ---                               | ---                             | ---                               | ---
     [Elite Four Lucian](#elite-four-lucian-r1)<br>![][lucian] | ![][065]<br>[Alakazam]<br>Lv. 74 | ![][282]<br>[Gardevoir]<br>Lv. 74 | ![][103]<br>[Exeggutor]<br>Lv. 74 | ![][121]<br>[Starmie]<br>Lv. 74 | ![][376]<br>[Metagross]<br>Lv. 74 | ![][475]<br>[Gallade]<br>Lv. 75
 
 ===! "C1"
-    Trainer                                                  | 1                                 | 2                                | 3                                | 4                               | 5                               | 6
+    Entrenador                                                  | 1                                 | 2                                | 3                                | 4                               | 5                               | 6
     ---                                                      | ---                               | ---                              | ---                              | ---                             | ---                             | ---
     [Champion Cynthia](#champion-cynthia-r1)<br>![][cynthia] | ![][442]<br>[Spiritomb]<br>Lv. 77 | ![][407]<br>[Roserade]<br>Lv. 77 | ![][468]<br>[Togekiss]<br>Lv. 77 | ![][448]<br>[Lucario]<br>Lv. 77 | ![][350]<br>[Milotic]<br>Lv. 77 | ![][445]<br>[Garchomp]<br>Lv. 78
 
 === "C2"
-    Trainer                                                  | 1                               | 2                                 | 3                                | 4                                 | 5                               | 6
+    Entrenador                                                  | 1                               | 2                                 | 3                                | 4                                 | 5                               | 6
     ---                                                      | ---                             | ---                               | ---                              | ---                               | ---                             | ---
     [Champion Cynthia](#champion-cynthia-r1)<br>![][cynthia] | ![][350]<br>[Milotic]<br>Lv. 77 | ![][442]<br>[Spiritomb]<br>Lv. 77 | ![][181]<br>[Ampharos]<br>Lv. 77 | ![][398]<br>[Staraptor]<br>Lv. 77 | ![][448]<br>[Lucario]<br>Lv. 77 | ![][445]<br>[Garchomp]<br>Lv. 78
 
 === "C3"
-    Trainer                                                  | 1                                | 2                               | 3                                 | 4                               | 5                               | 6
+    Entrenador                                                  | 1                                | 2                               | 3                                 | 4                               | 5                               | 6
     ---                                                      | ---                              | ---                             | ---                               | ---                             | ---                             | ---
     [Champion Cynthia](#champion-cynthia-r1)<br>![][cynthia] | ![][468]<br>[Togekiss]<br>Lv. 77 | ![][350]<br>[Milotic]<br>Lv. 77 | ![][442]<br>[Spiritomb]<br>Lv. 77 | ![][448]<br>[Lucario]<br>Lv. 77 | ![][471]<br>[Glaceon]<br>Lv. 77 | ![][445]<br>[Garchomp]<br>Lv. 78
 
 === "C4"
-    Trainer                                                  | 1                                | 2                                | 3                                 | 4                               | 5                               | 6
+    Entrenador                                                  | 1                                | 2                                | 3                                 | 4                               | 5                               | 6
     ---                                                      | ---                              | ---                              | ---                               | ---                             | ---                             | ---
     [Champion Cynthia](#champion-cynthia-r1)<br>![][cynthia] | ![][036]<br>[Clefable]<br>Lv. 77 | ![][407]<br>[Roserade]<br>Lv. 77 | ![][429]<br>[Mismagius]<br>Lv. 77 | ![][428]<br>[Lopunny]<br>Lv. 77 | ![][350]<br>[Milotic]<br>Lv. 77 | ![][445]<br>[Garchomp]<br>Lv. 78
 
-## Round 2
+## Ronda 2 {: #round-2 }
 
-Trainer                                                   | 1                                 | 2                                | 3                                 | 4                                 | 5                                | 6
+Entrenador                                                   | 1                                 | 2                                | 3                                 | 4                                 | 5                                | 6
 ---                                                       | ---                               | ---                              | ---                               | ---                               | ---                              | ---
 [Elite Four Aaron](#elite-four-aaron-r2)<br>![][aaron]    | ![][469]<br>[Yanmega]<br>Lv. 83   | ![][212]<br>[Scizor]<br>Lv. 83   | ![][214]<br>[Heracross]<br>Lv. 83 | ![][123]<br>[Scyther]<br>Lv. 83   | ![][348]<br>[Armaldo]<br>Lv. 83  | ![][452]<br>[Drapion]<br>Lv. 84
 [Elite Four Bertha](#elite-four-bertha-r2)<br>![][bertha] | ![][450]<br>[Hippowdon]<br>Lv. 84 | ![][260]<br>[Swampert]<br>Lv. 84 | ![][472]<br>[Gliscor]<br>Lv. 84   | ![][248]<br>[Tyranitar]<br>Lv. 84 | ![][051]<br>[Dugtrio]<br>Lv. 84  | ![][464]<br>[Rhyperior]<br>Lv. 85
@@ -135,8 +135,8 @@ Trainer                                                   | 1                   
 
 ## PKMN Trainer Barry
 
-=== "Grass"
-    ![][barry]                        | Item                              | Nature | Ability    | Moves
+=== "Planta"
+    ![][barry]                        | Objeto                              | Naturaleza | Habilidad    | Movimientos
     ---                               | ---                               | ---    | ---        | ---
     ![][398]<br>[Staraptor]<br>Lv. 70 | ![][choice-scarf]<br>Choice Scarf | ?      | Intimidate | <ul><li>Double-Edge</li><li>Brave Bird</li><li>Close Combat</li><li>U-turn</li></ul>
     ![][214]<br>[Heracross]<br>Lv. 70 | ![][toxic-orb]<br>Toxic Orb       | ?      | Guts       | <ul><li>Megahorn</li><li>Close Combat</li><li>Stone Edge</li><li>Protect</li></ul>
@@ -145,8 +145,8 @@ Trainer                                                   | 1                   
     ![][184]<br>[Azumarill]<br>Lv. 70 | ![][life-orb]<br>Life Orb         | ?      | Huge Power | <ul><li>Aqua Tail</li><li>Play Rough</li><li>Ice Punch</li><li>Aqua Jet</li></ul>
     ![][392]<br>[Infernape]<br>Lv. 71 | ![][sitrus-berry]<br>Sitrus Berry | ?      | Iron Fist  | <ul><li>Flare Blitz</li><li>Close Combat</li><li>Stone Edge</li><li>Grass Knot</li></ul>
 
-=== "Fire"
-    ![][barry]                        | Item                              | Nature | Ability    | Moves
+=== "Fuego"
+    ![][barry]                        | Objeto                              | Naturaleza | Habilidad    | Movimientos
     ---                               | ---                               | ---    | ---        | ---
     ![][398]<br>[Staraptor]<br>Lv. 70 | ![][choice-scarf]<br>Choice Scarf | ?      | Intimidate | <ul><li>Double-Edge</li><li>Brave Bird</li><li>Close Combat</li><li>U-turn</li></ul>
     ![][214]<br>[Heracross]<br>Lv. 70 | ![][toxic-orb]<br>Toxic Orb       | ?      | Guts       | <ul><li>Megahorn</li><li>Close Combat</li><li>Stone Edge</li><li>Protect</li></ul>
@@ -155,8 +155,8 @@ Trainer                                                   | 1                   
     ![][286]<br>[Breloom]<br>Lv. 70   | ![][life-orb]<br>Life Orb         | ?      | Technician | <ul><li>Bullet Seed</li><li>Force Palm</li><li>Stone Edge</li><li>Spore</li></ul>
     ![][395]<br>[Empoleon]<br>Lv. 71  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Torrent    | <ul><li>Hydro Pump</li><li>Flash Cannon</li><li>Grass Knot</li><li>Blizzard</li></ul>
 
-=== "Water"
-    ![][barry]                        | Item                              | Nature | Ability    | Moves
+=== "Agua"
+    ![][barry]                        | Objeto                              | Naturaleza | Habilidad    | Movimientos
     ---                               | ---                               | ---    | ---        | ---
     ![][398]<br>[Staraptor]<br>Lv. 70 | ![][choice-scarf]<br>Choice Scarf | ?      | Intimidate | <ul><li>Double-Edge</li><li>Brave Bird</li><li>Close Combat</li><li>U-turn</li></ul>
     ![][214]<br>[Heracross]<br>Lv. 70 | ![][toxic-orb]<br>Toxic Orb       | ?      | Guts       | <ul><li>Megahorn</li><li>Close Combat</li><li>Stone Edge</li><li>Protect</li></ul>
@@ -166,10 +166,10 @@ Trainer                                                   | 1                   
     ![][389]<br>[Torterra]<br>Lv. 71  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Overgrow   | <ul><li>Wood Hammer</li><li>Earthquake</li><li>Stone Edge</li><li>Crunch</li></ul>
 
 
-## Elite Four Aaron R1
+## Alto Mando Aaron R1 {: #elite-four-aaron-r1 }
 
 === "A1"
-    ![][aaron]                        | Item                              | Nature  | Ability         | Moves
+    ![][aaron]                        | Objeto                              | Naturaleza  | Habilidad         | Movimientos
     ---                               | ---                               | ---     | ---             | ---
     ![][469]<br>[Yanmega]<br>Lv. 71   | ![][wise-glasses]<br>Wise Glasses | Timid   | Speed Boost     | <ul><li>Bug Buzz</li><li>Hurricane</li><li>Giga Drain</li><li>Protect</li></ul>
     ![][212]<br>[Scizor]<br>Lv. 71    | ![][life-orb]<br>Life Orb         | Adamant | Technician      | <ul><li>Bug Bite</li><li>Iron Head</li><li>Bullet Punch</li><li>U-turn</li></ul>
@@ -179,7 +179,7 @@ Trainer                                                   | 1                   
     ![][452]<br>[Drapion]<br>Lv. 72   | ![][scope-lens]<br>Scope Lens     | Jolly   | Sniper          | <ul><li>Cross Poison</li><li>Night Slash</li><li>X-Scissor</li><li>Earthquake</li></ul>
 
 === "A2"
-    ![][aaron]                         | Item                            | Nature  | Ability      | Moves
+    ![][aaron]                         | Objeto                            | Naturaleza  | Habilidad      | Movimientos
     ---                                | ---                             | ---     | ---          | ---
     ![][049]<br>[Venomoth]<br>Lv. 71   | ![][wide-lens]<br>Wide Lens     | Timid   | Tinted Lens  | <ul><li>Bug Buzz</li><li>Sludge Bomb</li><li>Double Team</li><li>Psychic</li></ul>
     ![][123]<br>[Scyther]<br>Lv. 71    | ![][life-orb]<br>Life Orb       | Naive   | Technician   | <ul><li>Bug Bite</li><li>Aerial Ace</li><li>Quick Attack</li><li>U-turn</li></ul>
@@ -189,7 +189,7 @@ Trainer                                                   | 1                   
     ![][452]<br>[Drapion]<br>Lv. 72    | ![][scope-lens]<br>Scope Lens   | Naive   | Sniper       | <ul><li>Cross Poison</li><li>Night Slash</li><li>Aqua Tail</li><li>Earthquake</li></ul>
 
 === "A3"
-    ![][aaron]                         | Item                              | Nature  | Ability     | Moves
+    ![][aaron]                         | Objeto                              | Naturaleza  | Habilidad     | Movimientos
     ---                                | ---                               | ---     | ---         | ---
     ![][284]<br>[Masquerain]<br>Lv. 71 | ![][wise-glasses]<br>Wise Glasses | Hasty   | Intimidate  | <ul><li>Hydro Pump</li><li>Bug Buzz</li><li>Hurricane</li><li>Blizzard</li></ul>
     ![][267]<br>[Beautifly]<br>Lv. 71  | ![][focus-sash]<br>Focus Sash     | Mild    | Swarm       | <ul><li>Bug Buzz</li><li>Hurricane</li><li>Energy Ball</li><li>Shadow Ball</li></ul>
@@ -199,7 +199,7 @@ Trainer                                                   | 1                   
     ![][452]<br>[Drapion]<br>Lv. 72    | ![][scope-lens]<br>Scope Lens     | Naive   | Sniper      | <ul><li>Cross Poison</li><li>Night Slash</li><li>X-Scissor</li><li>Earthquake</li></ul>
 
 === "A4"
-    ![][aaron]                      | Item                              | Nature  | Ability            | Moves
+    ![][aaron]                      | Objeto                              | Naturaleza  | Habilidad            | Movimientos
     ---                             | ---                               | ---     | ---                | ---
     ![][123]<br>[Scyther]<br>Lv. 71 | ![][life-orb]<br>Life Orb         | Naive   | Technician         | <ul><li>Bug Bite</li><li>Aerial Ace</li><li>Quick Attack</li><li>U-turn</li></ul>
     ![][469]<br>[Yanmega]<br>Lv. 71 | ![][wise-glasses]<br>Wise Glasses | Timid   | Speed Boost        | <ul><li>Bug Buzz</li><li>Hurricane</li><li>Psychic</li><li>Detect</li></ul>
@@ -208,10 +208,10 @@ Trainer                                                   | 1                   
     ![][330]<br>[Flygon]<br>Lv. 71  | ![][white-herb]<br>White Herb     | Timid   | Compound Eyes [^1] | <ul><li>Bug Buzz</li><li>Draco Meteor</li><li>Fire Blast</li><li>Earth Power</li></ul>
     ![][452]<br>[Drapion]<br>Lv. 72 | ![][scope-lens]<br>Scope Lens     | Naive   | Sniper             | <ul><li>Cross Poison</li><li>Night Slash</li><li>Aqua Tail</li><li>Earthquake</li></ul>
 
-## Elite Four Bertha R1
+## Alto Mando Bertha R1 {: #elite-four-bertha-r1 }
 
 === "B1"
-    ![][bertha]                       | Item                            | Nature  | Ability     | Moves
+    ![][bertha]                       | Objeto                            | Naturaleza  | Habilidad     | Movimientos
     ---                               | ---                             | ---     | ---         | ---
     ![][450]<br>[Hippowdon]<br>Lv. 72 | ![][leftovers]<br>Leftovers     | Adamant | Sand Stream | <ul><li>Earthquake</li><li>Crunch</li><li>Stealth Rock</li><li>Slack Off</li></ul>
     ![][340]<br>[Whiscash]<br>Lv. 72  | ![][life-orb]<br>Life Orb       | Careful | Oblivious   | <ul><li>Aqua Tail</li><li>Earthquake</li><li>Bounce</li><li>Dragon Dance</li></ul>
@@ -221,7 +221,7 @@ Trainer                                                   | 1                   
     ![][464]<br>[Rhyperior]<br>Lv. 73 | ![][choice-band]<br>Choice Band | Brave   | Solid Rock  | <ul><li>Earthquake</li><li>Stone Edge</li><li>Megahorn</li><li>Ice Punch</li></ul>
 
 === "B2"
-    ![][bertha]                       | Item                              | Nature  | Ability     | Moves
+    ![][bertha]                       | Objeto                              | Naturaleza  | Habilidad     | Movimientos
     ---                               | ---                               | ---     | ---         | ---
     ![][450]<br>[Hippowdon]<br>Lv. 72 | ![][sitrus-berry]<br>Sitrus Berry | Naughty | Sand Stream | <ul><li>Earthquake</li><li>Crunch</li><li>Stealth Rock</li><li>Slack Off</li></ul>
     ![][185]<br>[Sudowoodo]<br>Lv. 72 | ![][passho-berry]<br>Passho Berry | Relaxed | Rock Head   | <ul><li>Head Smash</li><li>Wood Hammer</li><li>Sucker Punch</li><li>Hammer Arm</li></ul>
@@ -231,7 +231,7 @@ Trainer                                                   | 1                   
     ![][464]<br>[Rhyperior]<br>Lv. 73 | ![][choice-band]<br>Choice Band   | Naughty | Solid Rock  | <ul><li>Earthquake</li><li>Stone Edge</li><li>Megahorn</li><li>Thunder Punch</li></ul>
 
 === "B3"
-    ![][bertha]                       | Item                              | Nature  | Ability     | Moves
+    ![][bertha]                       | Objeto                              | Naturaleza  | Habilidad     | Movimientos
     ---                               | ---                               | ---     | ---         | ---
     ![][248]<br>[Tyranitar]<br>Lv. 72 | ![][choice-scarf]<br>Choice Scarf | Naughty | Sand Stream | <ul><li>Stone Edge</li><li>Crunch</li><li>Earthquake</li><li>Thunder Punch</li></ul>
     ![][260]<br>[Swampert]<br>Lv. 72  | ![][lum-berry]<br>Lum Berry       | Adamant | Torrent     | <ul><li>Earthquake</li><li>Aqua Tail</li><li>Rest</li><li>Sleep Talk</li></ul>
@@ -241,7 +241,7 @@ Trainer                                                   | 1                   
     ![][464]<br>[Rhyperior]<br>Lv. 73 | ![][choice-band]<br>Choice Band   | Naughty | Solid Rock  | <ul><li>Earthquake</li><li>Stone Edge</li><li>Megahorn</li><li>Fire Punch</li></ul>
 
 === "B4"
-    ![][bertha]                       | Item                              | Nature  | Ability      | Moves
+    ![][bertha]                       | Objeto                              | Naturaleza  | Habilidad      | Movimientos
     ---                               | ---                               | ---     | ---          | ---
     ![][248]<br>[Tyranitar]<br>Lv. 72 | ![][choice-scarf]<br>Choice Scarf | Jolly   | Sand Stream  | <ul><li>Stone Edge</li><li>Crunch</li><li>Earthquake</li><li>Fire Punch</li></ul>
     ![][195]<br>[Quagsire]<br>Lv. 72  | ![][sitrus-berry]<br>Sitrus Berry | Careful | Water Absorb | <ul><li>Earthquake</li><li>Aqua Tail</li><li>Yawn</li><li>Recover</li></ul>
@@ -250,10 +250,10 @@ Trainer                                                   | 1                   
     ![][389]<br>[Torterra]<br>Lv. 72  | ![][leftovers]<br>Leftovers       | Brave   | Overgrow     | <ul><li>Earthquake</li><li>Wood Hammer</li><li>Stone Edge</li><li>Leech Seed</li></ul>
     ![][464]<br>[Rhyperior]<br>Lv. 73 | ![][choice-band]<br>Choice Band   | Naughty | Solid Rock   | <ul><li>Earthquake</li><li>Stone Edge</li><li>Megahorn</li><li>Ice Punch</li></ul>
 
-## Elite Four Flint R1
+## Alto Mando Flint R1 {: #elite-four-flint-r1 }
 
 === "F1"
-    ![][flint]                        | Item                              | Nature | Ability         | Moves
+    ![][flint]                        | Objeto                              | Naturaleza | Habilidad         | Movimientos
     ---                               | ---                               | ---    | ---             | ---
     ![][038]<br>[Ninetales]<br>Lv. 73 | ![][white-herb]<br>White Herb     | Timid  | Drought         | <ul><li>Overheat</li><li>Solar Beam</li><li>Moonblast</li><li>Confuse Ray</li></ul>
     ![][229]<br>[Houndoom]<br>Lv. 73  | ![][choice-scarf]<br>Choice Scarf | Hasty  | Intimidate [^1] | <ul><li>Fire Blast</li><li>Dark Pulse</li><li>Solar Beam</li><li>Sludge Bomb</li></ul>
@@ -263,7 +263,7 @@ Trainer                                                   | 1                   
     ![][467]<br>[Magmortar]<br>Lv. 74 | ![][life-orb]<br>Life Orb         | Timid  | Flame Body      | <ul><li>Fire Blast</li><li>Thunderbolt</li><li>Aura Sphere</li><li>Solar Beam</li></ul>
 
 === "F2"
-    ![][flint]                        | Item                            | Nature  | Ability      | Moves
+    ![][flint]                        | Objeto                            | Naturaleza  | Habilidad      | Movimientos
     ---                               | ---                             | ---     | ---          | ---
     ![][078]<br>[Rapidash]<br>Lv. 73  | ![][heat-rock]<br>Heat Rock     | Naive   | Flame Body   | <ul><li>Flare Blitz</li><li>Wild Charge</li><li>Megahorn</li><li>Sunny Day</li></ul>
     ![][428]<br>[Lopunny]<br>Lv. 73   | ![][focus-sash]<br>Focus Sash   | Hasty   | Scrappy [^1] | <ul><li>High Jump Kick</li><li>Mega Kick</li><li>Blaze Kick</li><li>Sunny Day</li></ul>
@@ -273,7 +273,7 @@ Trainer                                                   | 1                   
     ![][467]<br>[Magmortar]<br>Lv. 74 | ![][life-orb]<br>Life Orb       | Modest  | Flame Body   | <ul><li>Fire Blast</li><li>Thunderbolt</li><li>Aura Sphere</li><li>Solar Beam</li></ul>
 
 === "F3"
-    ![][flint]                        | Item                              | Nature | Ability         | Moves
+    ![][flint]                        | Objeto                              | Naturaleza | Habilidad         | Movimientos
     ---                               | ---                               | ---    | ---             | ---
     ![][038]<br>[Ninetales]<br>Lv. 73 | ![][white-herb]<br>White Herb     | Modest | Drought         | <ul><li>Overheat</li><li>Solar Beam</li><li>Moonblast</li><li>Hypnosis</li></ul>
     ![][059]<br>[Arcanine]<br>Lv. 73  | ![][expert-belt]<br>Expert Belt   | Hasty  | Intimidate      | <ul><li>Flare Blitz</li><li>Wild Charge</li><li>Crunch</li><li>Extreme Speed</li></ul>
@@ -283,7 +283,7 @@ Trainer                                                   | 1                   
     ![][467]<br>[Magmortar]<br>Lv. 74 | ![][life-orb]<br>Life Orb         | Modest | Flame Body      | <ul><li>Fire Blast</li><li>Thunderbolt</li><li>Aura Sphere</li><li>Solar Beam</li></ul>
 
 === "F4"
-    ![][flint]                         | Item                              | Nature | Ability         | Moves
+    ![][flint]                         | Objeto                              | Naturaleza | Habilidad         | Movimientos
     ---                                | ---                               | ---    | ---             | ---
     ![][324]<br>[Torkoal]<br>Lv. 73    | ![][focus-sash]<br>Focus Sash     | Calm   | Drought         | <ul><li>Fire Blast</li><li>Earth Power</li><li>Stealth Rock</li><li>Solar Beam</li></ul>
     ![][229]<br>[Houndoom]<br>Lv. 73   | ![][choice-specs]<br>Choice Specs | Hasty  | Intimidate [^1] | <ul><li>Fire Blast</li><li>Dark Pulse</li><li>Solar Beam</li><li>Sludge Bomb</li></ul>
@@ -292,10 +292,10 @@ Trainer                                                   | 1                   
     ![][157]<br>[Typhlosion]<br>Lv. 73 | ![][choice-scarf]<br>Choice Scarf | Timid  | Flash Fire      | <ul><li>Eruption</li><li>Extrasensory</li><li>Earth Power</li><li>Solar Beam</li></ul>
     ![][467]<br>[Magmortar]<br>Lv. 74  | ![][life-orb]<br>Life Orb         | Rash   | Flame Body      | <ul><li>Fire Blast</li><li>Thunderbolt</li><li>Aura Sphere</li><li>Solar Beam</li></ul>
 
-## Elite Four Lucian R1
+## Alto Mando Lucian R1 {: #elite-four-lucian-r1 }
 
 === "L1"
-    ![][lucian]                       | Item                              | Nature  | Ability        | Moves
+    ![][lucian]                       | Objeto                              | Naturaleza  | Habilidad        | Movimientos
     ---                               | ---                               | ---     | ---            | ---
     ![][122]<br>[Mr. Mime]<br>Lv. 74  | ![][light-clay]<br>Light Clay     | Naive   | Filter         | <ul><li>Psychic</li><li>Dazzling Gleam</li><li>Reflect</li><li>Light Screen</li></ul>
     ![][196]<br>[Espeon]<br>Lv. 74    | ![][wise-glasses]<br>Wise Glasses | Naive   | Synchronize    | <ul><li>Psychic</li><li>Dazzling Gleam</li><li>Aura Sphere</li><li>Power Gem</li></ul>
@@ -305,7 +305,7 @@ Trainer                                                   | 1                   
     ![][475]<br>[Gallade]<br>Lv. 75   | ![][scope-lens]<br>Scope Lens     | Lonely  | Steadfast      | <ul><li>Psycho Cut</li><li>Close Combat</li><li>Leaf Blade</li><li>Night Slash</li></ul>
 
 === "L2"
-    ![][lucian]                       | Item                              | Nature | Ability     | Moves
+    ![][lucian]                       | Objeto                              | Naturaleza | Habilidad     | Movimientos
     ---                               | ---                               | ---    | ---         | ---
     ![][196]<br>[Espeon]<br>Lv. 74    | ![][light-clay]<br>Light Clay     | Hasty  | Synchronize | <ul><li>Psychic</li><li>Aura Sphere</li><li>Reflect</li><li>Light Screen</li></ul>
     ![][203]<br>[Girafarig]<br>Lv. 74 | ![][colbur-berry]<br>Colbur Berry | Hasty  | Inner Focus | <ul><li>Psychic</li><li>Thunderbolt</li><li>Shadow Ball</li><li>Earthquake</li></ul>
@@ -315,7 +315,7 @@ Trainer                                                   | 1                   
     ![][475]<br>[Gallade]<br>Lv. 75   | ![][scope-lens]<br>Scope Lens     | Jolly  | Steadfast   | <ul><li>Psycho Cut</li><li>Close Combat</li><li>Leaf Blade</li><li>Night Slash</li></ul>
 
 === "L3"
-    ![][lucian]                       | Item                              | Nature  | Ability     | Moves
+    ![][lucian]                       | Objeto                              | Naturaleza  | Habilidad     | Movimientos
     ---                               | ---                               | ---     | ---         | ---
     ![][097]<br>[Hypno]<br>Lv. 74     | ![][light-clay]<br>Light Clay     | Relaxed | Insomnia    | <ul><li>Psychic</li><li>Hypnosis</li><li>Reflect</li><li>Light Screen</li></ul>
     ![][080]<br>[Slowbro]<br>Lv. 74   | ![][leftovers]<br>Leftovers       | Bold    | Oblivious   | <ul><li>Psychic</li><li>Scald</li><li>Flamethrower</li><li>Slack Off</li></ul>
@@ -325,7 +325,7 @@ Trainer                                                   | 1                   
     ![][475]<br>[Gallade]<br>Lv. 75   | ![][scope-lens]<br>Scope Lens     | Jolly   | Steadfast   | <ul><li>Psycho Cut</li><li>Close Combat</li><li>Leaf Blade</li><li>Night Slash</li></ul>
 
 === "L4"
-    ![][lucian]                       | Item                              | Nature  | Ability        | Moves
+    ![][lucian]                       | Objeto                              | Naturaleza  | Habilidad        | Movimientos
     ---                               | ---                               | ---     | ---            | ---
     ![][065]<br>[Alakazam]<br>Lv. 74  | ![][focus-sash]<br>Focus Sash     | Timid   | Magic Guard    | <ul><li>Psychic</li><li>Aura Sphere</li><li>Thunder Wave</li><li>Counter</li></ul>
     ![][282]<br>[Gardevoir]<br>Lv. 74 | ![][wise-glasses]<br>Wise Glasses | Timid   | Synchronize    | <ul><li>Psychic</li><li>Moonblast</li><li>Thunderbolt</li><li>Aura Sphere</li></ul>
@@ -334,10 +334,10 @@ Trainer                                                   | 1                   
     ![][376]<br>[Metagross]<br>Lv. 74 | ![][muscle-band]<br>Muscle Band   | Naughty | Iron Fist [^1] | <ul><li>Zen Headbutt</li><li>Meteor Mash</li><li>Earthquake</li><li>Explosion</li></ul>
     ![][475]<br>[Gallade]<br>Lv. 75   | ![][scope-lens]<br>Scope Lens     | Jolly   | Steadfast      | <ul><li>Psycho Cut</li><li>Close Combat</li><li>Leaf Blade</li><li>Night Slash</li></ul>
 
-## Champion Cynthia R1
+## Campeón Cynthia R1 {: #champion-cynthia-r1 }
 
 === "C1"
-    ![][cynthia]                      | Item                              | Nature | Ability           | Moves
+    ![][cynthia]                      | Objeto                              | Naturaleza | Habilidad           | Movimientos
     ---                               | ---                               | ---    | ---               | ---
     ![][442]<br>[Spiritomb]<br>Lv. 77 | ![][lum-berry]<br>Lum Berry       | Sassy  | Pressure          | <ul><li>Dark Pulse</li><li>Will-O-Wisp</li><li>Confuse Ray</li><li>Rest</li></ul>
     ![][407]<br>[Roserade]<br>Lv. 77  | ![][white-herb]<br>White Herb     | Timid  | Technician        | <ul><li>Leaf Storm</li><li>Sludge Bomb</li><li>Dazzling Gleam</li><li>Sleep Powder</li></ul>
@@ -347,7 +347,7 @@ Trainer                                                   | 1                   
     ![][445]<br>[Garchomp]<br>Lv. 78  | ![][yache-berry]<br>Yache Berry   | Jolly  | Rough Skin        | <ul><li>Earthquake</li><li>Outrage</li><li>Stone Edge</li><li>Swords Dance</li></ul>
 
 === "C2"
-    ![][cynthia]                      | Item                              | Nature  | Ability           | Moves
+    ![][cynthia]                      | Objeto                              | Naturaleza  | Habilidad           | Movimientos
     ---                               | ---                               | ---     | ---               | ---
     ![][350]<br>[Milotic]<br>Lv. 77   | ![][leftovers]<br>Leftovers       | Bold    | Marvel Scale      | <ul><li>Scald</li><li>Ice Beam</li><li>Light Screen</li><li>Recover</li></ul>
     ![][442]<br>[Spiritomb]<br>Lv. 77 | ![][wise-glasses]<br>Wise Glasses | Relaxed | Pressure          | <ul><li>Dark Pulse</li><li>Shadow Ball</li><li>Psychic</li><li>Hypnosis</li></ul>
@@ -357,7 +357,7 @@ Trainer                                                   | 1                   
     ![][445]<br>[Garchomp]<br>Lv. 78  | ![][yache-berry]<br>Yache Berry   | Hasty   | Rough Skin        | <ul><li>Earthquake</li><li>Outrage</li><li>Stone Edge</li><li>Swords Dance</li></ul>
 
 === "C3"
-    ![][cynthia]                      | Item                              | Nature  | Ability           | Moves
+    ![][cynthia]                      | Objeto                              | Naturaleza  | Habilidad           | Movimientos
     ---                               | ---                               | ---     | ---               | ---
     ![][468]<br>[Togekiss]<br>Lv. 77  | ![][light-clay]<br>Light Clay     | Quiet   | Serene Grace      | <ul><li>Moonblast</li><li>Light Screen</li><li>Reflect</li><li>Tailwind</li></ul>
     ![][350]<br>[Milotic]<br>Lv. 77   | ![][leftovers]<br>Leftovers       | Calm    | Marvel Scale      | <ul><li>Scald</li><li>Ice Beam</li><li>Recover</li><li>Protect</li></ul>
@@ -367,7 +367,7 @@ Trainer                                                   | 1                   
     ![][445]<br>[Garchomp]<br>Lv. 78  | ![][yache-berry]<br>Yache Berry   | Hasty   | Rough Skin        | <ul><li>Earthquake</li><li>Outrage</li><li>Stone Edge</li><li>Swords Dance</li></ul>
 
 === "C4"
-    <br>![][cynthia]                  | Item                              | Nature | Ability      | Moves
+    <br>![][cynthia]                  | Objeto                              | Naturaleza | Habilidad      | Movimientos
     ---                               | ---                               | ---    | ---          | ---
     ![][036]<br>[Clefable]<br>Lv. 77  | ![][light-clay]<br>Light Clay     | Calm   | Cute Charm   | <ul><li>Moonblast</li><li>Soft-Boiled</li><li>Reflect</li><li>Light Screen</li></ul>
     ![][407]<br>[Roserade]<br>Lv. 77  | ![][choice-scarf]<br>Choice Scarf | Modest | Technician   | <ul><li>Energy Ball</li><li>Sludge Bomb</li><li>Shadow Ball</li><li>Dazzling Gleam</li></ul>
@@ -376,9 +376,9 @@ Trainer                                                   | 1                   
     ![][350]<br>[Milotic]<br>Lv. 77   | ![][leftovers]<br>Leftovers       | Calm   | Marvel Scale | <ul><li>Hydro Pump</li><li>Ice Beam</li><li>Rest</li><li>Sleep Talk</li></ul>
     ![][445]<br>[Garchomp]<br>Lv. 78  | ![][yache-berry]<br>Yache Berry   | Hasty  | Rough Skin   | <ul><li>Earthquake</li><li>Outrage</li><li>Stone Edge</li><li>Swords Dance</li></ul>
 
-## Elite Four Aaron R2
+## Alto Mando Aaron R2 {: #elite-four-aaron-r2 }
 
-![][aaron]                        | Item                              | Nature | Ability      | Moves
+![][aaron]                        | Objeto                              | Naturaleza | Habilidad      | Movimientos
 ---                               | ---                               | ---    | ---          | ---
 ![][469]<br>[Yanmega]<br>Lv. 83   | ![][wise-glasses]<br>Wise Glasses | ?      | Speed Boost  | <ul><li>Bug Buzz</li><li>Air Slash</li><li>Giga Drain</li><li>Protect</li></ul>
 ![][212]<br>[Scizor]<br>Lv. 83    | ![][muscle-band]<br>Muscle Band   | ?      | Technician   | <ul><li>Bug Bite</li><li>Aerial Ace</li><li>Superpower</li><li>Bullet Punch</li></ul>
@@ -387,9 +387,9 @@ Trainer                                                   | 1                   
 ![][348]<br>[Armaldo]<br>Lv. 83   | ![][passho-berry]<br>Passho Berry | ?      | Battle Armor | <ul><li>X-Scissor</li><li>Stone Edge</li><li>Earthquake</li><li>Aqua Jet</li></ul>
 ![][452]<br>[Drapion]<br>Lv. 84   | ![][scope-lens]<br>Scope Lens     | ?      | Sniper       | <ul><li>Cross Poison</li><li>Night Slash</li><li>X-Scissor</li><li>Earthquake</li></ul>
 
-## Elite Four Bertha R2
+## Alto Mando Bertha R2 {: #elite-four-bertha-r2 }
 
-![][bertha]                       | Item                            | Nature | Ability     | Moves
+![][bertha]                       | Objeto                            | Naturaleza | Habilidad     | Movimientos
 ---                               | ---                             | ---    | ---         | ---
 ![][450]<br>[Hippowdon]<br>Lv. 84 | ![][leftovers]<br>Leftovers     | ?      | Sand Stream | <ul><li>Earthquake</li><li>Stone Edge</li><li>Stealth Rock</li><li>Slack Off</li></ul>
 ![][260]<br>[Swampert]<br>Lv. 84  | ![][rindo-berry]<br>Rindo Berry | ?      | Torrent     | <ul><li>Earthquake</li><li>Aqua Tail</li><li>Avalanche</li><li>Mirror Coat</li></ul>
@@ -398,9 +398,9 @@ Trainer                                                   | 1                   
 ![][051]<br>[Dugtrio]<br>Lv. 84   | ![][choice-band]<br>Choice Band | ?      | Arena Trap  | <ul><li>Earthquake</li><li>Stone Edge</li><li>Night Slash</li><li>Aerial Ace</li></ul>
 ![][464]<br>[Rhyperior]<br>Lv. 85 | ![][focus-sash]<br>Focus Sash   | ?      | Rock Head   | <ul><li>Earthquake</li><li>Rock Wrecker</li><li>Megahorn</li><li>Hammer Arm</li></ul>
 
-## Elite Four Flint R2
+## Alto Mando Flint R2 {: #elite-four-flint-r2 }
 
-![][flint]                        | Item                              | Nature | Ability         | Moves
+![][flint]                        | Objeto                              | Naturaleza | Habilidad         | Movimientos
 ---                               | ---                               | ---    | ---             | ---
 ![][038]<br>[Ninetales]<br>Lv. 85 | ![][wide-lens]<br>Wide Lens       | ?      | Drought         | <ul><li>Fire Blast</li><li>Solar Beam</li><li>Moonblast</li><li>Hypnosis</li></ul>
 ![][229]<br>[Houndoom]<br>Lv. 85  | ![][white-herb]<br>White Herb     | ?      | Intimidate [^1] | <ul><li>Overheat</li><li>Solar Beam</li><li>Dark Pulse</li><li>Sludge Bomb</li></ul>
@@ -409,9 +409,9 @@ Trainer                                                   | 1                   
 ![][078]<br>[Rapidash]<br>Lv. 85  | ![][power-herb]<br>Power Herb     | ?      | Flame Body      | <ul><li>Flare Blitz</li><li>Drill Run</li><li>Megahorn</li><li>Bounce</li></ul>
 ![][146]<br>[Moltres]<br>Lv. 86   | ![][choice-scarf]<br>Choice Scarf | ?      | Pressure        | <ul><li>Fire Blast</li><li>Hurricane</li><li>Solar Beam</li><li>U-turn</li></ul>
 
-## Elite Four Lucian R2
+## Alto Mando Lucian R2 {: #elite-four-lucian-r2 }
 
-![][lucian]                       | Item                              | Nature | Ability        | Moves
+![][lucian]                       | Objeto                              | Naturaleza | Habilidad        | Movimientos
 ---                               | ---                               | ---    | ---            | ---
 ![][122]<br>[Mr. Mime]<br>Lv. 86  | ![][light-clay]<br>Light Clay     | ?      | Filter         | <ul><li>Psychic</li><li>Dazzling Gleam</li><li>Reflect</li><li>Light Screen</li></ul>
 ![][196]<br>[Espeon]<br>Lv. 86    | ![][salac-berry]<br>Salac Berry   | ?      | Synchronize    | <ul><li>Psychic</li><li>Aura Sphere</li><li>Calm Mind</li><li>Baton Pass</li></ul>
@@ -420,9 +420,9 @@ Trainer                                                   | 1                   
 ![][065]<br>[Alakazam]<br>Lv. 86  | ![][life-orb]<br>Life Orb         | ?      | Magic Guard    | <ul><li>Psychic</li><li>Aura Sphere</li><li>Shadow Ball</li><li>Grass Knot</li></ul>
 ![][381]<br>[Latios]<br>Lv. 87    | ![][choice-specs]<br>Choice Specs | ?      | Levitate       | <ul><li>Psychic</li><li>Draco Meteor</li><li>Ice Beam</li><li>Thunderbolt</li></ul>
 
-## Champion Cynthia R2
+## Campeón Cynthia R2 {: #champion-cynthia-r2 }
 
-![][cynthia]                      | Item                              | Nature | Ability      | Moves
+![][cynthia]                      | Objeto                              | Naturaleza | Habilidad      | Movimientos
 ---                               | ---                               | ---    | ---          | ---
 ![][442]<br>[Spiritomb]<br>Lv. 88 | ![][lum-berry]<br>Lum Berry       | ?      | Pressure     | <ul><li>Dark Pulse</li><li>Rest</li><li>Sleep Talk</li><li>Calm Mind</li></ul>
 ![][468]<br>[Togekiss]<br>Lv. 88  | ![][leftovers]<br>Leftovers       | ?      | Serene Grace | <ul><li>Air Slash</li><li>Thunder Wave</li><li>Roost</li><li>Aura Sphere</li></ul>
@@ -431,11 +431,11 @@ Trainer                                                   | 1                   
 ![][350]<br>[Milotic]<br>Lv. 88   | ![][flame-orb]<br>Flame Orb       | ?      | Marvel Scale | <ul><li>Scald</li><li>Ice Beam</li><li>Attract</li><li>Recover</li></ul>
 ![][384]<br>[Rayquaza]<br>Lv. 89  | ![][focus-sash]<br>Focus Sash     | ?      | Air Lock     | <ul><li>Outrage</li><li>Earthquake</li><li>Overheat</li><li>Dragon Dance</li></ul>
 
-## Master Trainer
+## Maestro de tipo {: #master-trainer }
 
-Bird Keeper Thea<br>![][bird_keeper] | Item | Nature | Ability | Moves
+Bird Keeper Thea<br>![][bird_keeper] | Objeto | Naturaleza | Habilidad | Movimientos
 ---                                  | ---  | ---    | ---     | ---
-![][149]<br>[Dragonite]<br>Lv. 85    | None | ?      | ?       | <ul><li>Thunder Punch</li><li>Ice Punch</li><li>Roost</li><li>Thunder Wave</li></ul>
+![][149]<br>[Dragonite]<br>Lv. 85    | Ninguno | ?      | ?       | <ul><li>Thunder Punch</li><li>Ice Punch</li><li>Roost</li><li>Thunder Wave</li></ul>
 
 --8<-- "includes/abilities.md"
 

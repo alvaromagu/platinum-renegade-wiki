@@ -1,6 +1,6 @@
 # Sunyshore Gym
 
-Trainer                          | 1                                  | 2                                 | 3                                       | 4                                       | 5                              | 6
+Entrenador                          | 1                                  | 2                                 | 3                                       | 4                                       | 5                              | 6
 ---                              | ---                                | ---                               | ---                                     | ---                                     | ---                            | ---
 School Kid Tiera                 | ![][311]<br>[Plusle]<br>Lv. 56     | ![][312]<br>[Minun]<br>Lv. 56     | ![][417]<br>[Pachirisu]<br>Lv. 59       | &nbsp;                                  | &nbsp;                         | &nbsp;
 School Kid Forrest               | ![][239]<br>[Elekid]<br>Lv. 56     | ![][239]<br>[Elekid]<br>Lv. 56    | ![][125]<br>[Electabuzz]<br>Lv. 59      | &nbsp;                                  | &nbsp;                         | &nbsp;
@@ -12,9 +12,9 @@ Guitarist Preston                | ![][125]<br>[Electabuzz]<br>Lv. 60 | ![][462]
 Ace Trainer Zachery              | ![][181]<br>[Ampharos]<br>Lv. 60   | ![][462]<br>[Magnezone]<br>Lv. 60 | ![][310]<br>[Manectric]<br>Lv. 60       | ![][101]<br>[Electrode]<br>Lv. 60       | &nbsp;                         | &nbsp;
 [Leader Volkner]<br>![][volkner] | ![][135]<br>[Jolteon]<br>Lv. 61    | ![][026]<br>[Raichu]<br>Lv. 61    | ![][479-wash]<br>[Wash Rotom]<br>Lv. 61 | ![][479-heat]<br>[Heat Rotom]<br>Lv. 61 | ![][405]<br>[Luxray]<br>Lv. 61 | ![][466]<br>[Electivire]<br>Lv. 62
 
-## Leader Volkner
+## Líder Volkner {: #leader-volkner }
 
-![][volkner]                            | Item                              | Nature  | Ability     | Moves
+![][volkner]                            | Objeto                              | Naturaleza  | Habilidad     | Movimientos
 ---                                     | ---                               | ---     | ---         | ---
 ![][135]<br>[Jolteon]<br>Lv. 61         | ![][focus-sash]<br>Focus Sash     | Naive   | Static      | <ul><li>Thunderbolt</li><li>Shadow Ball</li><li>Grass Knot</li><li>Thunder Wave</li></ul>
 ![][026]<br>[Raichu]<br>Lv. 61          | ![][expert-belt]<br>Expert Belt   | Timid   | Static      | <ul><li>Thunderbolt</li><li>Grass Knot</li><li>Focus Blast</li><li>Surf</li></ul>

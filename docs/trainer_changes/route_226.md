@@ -1,10 +1,10 @@
-# Route 226
+# Ruta 226 {: #route-226 }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_226/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_226/).
 
 
-Trainer                             | 1                                 | 2                                  | 3                                 | 4                                 | 5                                | 6
+Entrenador                             | 1                                 | 2                                  | 3                                 | 4                                 | 5                                | 6
 ---                                 | ---                               | ---                                | ---                               | ---                               | ---                              | ---
 Swimmer Lydia                       | ![][184]<br>[Azumarill]<br>Lv. 73 | ![][087]<br>[Dewgong]<br>Lv. 73    | ![][321]<br>[Wailord]<br>Lv. 73   | &nbsp;                            | &nbsp;                           | &nbsp;
 Ace Trainer Graham                  | ![][236]<br>[Tyrogue]<br>Lv. 74   | ![][107]<br>[Hitmonchan]<br>Lv. 74 | ![][106]<br>[Hitmonlee]<br>Lv. 74 | ![][237]<br>[Hitmontop]<br>Lv. 74 | &nbsp;                           | &nbsp;
@@ -16,9 +16,9 @@ Swimmer Wade                        | ![][319]<br>[Sharpedo]<br>Lv. 74  | ![][34
 ## Ace Trainer Wyver
 
 !!! note
-    This trainer needs to be beaten to advance into Stark Mountain
+    Hay que vencer a este entrenador para avanzar en Stark Mountain
 
-![][ace_m_2]                      | Item                              | Nature | Ability            | Moves
+![][ace_m_2]                      | Objeto                              | Naturaleza | Habilidad            | Movimientos
 ---                               | ---                               | ---    | ---                | ---
 ![][230]<br>[Kingdra]<br>Lv. 76   | ![][haban-berry]<br>Haban Berry   | ?      | Swift Swim         | <ul><li>Waterfall</li><li>Outrage</li><li>Yawn</li><li>Dragon Dance</li></ul>
 ![][330]<br>[Flygon]<br>Lv. 76    | ![][white-herb]<br>White Herb     | ?      | Compound Eyes [^1] | <ul><li>Draco Meteor</li><li>Earth Power</li><li>Bug Buzz</li><li>Fire Blast</li></ul>
@@ -27,11 +27,11 @@ Swimmer Wade                        | ![][319]<br>[Sharpedo]<br>Lv. 74  | ![][34
 ![][445]<br>[Garchomp]<br>Lv. 76  | ![][choice-scarf]<br>Choice Scarf | ?      | Rough Skin         | <ul><li>Outrage</li><li>Earthquake</li><li>Poison Jab</li><li>Fire Fang</li></ul>
 ![][373]<br>[Salamence]<br>Lv. 77 | ![][focus-sash]<br>Focus Sash     | ?      | Intimidate         | <ul><li>Outrage</li><li>Aerial Ace</li><li>Dragon Dance</li><li>Earthquake</li></ul>
 
-## Master Trainer
+## Maestro de tipo {: #master-trainer }
 
-Ace Trainer Edmund<br>![][ace_m] | Item | Nature | Ability | Moves
+Ace Trainer Edmund<br>![][ace_m] | Objeto | Naturaleza | Habilidad | Movimientos
 ---                              | ---  | ---    | ---     | ---
-![][219]<br>[Magcargo]<br>Lv. 85 | None | ?      | ?       | <ul><li>Power Gem</li><li>Earth Power</li><li>Iron Defence</li><li>-</li></ul>
+![][219]<br>[Magcargo]<br>Lv. 85 | Ninguno | ?      | ?       | <ul><li>Power Gem</li><li>Earth Power</li><li>Iron Defence</li><li>-</li></ul>
 
 --8<-- "includes/abilities.md"
 

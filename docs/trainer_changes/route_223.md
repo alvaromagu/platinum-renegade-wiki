@@ -1,10 +1,10 @@
-# Route 223
+# Ruta 223 {: #route-223 }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_223/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_223/).
 
 
-Trainer                                  | 1                                  | 2                                 | 3                                  | 4
+Entrenador                                  | 1                                  | 2                                 | 3                                  | 4
 ---                                      | ---                                | ---                               | ---                                | ---
 :repeat: [Swimmer Miranda](#rematches)   | ![][091]<br>[Cloyster]<br>Lv. 60   | ![][457]<br>[Lumineon]<br>Lv. 60  | &nbsp;                             | &nbsp;
 Swimmer Aubree                           | ![][400]<br>[Bibarel]<br>Lv. 60    | ![][195]<br>[Quagsire]<br>Lv. 60  | &nbsp;                             | &nbsp;
@@ -20,9 +20,9 @@ Swimmer Cassandra                        | ![][134]<br>[Vaporeon]<br>Lv. 61   | 
 :repeat: [Swimmer Francisco](#rematches) | ![][272]<br>[Ludicolo]<br>Lv. 59   | ![][369]<br>[Relicanth]<br>Lv. 59 | ![][062]<br>[Poliwrath]<br>Lv. 59  | &nbsp;
 Swimmer Troy                             | ![][130]<br>[Gyarados]<br>Lv. 61   | &nbsp;                            | &nbsp;                             | &nbsp;
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                             | 1                                | 2                                 | 3                                 | 4
+Entrenador                                             | 1                                | 2                                 | 3                                 | 4
 ---                                                 | ---                              | ---                               | ---                               | ---
 Swimmer Wesley :material-alpha-s-circle-outline:    | ![][419]<br>[Floatzel]<br>Lv. 75 | ![][319]<br>[Sharpedo]<br>Lv. 75  | ![][211]<br>[Qwilfish]<br>Lv. 75  | &nbsp;
 Swimmer Francisco :material-alpha-s-circle-outline: | ![][272]<br>[Ludicolo]<br>Lv. 75 | ![][369]<br>[Relicanth]<br>Lv. 75 | ![][062]<br>[Poliwrath]<br>Lv. 75 | &nbsp;

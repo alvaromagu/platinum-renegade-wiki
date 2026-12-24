@@ -1,10 +1,10 @@
-# Route 220
+# Ruta 220 {: #route-220 }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_220/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_220/).
 
 
-Trainer         | 1                                 | 2                                  | 3
+Entrenador         | 1                                 | 2                                  | 3
 ---             | ---                               | ---                                | ---
 Swimmer Jessica | ![][117]<br>[Seadra]<br>Lv. 43    | ![][370]<br>[Luvdisc]<br>Lv. 43    | ![][119]<br>[Seaking]<br>Lv. 43
 Swimmer Erica   | ![][457]<br>[Lumineon]<br>Lv. 44  | ![][222]<br>[Corsola]<br>Lv. 44    | &nbsp;

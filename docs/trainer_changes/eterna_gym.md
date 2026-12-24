@@ -1,15 +1,15 @@
 # Eterna Gym
 
-Trainer                            | 1                                  | 2                               | 3                                 | 4                                 | 5                               | 6
+Entrenador                            | 1                                  | 2                               | 3                                 | 4                                 | 5                               | 6
 ---                                | ---                                | ---                             | ---                               | ---                               | ---                             | ---
 Lass Caroline                      | ![][270]<br>[Lotad]<br>Lv. 22      | ![][331]<br>[Cacnea]<br>Lv. 22  | ![][102]<br>[Exeggcute]<br>Lv. 22 | ![][285]<br>[Shroomish]<br>Lv. 22 | &nbsp;                          | &nbsp;
 Aroma Lady Jenna                   | ![][070]<br>[Weepinbell]<br>Lv. 23 | ![][002]<br>[Ivysaur]<br>Lv. 23 | ![][044]<br>[Gloom]<br>Lv. 23     | &nbsp;                            | &nbsp;                          | &nbsp;
 Aroma Lady Angela                  | ![][315]<br>[Roselia]<br>Lv. 23    | ![][153]<br>[Bayleef]<br>Lv. 23 | ![][188]<br>[Skiploom]<br>Lv. 23  | &nbsp;                            | &nbsp;                          | &nbsp;
 [Leader Gardenia]<br>![][gardenia] | ![][182]<br>[Bellossom]<br>Lv. 25  | ![][114]<br>[Tangela]<br>Lv. 25 | ![][421]<br>[Cherrim]<br>Lv. 25   | ![][388]<br>[Grotle]<br>Lv. 25    | ![][286]<br>[Breloom]<br>Lv. 25 | ![][407]<br>[Roserade]<br>Lv. 26
 
-## Leader Gardenia
+## Líder Gardenia {: #leader-gardenia }
 
-![][gardenia]                     | Item                              | Nature  | Ability     | Moves
+![][gardenia]                     | Objeto                              | Naturaleza  | Habilidad     | Movimientos
 ---                               | ---                               | ---     | ---         | ---
 ![][182]<br>[Bellossom]<br>Lv. 25 | ![][wide-lens]<br>Wide Lens       | Relaxed | Chlorophyll | <ul><li>Grass Knot</li><li>Teeter Dance</li><li>Dazzling Gleam</li><li>Stun Spore</li></ul>
 ![][114]<br>[Tangela]<br>Lv. 25   | ![][coba-berry]<br>Coba Berry     | Rash    | Chlorophyll | <ul><li>Grass Knot</li><li>Shock Wave</li><li>Ancient Power</li><li>Stun Spore</li></ul>

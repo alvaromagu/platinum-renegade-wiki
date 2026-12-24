@@ -1,10 +1,10 @@
-# Route 213
+# Ruta 213 {: #route-213 }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_213/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_213/).
 
 
-Trainer                              | 1                                 | 2                                | 3
+Entrenador                              | 1                                 | 2                                | 3
 ---                                  | ---                               | ---                              | ---
 :repeat: [Beauty Cyndy](#rematches)  | ![][301]<br>[Delcatty]<br>Lv. 37  | ![][053]<br>[Persian]<br>Lv. 37  | &nbsp;
 Fisherman Kenneth                    | ![][318]<br>[Carvanha]<br>Lv. 36  | ![][223]<br>[Remoraid]<br>Lv. 36 | ![][116]<br>[Horsea]<br>Lv. 36
@@ -17,9 +17,9 @@ Swimmer Evan                         | ![][195]<br>[Quagsire]<br>Lv. 44  | ![][3
 Swimmer Mary                         | ![][279]<br>[Pelipper]<br>Lv. 44  | ![][457]<br>[Lumineon]<br>Lv. 44 | &nbsp;
 Galactic Grunt                       | ![][454]<br>[Toxicroak]<br>Lv. 41 | &nbsp;                           | &nbsp;
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                           | 1                                 | 2                               | 3
+Entrenador                                           | 1                                 | 2                               | 3
 ---                                               | ---                               | ---                             | ---
 Beauty Cyndy :material-numeric-8-circle-outline:  | ![][301]<br>[Delcatty]<br>Lv. 59  | ![][053]<br>[Persian]<br>Lv. 59 | ![][432]<br>[Purugly]<br>Lv. 59
 Beauty Cyndy :material-alpha-c-circle-outline:    | ![][301]<br>[Delcatty]<br>Lv. 70  | ![][053]<br>[Persian]<br>Lv. 70 | ![][432]<br>[Purugly]<br>Lv. 70

@@ -1,6 +1,6 @@
 # Wayward Cave
 
-Trainer                          | 1                                | 2                                 | 3                                | 4
+Entrenador                          | 1                                | 2                                 | 3                                | 4
 ---                              | ---                              | ---                               | ---                              | ---
 [PKMN Trainer Mira]<br>![][mira] | ![][176]<br>[Togetic]<br>Lv. 27  | ![][093]<br>[Haunter]<br>Lv. 27   | ![][233]<br>[Porygon2]<br>Lv. 27 | ![][064]<br>[Kadabra]<br>Lv. 28
 Hiker Reginald                   | ![][051]<br>[Dugtrio]<br>Lv. 26  | &nbsp;                            | &nbsp;                           | &nbsp;
@@ -16,7 +16,7 @@ Ruin Maniac Gerald               | ![][104]<br>[Cubone]<br>Lv. 25   | ![][476]<b
 
 ## PKMN Trainer Mira
 
-![][mira]                        | Item                              | Nature | Ability      | Moves
+![][mira]                        | Objeto                              | Naturaleza | Habilidad      | Movimientos
 ---                              | ---                               | ---    | ---          | ---
 ![][176]<br>[Togetic]<br>Lv. 27  | ![][sitrus-berry]<br>Sitrus Berry | Modest | Serene Grace | <ul><li>Dazzling Gleam</li><li>Air Cutter</li><li>Soft-Boiled</li><li>Sweet Kiss</li></ul>
 ![][093]<br>[Haunter]<br>Lv. 27  | ![][spell-tag]<br>Spell Tag       | Hasty  | Levitate     | <ul><li>Shadow Ball</li><li>Double Team</li><li>Hypnosis</li><li>Curse</li></ul>

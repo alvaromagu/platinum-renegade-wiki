@@ -1,6 +1,6 @@
 # Oreburgh City
 
-Trainer                              | 1                                | 2                               | 3                                  | 4                               | 5                               | 6
+Entrenador                              | 1                                | 2                               | 3                                  | 4                               | 5                               | 6
 ---                                  | ---                              | ---                             | ---                                | ---                             | ---                             | ---
 Reporter Helen                       | ![][252]<br>[Treecko]<br>Lv. 10  | ![][255]<br>[Torchic]<br>Lv. 10 | ![][258]<br>[Mudkip]<br>Lv. 10     | &nbsp;                          | &nbsp;                          | &nbsp;
 [PKMN Trainer Steven]<br>![][steven] | ![][227]<br>[Skarmory]<br>Lv. 88 | ![][306]<br>[Aggron]<br>Lv. 88  | ![][142]<br>[Aerodactyl]<br>Lv. 88 | ![][346]<br>[Cradily]<br>Lv. 88 | ![][348]<br>[Armaldo]<br>Lv. 88 | ![][376]<br>[Metagross]<br>Lv. 89
@@ -8,7 +8,7 @@ Reporter Helen                       | ![][252]<br>[Treecko]<br>Lv. 10  | ![][25
 
 ## PKMN Trainer Steven
 
-![][steven]                        | Item                              | Nature | Ability      | Moves
+![][steven]                        | Objeto                              | Naturaleza | Habilidad      | Movimientos
 ---                                | ---                               | ---    | ---          | ---
 ![][227]<br>[Skarmory]<br>Lv. 88   | ![][occa-berry]<br>Occa Berry     | ?      | Keen Eye     | <ul><li>Brave Bird</li><li>Iron Head</li><li>Drill Run</li><li>Stealth Rock</li></ul>
 ![][306]<br>[Aggron]<br>Lv. 88     | ![][focus-sash]<br>Focus Sash     | ?      | Rock Head    | <ul><li>Head Smash</li><li>Aqua Tail</li><li>Iron Tail</li><li>Thunder Wave</li></ul>

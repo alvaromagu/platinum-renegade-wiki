@@ -1,6 +1,6 @@
 # Victory Road
 
-Trainer              | 1                                  | 2                                 | 3                                  | 4                                  | 5
+Entrenador              | 1                                  | 2                                 | 3                                  | 4                                  | 5
 ---                  | ---                                | ---                               | ---                                | ---                                | ---
 Psychic Bryce        | ![][094]<br>[Gengar]<br>Lv. 63     | ![][282]<br>[Gardevoir]<br>Lv. 63 | ![][103]<br>[Exeggutor]<br>Lv. 63  | ![][196]<br>[Espeon]<br>Lv. 63     | &nbsp;
 Bird Keeper Hana     | ![][164]<br>[Noctowl]<br>Lv. 63    | ![][085]<br>[Dodrio]<br>Lv. 63    | ![][083]<br>[Farfetch'd]<br>Lv. 63 | ![][018]<br>[Pidgeot]<br>Lv. 63    | &nbsp;

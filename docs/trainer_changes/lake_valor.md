@@ -1,19 +1,19 @@
 # Lake Valor
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/lake_valor/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/lake_valor/).
 
 
-Trainer                           | 1                                | 2                                 | 3                                | 4                              | 5
+Entrenador                           | 1                                | 2                                 | 3                                | 4                              | 5
 ---                               | ---                              | ---                               | ---                              | ---                            | ---
 Galactic Grunt                    | ![][432]<br>[Purugly]<br>Lv. 50  | &nbsp;                            | &nbsp;                           | &nbsp;                         | &nbsp;
 Galactic Grunt                    | ![][229]<br>[Houndoom]<br>Lv. 50 | &nbsp;                            | &nbsp;                           | &nbsp;                         | &nbsp;
 Galactic Grunt                    | ![][435]<br>[Skuntank]<br>Lv. 50 | &nbsp;                            | &nbsp;                           | &nbsp;                         | &nbsp;
 [Commander Saturn]<br>![][saturn] | ![][065]<br>[Alakazam]<br>Lv. 52 | ![][224]<br>[Octillery]<br>Lv. 52 | ![][437]<br>[Bronzong]<br>Lv. 52 | ![][112]<br>[Rhydon]<br>Lv. 52 | ![][454]<br>[Toxicroak]<br>Lv. 53
 
-## Commander Saturn
+## Comandante Saturn {: #commander-saturn }
 
-![][saturn]                       | Item                                | Nature | Ability      | Moves
+![][saturn]                       | Objeto                                | Naturaleza | Habilidad      | Movimientos
 ---                               | ---                                 | ---    | ---          | ---
 ![][065]<br>[Alakazam]<br>Lv. 52  | ![][wise-glasses]<br>Wise Glasses   | ?      | Magic Guard  | <ul><li>Psychic</li><li>Calm Mind</li><li>Recover</li><li>Focus Blast</li></ul>
 ![][224]<br>[Octillery]<br>Lv. 52 | ![][expert-belt]<br>Expert Belt     | ?      | Suction Cups | <ul><li>Hydro Pump</li><li>Seed Bomb</li><li>Flamethrower</li><li>Flash Cannon</li></ul>

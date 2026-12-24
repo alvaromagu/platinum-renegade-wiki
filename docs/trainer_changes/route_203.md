@@ -1,22 +1,22 @@
-# Route 203
+# Ruta 203 {: #route-203 }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_203/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_203/).
 
-=== "Grass"
-    Trainer                          | 1                              | 2                                | 3
+=== "Planta"
+    Entrenador                          | 1                              | 2                                | 3
     ---                              | ---                            | ---                              | ---
     PKMN Trainer Barry<br>![][barry] | ![][396]<br>[Starly]<br>Lv. 10 | ![][446]<br>[Munchlax]<br>Lv. 10 | ![][390]<br>[Chimchar]<br>Lv. 11
-=== "Fire"
-    Trainer                          | 1                              | 2                                | 3
+=== "Fuego"
+    Entrenador                          | 1                              | 2                                | 3
     ---                              | ---                            | ---                              | ---
     PKMN Trainer Barry<br>![][barry] | ![][396]<br>[Starly]<br>Lv. 10 | ![][446]<br>[Munchlax]<br>Lv. 10 | ![][393]<br>[Piplup]<br>Lv. 11
-=== "Water"
-    Trainer                          | 1                              | 2                                | 3
+=== "Agua"
+    Entrenador                          | 1                              | 2                                | 3
     ---                              | ---                            | ---                              | ---
     PKMN Trainer Barry<br>![][barry] | ![][396]<br>[Starly]<br>Lv. 10 | ![][446]<br>[Munchlax]<br>Lv. 10 | ![][387]<br>[Turtwig]<br>Lv. 11
 
-Trainer                                 | 1                                | 2                                 | 3
+Entrenador                                 | 1                                | 2                                 | 3
 ---                                     | ---                              | ---                               | ---
 Youngster Michael                       | ![][401]<br>[Kricketot]<br>Lv. 9 | ![][041]<br>[Zubat]<br>Lv. 9      | ![][019]<br>[Rattata]<br>Lv. 9
 :repeat: [Youngster Dallas](#rematches) | ![][403]<br>[Shinx]<br>Lv. 10    | ![][027]<br>[Sandshrew]<br>Lv. 10 | &nbsp;
@@ -24,9 +24,9 @@ Youngster Sebastian                     | ![][296]<br>[Makuhita]<br>Lv. 10 | ![]
 Lass Kaitlin                            | ![][021]<br>[Spearow]<br>Lv. 9   | ![][104]<br>[Cubone]<br>Lv. 9     | ![][298]<br>[Azurill]<br>Lv. 9
 :repeat: [Lass Madeline](#rematches)    | ![][054]<br>[Psyduck]<br>Lv. 10  | ![][191]<br>[Sunkern]<br>Lv. 10   | &nbsp;
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                              | 1                               | 2                                 | 3                               | 4
+Entrenador                                              | 1                               | 2                                 | 3                               | 4
 ---                                                  | ---                             | ---                               | ---                             | ---
 Youngster Dallas :material-numeric-3-circle-outline: | ![][404]<br>[Luxio]<br>Lv. 27   | ![][028]<br>[Sandslash]<br>Lv. 27 | &nbsp;                          | &nbsp;
 Youngster Dallas :material-numeric-5-circle-outline: | ![][404]<br>[Luxio]<br>Lv. 38   | ![][028]<br>[Sandslash]<br>Lv. 38 | ![][400]<br>[Bibarel]<br>Lv. 38 | &nbsp;
@@ -37,22 +37,22 @@ Lass Madeline :material-numeric-8-circle-outline:    | ![][055]<br>[Golduck]<br>
 
 ## PKMN Trainer Barry
 
-=== "Grass"
-    ![][barry]                       | Item                          | Nature | Ability   | Moves
+=== "Planta"
+    ![][barry]                       | Objeto                          | Naturaleza | Habilidad   | Movimientos
     ---                              | ---                           | ---    | ---       | ---
     ![][396]<br>[Starly]<br>Lv. 10   | &nbsp;                        | ?      | Reckless  | <ul><li>Wing Attack</li><li>Quick Attack</li>Growl<li></li></ul>
     ![][446]<br>[Munchlax]<br>Lv. 10 | &nbsp;                        | ?      | Thick Fat | <ul><li>Tackle</li><li>Metronome</li><li>Amnesia</li><li>Rock Tomb</li></ul>
     ![][390]<br>[Chimchar]<br>Lv. 11 | ![][oran-berry]<br>Oran Berry | ?      | Iron Fist | <ul><li>Fury Swipes</li><li>Ember</li><li>Taunt</li></ul>
 
-=== "Fire"
-    ![][barry]                       | Item                          | Nature | Ability   | Moves
+=== "Fuego"
+    ![][barry]                       | Objeto                          | Naturaleza | Habilidad   | Movimientos
     ---                              | ---                           | ---    | ---       | ---
     ![][396]<br>[Starly]<br>Lv. 10   | &nbsp;                        | ?      | Reckless  | <ul><li>Wing Attack</li><li>Quick Attack</li>Growl<li></li></ul>
     ![][446]<br>[Munchlax]<br>Lv. 10 | &nbsp;                        | ?      | Thick Fat | <ul><li>Tackle</li><li>Metronome</li><li>Amnesia</li><li>Rock Tomb</li></ul>
     ![][393]<br>[Piplup]<br>Lv. 11   | ![][oran-berry]<br>Oran Berry | ?      | Torrent   | <ul><li>Water Pulse</li><li>Peck</li><li>Pound</li></ul>
 
-=== "Water"
-    ![][barry]                       | Item                          | Nature | Ability   | Moves
+=== "Agua"
+    ![][barry]                       | Objeto                          | Naturaleza | Habilidad   | Movimientos
     ---                              | ---                           | ---    | ---       | ---
     ![][396]<br>[Starly]<br>Lv. 10   | &nbsp;                        | ?      | Reckless  | <ul><li>Wing Attack</li><li>Quick Attack</li>Growl<li></li></ul>
     ![][446]<br>[Munchlax]<br>Lv. 10 | &nbsp;                        | ?      | Thick Fat | <ul><li>Tackle</li><li>Metronome</li><li>Amnesia</li><li>Rock Tomb</li></ul>

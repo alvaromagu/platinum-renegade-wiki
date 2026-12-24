@@ -1,13 +1,13 @@
-# Route 201
+# Ruta 201 {: #route-201 }
 
 !!! note
-    There are trainer on this route. You can find out more [here](../../trainer_changes/route_201/).
+    En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_201/).
 
 Area                                       | Pokémon                     | &nbsp;                      | &nbsp;                        | &nbsp;                         | &nbsp;                        | &nbsp;
 ---                                        | ---                         | ---                         | ---                           | ---                            | ---                           | ---
-🌅<br>Morning<br>Lv. 4 - 5                  | ![][396]<br>[Starly]<br>30% | ![][399]<br>[Bidoof]<br>30% | ![][016]<br>[Pidgey]<br>10%   | ![][401]<br>[Kricketot]<br>10% | ![][032]<br>[Nidoran♂]<br>10% | ![][029]<br>[Nidoran♀]<br>10%
-🌞<br>Day<br>Lv. 4 - 5                      | ![][396]<br>[Starly]<br>30% | ![][399]<br>[Bidoof]<br>30% | ![][016]<br>[Pidgey]<br>20%   | ![][032]<br>[Nidoran♂]<br>10%  | ![][029]<br>[Nidoran♀]<br>10% | &nbsp;
-🌙<br>Night<br>Lv. 4 - 5                    | ![][396]<br>[Starly]<br>30% | ![][399]<br>[Bidoof]<br>30% | ![][163]<br>[Hoothoot]<br>10% | ![][401]<br>[Kricketot]<br>10% | ![][032]<br>[Nidoran♂]<br>10% | ![][029]<br>[Nidoran♀]<br>10%
+🌅<br>Mañana<br>Lv. 4 - 5                  | ![][396]<br>[Starly]<br>30% | ![][399]<br>[Bidoof]<br>30% | ![][016]<br>[Pidgey]<br>10%   | ![][401]<br>[Kricketot]<br>10% | ![][032]<br>[Nidoran♂]<br>10% | ![][029]<br>[Nidoran♀]<br>10%
+🌞<br>Día<br>Lv. 4 - 5                      | ![][396]<br>[Starly]<br>30% | ![][399]<br>[Bidoof]<br>30% | ![][016]<br>[Pidgey]<br>20%   | ![][032]<br>[Nidoran♂]<br>10%  | ![][029]<br>[Nidoran♀]<br>10% | &nbsp;
+🌙<br>Noche<br>Lv. 4 - 5                    | ![][396]<br>[Starly]<br>30% | ![][399]<br>[Bidoof]<br>30% | ![][163]<br>[Hoothoot]<br>10% | ![][401]<br>[Kricketot]<br>10% | ![][032]<br>[Nidoran♂]<br>10% | ![][029]<br>[Nidoran♀]<br>10%
 ![][poke-radar]<br>Poké Radar<br>Lv. 4 - 5 | ![][084]<br>[Doduo]<br>22%  | &nbsp;                      | &nbsp;                        | &nbsp;                         | &nbsp;                        | &nbsp;
 
 [Pidgey]: ../../pokemons/016/

@@ -1,13 +1,13 @@
 # Stark Mountain ~ Entrance
 
-Trainer                             | 1                                | 2                               | 3                                | 4                                  | 5                                  | 6
+Entrenador                             | 1                                | 2                               | 3                                | 4                                  | 5                                  | 6
 ---                                 | ---                              | ---                             | ---                              | ---                                | ---                                | ---
 [Commander Mars]<br>![][mars]       | ![][169]<br>[Crobat]<br>Lv. 77   | ![][469]<br>[Yanmega]<br>Lv. 77 | ![][437]<br>[Bronzong]<br>Lv. 77 | ![][466]<br>[Electivire]<br>Lv. 77 | ![][115]<br>[Kangaskhan]<br>Lv. 77 | ![][432]<br>[Purugly]<br>Lv. 78
 [Commander Jupiter]<br>![][jupiter] | ![][437]<br>[Bronzong]<br>Lv. 77 | ![][302]<br>[Sableye]<br>Lv. 77 | ![][169]<br>[Crobat]<br>Lv. 77   | ![][465]<br>[Tangrowth]<br>Lv. 77  | ![][423]<br>[Gastrodon]<br>Lv. 77  | ![][435]<br>[Skuntank]<br>Lv. 78
 
-## Commander Mars
+## Comandante Mars {: #commander-mars }
 
-![][mars]                          | Item                              | Nature | Ability     | Moves
+![][mars]                          | Objeto                              | Naturaleza | Habilidad     | Movimientos
 ---                                | ---                               | ---    | ---         | ---
 ![][169]<br>[Crobat]<br>Lv. 77     | ![][life-orb]<br>Life Orb         | ?      | Inner Focus | <ul><li>Brave Bird</li><li>Sludge Bomb</li><li>Giga Drain</li><li>Hypnosis</li></ul>
 ![][469]<br>[Yanmega]<br>Lv. 77    | ![][wise-glasses]<br>Wise Glasses | ?      | Speed Boost | <ul><li>Bug Buzz</li><li>Air Slash</li><li>Psychic</li><li>Detect</li></ul>
@@ -16,9 +16,9 @@ Trainer                             | 1                                | 2      
 ![][115]<br>[Kangaskhan]<br>Lv. 77 | ![][muscle-band]<br>Muscle Band   | ?      | Scrappy     | <ul><li>Body Slam</li><li>Crunch</li><li>Hammer Arm</li><li>Fake Out</li></ul>
 ![][432]<br>[Purugly]<br>Lv. 78    | ![][sitrus-berry]<br>Sitrus Berry | ?      | Thick Fat   | <ul><li>Body Slam</li><li>Play Rough</li><li>Fake Out</li><li>Hypnosis</li></ul>
 
-## Commander Jupiter
+## Comandante Jupiter {: #commander-jupiter }
 
-![][jupiter]                      | Item                                | Nature | Ability          | Moves
+![][jupiter]                      | Objeto                                | Naturaleza | Habilidad          | Movimientos
 ---                               | ---                                 | ---    | ---              | ---
 ![][437]<br>[Bronzong]<br>Lv. 77  | ![][leftovers]<br>Leftovers         | ?      | Levitate         | <ul><li>Swagger</li><li>Psychic</li><li>Flash Cannon</li><li>Grass Knot</li></ul>
 ![][302]<br>[Sableye]<br>Lv. 77   | ![][muscle-band]<br>Muscle Band     | ?      | Magic Guard [^1] | <ul><li>Shadow Claw</li><li>Sucker Punch</li><li>Zen Headbutt</li><li>Fake Out</li></ul>

@@ -1,18 +1,18 @@
 # Solaceon Ruins
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/solaceon_ruins/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/solaceon_ruins/).
 
-Trainer          | 1                               | 2                                | 3
+Entrenador          | 1                               | 2                                | 3
 ---              | ---                             | ---                              | ---
 Ruin Maniac Karl | ![][436]<br>[Bronzor]<br>Lv. 31 | ![][075]<br>[Graveler]<br>Lv. 31 | ![][028]<br>[Sandslash]<br>Lv. 31
 
 
-## Master Trainer
+## Maestro de tipo {: #master-trainer }
 
-Psychic Frasier<br>![][psychic_m] | Item | Nature | Ability    | Moves
+Psychic Frasier<br>![][psychic_m] | Objeto | Naturaleza | Habilidad    | Movimientos
 ---                               | ---  | ---    | ---        | ---
-![][376]<br>[Metagross]<br>Lv. 85 | None | ?      | Clear Body | <ul><li>Meteor Mash</li><li>Bullet Punch</li><li>Light Screen</li><li>Thunder Punch</li></ul>
+![][376]<br>[Metagross]<br>Lv. 85 | Ninguno | ?      | Clear Body | <ul><li>Meteor Mash</li><li>Bullet Punch</li><li>Light Screen</li><li>Thunder Punch</li></ul>
 
 --8<-- "includes/abilities.md"
 

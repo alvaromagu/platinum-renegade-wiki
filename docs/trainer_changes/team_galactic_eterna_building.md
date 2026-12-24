@@ -1,6 +1,6 @@
-# Team Galactic Eterna Building
+# Edificio Galaxia de Eterna {: #team-galactic-eterna-building }
 
-Trainer                             | 1                                | 2                               | 3                                 | 4
+Entrenador                             | 1                                | 2                               | 3                                 | 4
 ---                                 | ---                              | ---                             | ---                               | ---
 Galactic Grunt                      | ![][166]<br>[Ledian]<br>Lv. 24   | ![][168]<br>[Ariados]<br>Lv. 24 | &nbsp;                            | &nbsp;
 Galactic Grunt                      | ![][023]<br>[Ekans]<br>Lv. 23    | ![][431]<br>[Glameow]<br>Lv. 23 | ![][029]<br>[Nidoran♀]<br>Lv. 23  | &nbsp;
@@ -11,13 +11,13 @@ Galactic Grunt                      | ![][228]<br>[Houndour]<br>Lv. 23 | ![][451
 Scientist Travon                    | ![][096]<br>[Drowzee]<br>Lv. 24  | ![][375]<br>[Metang]<br>Lv. 24  | ![][064]<br>[Kadabra]<br>Lv. 24   | &nbsp;
 [Commander Jupiter]<br>![][jupiter] | ![][042]<br>[Golbat]<br>Lv. 26   | ![][302]<br>[Sableye]<br>Lv. 26 | ![][114]<br>[Tangela]<br>Lv. 26   | ![][435]<br>[Skuntank]<br>Lv. 27
 
-## Commander Jupiter
+## Comandante Jupiter {: #commander-jupiter }
 
-![][jupiter]                     | Item                              | Nature  | Ability          | Moves
+![][jupiter]                     | Objeto                              | Naturaleza  | Habilidad          | Movimientos
 ---                              | ---                               | ---     | ---              | ---
-![][042]<br>[Golbat]<br>Lv. 26   | None                              | Jolly   | Inner Focus      | <ul><li>Wing Attack</li><li>Giga Drain</li><li>Leech Life</li><li>Confuse Ray</li></ul>
+![][042]<br>[Golbat]<br>Lv. 26   | Ninguno                              | Jolly   | Inner Focus      | <ul><li>Wing Attack</li><li>Giga Drain</li><li>Leech Life</li><li>Confuse Ray</li></ul>
 ![][302]<br>[Sableye]<br>Lv. 26  | ![][sitrus-berry]<br>Sitrus Berry | Adamant | Magic Guard [^1] | <ul><li>Fake Out</li><li>Shadow Claw</li><li>Knock Off</li><li>Shadow Sneak</li></ul>
-![][114]<br>[Tangela]<br>Lv. 26  | None                              | Modest  | Chlorophyll      | <ul><li>Giga Drain</li><li>Shock Wave</li><li>Leech Seed</li><li>Sleep Powder</li></ul>
+![][114]<br>[Tangela]<br>Lv. 26  | Ninguno                              | Modest  | Chlorophyll      | <ul><li>Giga Drain</li><li>Shock Wave</li><li>Leech Seed</li><li>Sleep Powder</li></ul>
 ![][435]<br>[Skuntank]<br>Lv. 27 | ![][sitrus-berry]<br>Sitrus Berry | Adamant | Aftermath        | <ul><li>Poison Jab</li><li>Night Slash</li><li>Focus Energy</li><li>Torment</li></ul>
 
 --8<-- "includes/abilities.md"

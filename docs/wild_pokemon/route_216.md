@@ -1,13 +1,13 @@
-# Route 216
+# Ruta 216 {: #route-216 }
 
 !!! note
-    There are trainer on this route. You can find out more [here](../../trainer_changes/route_216/).
+    En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_216/).
 
 Area                                         | Pokémon                       | &nbsp;                      | &nbsp;                        | &nbsp;                       | &nbsp;
 ---                                          | ---                           | ---                         | ---                           | ---                          | ---
-🌅<br>Morning<br>Lv. 18 - 20                  | ![][459]<br>[Snover]<br>30%   | ![][220]<br>[Swinub]<br>25% | ![][238]<br>[Smoochum]<br>20% | ![][361]<br>[Snorunt]<br>15% | ![][215]<br>[Sneasel]<br>10%
-🌞<br>Day<br>Lv. 18 - 20                      | ![][459]<br>[Snover]<br>30%   | ![][220]<br>[Swinub]<br>25% | ![][238]<br>[Smoochum]<br>20% | ![][361]<br>[Snorunt]<br>15% | ![][215]<br>[Sneasel]<br>10%
-🌙<br>Night<br>Lv. 18 - 20                    | ![][459]<br>[Snover]<br>30%   | ![][220]<br>[Swinub]<br>25% | ![][238]<br>[Smoochum]<br>20% | ![][361]<br>[Snorunt]<br>15% | ![][215]<br>[Sneasel]<br>10%
+🌅<br>Mañana<br>Lv. 18 - 20                  | ![][459]<br>[Snover]<br>30%   | ![][220]<br>[Swinub]<br>25% | ![][238]<br>[Smoochum]<br>20% | ![][361]<br>[Snorunt]<br>15% | ![][215]<br>[Sneasel]<br>10%
+🌞<br>Día<br>Lv. 18 - 20                      | ![][459]<br>[Snover]<br>30%   | ![][220]<br>[Swinub]<br>25% | ![][238]<br>[Smoochum]<br>20% | ![][361]<br>[Snorunt]<br>15% | ![][215]<br>[Sneasel]<br>10%
+🌙<br>Noche<br>Lv. 18 - 20                    | ![][459]<br>[Snover]<br>30%   | ![][220]<br>[Swinub]<br>25% | ![][238]<br>[Smoochum]<br>20% | ![][361]<br>[Snorunt]<br>15% | ![][215]<br>[Sneasel]<br>10%
 ![][poke-radar]<br>Poké Radar<br>Lv. 18 - 20 | ![][225]<br>[Delibird]<br>22% | &nbsp;                      | &nbsp;                        | &nbsp;                       | &nbsp;
 
 [Sneasel]: ../../pokemons/215/

@@ -1,10 +1,10 @@
-# Route 209
+# Ruta 209 {: #route-209 }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_209/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_209/).
 
 
-Trainer                                      | 1                                | 2                                 | 3                              | 4                                 | 5                                | 6
+Entrenador                                      | 1                                | 2                                 | 3                              | 4                                 | 5                                | 6
 ---                                          | ---                              | ---                               | ---                            | ---                               | ---                              | ---
 :repeat: [PKMN Breeder Albert](#rematches)   | ![][236]<br>[Tyrogue]<br>Lv. 26  | ![][433]<br>[Chingling]<br>Lv. 26 | ![][438]<br>[Bonsly]<br>Lv. 26 | ![][240]<br>[Magby]<br>Lv. 26     | ![][239]<br>[Elekid]<br>Lv. 26   | ![][439]<br>[Mime Jr.]<br>Lv. 26
 Twins Emma & Lil                             | ![][134]<br>[Vaporeon]<br>Lv. 30 | ![][136]<br>[Flareon]<br>Lv. 30   | &nbsp;                         | &nbsp;                            | &nbsp;                           | &nbsp;
@@ -15,9 +15,9 @@ Jogger Richard                               | ![][085]<br>[Dodrio]<br>Lv. 31   
 Jogger Raul                                  | ![][022]<br>[Fearow]<br>Lv. 31   | &nbsp;                            | &nbsp;                         | &nbsp;                            | &nbsp;                           | &nbsp;
 Young Couple Ty & Sue                        | ![][314]<br>[Illumise]<br>Lv. 31 | ![][313]<br>[Volbeat]<br>Lv. 31   | &nbsp;                         | &nbsp;                            | &nbsp;                           | &nbsp;
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                                   | 1                                 | 2                                | 3                                 | 4                                  | 5                                  | 6
+Entrenador                                                   | 1                                 | 2                                | 3                                 | 4                                  | 5                                  | 6
 ---                                                       | ---                               | ---                              | ---                               | ---                                | ---                                | ---
 PKMN Breeder Albert :material-numeric-5-circle-outline:   | ![][237]<br>[Hitmontop]<br>Lv. 37 | ![][358]<br>[Chimecho]<br>Lv. 37 | ![][185]<br>[Sudowoodo]<br>Lv. 37 | ![][126]<br>[Magmar]<br>Lv. 37     | ![][125]<br>[Electabuzz]<br>Lv. 37 | ![][122]<br>[Mr. Mime]<br>Lv. 37
 PKMN Breeder Albert :material-numeric-8-circle-outline:   | ![][237]<br>[Hitmontop]<br>Lv. 57 | ![][358]<br>[Chimecho]<br>Lv. 57 | ![][185]<br>[Sudowoodo]<br>Lv. 57 | ![][126]<br>[Magmar]<br>Lv. 57     | ![][125]<br>[Electabuzz]<br>Lv. 57 | ![][122]<br>[Mr. Mime]<br>Lv. 57

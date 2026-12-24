@@ -1,22 +1,22 @@
-# Route 221
+# Ruta 221 {: #route-221 }
 
 !!! note
-    There are trainer on this route. You can find out more [here](../../trainer_changes/route_221/).
+    En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_221/).
 
 
 Area                                  | Pokémon                        | &nbsp;                         | &nbsp;                         | &nbsp;                         | &nbsp;                          | &nbsp;
 ---                                   | ---                            | ---                            | ---                            | ---                            | ---                             | ---
-🌅<br>Morning<br>Lv. 38 - 40           | ![][185]<br>[Sudowoodo]<br>20% | ![][435]<br>[Skuntank]<br>20%  | ![][030]<br>[Nidorina]<br>15%  | ![][033]<br>[Nidorino]<br>15%  | ![][083]<br>[Farfetch'd]<br>10% | ![][203]<br>[Girafarig]<br>10%
+🌅<br>Mañana<br>Lv. 38 - 40           | ![][185]<br>[Sudowoodo]<br>20% | ![][435]<br>[Skuntank]<br>20%  | ![][030]<br>[Nidorina]<br>15%  | ![][033]<br>[Nidorino]<br>15%  | ![][083]<br>[Farfetch'd]<br>10% | ![][203]<br>[Girafarig]<br>10%
 &nbsp;                                | ![][085]<br>[Dodrio]<br>10%    | &nbsp;                         | &nbsp;                         | &nbsp;                         | &nbsp;                          | &nbsp;
-🌞<br>Day<br>Lv. 38 - 40               | ![][185]<br>[Sudowoodo]<br>20% | ![][435]<br>[Skuntank]<br>20%  | ![][030]<br>[Nidorina]<br>15%  | ![][033]<br>[Nidorino]<br>15%  | ![][083]<br>[Farfetch'd]<br>10% | ![][203]<br>[Girafarig]<br>10%
+🌞<br>Día<br>Lv. 38 - 40               | ![][185]<br>[Sudowoodo]<br>20% | ![][435]<br>[Skuntank]<br>20%  | ![][030]<br>[Nidorina]<br>15%  | ![][033]<br>[Nidorino]<br>15%  | ![][083]<br>[Farfetch'd]<br>10% | ![][203]<br>[Girafarig]<br>10%
 &nbsp;                                | ![][085]<br>[Dodrio]<br>10%    | &nbsp;                         | &nbsp;                         | &nbsp;                         | &nbsp;                          | &nbsp;
-🌙<br>Night<br>Lv. 38 - 40             | ![][185]<br>[Sudowoodo]<br>20% | ![][435]<br>[Skuntank]<br>20%  | ![][030]<br>[Nidorina]<br>15%  | ![][033]<br>[Nidorino]<br>15%  | ![][083]<br>[Farfetch'd]<br>10% | ![][203]<br>[Girafarig]<br>10%
+🌙<br>Noche<br>Lv. 38 - 40             | ![][185]<br>[Sudowoodo]<br>20% | ![][435]<br>[Skuntank]<br>20%  | ![][030]<br>[Nidorina]<br>15%  | ![][033]<br>[Nidorino]<br>15%  | ![][083]<br>[Farfetch'd]<br>10% | ![][203]<br>[Girafarig]<br>10%
 &nbsp;                                | ![][085]<br>[Dodrio]<br>10%    | &nbsp;                         | &nbsp;                         | &nbsp;                         | &nbsp;                          | &nbsp;
 🌊<br>Surf<br>Lv. 30 - 45              | ![][278]<br>[Wingull]<br>60%   | ![][072]<br>[Tentacool]<br>30% | ![][279]<br>[Pelipper]<br>5%   | ![][073]<br>[Tentacruel]<br>5% | &nbsp;                          | &nbsp;
-![][old-rod]<br>Old Rod<br>Lv. 10     | ![][098]<br>[Krabby]<br>60%    | ![][116]<br>[Horsea]<br>30%    | ![][366]<br>[Clamperl]<br>10%  | &nbsp;                         | &nbsp;                          | &nbsp;
-![][good-rod]<br>Good Rod<br>Lv. 25   | ![][098]<br>[Krabby]<br>60%    | ![][116]<br>[Horsea]<br>30%    | ![][366]<br>[Clamperl]<br>10%  | &nbsp;                         | &nbsp;                          | &nbsp;
-![][super-rod]<br>Super Rod<br>Lv. 50 | ![][099]<br>[Kingler]<br>60%   | ![][116]<br>[Horsea]<br>30%    | ![][367]<br>[Huntail]<br>5%    | ![][368]<br>[Gorebyss]<br>5%   | &nbsp;                          | &nbsp;
-![][honey]<br>Honey Tree<br>Lv. 39    | ![][421]<br>[Cherrim]<br>30%   | ![][285]<br>[Shroomish]<br>20% | ![][102]<br>[Exeggcute]<br>20% | ![][274]<br>[Nuzleaf]<br>20%   | ![][114]<br>[Tangela]<br>10%    | &nbsp;
+![][old-rod]<br>Caña Vieja<br>Lv. 10     | ![][098]<br>[Krabby]<br>60%    | ![][116]<br>[Horsea]<br>30%    | ![][366]<br>[Clamperl]<br>10%  | &nbsp;                         | &nbsp;                          | &nbsp;
+![][good-rod]<br>Caña Buena<br>Lv. 25   | ![][098]<br>[Krabby]<br>60%    | ![][116]<br>[Horsea]<br>30%    | ![][366]<br>[Clamperl]<br>10%  | &nbsp;                         | &nbsp;                          | &nbsp;
+![][super-rod]<br>Supercaña<br>Lv. 50 | ![][099]<br>[Kingler]<br>60%   | ![][116]<br>[Horsea]<br>30%    | ![][367]<br>[Huntail]<br>5%    | ![][368]<br>[Gorebyss]<br>5%   | &nbsp;                          | &nbsp;
+![][honey]<br>Árbol de miel<br>Lv. 39    | ![][421]<br>[Cherrim]<br>30%   | ![][285]<br>[Shroomish]<br>20% | ![][102]<br>[Exeggcute]<br>20% | ![][274]<br>[Nuzleaf]<br>20%   | ![][114]<br>[Tangela]<br>10%    | &nbsp;
 
 [Nidorina]: ../../pokemons/030/
 [Nidorino]: ../../pokemons/033/

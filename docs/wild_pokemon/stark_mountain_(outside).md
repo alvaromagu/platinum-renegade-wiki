@@ -2,11 +2,11 @@
 
 Area                        | Pokémon                     | &nbsp;                       | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
 ---                         | ---                         | ---                          | ---                           | ---                          | ---                           | ---
-🌅<br>Morning<br>Lv. 66 - 68 | ![][022]<br>[Fearow]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][323]<br>[Camerupt]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][227]<br>[Skarmory]<br>10% | ![][207]<br>[Gligar]<br>10%
+🌅<br>Mañana<br>Lv. 66 - 68 | ![][022]<br>[Fearow]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][323]<br>[Camerupt]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][227]<br>[Skarmory]<br>10% | ![][207]<br>[Gligar]<br>10%
 &nbsp;                      | ![][126]<br>[Magmar]<br>10% | ![][324]<br>[Torkoal]<br>10% | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
-🌞<br>Day<br>Lv. 66 - 68     | ![][022]<br>[Fearow]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][323]<br>[Camerupt]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][227]<br>[Skarmory]<br>10% | ![][207]<br>[Gligar]<br>10%
+🌞<br>Día<br>Lv. 66 - 68     | ![][022]<br>[Fearow]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][323]<br>[Camerupt]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][227]<br>[Skarmory]<br>10% | ![][207]<br>[Gligar]<br>10%
 &nbsp;                      | ![][126]<br>[Magmar]<br>10% | ![][324]<br>[Torkoal]<br>10% | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
-🌙<br>Night<br>Lv. 66 - 68   | ![][022]<br>[Fearow]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][323]<br>[Camerupt]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][227]<br>[Skarmory]<br>10% | ![][207]<br>[Gligar]<br>10%
+🌙<br>Noche<br>Lv. 66 - 68   | ![][022]<br>[Fearow]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][323]<br>[Camerupt]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][227]<br>[Skarmory]<br>10% | ![][207]<br>[Gligar]<br>10%
 &nbsp;                      | ![][126]<br>[Magmar]<br>10% | ![][324]<br>[Torkoal]<br>10% | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
 
 [Fearow]: ../../pokemons/022/

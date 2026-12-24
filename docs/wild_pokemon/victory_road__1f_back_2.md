@@ -2,16 +2,16 @@
 
 Area                                  | Pokémon                        | &nbsp;                        | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
 ---                                   | ---                            | ---                           | ---                           | ---                          | ---                           | ---
-🌅<br>Morning<br>Lv. 59                | ![][184]<br>[Azumarill]<br>20% | ![][419]<br>[Floatzel]<br>20% | ![][075]<br>[Graveler]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][308]<br>[Medicham]<br>10% | ![][087]<br>[Dewgong]<br>10%
+🌅<br>Mañana<br>Lv. 59                | ![][184]<br>[Azumarill]<br>20% | ![][419]<br>[Floatzel]<br>20% | ![][075]<br>[Graveler]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][308]<br>[Medicham]<br>10% | ![][087]<br>[Dewgong]<br>10%
 &nbsp;                                | ![][042]<br>[Golbat]<br>10%    | ![][444]<br>[Gabite]<br>10%   | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
-🌞<br>Day<br>Lv. 59                    | ![][184]<br>[Azumarill]<br>20% | ![][419]<br>[Floatzel]<br>20% | ![][075]<br>[Graveler]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][308]<br>[Medicham]<br>10% | ![][087]<br>[Dewgong]<br>10%
+🌞<br>Día<br>Lv. 59                    | ![][184]<br>[Azumarill]<br>20% | ![][419]<br>[Floatzel]<br>20% | ![][075]<br>[Graveler]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][308]<br>[Medicham]<br>10% | ![][087]<br>[Dewgong]<br>10%
 &nbsp;                                | ![][042]<br>[Golbat]<br>10%    | ![][444]<br>[Gabite]<br>10%   | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
-🌙<br>Night<br>Lv. 59                  | ![][184]<br>[Azumarill]<br>20% | ![][419]<br>[Floatzel]<br>20% | ![][075]<br>[Graveler]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][308]<br>[Medicham]<br>10% | ![][087]<br>[Dewgong]<br>10%
+🌙<br>Noche<br>Lv. 59                  | ![][184]<br>[Azumarill]<br>20% | ![][419]<br>[Floatzel]<br>20% | ![][075]<br>[Graveler]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][308]<br>[Medicham]<br>10% | ![][087]<br>[Dewgong]<br>10%
 &nbsp;                                | ![][042]<br>[Golbat]<br>10%    | ![][444]<br>[Gabite]<br>10%   | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
 🌊<br>Surf<br>Lv. 50 - 60              | ![][364]<br>[Sealeo]<br>60%    | ![][087]<br>[Dewgong]<br>30%  | ![][131]<br>[Lapras]<br>10%   | &nbsp;                       | &nbsp;                        | &nbsp;
-![][old-rod]<br>Old Rod<br>Lv. 10     | ![][129]<br>[Magikarp]<br>100% | &nbsp;                        | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
-![][good-rod]<br>Good Rod<br>Lv. 25   | ![][129]<br>[Magikarp]<br>100% | &nbsp;                        | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
-![][super-rod]<br>Super Rod<br>Lv. 50 | ![][130]<br>[Gyarados]<br>100% | &nbsp;                        | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
+![][old-rod]<br>Caña Vieja<br>Lv. 10     | ![][129]<br>[Magikarp]<br>100% | &nbsp;                        | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
+![][good-rod]<br>Caña Buena<br>Lv. 25   | ![][129]<br>[Magikarp]<br>100% | &nbsp;                        | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
+![][super-rod]<br>Supercaña<br>Lv. 50 | ![][130]<br>[Gyarados]<br>100% | &nbsp;                        | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
 
 [Golbat]: ../../pokemons/042/
 [Machoke]: ../../pokemons/067/

@@ -1,10 +1,10 @@
-# Route 206
+# Ruta 206 {: #route-206 }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_206/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_206/).
 
 
-Trainer                              | 1                                  | 2                                 | 3
+Entrenador                              | 1                                  | 2                                 | 3
 ---                                  | ---                                | ---                               | ---
 Cyclist Axel                         | ![][172]<br>[Pichu]<br>Lv. 19      | ![][172]<br>[Pichu]<br>Lv. 19     | ![][025]<br>[Pikachu]<br>Lv. 19
 Cyclist Megan                        | ![][017]<br>[Pidgeotto]<br>Lv. 21  | &nbsp;                            | &nbsp;
@@ -16,9 +16,9 @@ Cyclist Ryan                         | ![][404]<br>[Luxio]<br>Lv. 21      | &nbs
 Cyclist Rachel                       | ![][135]<br>[Jolteon]<br>Lv. 21    | &nbsp;                            | &nbsp;
 Hiker Theodore                       | ![][324]<br>[Torkoal]<br>Lv. 26    | &nbsp;                            | &nbsp;
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                           | 1                                  | 2                                 | 3
+Entrenador                                           | 1                                  | 2                                 | 3
 ---                                               | ---                                | ---                               | ---
 Cyclist John :material-numeric-5-circle-outline:  | ![][083]<br>[Farfetch'd]<br>Lv. 40 | &nbsp;                            | &nbsp;
 Cyclist John :material-numeric-8-circle-outline:  | ![][083]<br>[Farfetch'd]<br>Lv. 61 | &nbsp;                            | &nbsp;

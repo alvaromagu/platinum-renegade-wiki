@@ -1,6 +1,6 @@
 # Hearthome Gym
 
-Trainer                          | 1                                  | 2                                | 3                                | 4                                 | 5                              | 6
+Entrenador                          | 1                                  | 2                                | 3                                | 4                                 | 5                              | 6
 ---                              | ---                                | ---                              | ---                              | ---                               | ---                            | ---
 Youngster Donny                  | ![][092]<br>[Gastly]<br>Lv. 27     | ![][092]<br>[Gastly]<br>Lv. 27   | ![][092]<br>[Gastly]<br>Lv. 27   | &nbsp;                            | &nbsp;                         | &nbsp;
 Lass Molly                       | ![][200]<br>[Misdreavus]<br>Lv. 29 | &nbsp;                           | &nbsp;                           | &nbsp;                            | &nbsp;                         | &nbsp;
@@ -11,25 +11,25 @@ Ace Trainer Catherine            | ![][093]<br>[Haunter]<br>Lv. 29    | ![][479]
 [Leader Fantina]<br>![][fantina] | ![][426]<br>[Drifblim]<br>Lv. 32   | ![][356]<br>[Dusclops]<br>Lv. 32 | ![][354]<br>[Banette]<br>Lv. 32  | ![][442]<br>[Spiritomb]<br>Lv. 32 | ![][094]<br>[Gengar]<br>Lv. 32 | ![][429]<br>[Mismagius]<br>Lv. 33
 
 
-=== "Grass"
-    Trainer                            | 1                                | 2                                 | 3                               | 4
+=== "Planta"
+    Entrenador                            | 1                                | 2                                 | 3                               | 4
     ---                                | ---                              | ---                               | ---                             | ---
     [PKMN Trainer Barry]<br>![][barry] | ![][397]<br>[Staravia]<br>Lv. 32 | ![][214]<br>[Heracross]<br>Lv. 32 | ![][143]<br>[Snorlax]<br>Lv. 32 | ![][391]<br>[Monferno]<br>Lv. 33
 
-=== "Fire"
-    Trainer                            | 1                                | 2                                 | 3                               | 4
+=== "Fuego"
+    Entrenador                            | 1                                | 2                                 | 3                               | 4
     ---                                | ---                              | ---                               | ---                             | ---
     [PKMN Trainer Barry]<br>![][barry] | ![][397]<br>[Staravia]<br>Lv. 32 | ![][214]<br>[Heracross]<br>Lv. 32 | ![][143]<br>[Snorlax]<br>Lv. 32 | ![][394]<br>[Prinplup]<br>Lv. 33
 
-=== "Water"
-    Trainer                            | 1                                | 2                                 | 3                               | 4
+=== "Agua"
+    Entrenador                            | 1                                | 2                                 | 3                               | 4
     ---                                | ---                              | ---                               | ---                             | ---
     [PKMN Trainer Barry]<br>![][barry] | ![][397]<br>[Staravia]<br>Lv. 32 | ![][214]<br>[Heracross]<br>Lv. 32 | ![][143]<br>[Snorlax]<br>Lv. 32 | ![][388]<br>[Grotle]<br>Lv. 33
 
 
-## Leader Fantina
+## Líder Fantina {: #leader-fantina }
 
-![][fantina]                      | Item                              | Nature  | Ability  | Moves
+![][fantina]                      | Objeto                              | Naturaleza  | Habilidad  | Movimientos
 ---                               | ---                               | ---     | ---      | ---
 ![][426]<br>[Drifblim]<br>Lv. 32  | ![][starf-berry]<br>Starf Berry   | Naive   | Unburden | <ul><li>Shadow Ball</li><li>Air Slash</li><li>Baton Pass</li><li>Calm Mind</li></ul>
 ![][356]<br>[Dusclops]<br>Lv. 32  | ![][leftovers]<br>Leftovers       | Impish  | Pressure | <ul><li>Shadow Punch</li><li>Will-O-Wisp</li><li>Protect</li><li>Pain Split</li></ul>
@@ -40,24 +40,24 @@ Ace Trainer Catherine            | ![][093]<br>[Haunter]<br>Lv. 29    | ![][479]
 
 ## PKMN Trainer Barry
 
-=== "Grass"
-    ![][barry]                        | Item                              | Nature | Ability   | Moves
+=== "Planta"
+    ![][barry]                        | Objeto                              | Naturaleza | Habilidad   | Movimientos
     ---                               | ---                               | ---    | ---       | ---
     ![][397]<br>[Staravia]<br>Lv. 32  | ![][muscle-band]<br>Muscle Band   | ?      | Reckless  | <ul><li>Facade</li><li>Aerial Ace</li><li>Double Team</li><li>Endeavor</li></ul>
     ![][214]<br>[Heracross]<br>Lv. 32 | ![][coba-berry]<br>Coba Berry     | ?      | Guts      | <ul><li>Bug Bite</li><li>Brick Break</li><li>Aerial Ace</li><li>Knock Off</li></ul>
     ![][143]<br>[Snorlax]<br>Lv. 32   | ![][leftovers]<br>Leftovers       | ?      | Thick Fat | <ul><li>Body Slam</li><li>Yawn</li><li>Amnesia</li><li>Rock Slide</li></ul>
     ![][391]<br>[Monferno]<br>Lv. 33  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Iron Fist | <ul><li>Flamethrower</li><li>Low Kick</li><li>Grass Knot</li><li>Fake Out</li></ul>
 
-=== "Fire"
-    ![][barry]                        | Item                              | Nature | Ability   | Moves
+=== "Fuego"
+    ![][barry]                        | Objeto                              | Naturaleza | Habilidad   | Movimientos
     ---                               | ---                               | ---    | ---       | ---
     ![][397]<br>[Staravia]<br>Lv. 32  | ![][muscle-band]<br>Muscle Band   | ?      | Reckless  | <ul><li>Facade</li><li>Aerial Ace</li><li>Double Team</li><li>Endeavor</li></ul>
     ![][214]<br>[Heracross]<br>Lv. 32 | ![][coba-berry]<br>Coba Berry     | ?      | Guts      | <ul><li>Bug Bite</li><li>Brick Break</li><li>Aerial Ace</li><li>Knock Off</li></ul>
     ![][143]<br>[Snorlax]<br>Lv. 32   | ![][leftovers]<br>Leftovers       | ?      | Thick Fat | <ul><li>Body Slam</li><li>Yawn</li><li>Amnesia</li><li>Rock Slide</li></ul>
     ![][394]<br>[Prinplup]<br>Lv. 33  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Torrent   | <ul><li>Scald</li><li>Icy Wind</li><li>Grass Knot</li><li>Aerial Ace</li></ul>
 
-=== "Water"
-    ![][barry]                        | Item                              | Nature | Ability   | Moves
+=== "Agua"
+    ![][barry]                        | Objeto                              | Naturaleza | Habilidad   | Movimientos
     ---                               | ---                               | ---    | ---       | ---
     ![][397]<br>[Staravia]<br>Lv. 32  | ![][muscle-band]<br>Muscle Band   | ?      | Reckless  | <ul><li>Facade</li><li>Aerial Ace</li><li>Double Team</li><li>Endeavor</li></ul>
     ![][214]<br>[Heracross]<br>Lv. 32 | ![][coba-berry]<br>Coba Berry     | ?      | Guts      | <ul><li>Bug Bite</li><li>Brick Break</li><li>Aerial Ace</li><li>Knock Off</li></ul>

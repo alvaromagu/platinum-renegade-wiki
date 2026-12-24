@@ -1,10 +1,10 @@
-# Route 229
+# Ruta 229 {: #route-229 }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_229/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_229/).
 
 
-Trainer                            | 1                                 | 2                                 | 3                                  | 4                                 | 5                                 | 6
+Entrenador                            | 1                                 | 2                                 | 3                                  | 4                                 | 5                                 | 6
 ---                                | ---                               | ---                               | ---                                | ---                               | ---                               | ---
 PKMN Ranger Deshawn                | ![][327]<br>[Spinda]<br>Lv. 74    | ![][352]<br>[Kecleon]<br>Lv. 74   | ![][210]<br>[Granbull]<br>Lv. 74   | &nbsp;                            | &nbsp;                            | &nbsp;
 Ace Trainer Felix                  | ![][477]<br>[Dusknoir]<br>Lv. 76  | ![][373]<br>[Salamence]<br>Lv. 76 | &nbsp;                             | &nbsp;                            | &nbsp;                            | &nbsp;
@@ -15,9 +15,9 @@ Ace Trainer Sandra                 | ![][051]<br>[Dugtrio]<br>Lv. 74   | ![][026
 ## Ace Trainer Gene
 
 !!! note
-    This trainer needs to be beaten to advance into Stark Mountain
+    Hay que vencer a este entrenador para avanzar en Stark Mountain
 
-![][ace_m_2]                      | Item                              | Nature | Ability      | Moves
+![][ace_m_2]                      | Objeto                              | Naturaleza | Habilidad      | Movimientos
 ---                               | ---                               | ---    | ---          | ---
 ![][234]<br>[Stantler]<br>Lv. 76  | ![][choice-scarf]<br>Choice Scarf | ?      | Intimidate   | <ul><li>Double-Edge</li><li>Jump Kick</li><li>Megahorn</li><li>Zen Headbutt</li></ul>
 ![][085]<br>[Dodrio]<br>Lv. 76    | ![][muscle-band]<br>Muscle Band   | ?      | Tangled Feet | <ul><li>Double-Edge</li><li>Brave Bird</li><li>High Jump Kick</li><li>Drill Run</li></ul>

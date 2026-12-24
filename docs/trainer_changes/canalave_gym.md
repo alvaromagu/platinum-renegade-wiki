@@ -1,6 +1,6 @@
 # Canalave Gym
 
-Trainer                      | 1                                 | 2                                  | 3                                 | 4                                  | 5                                | 6
+Entrenador                      | 1                                 | 2                                  | 3                                 | 4                                  | 5                                | 6
 ---                          | ---                               | ---                                | ---                               | ---                                | ---                              | ---
 Black Belt Ricky             | ![][208]<br>[Steelix]<br>Lv. 51   | &nbsp;                             | &nbsp;                            | &nbsp;                             | &nbsp;                           | &nbsp;
 Worker Gary                  | ![][081]<br>[Magnemite]<br>Lv. 46 | ![][304]<br>[Aron]<br>Lv. 46       | ![][436]<br>[Bronzor]<br>Lv. 46   | ![][374]<br>[Beldum]<br>Lv. 46     | ![][410]<br>[Shieldon]<br>Lv. 46 | &nbsp;
@@ -11,8 +11,8 @@ Black Belt David             | ![][448]<br>[Lucario]<br>Lv. 51   | &nbsp;       
 Ace Trainer Breanna          | ![][227]<br>[Skarmory]<br>Lv. 50  | ![][303]<br>[Mawile]<br>Lv. 50     | ![][413]<br>[Wormadam]<br>Lv. 50  | &nbsp;                             | &nbsp;                           | &nbsp;
 [Leader Byron]<br>![][byron] | ![][437]<br>[Bronzong]<br>Lv. 52  | ![][462]<br>[Magnezone]<br>Lv. 52  | ![][208]<br>[Steelix]<br>Lv. 52   | ![][205]<br>[Forretress]<br>Lv. 52 | ![][306]<br>[Aggron]<br>Lv. 52   | ![][411]<br>[Bastiodon]<br>Lv. 53
 
-## Leader Byron
-![][byron]                         | Item                              | Nature  | Ability     | Moves
+## Líder Byron {: #leader-byron }
+![][byron]                         | Objeto                              | Naturaleza  | Habilidad     | Movimientos
 ---                                | ---                               | ---     | ---         | ---
 ![][437]<br>[Bronzong]<br>Lv. 52   | ![][light-clay]<br>Light Clay     | Impish  | Levitate    | <ul><li>Gyro Ball</li><li>Stealth Rock</li><li>Reflect</li><li>Light Screen</li></ul>
 ![][462]<br>[Magnezone]<br>Lv. 52  | ![][wise-glasses]<br>Wise Glasses | Quiet   | Magnet Pull | <ul><li>Thunderbolt</li><li>Flash Cannon</li><li>Signal Beam</li><li>Thunder Wave</li></ul>

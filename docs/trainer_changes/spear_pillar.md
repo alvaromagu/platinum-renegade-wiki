@@ -1,39 +1,39 @@
 # Spear Pillar
 
-Trainer        | 1                                 | 2                                 | 3
+Entrenador        | 1                                 | 2                                 | 3
 ---            | ---                               | ---                               | ---
 Galactic Grunt | ![][454]<br>[Toxicroak]<br>Lv. 56 | ![][049]<br>[Venomoth]<br>Lv. 56  | ![][042]<br>[Golbat]<br>Lv. 56
 Galactic Grunt | ![][053]<br>[Persian]<br>Lv. 56   | ![][267]<br>[Beautifly]<br>Lv. 56 | ![][097]<br>[Hypno]<br>Lv. 56
 
 ## Double Battle
 
-This Double Battle is against both Mars and Jupiter. Barry will assist you with one of [these](#barrys-teams) teams depending on your Starter.
+Este combate doble es contra Mars y Jupiter a la vez. Barry te ayuda con uno de [estos](#barrys-teams) equipos según tu inicial.
 
-Trainer                             | 1                              | 2                               | 3                                | 4                                  | 5                                  | 6
+Entrenador                             | 1                              | 2                               | 3                                | 4                                  | 5                                  | 6
 ---                                 | ---                            | ---                             | ---                              | ---                                | ---                                | ---
 [Commander Mars]<br>![][mars]       | ![][169]<br>[Crobat]<br>Lv. 57 | ![][469]<br>[Yanmega]<br>Lv. 57 | ![][437]<br>[Bronzong]<br>Lv. 57 | ![][466]<br>[Electivire]<br>Lv. 57 | ![][115]<br>[Kangaskhan]<br>Lv. 57 | ![][432]<br>[Purugly]<br>Lv. 58
 [Commander Jupiter]<br>![][jupiter] | ![][169]<br>[Crobat]<br>Lv. 57 | ![][302]<br>[Sableye]<br>Lv. 57 | ![][437]<br>[Bronzong]<br>Lv. 57 | ![][465]<br>[Tangrowth]<br>Lv. 57  | ![][423]<br>[Gastrodon]<br>Lv. 57  | ![][435]<br>[Skuntank]<br>Lv. 58
 
 ### Barrys Teams
 
-=== "Grass"
-    Trainer                          | 1                                 | 2                                 | 3                               | 4                                 | 5                               | 6
+=== "Planta"
+    Entrenador                          | 1                                 | 2                                 | 3                               | 4                                 | 5                               | 6
     ---                              | ---                               | ---                               | ---                             | ---                               | ---                             | ---
     PKMN Trainer Barry<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 58 | ![][214]<br>[Heracross]<br>Lv. 58 | ![][143]<br>[Snorlax]<br>Lv. 58 | ![][184]<br>[Azumarill]<br>Lv. 58 | ![][286]<br>[Breloom]<br>Lv. 58 | ![][392]<br>[Infernape]<br>Lv. 59
 
-=== "Fire"
-    Trainer                          | 1                                 | 2                                 | 3                               | 4                               | 5                                | 6
+=== "Fuego"
+    Entrenador                          | 1                                 | 2                                 | 3                               | 4                               | 5                                | 6
     ---                              | ---                               | ---                               | ---                             | ---                             | ---                              | ---
     PKMN Trainer Barry<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 58 | ![][214]<br>[Heracross]<br>Lv. 58 | ![][143]<br>[Snorlax]<br>Lv. 58 | ![][286]<br>[Breloom]<br>Lv. 58 | ![][059]<br>[Arcanine]<br>Lv. 58 | ![][395]<br>[Empoleon]<br>Lv. 59
 
-=== "Water"
-    Trainer                          | 1                                 | 2                                 | 3                               | 4                                 | 5                                | 6
+=== "Agua"
+    Entrenador                          | 1                                 | 2                                 | 3                               | 4                                 | 5                                | 6
     ---                              | ---                               | ---                               | ---                             | ---                               | ---                              | ---
     PKMN Trainer Barry<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 58 | ![][214]<br>[Heracross]<br>Lv. 58 | ![][143]<br>[Snorlax]<br>Lv. 58 | ![][184]<br>[Azumarill]<br>Lv. 58 | ![][059]<br>[Arcanine]<br>Lv. 58 | ![][389]<br>[Torterra]<br>Lv. 59
 
-## Commander Mars
+## Comandante Mars {: #commander-mars }
 
-![][mars]                          | Item                              | Nature | Ability     | Moves
+![][mars]                          | Objeto                              | Naturaleza | Habilidad     | Movimientos
 ---                                | ---                               | ---    | ---         | ---
 ![][169]<br>[Crobat]<br>Lv. 57     | ![][life-orb]<br>Life Orb         | ?      | Inner Focus | <ul><li>Brave Bird</li><li>Sludge Bomb</li><li>Confuse Ray</li><li>Torment</li></ul>
 ![][469]<br>[Yanmega]<br>Lv. 57    | ![][wise-glasses]<br>Wise Glasses | ?      | Speed Boost | <ul><li>Bug Buzz</li><li>Hurricane</li><li>Shadow Ball</li><li>Detect</li></ul>
@@ -42,9 +42,9 @@ Trainer                             | 1                              | 2        
 ![][115]<br>[Kangaskhan]<br>Lv. 57 | ![][muscle-band]<br>Muscle Band   | ?      | Scrappy     | <ul><li>Body Slam</li><li>Crunch</li><li>Hammer Arm</li><li>Fake Out</li></ul>
 ![][432]<br>[Purugly]<br>Lv. 58    | ![][sitrus-berry]<br>Sitrus Berry | ?      | Thick Fat   | <ul><li>Body Slam</li><li>Play Rough</li><li>Fake Out</li><li>Hypnosis</li></ul>
 
-## Commander Jupiter
+## Comandante Jupiter {: #commander-jupiter }
 
-![][jupiter]                      | Item                                | Nature | Ability          | Moves
+![][jupiter]                      | Objeto                                | Naturaleza | Habilidad          | Movimientos
 ---                               | ---                                 | ---    | ---              | ---
 ![][169]<br>[Crobat]<br>Lv. 57    | ![][bright-powder]<br>Bright Powder | ?      | Inner Focus      | <ul><li>Brave Bird</li><li>Sludge Bomb</li><li>Double Team</li><li>Hypnosis</li></ul>
 ![][302]<br>[Sableye]<br>Lv. 57   | ![][muscle-band]<br>Muscle Band     | ?      | Magic Guard [^1] | <ul><li>Shadow Claw</li><li>Sucker Punch</li><li>Zen Headbutt</li><li>Fake Out</li></ul>

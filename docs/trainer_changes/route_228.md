@@ -1,10 +1,10 @@
-# Route 228
+# Ruta 228 {: #route-228 }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_228/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_228/).
 
 
-Trainer                                  | 1                                 | 2                                 | 3                                 | 4                                | 5                                 | 6
+Entrenador                                  | 1                                 | 2                                 | 3                                 | 4                                | 5                                 | 6
 ---                                      | ---                               | ---                               | ---                               | ---                              | ---                               | ---
 Ace Trainer Jose                         | ![][419]<br>[Floatzel]<br>Lv. 76  | ![][028]<br>[Sandslash]<br>Lv. 76 | ![][310]<br>[Manectric]<br>Lv. 76 | &nbsp;                           | &nbsp;                            | &nbsp;
 :repeat: [Ace Trainer Moira](#rematches) | ![][332]<br>[Cacturne]<br>Lv. 76  | ![][423]<br>[Gastrodon]<br>Lv. 76 | ![][344]<br>[Claydol]<br>Lv. 76   | &nbsp;                           | &nbsp;                            | &nbsp;
@@ -19,9 +19,9 @@ Ace Trainer Meagan                       | ![][301]<br>[Delcatty]<br>Lv. 77  | !
 ## Ace Trainer Shade
 
 !!! note
-    This trainer needs to be beaten to advance into Stark Mountain
+    Hay que vencer a este entrenador para avanzar en Stark Mountain
 
-![][ace_m_2]                      | Item                              | Nature | Ability         | Moves
+![][ace_m_2]                      | Objeto                              | Naturaleza | Habilidad         | Movimientos
 ---                               | ---                               | ---    | ---             | ---
 ![][229]<br>[Houndoom]<br>Lv. 76  | ![][white-herb]<br>White Herb     | ?      | Intimidate [^1] | <ul><li>Dark Pulse</li><li>Overheat</li><li>Sludge Bomb</li><li>Thunder Fang</li></ul>
 ![][461]<br>[Weavile]<br>Lv. 76   | ![][muscle-band]<br>Muscle Band   | ?      | Technician [^1] | <ul><li>Icicle Crash</li><li>Feint Attack</li><li>Aerial Ace</li><li>Low Kick</li></ul>
@@ -30,9 +30,9 @@ Ace Trainer Meagan                       | ![][301]<br>[Delcatty]<br>Lv. 77  | !
 ![][442]<br>[Spiritomb]<br>Lv. 76 | ![][leftovers]<br>Leftovers       | ?      | Pressure        | <ul><li>Dark Pulse</li><li>Psychic</li><li>Hypnosis</li><li>Double Team</li></ul>
 ![][248]<br>[Tyranitar]<br>Lv. 77 | ![][chople-berry]<br>Chople Berry | ?      | Sand Stream     | <ul><li>Crunch</li><li>Stone Edge</li><li>Iron Tail</li><li>Fire Punch</li></ul>
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                             | 1                                 | 2                                 | 3
+Entrenador                                             | 1                                 | 2                                 | 3
 ---                                                 | ---                               | ---                               | ---
 Ace Trainer Moira :material-alpha-s-circle-outline: | ![][332]<br>[Cacturne]<br>Lv. 79  | ![][423]<br>[Gastrodon]<br>Lv. 79 | ![][344]<br>[Claydol]<br>Lv. 79
 PKMN Ranger Kyler :material-alpha-s-circle-outline: | ![][103]<br>[Exeggutor]<br>Lv. 78 | ![][335]<br>[Zangoose]<br>Lv. 78  | ![][395]<br>[Empoleon]<br>Lv. 78

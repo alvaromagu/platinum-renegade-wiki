@@ -1,10 +1,10 @@
-# Mt. Coronet ~ Tunnel to Route 211 Entrance
+# Mt. Coronet ~ Tunnel to Ruta 211 Entrance {: #mt-coronet-tunnel-to-route-211-entrance }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/mt_coronet__tunnel_to_route_211_entrance/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/mt_coronet__tunnel_to_route_211_entrance/).
 
 
-Trainer        | 1                                  | 2                                 | 3
+Entrenador        | 1                                  | 2                                 | 3
 ---            | ---                                | ---                               | ---
 Galactic Grunt | ![][042]<br>[Golbat]<br>Lv. 56     | &nbsp;                            | &nbsp;
 Galactic Grunt | ![][198]<br>[Murkrow]<br>Lv. 54    | ![][262]<br>[Mightyena]<br>Lv. 54 | ![][215]<br>[Sneasel]<br>Lv. 54

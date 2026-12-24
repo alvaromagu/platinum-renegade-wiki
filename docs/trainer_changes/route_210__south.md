@@ -1,10 +1,10 @@
-# Route 210 ~ South
+# Ruta 210 ~ South {: #route-210-south }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_210__south/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_210__south/).
 
 
-Trainer                              | 1                                 | 2                                 | 3
+Entrenador                              | 1                                 | 2                                 | 3
 ---                                  | ---                               | ---                               | ---
 Twins Teri & Tia                     | ![][162]<br>[Furret]<br>Lv. 32    | ![][264]<br>[Linoone]<br>Lv. 32   | &nbsp;
 Jogger Wyatt                         | ![][101]<br>[Electrode]<br>Lv. 33 | &nbsp;                            | &nbsp;
@@ -16,9 +16,9 @@ Collector Fernando                   | ![][147]<br>[Dratini]<br>Lv. 31   | ![][1
 Collector Edwin                      | ![][371]<br>[Bagon]<br>Lv. 31     | ![][372]<br>[Shelgon]<br>Lv. 33   | &nbsp;
 Waitress Kati                        | ![][036]<br>[Clefable]<br>Lv. 33  | &nbsp;                            | &nbsp;
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                           | 1                                | 2                              | 3
+Entrenador                                           | 1                                | 2                              | 3
 ---                                               | ---                              | ---                            | ---
 Rancher Marco :material-numeric-8-circle-outline: | ![][078]<br>[Rapidash]<br>Lv. 59 | ![][128]<br>[Tauros]<br>Lv. 59 | ![][241]<br>[Miltank]<br>Lv. 59
 Rancher Marco :material-alpha-c-circle-outline:   | ![][078]<br>[Rapidash]<br>Lv. 70 | ![][128]<br>[Tauros]<br>Lv. 70 | ![][241]<br>[Miltank]<br>Lv. 70

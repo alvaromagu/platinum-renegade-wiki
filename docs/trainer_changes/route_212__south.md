@@ -1,10 +1,10 @@
-# Route 212 ~ South
+# Ruta 212 ~ South {: #route-212-south }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_212__south/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_212__south/).
 
 
-Trainer                                       | 1                                 | 2                                 | 3
+Entrenador                                       | 1                                 | 2                                 | 3
 ---                                           | ---                               | ---                               | ---
 Parasol Lady Sabrina                          | ![][351]<br>[Castform]<br>Lv. 39  | &nbsp;                            | &nbsp;
 :repeat: [Scientist Shaun](#rematches)        | ![][082]<br>[Magneton]<br>Lv. 37  | ![][101]<br>[Electrode]<br>Lv. 37 | ![][233]<br>[Porygon2]<br>Lv. 37
@@ -19,9 +19,9 @@ Scientist Stefano                             | ![][110]<br>[Weezing]<br>Lv. 38 
 :repeat: [Pokémon Ranger Allison](#rematches) | ![][350]<br>[Milotic]<br>Lv. 39   | ![][470]<br>[Leafeon]<br>Lv. 39   | ![][124]<br>[Jynx]<br>Lv. 39
 Pokémon Ranger Jeffrey                        | ![][126]<br>[Magmar]<br>Lv. 39    | ![][310]<br>[Manectric]<br>Lv. 39 | ![][034]<br>[Nidoking]<br>Lv. 39
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                                    | 1                                 | 2                                 | 3
+Entrenador                                                    | 1                                 | 2                                 | 3
 ---                                                        | ---                               | ---                               | ---
 Scientist Shaun :material-numeric-5-circle-outline:        | ![][082]<br>[Magneton]<br>Lv. 38  | ![][101]<br>[Electrode]<br>Lv. 38 | ![][233]<br>[Porygon2]<br>Lv. 38
 Scientist Shaun :material-numeric-8-circle-outline:        | ![][082]<br>[Magneton]<br>Lv. 59  | ![][101]<br>[Electrode]<br>Lv. 59 | ![][233]<br>[Porygon2]<br>Lv. 59

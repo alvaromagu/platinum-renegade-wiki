@@ -1,10 +1,10 @@
 # Fuego Ironworks
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/fuego_ironworks/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/fuego_ironworks/).
 
 
-Trainer       | 1                                 | 2                                 | 3
+Entrenador       | 1                                 | 2                                 | 3
 ---           | ---                               | ---                               | ---
 Worker Dillan | ![][066]<br>[Machop]<br>Lv. 42    | ![][067]<br>[Machoke]<br>Lv. 43   | ![][068]<br>[Machamp]<br>Lv. 44
 Worker Holden | ![][081]<br>[Magnemite]<br>Lv. 42 | ![][081]<br>[Magnemite]<br>Lv. 42 | ![][208]<br>[Steelix]<br>Lv. 45

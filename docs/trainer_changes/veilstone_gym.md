@@ -1,6 +1,6 @@
 # Veilstone Gym
 
-Trainer                          | 1                                  | 2                                 | 3                                 | 4                                 | 5                                | 6
+Entrenador                          | 1                                  | 2                                 | 3                                 | 4                                 | 5                                | 6
 ---                              | ---                                | ---                               | ---                               | ---                               | ---                              | ---
 Black Belt Colby                 | ![][066]<br>[Machop]<br>Lv. 33     | ![][307]<br>[Meditite]<br>Lv. 33  | ![][453]<br>[Croagunk]<br>Lv. 33  | ![][056]<br>[Mankey]<br>Lv. 33    | ![][296]<br>[Makuhita]<br>Lv. 33 | &nbsp;
 Black Belt Darren                | ![][057]<br>[Primeape]<br>Lv. 35   | ![][297]<br>[Hariyama]<br>Lv. 35  | ![][286]<br>[Breloom]<br>Lv. 35   | &nbsp;                            | &nbsp;                           | &nbsp;
@@ -8,9 +8,9 @@ Black Belt Jeffery               | ![][214]<br>[Heracross]<br>Lv. 36  | ![][062]
 Black Belt Rafael                | ![][107]<br>[Hitmonchan]<br>Lv. 35 | ![][106]<br>[Hitmonlee]<br>Lv. 35 | ![][237]<br>[Hitmontop]<br>Lv. 35 | &nbsp;                            | &nbsp;                           | &nbsp;
 [Leader Maylene]<br>![][maylene] | ![][308]<br>[Medicham]<br>Lv. 38   | ![][068]<br>[Machamp]<br>Lv. 38   | ![][392]<br>[Infernape]<br>Lv. 38 | ![][454]<br>[Toxicroak]<br>Lv. 38 | ![][475]<br>[Gallade]<br>Lv. 38  | ![][448]<br>[Lucario]<br>Lv. 39
 
-## Leader Maylene
+## Líder Maylene {: #leader-maylene }
 
-![][maylene]                      | Item                              | Nature  | Ability           | Moves
+![][maylene]                      | Objeto                              | Naturaleza  | Habilidad           | Movimientos
 ---                               | ---                               | ---     | ---               | ---
 ![][308]<br>[Medicham]<br>Lv. 38  | ![][sitrus-berry]<br>Sitrus Berry | Naive   | Pure Power        | <ul><li>High Jump Kick</li><li>Zen Headbutt</li><li>Ice Punch</li><li>Fake Out</li></ul>
 ![][068]<br>[Machamp]<br>Lv. 38   | ![][toxic-orb]<br>Toxic Orb       | Relaxed | Guts              | <ul><li>Close Combat</li><li>Payback</li><li>Thunder Punch</li><li>Protect</li></ul>

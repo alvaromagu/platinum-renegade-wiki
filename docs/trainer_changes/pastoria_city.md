@@ -1,28 +1,28 @@
 # Pastoria City
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/pastoria_city/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/pastoria_city/).
 
-=== "Grass"
-    Trainer              | 1                                 | 2                                 | 3                               | 4                                 | 5                               | 6
+=== "Planta"
+    Entrenador              | 1                                 | 2                                 | 3                               | 4                                 | 5                               | 6
     ---                  | ---                               | ---                               | ---                             | ---                               | ---                             | ---
     [PKMN Trainer Barry] | ![][398]<br>[Staraptor]<br>Lv. 41 | ![][214]<br>[Heracross]<br>Lv. 41 | ![][143]<br>[Snorlax]<br>Lv. 41 | ![][184]<br>[Azumarill]<br>Lv. 41 | ![][286]<br>[Breloom]<br>Lv. 41 | ![][392]<br>[Infernape]<br>Lv. 42
 
-=== "Fire"
-    Trainer              | 1                                 | 2                                 | 3                               | 4                               | 5                                | 6
+=== "Fuego"
+    Entrenador              | 1                                 | 2                                 | 3                               | 4                               | 5                                | 6
     ---                  | ---                               | ---                               | ---                             | ---                             | ---                              | ---
     [PKMN Trainer Barry] | ![][398]<br>[Staraptor]<br>Lv. 41 | ![][214]<br>[Heracross]<br>Lv. 41 | ![][143]<br>[Snorlax]<br>Lv. 41 | ![][286]<br>[Breloom]<br>Lv. 41 | ![][059]<br>[Arcanine]<br>Lv. 41 | ![][395]<br>[Empoleon]<br>Lv. 42
 
-=== "Water"
-    Trainer              | 1                                 | 2                                 | 3                               | 4                                 | 5                                | 6
+=== "Agua"
+    Entrenador              | 1                                 | 2                                 | 3                               | 4                                 | 5                                | 6
     ---                  | ---                               | ---                               | ---                             | ---                               | ---                              | ---
     [PKMN Trainer Barry] | ![][398]<br>[Staraptor]<br>Lv. 41 | ![][214]<br>[Heracross]<br>Lv. 41 | ![][143]<br>[Snorlax]<br>Lv. 41 | ![][184]<br>[Azumarill]<br>Lv. 41 | ![][059]<br>[Arcanine]<br>Lv. 41 | ![][389]<br>[Torterra]<br>Lv. 42
 
 ## PKMN Trainer Barry
 
 
-=== "Grass"
-    ![][barry]                        | Item                              | Nature | Ability    | Moves
+=== "Planta"
+    ![][barry]                        | Objeto                              | Naturaleza | Habilidad    | Movimientos
     ---                               | ---                               | ---    | ---        | ---
     ![][398]<br>[Staraptor]<br>Lv. 41 | ![][muscle-band]<br>Muscle Band   | ?      | Reckless   | <ul><li>Double-Edge</li><li>Close Combat</li><li>Aerial Ace</li><li>Roost</li></ul>
     ![][214]<br>[Heracross]<br>Lv. 41 | ![][coba-berry]<br>Coba Berry     | ?      | Guts       | <ul><li>Megahorn</li><li>Brick Break</li><li>Bullet Seed</li><li>Night Slash</li></ul>
@@ -31,8 +31,8 @@
     ![][286]<br>[Breloom]<br>Lv. 41   | ![][focus-sash]<br>Focus Sash     | ?      | Technician | <ul><li>Bullet Seed</li><li>Force Palm</li><li>Spore</li><li>Rock Tomb</li></ul>
     ![][392]<br>[Infernape]<br>Lv. 42 | ![][sitrus-berry]<br>Sitrus Berry | ?      | Iron Fist  | <ul><li>Flamethrower</li><li>Close Combat</li><li>Fake Out</li><li>Thunder Punch</li></ul>
 
-=== "Fire"
-    ![][barry]                        | Item                              | Nature | Ability    | Moves
+=== "Fuego"
+    ![][barry]                        | Objeto                              | Naturaleza | Habilidad    | Movimientos
     ---                               | ---                               | ---    | ---        | ---
     ![][398]<br>[Staraptor]<br>Lv. 41 | ![][muscle-band]<br>Muscle Band   | ?      | Reckless   | <ul><li>Double-Edge</li><li>Close Combat</li><li>Aerial Ace</li><li>Roost</li></ul>
     ![][214]<br>[Heracross]<br>Lv. 41 | ![][coba-berry]<br>Coba Berry     | ?      | Guts       | <ul><li>Megahorn</li><li>Brick Break</li><li>Bullet Seed</li><li>Night Slash</li></ul>
@@ -41,8 +41,8 @@
     ![][059]<br>[Arcanine]<br>Lv. 41  | ![][expert-belt]<br>Expert Belt   | ?      | Intimidate | <ul><li>Heat Wave</li><li>Thunder Fang</li><li>Outrage</li><li>Crunch</li></ul>
     ![][395]<br>[Empoleon]<br>Lv. 42  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Torrent    | <ul><li>Scald</li><li>Flash Cannon</li><li>Agility</li><li>Swagger</li></ul>
 
-=== "Water"
-    ![][barry]                        | Item                              | Nature | Ability    | Moves
+=== "Agua"
+    ![][barry]                        | Objeto                              | Naturaleza | Habilidad    | Movimientos
     ---                               | ---                               | ---    | ---        | ---
     ![][398]<br>[Staraptor]<br>Lv. 41 | ![][muscle-band]<br>Muscle Band   | ?      | Reckless   | <ul><li>Double-Edge</li><li>Close Combat</li><li>Aerial Ace</li><li>Roost</li></ul>
     ![][214]<br>[Heracross]<br>Lv. 41 | ![][coba-berry]<br>Coba Berry     | ?      | Guts       | <ul><li>Megahorn</li><li>Brick Break</li><li>Bullet Seed</li><li>Night Slash</li></ul>
@@ -51,11 +51,11 @@
     ![][059]<br>[Arcanine]<br>Lv. 41  | ![][expert-belt]<br>Expert Belt   | ?      | Intimidate | <ul><li>Heat Wave</li><li>Thunder Fang</li><li>Outrage</li><li>Crunch</li></ul>
     ![][389]<br>[Torterra]<br>Lv. 42  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Overgrow   | <ul><li>Seed Bomb</li><li>Earthquake</li><li>Crunch</li><li>Iron Head</li></ul>
 
-## Master Trainer
+## Maestro de tipo {: #master-trainer }
 
-Scientist Donnie<br>![][scientist] | Item | Nature | Ability | Moves
+Scientist Donnie<br>![][scientist] | Objeto | Naturaleza | Habilidad | Movimientos
 ---                                | ---  | ---    | ---     | ---
-![][034]<br>[Nidoking]<br>Lv. 85   | None | ?      | ?       | <ul><li>Earthquake</li><li>Fire Blast</li><li>Thunderbolt</li><li>Amnesia</li></ul>
+![][034]<br>[Nidoking]<br>Lv. 85   | Ninguno | ?      | ?       | <ul><li>Earthquake</li><li>Fire Blast</li><li>Thunderbolt</li><li>Amnesia</li></ul>
 
 --8<-- "includes/abilities.md"
 

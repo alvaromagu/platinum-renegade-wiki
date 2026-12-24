@@ -1,12 +1,12 @@
-# Pal Park
+# Parque Compi {: #pal-park }
 
-Trainer                              | 1                               | 2                                | 3                                | 4                                 | 5                                 | 6
+Entrenador                              | 1                               | 2                                | 3                                | 4                                 | 5                                 | 6
 ---                                  | ---                             | ---                              | ---                              | ---                               | ---                               | ---
 [Castle Valet Darach]<br>![][darach] | ![][475]<br>[Gallade]<br>Lv. 48 | ![][395]<br>[Empoleon]<br>Lv. 48 | ![][065]<br>[Alakazam]<br>Lv. 48 | ![][376]<br>[Metagross]<br>Lv. 48 | ![][398]<br>[Staraptor]<br>Lv. 48 | ![][244]<br>[Entei]<br>Lv. 48
 
 ## Castle Valet Darach
 
-![][darach]                       | Item                              | Nature | Ability        | Moves
+![][darach]                       | Objeto                              | Naturaleza | Habilidad        | Movimientos
 ---                               | ---                               | ---    | ---            | ---
 ![][475]<br>[Gallade]<br>Lv. 48   | ![][scope-lens]<br>Scope Lens     | ?      | Steadfast      | <ul><li>Psycho Cut</li><li>Night Slash</li><li>Close Combat</li><li>Leaf Blade</li></ul>
 ![][395]<br>[Empoleon]<br>Lv. 48  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Torrent        | <ul><li>Hydro Pump</li><li>Flash Cannon</li><li>Ice Beam</li><li>Aqua Jet</li></ul>

@@ -1,21 +1,21 @@
-# Route 225
+# Ruta 225 {: #route-225 }
 
 !!! note
-    There are trainer on this route. You can find out more [here](../../trainer_changes/route_225/).
+    En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_225/).
 
 
 Area                                  | Pokémon                        | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
 ---                                   | ---                            | ---                           | ---                           | ---                           | ---                           | ---
-🌅<br>Morning<br>Lv. 65 - 67           | ![][022]<br>[Fearow]<br>20%    | ![][067]<br>[Machoke]<br>20%  | ![][075]<br>[Graveler]<br>20% | ![][020]<br>[Raticate]<br>15% | ![][057]<br>[Primeape]<br>15% | ![][297]<br>[Hariyama]<br>5%
+🌅<br>Mañana<br>Lv. 65 - 67           | ![][022]<br>[Fearow]<br>20%    | ![][067]<br>[Machoke]<br>20%  | ![][075]<br>[Graveler]<br>20% | ![][020]<br>[Raticate]<br>15% | ![][057]<br>[Primeape]<br>15% | ![][297]<br>[Hariyama]<br>5%
 &nbsp;                                | ![][326]<br>[Grumpig]<br>5%    | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
-🌞<br>Day<br>Lv. 65 - 67               | ![][022]<br>[Fearow]<br>20%    | ![][067]<br>[Machoke]<br>20%  | ![][075]<br>[Graveler]<br>20% | ![][020]<br>[Raticate]<br>15% | ![][057]<br>[Primeape]<br>15% | ![][297]<br>[Hariyama]<br>5%
+🌞<br>Día<br>Lv. 65 - 67               | ![][022]<br>[Fearow]<br>20%    | ![][067]<br>[Machoke]<br>20%  | ![][075]<br>[Graveler]<br>20% | ![][020]<br>[Raticate]<br>15% | ![][057]<br>[Primeape]<br>15% | ![][297]<br>[Hariyama]<br>5%
 &nbsp;                                | ![][326]<br>[Grumpig]<br>5%    | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
-🌙<br>Night<br>Lv. 65 - 67             | ![][022]<br>[Fearow]<br>20%    | ![][067]<br>[Machoke]<br>20%  | ![][075]<br>[Graveler]<br>20% | ![][020]<br>[Raticate]<br>15% | ![][057]<br>[Primeape]<br>15% | ![][297]<br>[Hariyama]<br>5%
+🌙<br>Noche<br>Lv. 65 - 67             | ![][022]<br>[Fearow]<br>20%    | ![][067]<br>[Machoke]<br>20%  | ![][075]<br>[Graveler]<br>20% | ![][020]<br>[Raticate]<br>15% | ![][057]<br>[Primeape]<br>15% | ![][297]<br>[Hariyama]<br>5%
 &nbsp;                                | ![][326]<br>[Grumpig]<br>5%    | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
 🌊<br>Surf<br>Lv. 65 - 67              | ![][061]<br>[Poliwhirl]<br>60% | ![][055]<br>[Golduck]<br>40%  | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
-![][old-rod]<br>Old Rod<br>Lv. 10     | ![][129]<br>[Magikarp]<br>65%  | ![][339]<br>[Barboach]<br>35% | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
-![][good-rod]<br>Good Rod<br>Lv. 25   | ![][129]<br>[Magikarp]<br>65%  | ![][339]<br>[Barboach]<br>35% | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
-![][super-rod]<br>Super Rod<br>Lv. 50 | ![][130]<br>[Gyarados]<br>65%  | ![][340]<br>[Whiscash]<br>35% | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
+![][old-rod]<br>Caña Vieja<br>Lv. 10     | ![][129]<br>[Magikarp]<br>65%  | ![][339]<br>[Barboach]<br>35% | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
+![][good-rod]<br>Caña Buena<br>Lv. 25   | ![][129]<br>[Magikarp]<br>65%  | ![][339]<br>[Barboach]<br>35% | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
+![][super-rod]<br>Supercaña<br>Lv. 50 | ![][130]<br>[Gyarados]<br>65%  | ![][340]<br>[Whiscash]<br>35% | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
 
 [Raticate]: ../../pokemons/020/
 [Fearow]: ../../pokemons/022/

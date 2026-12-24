@@ -1,14 +1,14 @@
-# Pokémon League
+# Liga Pokémon {: #pokemon-league }
 
 !!! note
-    There are trainer on this route. You can find out more [here](../../trainer_changes/pokemon_league/).
+    En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/pokemon_league/).
 
 Area                                  | Pokémon                         | &nbsp;                        | &nbsp;
 ---                                   | ---                             | ---                           | ---
 🌊<br>Surf<br>Lv. 50 - 60              | ![][073]<br>[Tentacruel]<br>60% | ![][279]<br>[Pelipper]<br>30% | ![][226]<br>[Mantine]<br>10%
-![][old-rod]<br>Old Rod<br>Lv. 10     | ![][129]<br>[Magikarp]<br>60%   | ![][370]<br>[Luvdisc]<br>30%  | ![][222]<br>[Corsola]<br>10%
-![][good-rod]<br>Good Rod<br>Lv. 25   | ![][129]<br>[Magikarp]<br>60%   | ![][370]<br>[Luvdisc]<br>30%  | ![][222]<br>[Corsola]<br>10%
-![][super-rod]<br>Super Rod<br>Lv. 50 | ![][130]<br>[Gyarados]<br>60%   | ![][370]<br>[Luvdisc]<br>30%  | ![][222]<br>[Corsola]<br>10%
+![][old-rod]<br>Caña Vieja<br>Lv. 10     | ![][129]<br>[Magikarp]<br>60%   | ![][370]<br>[Luvdisc]<br>30%  | ![][222]<br>[Corsola]<br>10%
+![][good-rod]<br>Caña Buena<br>Lv. 25   | ![][129]<br>[Magikarp]<br>60%   | ![][370]<br>[Luvdisc]<br>30%  | ![][222]<br>[Corsola]<br>10%
+![][super-rod]<br>Supercaña<br>Lv. 50 | ![][130]<br>[Gyarados]<br>60%   | ![][370]<br>[Luvdisc]<br>30%  | ![][222]<br>[Corsola]<br>10%
 
 [Tentacruel]: ../../pokemons/073/
 [Magikarp]: ../../pokemons/129/

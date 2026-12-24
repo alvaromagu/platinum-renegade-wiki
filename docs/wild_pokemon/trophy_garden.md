@@ -2,11 +2,11 @@
 
 Area                                         | Pokémon                       | &nbsp;                       | &nbsp;                      | &nbsp;                         | &nbsp;                      | &nbsp;
 ---                                          | ---                           | ---                          | ---                         | ---                            | ---                         | ---
-🌅<br>Morning<br>Lv. 24 - 26                  | ![][172]<br>[Pichu]<br>20%    | ![][025]<br>[Pikachu]<br>20% | ![][173]<br>[Cleffa]<br>10% | ![][174]<br>[Igglybuff]<br>10% | ![][175]<br>[Togepi]<br>10% | ![][137]<br>[Porygon]<br>10%
+🌅<br>Mañana<br>Lv. 24 - 26                  | ![][172]<br>[Pichu]<br>20%    | ![][025]<br>[Pikachu]<br>20% | ![][173]<br>[Cleffa]<br>10% | ![][174]<br>[Igglybuff]<br>10% | ![][175]<br>[Togepi]<br>10% | ![][137]<br>[Porygon]<br>10%
 &nbsp;                                       | ![][440]<br>[Happiny]<br>10%  | ![][133]<br>[Eevee]<br>10%   | &nbsp;                      | &nbsp;                         | &nbsp;                      | &nbsp;
-🌞<br>Day<br>Lv. 24 - 26                      | ![][172]<br>[Pichu]<br>20%    | ![][025]<br>[Pikachu]<br>20% | ![][173]<br>[Cleffa]<br>10% | ![][174]<br>[Igglybuff]<br>10% | ![][175]<br>[Togepi]<br>10% | ![][137]<br>[Porygon]<br>10%
+🌞<br>Día<br>Lv. 24 - 26                      | ![][172]<br>[Pichu]<br>20%    | ![][025]<br>[Pikachu]<br>20% | ![][173]<br>[Cleffa]<br>10% | ![][174]<br>[Igglybuff]<br>10% | ![][175]<br>[Togepi]<br>10% | ![][137]<br>[Porygon]<br>10%
 &nbsp;                                       | ![][440]<br>[Happiny]<br>10%  | ![][133]<br>[Eevee]<br>10%   | &nbsp;                      | &nbsp;                         | &nbsp;                      | &nbsp;
-🌙<br>Night<br>Lv. 24 - 26                    | ![][172]<br>[Pichu]<br>20%    | ![][025]<br>[Pikachu]<br>20% | ![][173]<br>[Cleffa]<br>10% | ![][174]<br>[Igglybuff]<br>10% | ![][175]<br>[Togepi]<br>10% | ![][137]<br>[Porygon]<br>10%
+🌙<br>Noche<br>Lv. 24 - 26                    | ![][172]<br>[Pichu]<br>20%    | ![][025]<br>[Pikachu]<br>20% | ![][173]<br>[Cleffa]<br>10% | ![][174]<br>[Igglybuff]<br>10% | ![][175]<br>[Togepi]<br>10% | ![][137]<br>[Porygon]<br>10%
 &nbsp;                                       | ![][440]<br>[Happiny]<br>10%  | ![][133]<br>[Eevee]<br>10%   | &nbsp;                      | &nbsp;                         | &nbsp;                      | &nbsp;
 ![][poke-radar]<br>Poké Radar<br>Lv. 24 - 26 | ![][351]<br>[Castform]<br>22% | &nbsp;                       | &nbsp;                      | &nbsp;                         | &nbsp;                      | &nbsp;
 

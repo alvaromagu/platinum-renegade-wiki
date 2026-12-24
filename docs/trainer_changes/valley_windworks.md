@@ -1,23 +1,23 @@
 # Valley Windworks
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/valley_windworks/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/valley_windworks/).
 
 
-Trainer                       | 1                                 | 2                               | 3                                | 4
+Entrenador                       | 1                                 | 2                               | 3                                | 4
 ---                           | ---                               | ---                             | ---                              | ---
 Galactic Grunt                | ![][261]<br>[Poochyena]<br>Lv. 14 | ![][316]<br>[Gulpin]<br>Lv. 14  | ![][228]<br>[Houndour]<br>Lv. 14 | &nbsp;
 Galactic Grunt                | ![][088]<br>[Grimer]<br>Lv. 15    | ![][109]<br>[Koffing]<br>Lv. 15 | &nbsp;                           | &nbsp;
 Galactic Grunt                | ![][014]<br>[Kakuna]<br>Lv. 14    | ![][204]<br>[Pineco]<br>Lv. 14  | ![][011]<br>[Metapod]<br>Lv. 14  | &nbsp;
 [Commander Mars]<br>![][mars] | ![][041]<br>[Zubat]<br>Lv. 18     | ![][436]<br>[Bronzor]<br>Lv. 18 | ![][193]<br>[Yanma]<br>Lv. 18    | ![][432]<br>[Purugly]<br>Lv. 19
 
-## Commander Mars
+## Comandante Mars {: #commander-mars }
 
-![][mars]                       | Item                              | Nature | Ability     | Moves
+![][mars]                       | Objeto                              | Naturaleza | Habilidad     | Movimientos
 ---                             | ---                               | ---    | ---         | ---
-![][041]<br>[Zubat]<br>Lv. 18   | None                              | Naive  | Inner Focus | <ul><li>Poison Fang</li><li>Wing Attack</li><li>Toxic</li><li>Confuse Ray</li></ul>
+![][041]<br>[Zubat]<br>Lv. 18   | Ninguno                              | Naive  | Inner Focus | <ul><li>Poison Fang</li><li>Wing Attack</li><li>Toxic</li><li>Confuse Ray</li></ul>
 ![][436]<br>[Bronzor]<br>Lv. 18 | ![][sitrus-berry]<br>Sitrus Berry | Brave  | Levitate    | <ul><li>Hypnosis</li><li>Extrasensory</li><li>Gyro Ball</li><li>Confuse Ray</li></ul>
-![][193]<br>[Yanma]<br>Lv. 18   | None                              | Timid  | Speed Boost | <ul><li>Silver Wind</li><li>Air Cutter</li><li>Detect</li><li>Sonic Boom</li></ul>
+![][193]<br>[Yanma]<br>Lv. 18   | Ninguno                              | Timid  | Speed Boost | <ul><li>Silver Wind</li><li>Air Cutter</li><li>Detect</li><li>Sonic Boom</li></ul>
 ![][432]<br>[Purugly]<br>Lv. 19 | ![][sitrus-berry]<br>Sitrus Berry | Jolly  | Thick Fat   | <ul><li>Fake Out</li><li>Hypnosis</li><li>Facade</li><li>Feint Attack</li></ul>
 
 --8<-- "includes/abilities.md"

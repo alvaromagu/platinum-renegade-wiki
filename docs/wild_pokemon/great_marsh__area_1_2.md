@@ -1,14 +1,14 @@
-# Great Marsh ~ Area 1/2
+# Gran Pantano ~ Area 1/2 {: #great-marsh-area-12 }
 
 Area                                  | Pokémon                       | &nbsp;                        | &nbsp;                        | &nbsp;                       | &nbsp;
 ---                                   | ---                           | ---                           | ---                           | ---                          | ---
-🌅<br>Morning<br>Lv. 33 - 36           | ![][400]<br>[Bibarel]<br>30%  | ![][195]<br>[Quagsire]<br>20% | ![][357]<br>[Tropius]<br>20%  | ![][114]<br>[Tangela]<br>20% | ![][455]<br>[Carnivine]<br>10%
-🌞<br>Day<br>Lv. 33 - 36               | ![][400]<br>[Bibarel]<br>30%  | ![][195]<br>[Quagsire]<br>20% | ![][357]<br>[Tropius]<br>20%  | ![][114]<br>[Tangela]<br>20% | ![][455]<br>[Carnivine]<br>10%
-🌙<br>Night<br>Lv. 33 - 36             | ![][400]<br>[Bibarel]<br>30%  | ![][195]<br>[Quagsire]<br>20% | ![][357]<br>[Tropius]<br>20%  | ![][114]<br>[Tangela]<br>20% | ![][455]<br>[Carnivine]<br>10%
+🌅<br>Mañana<br>Lv. 33 - 36           | ![][400]<br>[Bibarel]<br>30%  | ![][195]<br>[Quagsire]<br>20% | ![][357]<br>[Tropius]<br>20%  | ![][114]<br>[Tangela]<br>20% | ![][455]<br>[Carnivine]<br>10%
+🌞<br>Día<br>Lv. 33 - 36               | ![][400]<br>[Bibarel]<br>30%  | ![][195]<br>[Quagsire]<br>20% | ![][357]<br>[Tropius]<br>20%  | ![][114]<br>[Tangela]<br>20% | ![][455]<br>[Carnivine]<br>10%
+🌙<br>Noche<br>Lv. 33 - 36             | ![][400]<br>[Bibarel]<br>30%  | ![][195]<br>[Quagsire]<br>20% | ![][357]<br>[Tropius]<br>20%  | ![][114]<br>[Tangela]<br>20% | ![][455]<br>[Carnivine]<br>10%
 🌊<br>Surf<br>Lv. 20 - 40              | ![][194]<br>[Wooper]<br>90%   | ![][195]<br>[Quagsire]<br>10% | &nbsp;                        | &nbsp;                       | &nbsp;
-![][old-rod]<br>Old Rod<br>Lv. 10     | ![][129]<br>[Magikarp]<br>60% | ![][339]<br>[Barboach]<br>30% | ![][318]<br>[Carvanha]<br>10% | &nbsp;                       | &nbsp;
-![][good-rod]<br>Good Rod<br>Lv. 25   | ![][129]<br>[Magikarp]<br>60% | ![][339]<br>[Barboach]<br>30% | ![][318]<br>[Carvanha]<br>10% | &nbsp;                       | &nbsp;
-![][super-rod]<br>Super Rod<br>Lv. 50 | ![][130]<br>[Gyarados]<br>60% | ![][340]<br>[Whiscash]<br>30% | ![][319]<br>[Sharpedo]<br>10% | &nbsp;                       | &nbsp;
+![][old-rod]<br>Caña Vieja<br>Lv. 10     | ![][129]<br>[Magikarp]<br>60% | ![][339]<br>[Barboach]<br>30% | ![][318]<br>[Carvanha]<br>10% | &nbsp;                       | &nbsp;
+![][good-rod]<br>Caña Buena<br>Lv. 25   | ![][129]<br>[Magikarp]<br>60% | ![][339]<br>[Barboach]<br>30% | ![][318]<br>[Carvanha]<br>10% | &nbsp;                       | &nbsp;
+![][super-rod]<br>Supercaña<br>Lv. 50 | ![][130]<br>[Gyarados]<br>60% | ![][340]<br>[Whiscash]<br>30% | ![][319]<br>[Sharpedo]<br>10% | &nbsp;                       | &nbsp;
 
 [Tangela]: ../../pokemons/114/
 [Magikarp]: ../../pokemons/129/

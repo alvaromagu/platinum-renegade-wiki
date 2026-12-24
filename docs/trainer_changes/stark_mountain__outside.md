@@ -1,6 +1,6 @@
 # Stark Mountain ~ Outside
 
-Trainer             | 1
+Entrenador             | 1
 ---                 | ---
 Dragon Tamer Darien | ![][149]<br>[Dragonite]<br>Lv. 78
 

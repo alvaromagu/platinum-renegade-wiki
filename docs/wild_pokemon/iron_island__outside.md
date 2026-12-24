@@ -3,9 +3,9 @@
 Area                                  | Pokémon                       | &nbsp;                         | &nbsp;                        | &nbsp;
 ---                                   | ---                           | ---                            | ---                           | ---
 🌊<br>Surf<br>Lv. 30 - 45              | ![][278]<br>[Wingull]<br>60%  | ![][072]<br>[Tentacool]<br>30% | ![][279]<br>[Pelipper]<br>5%  | ![][073]<br>[Tentacruel]<br>5%
-![][old-rod]<br>Old Rod<br>Lv. 10     | ![][129]<br>[Magikarp]<br>60% | ![][456]<br>[Finneon]<br>30%   | ![][211]<br>[Qwilfish]<br>10% | &nbsp;
-![][good-rod]<br>Good Rod<br>Lv. 25   | ![][129]<br>[Magikarp]<br>60% | ![][456]<br>[Finneon]<br>30%   | ![][211]<br>[Qwilfish]<br>10% | &nbsp;
-![][super-rod]<br>Super Rod<br>Lv. 50 | ![][130]<br>[Gyarados]<br>60% | ![][457]<br>[Lumineon]<br>30%  | ![][211]<br>[Qwilfish]<br>10% | &nbsp;
+![][old-rod]<br>Caña Vieja<br>Lv. 10     | ![][129]<br>[Magikarp]<br>60% | ![][456]<br>[Finneon]<br>30%   | ![][211]<br>[Qwilfish]<br>10% | &nbsp;
+![][good-rod]<br>Caña Buena<br>Lv. 25   | ![][129]<br>[Magikarp]<br>60% | ![][456]<br>[Finneon]<br>30%   | ![][211]<br>[Qwilfish]<br>10% | &nbsp;
+![][super-rod]<br>Supercaña<br>Lv. 50 | ![][130]<br>[Gyarados]<br>60% | ![][457]<br>[Lumineon]<br>30%  | ![][211]<br>[Qwilfish]<br>10% | &nbsp;
 
 [Tentacool]: ../../pokemons/072/
 [Tentacruel]: ../../pokemons/073/

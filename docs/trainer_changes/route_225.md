@@ -1,10 +1,10 @@
-# Route 225
+# Ruta 225 {: #route-225 }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_225/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_225/).
 
 
-Trainer                                      | 1                                  | 2                                | 3                                  | 4                                 | 5                               | 6
+Entrenador                                      | 1                                  | 2                                | 3                                  | 4                                 | 5                               | 6
 ---                                          | ---                                | ---                              | ---                                | ---                               | ---                             | ---
 :repeat: [Ace Trainer Rodolfo](#rematches)   | ![][121]<br>[Starmie]<br>Lv. 73    | ![][212]<br>[Scizor]<br>Lv. 73   | ![][254]<br>[Sceptile]<br>Lv. 73   | ![][038]<br>[Ninetales]<br>Lv. 73 | &nbsp;                          | &nbsp;
 :repeat: [PKMN Ranger Ashlee](#rematches)    | ![][264]<br>[Linoone]<br>Lv. 73    | ![][024]<br>[Arbok]<br>Lv. 73    | ![][012]<br>[Butterfree]<br>Lv. 73 | &nbsp;                            | &nbsp;                          | &nbsp;
@@ -19,9 +19,9 @@ Ace Trainer Quinn                            | ![][127]<br>[Pinsir]<br>Lv. 73   
 ## Ace Trainer Heather
 
 !!! note
-    This trainer needs to be beaten to advance into Stark Mountain
+    Hay que vencer a este entrenador para avanzar en Stark Mountain
 
-![][ace_f_2]                       | Item                              | Nature | Ability           | Moves
+![][ace_f_2]                       | Objeto                              | Naturaleza | Habilidad           | Movimientos
 ---                                | ---                               | ---    | ---               | ---
 ![][279]<br>[Pelipper]<br>Lv. 76   | ![][focus-sash]<br>Focus Sash     | ?      | Drizzle           | <ul><li>Hydro Pump</li><li>Hurricane</li><li>Ice Beam</li><li>Tailwind</li></ul>
 ![][468]<br>[Togekiss]<br>Lv. 76   | ![][expert-belt]<br>Expert Belt   | ?      | Serene Grace      | <ul><li>Hurricane</li><li>Moonblast</li><li>Shadow Ball</li><li>Roost</li></ul>
@@ -30,9 +30,9 @@ Ace Trainer Quinn                            | ![][127]<br>[Pinsir]<br>Lv. 73   
 ![][357]<br>[Tropius]<br>Lv. 76    | ![][leftovers]<br>Leftovers       | ?      | Chlorophyll       | <ul><li>Hurricane</li><li>Energy Ball</li><li>Dragon Pulse</li><li>Roost</li></ul>
 ![][149]<br>[Dragonite]<br>Lv. 77  | ![][white-herb]<br>White Herb     | ?      | Marvel Scale [^1] | <ul><li>Hurricane</li><li>Draco Meteor</li><li>Thunder</li><li>Ice Beam</li></ul>
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                                 | 1                                  | 2                                | 3                                  | 4
+Entrenador                                                 | 1                                  | 2                                | 3                                  | 4
 ---                                                     | ---                                | ---                              | ---                                | ---
 Ace Trainer Rodolfo :material-alpha-s-circle-outline:   | ![][121]<br>[Starmie]<br>Lv. 79    | ![][212]<br>[Scizor]<br>Lv. 79   | ![][254]<br>[Sceptile]<br>Lv. 79   | ![][038]<br>[Ninetales]<br>Lv. 79
 PKMN Ranger Ashlee :material-alpha-s-circle-outline:    | ![][264]<br>[Linoone]<br>Lv. 78    | ![][024]<br>[Arbok]<br>Lv. 78    | ![][012]<br>[Butterfree]<br>Lv. 78 | &nbsp;

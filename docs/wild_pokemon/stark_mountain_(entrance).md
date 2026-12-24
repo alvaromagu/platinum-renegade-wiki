@@ -2,11 +2,11 @@
 
 Area                        | Pokémon                     | &nbsp;                       | &nbsp;                        | &nbsp;                        | &nbsp;                       | &nbsp;
 ---                         | ---                         | ---                          | ---                           | ---                           | ---                          | ---
-🌅<br>Morning<br>Lv. 67 - 69 | ![][042]<br>[Golbat]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][219]<br>[Magcargo]<br>10% | ![][075]<br>[Graveler]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][110]<br>[Weezing]<br>10%
+🌅<br>Mañana<br>Lv. 67 - 69 | ![][042]<br>[Golbat]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][219]<br>[Magcargo]<br>10% | ![][075]<br>[Graveler]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][110]<br>[Weezing]<br>10%
 &nbsp;                      | ![][089]<br>[Muk]<br>10%    | ![][324]<br>[Torkoal]<br>10% | &nbsp;                        | &nbsp;                        | &nbsp;                       | &nbsp;
-🌞<br>Day<br>Lv. 67 - 69     | ![][042]<br>[Golbat]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][219]<br>[Magcargo]<br>10% | ![][075]<br>[Graveler]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][110]<br>[Weezing]<br>10%
+🌞<br>Día<br>Lv. 67 - 69     | ![][042]<br>[Golbat]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][219]<br>[Magcargo]<br>10% | ![][075]<br>[Graveler]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][110]<br>[Weezing]<br>10%
 &nbsp;                      | ![][089]<br>[Muk]<br>10%    | ![][324]<br>[Torkoal]<br>10% | &nbsp;                        | &nbsp;                        | &nbsp;                       | &nbsp;
-🌙<br>Night<br>Lv. 67 - 69   | ![][042]<br>[Golbat]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][219]<br>[Magcargo]<br>10% | ![][075]<br>[Graveler]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][110]<br>[Weezing]<br>10%
+🌙<br>Noche<br>Lv. 67 - 69   | ![][042]<br>[Golbat]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][219]<br>[Magcargo]<br>10% | ![][075]<br>[Graveler]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][110]<br>[Weezing]<br>10%
 &nbsp;                      | ![][089]<br>[Muk]<br>10%    | ![][324]<br>[Torkoal]<br>10% | &nbsp;                        | &nbsp;                        | &nbsp;                       | &nbsp;
 
 [Golbat]: ../../pokemons/042/

@@ -1,10 +1,10 @@
 # Eterna Forest
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/eterna_forest/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/eterna_forest/).
 
 
-Trainer                              | 1                                 | 2                                 | 3                               | 4
+Entrenador                              | 1                                 | 2                                 | 3                               | 4
 ---                                  | ---                               | ---                               | ---                             | ---
 [PKMN Trainer Cheryl]<br>![][cheryl] | ![][425]<br>[Drifloon]<br>Lv. 19  | ![][296]<br>[Makuhita]<br>Lv. 19  | ![][320]<br>[Wailmer]<br>Lv. 19 | ![][113]<br>[Chansey]<br>Lv. 20
 Bug Catcher Jack                     | ![][283]<br>[Surskit]<br>Lv. 16   | ![][046]<br>[Paras]<br>Lv. 16     | ![][048]<br>[Venonat]<br>Lv. 16 | &nbsp;
@@ -18,11 +18,11 @@ Psychic Rachael                      | ![][433]<br>[Chingling]<br>Lv. 18 | ![][3
 
 ## PKMN Trainer Cheryl
 
-![][cheryl]                      | Item                              | Nature  | Ability      | Moves
+![][cheryl]                      | Objeto                              | Naturaleza  | Habilidad      | Movimientos
 ---                              | ---                               | ---     | ---          | ---
 ![][425]<br>[Drifloon]<br>Lv. 19 | ![][sitrus-berry]<br>Sitrus Berry | Modest  | Unburden     | <ul><li>Ominous Wind</li><li>Air Cutter</li><li>Shock Wave</li><li>Swift</li></ul>
-![][296]<br>[Makuhita]<br>Lv. 19 | None                              | Relaxed | Thick Fat    | <ul><li>Knock Off</li><li>Fake Out</li><li>Brick Break</li><li>Bullet Punch</li></ul>
-![][320]<br>[Wailmer]<br>Lv. 19  | None                              | Relaxed | Water Veil   | <ul><li>Water Pulse</li><li>Rock Tomb</li><li>Mist</li><li>Rollout</li></ul>
+![][296]<br>[Makuhita]<br>Lv. 19 | Ninguno                              | Relaxed | Thick Fat    | <ul><li>Knock Off</li><li>Fake Out</li><li>Brick Break</li><li>Bullet Punch</li></ul>
+![][320]<br>[Wailmer]<br>Lv. 19  | Ninguno                              | Relaxed | Water Veil   | <ul><li>Water Pulse</li><li>Rock Tomb</li><li>Mist</li><li>Rollout</li></ul>
 ![][113]<br>[Chansey]<br>Lv. 20  | ![][sitrus-berry]<br>Sitrus Berry | Quiet   | Serene Grace | <ul><li>Hyper Voice</li><li>Soft-Boiled</li><li>Ice Beam</li><li>Thunderbolt</li></ul>
 
 --8<-- "includes/abilities.md"

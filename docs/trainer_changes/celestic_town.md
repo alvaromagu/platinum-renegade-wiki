@@ -1,17 +1,17 @@
 # Celestic Town
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/celestic_town/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/celestic_town/).
 
 
-Trainer                             | 1                                | 2                                 | 3                                 | 4
+Entrenador                             | 1                                | 2                                 | 3                                 | 4
 ---                                 | ---                              | ---                               | ---                               | ---
 Galactic Grunt                      | ![][229]<br>[Houndoom]<br>Lv. 43 | ![][042]<br>[Golbat]<br>Lv. 43    | ![][015]<br>[Beedrill]<br>Lv. 43  | &nbsp;
 [Galactic Boss Cyrus]<br>![][cyrus] | ![][169]<br>[Crobat]<br>Lv. 45   | ![][430]<br>[Honchkrow]<br>Lv. 45 | ![][462]<br>[Magnezone]<br>Lv. 45 | ![][461]<br>[Weavile]<br>Lv. 46
 
-## Galactic Boss Cyrus
+## Jefe Galaxia Cyrus {: #galactic-boss-cyrus }
 
-![][cyrus]                        | Item                              | Nature | Ability         | Moves
+![][cyrus]                        | Objeto                              | Naturaleza | Habilidad         | Movimientos
 ---                               | ---                               | ---    | ---             | ---
 ![][169]<br>[Crobat]<br>Lv. 45    | ![][wise-glasses]<br>Wise Glasses | ?      | Inner Focus     | <ul><li>Sludge Bomb</li><li>Air Slash</li><li>Giga Drain</li><li>Hypnosis</li></ul>
 ![][430]<br>[Honchkrow]<br>Lv. 45 | ![][scope-lens]<br>Scope Lens     | ?      | Super Luck      | <ul><li>Brave Bird</li><li>Night Slash</li><li>Swagger</li><li>Torment</li></ul>
@@ -20,11 +20,11 @@ Galactic Grunt                      | ![][229]<br>[Houndoom]<br>Lv. 43 | ![][042
 
 
 
-## Master Trainer
+## Maestro de tipo {: #master-trainer }
 
-Ace Trainer Grayson<br>![][ace_m] | Item | Nature | Ability | Moves
+Ace Trainer Grayson<br>![][ace_m] | Objeto | Naturaleza | Habilidad | Movimientos
 ---                               | ---  | ---    | ---     | ---
-![][445]<br>[Garchomp]<br>Lv. 85  | None | ?      | ?       | <ul><li>Outrage</li><li>Earthquake</li><li>-</li><li>-</li></ul>
+![][445]<br>[Garchomp]<br>Lv. 85  | Ninguno | ?      | ?       | <ul><li>Outrage</li><li>Earthquake</li><li>-</li><li>-</li></ul>
 
 --8<-- "includes/abilities.md"
 

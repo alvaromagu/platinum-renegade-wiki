@@ -1,18 +1,18 @@
-# Route 204 ~ North
+# Ruta 204 ~ North {: #route-204-north }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_204__north/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_204__north/).
 
 
-Trainer                                    | 1                               | 2                                  | 3
+Entrenador                                    | 1                               | 2                                  | 3
 ---                                        | ---                             | ---                                | ---
 Aroma Lady Taylor                          | ![][420]<br>[Cherubi]<br>Lv. 13 | ![][187]<br>[Hoppip]<br>Lv. 13     | ![][285]<br>[Shroomish]<br>Lv. 13
 :repeat: [Bug Catcher Brandon](#rematches) | ![][265]<br>[Wurmple]<br>Lv. 14 | ![][402]<br>[Kricketune]<br>Lv. 14 | &nbsp;
 Twins Liv & Liz                            | ![][311]<br>[Plusle]<br>Lv. 15  | ![][312]<br>[Minun]<br>Lv. 15      | &nbsp;
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                                 | 1                              | 2                                  | 3
+Entrenador                                                 | 1                              | 2                                  | 3
 ---                                                     | ---                            | ---                                | ---
 Bug Catcher Brandon :material-numeric-3-circle-outline: | ![][269]<br>[Dustox]<br>Lv. 27 | ![][402]<br>[Kricketune]<br>Lv. 27 | &nbsp;
 Bug Catcher Brandon :material-numeric-5-circle-outline: | ![][269]<br>[Dustox]<br>Lv. 38 | ![][402]<br>[Kricketune]<br>Lv. 38 | ![][123]<br>[Scyther]<br>Lv. 38

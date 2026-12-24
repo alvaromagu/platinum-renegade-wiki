@@ -1,14 +1,14 @@
 # Oreburgh Gym
 
-Trainer                      | 1                                | 2                               | 3                               | 4                            | 5                                | 6
+Entrenador                      | 1                                | 2                               | 3                               | 4                            | 5                                | 6
 ---                          | ---                              | ---                             | ---                             | ---                          | ---                              | ---
 Youngster Jonathon           | ![][111]<br>[Rhyhorn]<br>Lv. 13  | ![][138]<br>[Omanyte]<br>Lv. 13 | ![][140]<br>[Kabuto]<br>Lv. 13  | &nbsp;                       | &nbsp;                           | &nbsp;
 Youngster Darius             | ![][304]<br>[Aron]<br>Lv. 13     | ![][347]<br>[Anorith]<br>Lv. 13 | ![][345]<br>[Lileep]<br>Lv. 13  | &nbsp;                       | &nbsp;                           | &nbsp;
 [Leader Roark]<br>![][roark] | ![][299]<br>[Nosepass]<br>Lv. 15 | ![][438]<br>[Bonsly]<br>Lv. 15  | ![][074]<br>[Geodude]<br>Lv. 15 | ![][095]<br>[Onix]<br>Lv. 15 | ![][246]<br>[Larvitar]<br>Lv. 15 | ![][408]<br>[Cranidos]<br>Lv. 16
 
-## Leader Roark
+## Líder Roark {: #leader-roark }
 
-![][roark]                       | Item                              | Nature  | Ability        | Moves
+![][roark]                       | Objeto                              | Naturaleza  | Habilidad        | Movimientos
 ---                              | ---                               | ---     | ---            | ---
 ![][299]<br>[Nosepass]<br>Lv. 15 | ![][smooth-rock]<br>Smooth Rock   | Modest  | Sturdy         | <ul><li>Stealth Rock</li><li>Sandstorm</li><li>Thunder Wave</li><li>Shock Wave</li></ul>
 ![][438]<br>[Bonsly]<br>Lv. 15   | ![][rindo-berry]<br>Rindo Berry   | Impish  | Rock Head      | <ul><li>Stealth Rock</li><li>Brick Break</li><li>Rollout</li><li>Defense Curl</li></ul>

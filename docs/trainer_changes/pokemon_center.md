@@ -1,6 +1,6 @@
 # Pokémon Center
 
-Trainer                                                     | 1                                  | 2                                 | 3
+Entrenador                                                     | 1                                  | 2                                 | 3
 ---                                                         | ---                                | ---                               | ---
 Reporter Kinsey                                             | ![][425]<br>[Drifloon]<br>Lv. 10   | ![][403]<br>[Shinx]<br>Lv. 10     | &nbsp;
 Reporter Kinsey :material-numeric-3-circle-outline:         | ![][425]<br>[Drifloon]<br>Lv. 30   | ![][404]<br>[Luxio]<br>Lv. 30     | &nbsp;

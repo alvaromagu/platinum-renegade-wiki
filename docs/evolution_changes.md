@@ -1,10 +1,10 @@
-# Evolution Changes
+# Cambios de evolución {: #evolution-changes }
 
-## Item Interaction Changes
+## Cambios en el uso de objetos {: #Item_Interaction_Changes }
 
-Evolution-Item in this context means the item can be used exactly like an evolution stone (e.g. a Fire Stone). See [here](item_changes.md#Modified_Items) to see which Items are effected.
+En este contexto, «objeto evolutivo» significa que se usa igual que una piedra evolutiva (p. ej., una Fire Stone). Mira [aquí](item_changes.md#Modified_Items) qué objetos cambian.
 
-Base-Pokémon             | Evolution-Item                        | Evolved-Pokemon
+Pokémon base             | Objeto evolutivo                        | Pokémon evolucionado
 ---                      | ---                                   | ---
 ![][061]<br>[Poliwhirl]  | ![][kings-rock]<br>King's Rock        | ![][186]<br>[Politoed]
 ![][079]<br>[Slowpoke]   | ![][kings-rock]<br>King's Rock        | ![][199]<br>[Slowking]
@@ -22,11 +22,11 @@ Base-Pokémon             | Evolution-Item                        | Evolved-Poke
 ![][366]<br>[Clamperl]   | ![][deep-sea-tooth]<br>Deep Sea Scale | ![][368]<br>[Gorebyss]
 
 
-## Level Changes
+## Cambios de nivel {: #level-changes }
 
-Some Pokemon now evolve at a different level.
+Algunos Pokémon evolucionan ahora a otro nivel.
 
-Base-Pokémon           | Evolution-Level | Evolved-Pokemon
+Pokémon base           | Nivel de evolución | Pokémon evolucionado
 ---                    | ---             | ---
 ![][077]<br>[Ponyta]   | 35              | ![][078]<br>[Rapidash]
 ![][079]<br>[Slowpoke] | 33              | ![][080]<br>[Slowbro]
@@ -53,11 +53,11 @@ Base-Pokémon           | Evolution-Level | Evolved-Pokemon
 ![][451]<br>[Skorupi]  | 30              | ![][452]<br>[Drapion]
 ![][453]<br>[Croagunk] | 33              | ![][454]<br>[Toxicroak]
 
-## Method Changes
+## Cambios de método {: #method-changes }
 
-Some Pokémon now evolve through a different method.
+Algunos Pokémon evolucionan ahora con otro método.
 
-Base-Pokémon            | Evolution-Method                  | Evolved-Pokemon
+Pokémon base            | Método de evolución                  | Pokémon evolucionado
 ---                     | ---                               | ---
 ![][064]<br>[Kadabra]   | 36                                | ![][065]<br>[Alakazam]
 ![][067]<br>[Machoke]   | 36                                | ![][068]<br>[Machamp]
@@ -68,9 +68,9 @@ Base-Pokémon            | Evolution-Method                  | Evolved-Pokemon
 ![][133]<br>[Eevee]     | ![][leaf-stone]<br>Leaf Stone     | ![][470]<br>[Leafeon]
 ![][133]<br>[Eevee]     | -<br>Ice Stone                    | ![][471]<br>[Glaceon]
 ![][349]<br>[Feebas]    | ![][prism-scale]<br>Prism Scale   | ![][350]<br>[Milotic]
-![][406]<br>[Budew]     | when happy regardless of the time | ![][315]<br>[Roselia]
-![][433]<br>[Chingling] | when happy regardless of the time | ![][358]<br>[Chimecho]
-![][447]<br>[Riolu]     | when happy regardless of the time | ![][448]<br>[Lucario]
+![][406]<br>[Budew]     | por felicidad, a cualquier hora | ![][315]<br>[Roselia]
+![][433]<br>[Chingling] | por felicidad, a cualquier hora | ![][358]<br>[Chimecho]
+![][447]<br>[Riolu]     | por felicidad, a cualquier hora | ![][448]<br>[Lucario]
 
 [Poliwhirl]: ../pokemons/061/
 [Kadabra]: ../pokemons/064/

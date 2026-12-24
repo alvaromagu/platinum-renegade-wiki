@@ -1,10 +1,10 @@
-# Route 205 ~ South
+# Ruta 205 ~ South {: #route-205-south }
 
 !!! note
-    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_205__south/).
+    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_205__south/).
 
 
-Trainer                                     | 1                                 | 2                                 | 3
+Entrenador                                     | 1                                 | 2                                 | 3
 ---                                         | ---                               | ---                               | ---
 Hiker Daniel                                | ![][050]<br>[Diglett]<br>Lv. 15   | ![][410]<br>[Shieldon]<br>Lv. 15  | ![][322]<br>[Numel]<br>Lv. 15
 :repeat: [Aroma Lady Elizabeth](#rematches) | ![][152]<br>[Chikorita]<br>Lv. 16 | ![][001]<br>[Bulbasaur]<br>Lv. 16 | &nbsp;
@@ -15,9 +15,9 @@ Battle Girl Kelsey                          | ![][066]<br>[Machop]<br>Lv. 16    
 :repeat: [Picnicker Karina](#rematches)     | ![][393]<br>[Piplup]<br>Lv. 16    | ![][390]<br>[Chimchar]<br>Lv. 16  | &nbsp;
 :repeat: [Camper Zackary](#rematches)       | ![][190]<br>[Aipom]<br>Lv. 15     | ![][287]<br>[Slakoth]<br>Lv. 15   | ![][276]<br>[Taillow]<br>Lv. 15
 
-## Rematches
+## Revanchas {: #rematches }
 
-Trainer                                                  | 1                                | 2                                 | 3
+Entrenador                                                  | 1                                | 2                                 | 3
 ---                                                      | ---                              | ---                               | ---
 Aroma Lady Elizabeth :material-numeric-3-circle-outline: | ![][153]<br>[Bayleef]<br>Lv. 27  | ![][002]<br>[Ivysaur]<br>Lv. 27   | &nbsp;
 Aroma Lady Elizabeth :material-numeric-5-circle-outline: | ![][154]<br>[Meganium]<br>Lv. 39 | ![][003]<br>[Venusaur]<br>Lv. 39  | &nbsp;

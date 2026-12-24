@@ -1,54 +1,54 @@
-# Trade Changes
+# Cambios de intercambios {: #trade-changes }
 
-## General Changes
-- Each of the four trades has been modified to accept different Pokémon.
-- The trade that was previously in Snowpoint City has been moved to Floaroma Town.
-- The mechanic that causes traded Pokémon to not listen to you without certain badges has been removed. Traded Pokémon will now always listen to your commands.
+## Cambios generales {: #general-changes }
+- Los cuatro intercambios aceptan ahora Pokémon distintos.
+- El intercambio de Snowpoint City se ha movido a Floaroma Town.
+- Se ha quitado la mecánica por la que los Pokémon intercambiados no obedecen sin ciertas medallas. Ahora siempre te harán caso.
 
 ## Oreburgh City
 ![][077] ![][363]
 
-You will be asked for a [Ponyta] in exchange for a [Spheal].
+Te pedirán un [Ponyta] a cambio de un [Spheal].
 
-Gaia the Spheal | Stats
+Gaia the Spheal | Características
 ---             | ---
-Item            | ![][never-melt-ice] Never-Melt Ice
+Objeto            | ![][never-melt-ice] Never-Melt Ice
 IVs             | 31 HP / 31 Atk / 15 Def / 31 SAtk / 15 SDef / 15 Spd
-Nature          | Quiet
+Naturaleza          | Quiet
 
 
 ## Floaroma Town
 ![][420] ![][451]
 
-You will be asked for a [Cherubi] in exchange for a [Skorupi].
+Te pedirán un [Cherubi] a cambio de un [Skorupi].
 
-Spike the Skorupi | Stats
+Spike the Skorupi | Características
 ---               | ---
-Item              | ![][poison-barb] Poison Barb
+Objeto              | ![][poison-barb] Poison Barb
 IVs               | 15 HP / 31 Atk / 31 Def / 15 SAtk / 15 SDef / 31 Spd
-Nature            | Jolly
+Naturaleza            | Jolly
 
 ## Eterna City
 ![][361] ![][441]
 
-You will be asked for a [Snorunt] in exchange for a [Chatot].
+Te pedirán un [Snorunt] a cambio de un [Chatot].
 
-Macaw the Chatot | Stats
+Macaw the Chatot | Características
 ---              | ---
-Item             | ![][sharp-beak] Sharp Beak
+Objeto             | ![][sharp-beak] Sharp Beak
 IVs              | 15 HP / 15 Atk / 15 Def / 31 SAtk / 31 SDef / 31 Spd
-Nature           | Modest
+Naturaleza           | Modest
 
-## Route 226
+## Ruta 226 {: #route-226 }
 ![][129] ![][129]
 
-You will be asked for a [Magikarp] in exchange for a (German) [Magikarp].
+Te pedirán un [Magikarp] a cambio de un [Magikarp] (alemán).
 
-Foppa the Magikarp | Stats
+Foppa the Magikarp | Características
 ---                | ---
-Item               | ![][starf-berry] Starf Berry
+Objeto               | ![][starf-berry] Starf Berry
 IVs                | 31 HP / 31 Atk / 31 Def / 31 SAtk / 31 SDef / 31 Spd
-Nature             | Adamant
+Naturaleza             | Adamant
 
 [Ponyta]: ../pokemons/077/
 [Magikarp]: ../pokemons/129/
