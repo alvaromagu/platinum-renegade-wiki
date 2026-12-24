@@ -14,10 +14,10 @@ Los Pokémon que en Ultra Sun y Ultra Moon pueden llevar un objeto que no existe
 
 Pokémon salvaje            | prob. de llevarlo              | Objeto
 ---                     | ---                         | ---
-![][222]<br>[Corsola]   | has a 5% chance to hold a   | ![][hard-stone]<br>Hard Stone
-![][279]<br>[Pelipper]  | has a 5% chance to hold a   | ![][lucky-egg]<br>Lucky Egg
-![][359]<br>[Absol]     | has a 5% chance to hold a   | ![][life-orb]<br>Life Orb
-![][442]<br>[Spiritomb] | has a 100% chance to hold a | ![][smoke-ball]<br>Smoke Ball
+![][222]<br>[Corsola]   | has a 5% chance to hold a   | ![][hard-stone]<br>Piedra Dura
+![][279]<br>[Pelipper]  | has a 5% chance to hold a   | ![][lucky-egg]<br>Huevo Suerte
+![][359]<br>[Absol]     | has a 5% chance to hold a   | ![][life-orb]<br>Vidasfera
+![][442]<br>[Spiritomb] | has a 100% chance to hold a | ![][smoke-ball]<br>Bola de Humo
 
 
 ## Otros cambios
@@ -35,7 +35,7 @@ Pokémon salvaje            | prob. de llevarlo              | Objeto
 
 - Los cambios de repertorio, como aprender por nivel o MT movimientos que antes no podían, también están en ambas versiones.
 
-- Aquí también se indica la compatibilidad con las nuevas MT (Bug Buzz, Hurricane).
+- Aquí también se indica la compatibilidad con las nuevas MT (Zumbido, Vendaval).
 
 - Los movimientos que un Pokémon no podía aprender antes llevan[^1] al lado.
 

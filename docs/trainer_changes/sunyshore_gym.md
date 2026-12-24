@@ -1,27 +1,27 @@
-# Sunyshore Gym
+# Gimnasio de Ciudad Marina {: #sunyshore-gym }
 
 Entrenador                          | 1                                  | 2                                 | 3                                       | 4                                       | 5                              | 6
 ---                              | ---                                | ---                               | ---                                     | ---                                     | ---                            | ---
-School Kid Tiera                 | ![][311]<br>[Plusle]<br>Lv. 56     | ![][312]<br>[Minun]<br>Lv. 56     | ![][417]<br>[Pachirisu]<br>Lv. 59       | &nbsp;                                  | &nbsp;                         | &nbsp;
-School Kid Forrest               | ![][239]<br>[Elekid]<br>Lv. 56     | ![][239]<br>[Elekid]<br>Lv. 56    | ![][125]<br>[Electabuzz]<br>Lv. 59      | &nbsp;                                  | &nbsp;                         | &nbsp;
-Guitarist Jerry                  | ![][125]<br>[Electabuzz]<br>Lv. 60 | ![][405]<br>[Luxray]<br>Lv. 60    | &nbsp;                                  | &nbsp;                                  | &nbsp;                         | &nbsp;
-Poké Kid Meghan                  | ![][172]<br>[Pichu]<br>Lv. 56      | ![][172]<br>[Pichu]<br>Lv. 56     | ![][025]<br>[Pikachu]<br>Lv. 59         | &nbsp;                                  | &nbsp;                         | &nbsp;
-Guitarist Lonnie                 | ![][125]<br>[Electabuzz]<br>Lv. 60 | ![][101]<br>[Electrode]<br>Lv. 60 | &nbsp;                                  | &nbsp;                                  | &nbsp;                         | &nbsp;
-Ace Trainer Destiny              | ![][026]<br>[Raichu]<br>Lv. 60     | ![][171]<br>[Lanturn]<br>Lv. 60   | ![][135]<br>[Jolteon]<br>Lv. 60         | ![][405]<br>[Luxray]<br>Lv. 60          | &nbsp;                         | &nbsp;
-Guitarist Preston                | ![][125]<br>[Electabuzz]<br>Lv. 60 | ![][462]<br>[Magnezone]<br>Lv. 60 | &nbsp;                                  | &nbsp;                                  | &nbsp;                         | &nbsp;
-Ace Trainer Zachery              | ![][181]<br>[Ampharos]<br>Lv. 60   | ![][462]<br>[Magnezone]<br>Lv. 60 | ![][310]<br>[Manectric]<br>Lv. 60       | ![][101]<br>[Electrode]<br>Lv. 60       | &nbsp;                         | &nbsp;
-[Leader Volkner]<br>![][volkner] | ![][135]<br>[Jolteon]<br>Lv. 61    | ![][026]<br>[Raichu]<br>Lv. 61    | ![][479-wash]<br>[Wash Rotom]<br>Lv. 61 | ![][479-heat]<br>[Heat Rotom]<br>Lv. 61 | ![][405]<br>[Luxray]<br>Lv. 61 | ![][466]<br>[Electivire]<br>Lv. 62
+Escolar Tiera                 | ![][311]<br>[Plusle]<br>Nv. 56     | ![][312]<br>[Minun]<br>Nv. 56     | ![][417]<br>[Pachirisu]<br>Nv. 59       | &nbsp;                                  | &nbsp;                         | &nbsp;
+Escolar Forrest               | ![][239]<br>[Elekid]<br>Nv. 56     | ![][239]<br>[Elekid]<br>Nv. 56    | ![][125]<br>[Electabuzz]<br>Nv. 59      | &nbsp;                                  | &nbsp;                         | &nbsp;
+Guitarrista Jerry                  | ![][125]<br>[Electabuzz]<br>Nv. 60 | ![][405]<br>[Luxray]<br>Nv. 60    | &nbsp;                                  | &nbsp;                                  | &nbsp;                         | &nbsp;
+Niña Pokémon Meghan                  | ![][172]<br>[Pichu]<br>Nv. 56      | ![][172]<br>[Pichu]<br>Nv. 56     | ![][025]<br>[Pikachu]<br>Nv. 59         | &nbsp;                                  | &nbsp;                         | &nbsp;
+Guitarrista Lonnie                 | ![][125]<br>[Electabuzz]<br>Nv. 60 | ![][101]<br>[Electrode]<br>Nv. 60 | &nbsp;                                  | &nbsp;                                  | &nbsp;                         | &nbsp;
+Entrenador guay Destiny              | ![][026]<br>[Raichu]<br>Nv. 60     | ![][171]<br>[Lanturn]<br>Nv. 60   | ![][135]<br>[Jolteon]<br>Nv. 60         | ![][405]<br>[Luxray]<br>Nv. 60          | &nbsp;                         | &nbsp;
+Guitarrista Preston                | ![][125]<br>[Electabuzz]<br>Nv. 60 | ![][462]<br>[Magnezone]<br>Nv. 60 | &nbsp;                                  | &nbsp;                                  | &nbsp;                         | &nbsp;
+Entrenador guay Zachery              | ![][181]<br>[Ampharos]<br>Nv. 60   | ![][462]<br>[Magnezone]<br>Nv. 60 | ![][310]<br>[Manectric]<br>Nv. 60       | ![][101]<br>[Electrode]<br>Nv. 60       | &nbsp;                         | &nbsp;
+[Líder Lectro]<br>![][volkner] | ![][135]<br>[Jolteon]<br>Nv. 61    | ![][026]<br>[Raichu]<br>Nv. 61    | ![][479-wash]<br>[Wash Rotom]<br>Nv. 61 | ![][479-heat]<br>[Heat Rotom]<br>Nv. 61 | ![][405]<br>[Luxray]<br>Nv. 61 | ![][466]<br>[Electivire]<br>Nv. 62
 
-## Líder Volkner {: #leader-volkner }
+## Líder Lectro {: #leader-volkner }
 
 ![][volkner]                            | Objeto                              | Naturaleza  | Habilidad     | Movimientos
 ---                                     | ---                               | ---     | ---         | ---
-![][135]<br>[Jolteon]<br>Lv. 61         | ![][focus-sash]<br>Focus Sash     | Naive   | Static      | <ul><li>Thunderbolt</li><li>Shadow Ball</li><li>Grass Knot</li><li>Thunder Wave</li></ul>
-![][026]<br>[Raichu]<br>Lv. 61          | ![][expert-belt]<br>Expert Belt   | Timid   | Static      | <ul><li>Thunderbolt</li><li>Grass Knot</li><li>Focus Blast</li><li>Surf</li></ul>
-![][479-wash]<br>[Wash Rotom]<br>Lv. 61 | ![][sitrus-berry]<br>Sitrus Berry | Modest  | Levitate    | <ul><li>Thunderbolt</li><li>Hydro Pump</li><li>Shadow Ball</li><li>Thunder Wave</li></ul>
-![][479-heat]<br>[Heat Rotom]<br>Lv. 61 | ![][white-herb]<br>White Herb     | Modest  | Levitate    | <ul><li>Thunderbolt</li><li>Overheat</li><li>Shadow Ball</li><li>Will-O-Wisp</li></ul>
-![][405]<br>[Luxray]<br>Lv. 61          | ![][choice-band]<br>Choice Band   | Naughty | Intimidate  | <ul><li>Wild Charge</li><li>Crunch</li><li>Ice Fang</li><li>Fire Fang</li></ul>
-![][466]<br>[Electivire]<br>Lv. 62      | ![][life-orb]<br>Life Orb         | Jolly   | Motor Drive | <ul><li>Wild Charge</li><li>Close Combat</li><li>Ice Punch</li><li>Earthquake</li></ul>
+![][135]<br>[Jolteon]<br>Nv. 61         | ![][focus-sash]<br>Banda Aguante     | Ingenua   | Electricidad Estática      | <ul><li>Rayo</li><li>Bola Sombra</li><li>Hierba Lazo</li><li>Onda Trueno</li></ul>
+![][026]<br>[Raichu]<br>Nv. 61          | ![][expert-belt]<br>Cinta Experto   | Miedosa   | Electricidad Estática      | <ul><li>Rayo</li><li>Hierba Lazo</li><li>Onda Certera</li><li>Surf</li></ul>
+![][479-wash]<br>[Wash Rotom]<br>Nv. 61 | ![][sitrus-berry]<br>Baya Zidra | Modesta  | Levitación    | <ul><li>Rayo</li><li>Hidrobomba</li><li>Bola Sombra</li><li>Onda Trueno</li></ul>
+![][479-heat]<br>[Heat Rotom]<br>Nv. 61 | ![][white-herb]<br>Hierba Blanca     | Modesta  | Levitación    | <ul><li>Rayo</li><li>Sofoco</li><li>Bola Sombra</li><li>Fuego Fatuo</li></ul>
+![][405]<br>[Luxray]<br>Nv. 61          | ![][choice-band]<br>Cinta Elección   | Pícara | Intimidación  | <ul><li>Voltio Cruel</li><li>Triturar</li><li>Colmillo Hielo</li><li>Colmillo Ígneo</li></ul>
+![][466]<br>[Electivire]<br>Nv. 62      | ![][life-orb]<br>Vidasfera         | Alegre   | Electromotor | <ul><li>Voltio Cruel</li><li>A Bocajarro</li><li>Puño Hielo</li><li>Terremoto</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -29,7 +29,7 @@ Ace Trainer Zachery              | ![][181]<br>[Ampharos]<br>Lv. 60   | ![][462]
 
 --8<-- "includes/natures.md"
 
-[Leader Volkner]: #leader-volkner
+[Líder Lectro]: #leader-volkner
 [Wash Rotom]: ../../pokemons/479/#wash-rotom
 [Heat Rotom]: ../../pokemons/479/#heat-rotom
 [Pikachu]: ../../pokemons/025/

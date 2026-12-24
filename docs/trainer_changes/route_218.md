@@ -1,22 +1,22 @@
 # Ruta 218 {: #route-218 }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_218/).
 
 
 Entrenador                                 | 1                                  | 2                                | 3
 ---                                     | ---                                | ---                              | ---
-:repeat: [Fisherman Miguel](#rematches) | ![][367]<br>[Huntail]<br>Lv. 44    | ![][368]<br>[Gorebyss]<br>Lv. 44 | &nbsp;
-Fisherman Luc                           | ![][342]<br>[Crawdaunt]<br>Lv. 45  | &nbsp;                           | &nbsp;
-Sailor Skyler                           | ![][139]<br>[Omastar]<br>Lv. 43    | ![][141]<br>[Kabutops]<br>Lv. 43 | ![][369]<br>[Relicanth]<br>Lv. 43
-:repeat: [Guitarist Tony](#rematches)   | ![][402]<br>[Kricketune]<br>Lv. 44 | ![][295]<br>[Exploud]<br>Lv. 44  | &nbsp;
+:repeat: [Pescador Miguel](#rematches) | ![][367]<br>[Huntail]<br>Nv. 44    | ![][368]<br>[Gorebyss]<br>Nv. 44 | &nbsp;
+Pescador Luc                           | ![][342]<br>[Crawdaunt]<br>Nv. 45  | &nbsp;                           | &nbsp;
+Marinero Skyler                           | ![][139]<br>[Omastar]<br>Nv. 43    | ![][141]<br>[Kabutops]<br>Nv. 43 | ![][369]<br>[Relicanth]<br>Nv. 43
+:repeat: [Guitarrista Tony](#rematches)   | ![][402]<br>[Kricketune]<br>Nv. 44 | ![][295]<br>[Exploud]<br>Nv. 44  | &nbsp;
 
 ## Revanchas {: #rematches }
 
 Entrenador                                            | 1                                  | 2                               | 3
 ---                                                | ---                                | ---                             | ---
-Fisherman Miguel :material-alpha-c-circle-outline: | ![][366]<br>[Clamperl]<br>Lv. 70   | ![][367]<br>[Huntail]<br>Lv. 70 | ![][368]<br>[Gorebyss]<br>Lv. 70
-Guitarist Tony :material-alpha-c-circle-outline:   | ![][402]<br>[Kricketune]<br>Lv. 71 | ![][295]<br>[Exploud]<br>Lv. 71 | &nbsp;
+Pescador Miguel :material-alpha-c-circle-outline: | ![][366]<br>[Clamperl]<br>Nv. 70   | ![][367]<br>[Huntail]<br>Nv. 70 | ![][368]<br>[Gorebyss]<br>Nv. 70
+Guitarrista Tony :material-alpha-c-circle-outline:   | ![][402]<br>[Kricketune]<br>Nv. 71 | ![][295]<br>[Exploud]<br>Nv. 71 | &nbsp;
 
 [Omastar]: ../../pokemons/139/
 [Kabutops]: ../../pokemons/141/

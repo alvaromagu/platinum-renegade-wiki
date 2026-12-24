@@ -1,17 +1,17 @@
-# Veilstone City
+# Ciudad Rocavelo {: #veilstone-city }
 
 Entrenador             | 1                                 | 2                               | 3                                | 4
 ---                 | ---                               | ---                             | ---                              | ---
-Dragon Tamer Nils   | ![][148]<br>[Dragonair]<br>Lv. 35 | ![][372]<br>[Shelgon]<br>Lv. 35 | ![][329]<br>[Vibrava]<br>Lv. 35  | ![][230]<br>[Kingdra]<br>Lv. 36
-Team Galactic Grunt | ![][110]<br>[Weezing]<br>Lv. 35   | ![][042]<br>[Golbat]<br>Lv. 35  | ![][049]<br>[Venomoth]<br>Lv. 35 | &nbsp;
-Team Galactic Grunt | ![][435]<br>[Skuntank]<br>Lv. 35  | ![][269]<br>[Dustox]<br>Lv. 35  | ![][413]<br>[Wormadam]<br>Lv. 35 | &nbsp;
+Domadragón Nils   | ![][148]<br>[Dragonair]<br>Nv. 35 | ![][372]<br>[Shelgon]<br>Nv. 35 | ![][329]<br>[Vibrava]<br>Nv. 35  | ![][230]<br>[Kingdra]<br>Nv. 36
+Team Recluta Galaxia | ![][110]<br>[Weezing]<br>Nv. 35   | ![][042]<br>[Golbat]<br>Nv. 35  | ![][049]<br>[Venomoth]<br>Nv. 35 | &nbsp;
+Team Recluta Galaxia | ![][435]<br>[Skuntank]<br>Nv. 35  | ![][269]<br>[Dustox]<br>Nv. 35  | ![][413]<br>[Wormadam]<br>Nv. 35 | &nbsp;
 
 
 ## Maestro de tipo {: #master-trainer }
 
-Black Belt Randy<br>![][blackbelt] | Objeto | Naturaleza | Habilidad | Movimientos
+Karateka Randy<br>![][blackbelt] | Objeto | Naturaleza | Habilidad | Movimientos
 ---                                | ---  | ---    | ---     | ---
-![][475]<br>[Gallade]<br>Lv. 85    | Ninguno | ?      | ?       | <ul><li>Zen Headbut</li><li>Close Combat</li><li>Thunder Wave</li><li>Confuse Ray</li></ul>
+![][475]<br>[Gallade]<br>Nv. 85    | Ninguno | ?      | ?       | <ul><li>Cabezazo Zen</li><li>A Bocajarro</li><li>Onda Trueno</li><li>Rayo Confuso</li></ul>
 
 --8<-- "includes/abilities.md"
 

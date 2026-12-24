@@ -1,15 +1,15 @@
-# Canalave City
+# Ciudad Canal {: #canalave-city }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/canalave_city/).
 
 
-Area                                  | Pokémon                        | &nbsp;                        | &nbsp;                         | &nbsp;
+Zona                                  | Pokémon                        | &nbsp;                        | &nbsp;                         | &nbsp;
 ---                                   | ---                            | ---                           | ---                            | ---
-🌊<br>Surf<br>Lv. 30 - 45              | ![][072]<br>[Tentacool]<br>60% | ![][422]<br>[Shellos]<br>30%  | ![][073]<br>[Tentacruel]<br>5% | ![][423]<br>[Gastrodon]<br>5%
-![][old-rod]<br>Caña Vieja<br>Lv. 10     | ![][129]<br>[Magikarp]<br>60%  | ![][456]<br>[Finneon]<br>30%  | ![][120]<br>[Staryu]<br>10%    | &nbsp;
-![][good-rod]<br>Caña Buena<br>Lv. 25   | ![][129]<br>[Magikarp]<br>60%  | ![][456]<br>[Finneon]<br>30%  | ![][120]<br>[Staryu]<br>10%    | &nbsp;
-![][super-rod]<br>Supercaña<br>Lv. 50 | ![][130]<br>[Gyarados]<br>60%  | ![][457]<br>[Lumineon]<br>30% | ![][121]<br>[Starmie]<br>10%   | &nbsp;
+🌊<br>Surf<br>Nv. 30 - 45              | ![][072]<br>[Tentacool]<br>60% | ![][422]<br>[Shellos]<br>30%  | ![][073]<br>[Tentacruel]<br>5% | ![][423]<br>[Gastrodon]<br>5%
+![][old-rod]<br>Caña Vieja<br>Nv. 10     | ![][129]<br>[Magikarp]<br>60%  | ![][456]<br>[Finneon]<br>30%  | ![][120]<br>[Staryu]<br>10%    | &nbsp;
+![][good-rod]<br>Caña Buena<br>Nv. 25   | ![][129]<br>[Magikarp]<br>60%  | ![][456]<br>[Finneon]<br>30%  | ![][120]<br>[Staryu]<br>10%    | &nbsp;
+![][super-rod]<br>Supercaña<br>Nv. 50 | ![][130]<br>[Gyarados]<br>60%  | ![][457]<br>[Lumineon]<br>30% | ![][121]<br>[Starmie]<br>10%   | &nbsp;
 
 [Tentacool]: ../../pokemons/072/
 [Tentacruel]: ../../pokemons/073/

@@ -1,40 +1,40 @@
-# Ruta 212 ~ South {: #route-212-south }
+# Ruta 212 ~ sur {: #route-212-south }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_212__south/).
 
 
 Entrenador                                       | 1                                 | 2                                 | 3
 ---                                           | ---                               | ---                               | ---
-Parasol Lady Sabrina                          | ![][351]<br>[Castform]<br>Lv. 39  | &nbsp;                            | &nbsp;
-:repeat: [Scientist Shaun](#rematches)        | ![][082]<br>[Magneton]<br>Lv. 37  | ![][101]<br>[Electrode]<br>Lv. 37 | ![][233]<br>[Porygon2]<br>Lv. 37
-:repeat: [Pokémon Ranger Taylor](#rematches)  | ![][455]<br>[Carnivine]<br>Lv. 39 | ![][352]<br>[Kecleon]<br>Lv. 39   | ![][125]<br>[Electabuzz]<br>Lv. 39
-:repeat: [Parasol Lady Alexa](#rematches)     | ![][117]<br>[Seadra]<br>Lv. 38    | ![][055]<br>[Golduck]<br>Lv. 38   | &nbsp;
-Fisherman Juan                                | ![][090]<br>[Shellder]<br>Lv. 36  | ![][366]<br>[Clamperl]<br>Lv. 36  | ![][091]<br>[Cloyster]<br>Lv. 39
-Fisherman Josh                                | ![][223]<br>[Remoraid]<br>Lv. 36  | ![][118]<br>[Goldeen]<br>Lv. 36   | ![][224]<br>[Octillery]<br>Lv. 39
-Fisherman Travis                              | ![][339]<br>[Barboach]<br>Lv. 38  | ![][211]<br>[Qwilfish]<br>Lv. 38  | &nbsp;
-Collector Dean                                | ![][196]<br>[Espeon]<br>Lv. 37    | ![][197]<br>[Umbreon]<br>Lv. 37   | ![][471]<br>[Glaceon]<br>Lv. 37
-:crescent_moon: Policeman Danny               | ![][058]<br>[Growlithe]<br>Lv. 37 | ![][067]<br>[Machoke]<br>Lv. 37   | ![][164]<br>[Noctowl]<br>Lv. 37
-Scientist Stefano                             | ![][110]<br>[Weezing]<br>Lv. 38   | ![][089]<br>[Muk]<br>Lv. 38       | &nbsp;
-:repeat: [Pokémon Ranger Allison](#rematches) | ![][350]<br>[Milotic]<br>Lv. 39   | ![][470]<br>[Leafeon]<br>Lv. 39   | ![][124]<br>[Jynx]<br>Lv. 39
-Pokémon Ranger Jeffrey                        | ![][126]<br>[Magmar]<br>Lv. 39    | ![][310]<br>[Manectric]<br>Lv. 39 | ![][034]<br>[Nidoking]<br>Lv. 39
+Dama parasol Sabrina                          | ![][351]<br>[Castform]<br>Nv. 39  | &nbsp;                            | &nbsp;
+:repeat: [Científico Shaun](#rematches)        | ![][082]<br>[Magneton]<br>Nv. 37  | ![][101]<br>[Electrode]<br>Nv. 37 | ![][233]<br>[Porygon2]<br>Nv. 37
+:repeat: [Pokémon Ranger Taylor](#rematches)  | ![][455]<br>[Carnivine]<br>Nv. 39 | ![][352]<br>[Kecleon]<br>Nv. 39   | ![][125]<br>[Electabuzz]<br>Nv. 39
+:repeat: [Dama parasol Alexa](#rematches)     | ![][117]<br>[Seadra]<br>Nv. 38    | ![][055]<br>[Golduck]<br>Nv. 38   | &nbsp;
+Pescador Juan                                | ![][090]<br>[Shellder]<br>Nv. 36  | ![][366]<br>[Clamperl]<br>Nv. 36  | ![][091]<br>[Cloyster]<br>Nv. 39
+Pescador Josh                                | ![][223]<br>[Remoraid]<br>Nv. 36  | ![][118]<br>[Goldeen]<br>Nv. 36   | ![][224]<br>[Octillery]<br>Nv. 39
+Pescador Travis                              | ![][339]<br>[Barboach]<br>Nv. 38  | ![][211]<br>[Qwilfish]<br>Nv. 38  | &nbsp;
+Coleccionista Dean                                | ![][196]<br>[Espeon]<br>Nv. 37    | ![][197]<br>[Umbreon]<br>Nv. 37   | ![][471]<br>[Glaceon]<br>Nv. 37
+:crescent_moon: Policía Danny               | ![][058]<br>[Growlithe]<br>Nv. 37 | ![][067]<br>[Machoke]<br>Nv. 37   | ![][164]<br>[Noctowl]<br>Nv. 37
+Científico Stefano                             | ![][110]<br>[Weezing]<br>Nv. 38   | ![][089]<br>[Muk]<br>Nv. 38       | &nbsp;
+:repeat: [Pokémon Ranger Allison](#rematches) | ![][350]<br>[Milotic]<br>Nv. 39   | ![][470]<br>[Leafeon]<br>Nv. 39   | ![][124]<br>[Jynx]<br>Nv. 39
+Pokémon Ranger Jeffrey                        | ![][126]<br>[Magmar]<br>Nv. 39    | ![][310]<br>[Manectric]<br>Nv. 39 | ![][034]<br>[Nidoking]<br>Nv. 39
 
 ## Revanchas {: #rematches }
 
 Entrenador                                                    | 1                                 | 2                                 | 3
 ---                                                        | ---                               | ---                               | ---
-Scientist Shaun :material-numeric-5-circle-outline:        | ![][082]<br>[Magneton]<br>Lv. 38  | ![][101]<br>[Electrode]<br>Lv. 38 | ![][233]<br>[Porygon2]<br>Lv. 38
-Scientist Shaun :material-numeric-8-circle-outline:        | ![][082]<br>[Magneton]<br>Lv. 59  | ![][101]<br>[Electrode]<br>Lv. 59 | ![][233]<br>[Porygon2]<br>Lv. 59
-Scientist Shaun :material-alpha-c-circle-outline:          | ![][462]<br>[Magnezone]<br>Lv. 70 | ![][101]<br>[Electrode]<br>Lv. 70 | ![][474]<br>[Porygon-Z]<br>Lv. 70
-Pokémon Ranger Taylor :material-numeric-5-circle-outline:  | ![][455]<br>[Carnivine]<br>Lv. 40 | ![][352]<br>[Kecleon]<br>Lv. 40   | ![][125]<br>[Electabuzz]<br>Lv. 40
-Pokémon Ranger Taylor :material-numeric-8-circle-outline:  | ![][455]<br>[Carnivine]<br>Lv. 60 | ![][352]<br>[Kecleon]<br>Lv. 60   | ![][466]<br>[Electivire]<br>Lv. 60
-Pokémon Ranger Taylor :material-alpha-c-circle-outline:    | ![][455]<br>[Carnivine]<br>Lv. 71 | ![][352]<br>[Kecleon]<br>Lv. 71   | ![][466]<br>[Electivire]<br>Lv. 71
-Pokémon Ranger Allison :material-numeric-5-circle-outline: | ![][350]<br>[Milotic]<br>Lv. 40   | ![][470]<br>[Leafeon]<br>Lv. 40   | ![][124]<br>[Jynx]<br>Lv. 40
-Pokémon Ranger Allison :material-numeric-8-circle-outline: | ![][350]<br>[Milotic]<br>Lv. 60   | ![][470]<br>[Leafeon]<br>Lv. 60   | ![][124]<br>[Jynx]<br>Lv. 60
-Pokémon Ranger Allison :material-alpha-c-circle-outline:   | ![][350]<br>[Milotic]<br>Lv. 71   | ![][470]<br>[Leafeon]<br>Lv. 71   | ![][124]<br>[Jynx]<br>Lv. 71
-Parasol Lady Alexa :material-numeric-5-circle-outline:     | ![][117]<br>[Seadra]<br>Lv. 39    | ![][055]<br>[Golduck]<br>Lv. 39   | &nbsp;
-Parasol Lady Alexa :material-numeric-8-circle-outline:     | ![][230]<br>[Kingdra]<br>Lv. 60   | ![][055]<br>[Golduck]<br>Lv. 60   | &nbsp;
-Parasol Lady Alexa :material-alpha-c-circle-outline:       | ![][230]<br>[Kingdra]<br>Lv. 71   | ![][055]<br>[Golduck]<br>Lv. 71   | &nbsp;
+Científico Shaun :material-numeric-5-circle-outline:        | ![][082]<br>[Magneton]<br>Nv. 38  | ![][101]<br>[Electrode]<br>Nv. 38 | ![][233]<br>[Porygon2]<br>Nv. 38
+Científico Shaun :material-numeric-8-circle-outline:        | ![][082]<br>[Magneton]<br>Nv. 59  | ![][101]<br>[Electrode]<br>Nv. 59 | ![][233]<br>[Porygon2]<br>Nv. 59
+Científico Shaun :material-alpha-c-circle-outline:          | ![][462]<br>[Magnezone]<br>Nv. 70 | ![][101]<br>[Electrode]<br>Nv. 70 | ![][474]<br>[Porygon-Z]<br>Nv. 70
+Pokémon Ranger Taylor :material-numeric-5-circle-outline:  | ![][455]<br>[Carnivine]<br>Nv. 40 | ![][352]<br>[Kecleon]<br>Nv. 40   | ![][125]<br>[Electabuzz]<br>Nv. 40
+Pokémon Ranger Taylor :material-numeric-8-circle-outline:  | ![][455]<br>[Carnivine]<br>Nv. 60 | ![][352]<br>[Kecleon]<br>Nv. 60   | ![][466]<br>[Electivire]<br>Nv. 60
+Pokémon Ranger Taylor :material-alpha-c-circle-outline:    | ![][455]<br>[Carnivine]<br>Nv. 71 | ![][352]<br>[Kecleon]<br>Nv. 71   | ![][466]<br>[Electivire]<br>Nv. 71
+Pokémon Ranger Allison :material-numeric-5-circle-outline: | ![][350]<br>[Milotic]<br>Nv. 40   | ![][470]<br>[Leafeon]<br>Nv. 40   | ![][124]<br>[Jynx]<br>Nv. 40
+Pokémon Ranger Allison :material-numeric-8-circle-outline: | ![][350]<br>[Milotic]<br>Nv. 60   | ![][470]<br>[Leafeon]<br>Nv. 60   | ![][124]<br>[Jynx]<br>Nv. 60
+Pokémon Ranger Allison :material-alpha-c-circle-outline:   | ![][350]<br>[Milotic]<br>Nv. 71   | ![][470]<br>[Leafeon]<br>Nv. 71   | ![][124]<br>[Jynx]<br>Nv. 71
+Dama parasol Alexa :material-numeric-5-circle-outline:     | ![][117]<br>[Seadra]<br>Nv. 39    | ![][055]<br>[Golduck]<br>Nv. 39   | &nbsp;
+Dama parasol Alexa :material-numeric-8-circle-outline:     | ![][230]<br>[Kingdra]<br>Nv. 60   | ![][055]<br>[Golduck]<br>Nv. 60   | &nbsp;
+Dama parasol Alexa :material-alpha-c-circle-outline:       | ![][230]<br>[Kingdra]<br>Nv. 71   | ![][055]<br>[Golduck]<br>Nv. 71   | &nbsp;
 
 [Nidoking]: ../../pokemons/034/
 [Golduck]: ../../pokemons/055/

@@ -1,68 +1,68 @@
-# Hearthome Gym
+# Gimnasio de Ciudad Corazón {: #hearthome-gym }
 
 Entrenador                          | 1                                  | 2                                | 3                                | 4                                 | 5                              | 6
 ---                              | ---                                | ---                              | ---                              | ---                               | ---                            | ---
-Youngster Donny                  | ![][092]<br>[Gastly]<br>Lv. 27     | ![][092]<br>[Gastly]<br>Lv. 27   | ![][092]<br>[Gastly]<br>Lv. 27   | &nbsp;                            | &nbsp;                         | &nbsp;
-Lass Molly                       | ![][200]<br>[Misdreavus]<br>Lv. 29 | &nbsp;                           | &nbsp;                           | &nbsp;                            | &nbsp;                         | &nbsp;
-School Kid Chance                | ![][355]<br>[Duskull]<br>Lv. 26    | ![][353]<br>[Shuppet]<br>Lv. 26  | ![][355]<br>[Duskull]<br>Lv. 26  | &nbsp;                            | &nbsp;                         | &nbsp;
-School Kid Mackenzie             | ![][353]<br>[Shuppet]<br>Lv. 26    | ![][355]<br>[Duskull]<br>Lv. 26  | ![][353]<br>[Shuppet]<br>Lv. 26  | &nbsp;                            | &nbsp;                         | &nbsp;
-Ace Trainer Allen                | ![][093]<br>[Haunter]<br>Lv. 29    | ![][292]<br>[Shedinja]<br>Lv. 29 | ![][302]<br>[Sableye]<br>Lv. 29  | &nbsp;                            | &nbsp;                         | &nbsp;
-Ace Trainer Catherine            | ![][093]<br>[Haunter]<br>Lv. 29    | ![][479]<br>[Rotom]<br>Lv. 29    | ![][478]<br>[Froslass]<br>Lv. 29 | &nbsp;                            | &nbsp;                         | &nbsp;
-[Leader Fantina]<br>![][fantina] | ![][426]<br>[Drifblim]<br>Lv. 32   | ![][356]<br>[Dusclops]<br>Lv. 32 | ![][354]<br>[Banette]<br>Lv. 32  | ![][442]<br>[Spiritomb]<br>Lv. 32 | ![][094]<br>[Gengar]<br>Lv. 32 | ![][429]<br>[Mismagius]<br>Lv. 33
+Joven Donny                  | ![][092]<br>[Gastly]<br>Nv. 27     | ![][092]<br>[Gastly]<br>Nv. 27   | ![][092]<br>[Gastly]<br>Nv. 27   | &nbsp;                            | &nbsp;                         | &nbsp;
+Chica Molly                       | ![][200]<br>[Misdreavus]<br>Nv. 29 | &nbsp;                           | &nbsp;                           | &nbsp;                            | &nbsp;                         | &nbsp;
+Escolar Chance                | ![][355]<br>[Duskull]<br>Nv. 26    | ![][353]<br>[Shuppet]<br>Nv. 26  | ![][355]<br>[Duskull]<br>Nv. 26  | &nbsp;                            | &nbsp;                         | &nbsp;
+Escolar Mackenzie             | ![][353]<br>[Shuppet]<br>Nv. 26    | ![][355]<br>[Duskull]<br>Nv. 26  | ![][353]<br>[Shuppet]<br>Nv. 26  | &nbsp;                            | &nbsp;                         | &nbsp;
+Entrenador guay Allen                | ![][093]<br>[Haunter]<br>Nv. 29    | ![][292]<br>[Shedinja]<br>Nv. 29 | ![][302]<br>[Sableye]<br>Nv. 29  | &nbsp;                            | &nbsp;                         | &nbsp;
+Entrenador guay Catherine            | ![][093]<br>[Haunter]<br>Nv. 29    | ![][479]<br>[Rotom]<br>Nv. 29    | ![][478]<br>[Froslass]<br>Nv. 29 | &nbsp;                            | &nbsp;                         | &nbsp;
+[Líder Fantina]<br>![][fantina] | ![][426]<br>[Drifblim]<br>Nv. 32   | ![][356]<br>[Dusclops]<br>Nv. 32 | ![][354]<br>[Banette]<br>Nv. 32  | ![][442]<br>[Spiritomb]<br>Nv. 32 | ![][094]<br>[Gengar]<br>Nv. 32 | ![][429]<br>[Mismagius]<br>Nv. 33
 
 
 === "Planta"
     Entrenador                            | 1                                | 2                                 | 3                               | 4
     ---                                | ---                              | ---                               | ---                             | ---
-    [PKMN Trainer Barry]<br>![][barry] | ![][397]<br>[Staravia]<br>Lv. 32 | ![][214]<br>[Heracross]<br>Lv. 32 | ![][143]<br>[Snorlax]<br>Lv. 32 | ![][391]<br>[Monferno]<br>Lv. 33
+    [Entrenador Pokémon Israel]<br>![][barry] | ![][397]<br>[Staravia]<br>Nv. 32 | ![][214]<br>[Heracross]<br>Nv. 32 | ![][143]<br>[Snorlax]<br>Nv. 32 | ![][391]<br>[Monferno]<br>Nv. 33
 
 === "Fuego"
     Entrenador                            | 1                                | 2                                 | 3                               | 4
     ---                                | ---                              | ---                               | ---                             | ---
-    [PKMN Trainer Barry]<br>![][barry] | ![][397]<br>[Staravia]<br>Lv. 32 | ![][214]<br>[Heracross]<br>Lv. 32 | ![][143]<br>[Snorlax]<br>Lv. 32 | ![][394]<br>[Prinplup]<br>Lv. 33
+    [Entrenador Pokémon Israel]<br>![][barry] | ![][397]<br>[Staravia]<br>Nv. 32 | ![][214]<br>[Heracross]<br>Nv. 32 | ![][143]<br>[Snorlax]<br>Nv. 32 | ![][394]<br>[Prinplup]<br>Nv. 33
 
 === "Agua"
     Entrenador                            | 1                                | 2                                 | 3                               | 4
     ---                                | ---                              | ---                               | ---                             | ---
-    [PKMN Trainer Barry]<br>![][barry] | ![][397]<br>[Staravia]<br>Lv. 32 | ![][214]<br>[Heracross]<br>Lv. 32 | ![][143]<br>[Snorlax]<br>Lv. 32 | ![][388]<br>[Grotle]<br>Lv. 33
+    [Entrenador Pokémon Israel]<br>![][barry] | ![][397]<br>[Staravia]<br>Nv. 32 | ![][214]<br>[Heracross]<br>Nv. 32 | ![][143]<br>[Snorlax]<br>Nv. 32 | ![][388]<br>[Grotle]<br>Nv. 33
 
 
 ## Líder Fantina {: #leader-fantina }
 
 ![][fantina]                      | Objeto                              | Naturaleza  | Habilidad  | Movimientos
 ---                               | ---                               | ---     | ---      | ---
-![][426]<br>[Drifblim]<br>Lv. 32  | ![][starf-berry]<br>Starf Berry   | Naive   | Unburden | <ul><li>Shadow Ball</li><li>Air Slash</li><li>Baton Pass</li><li>Calm Mind</li></ul>
-![][356]<br>[Dusclops]<br>Lv. 32  | ![][leftovers]<br>Leftovers       | Impish  | Pressure | <ul><li>Shadow Punch</li><li>Will-O-Wisp</li><li>Protect</li><li>Pain Split</li></ul>
-![][354]<br>[Banette]<br>Lv. 32   | ![][muscle-band]<br>Muscle Band   | Adamant | Insomnia | <ul><li>Shadow Claw</li><li>Will-O-Wisp</li><li>Sucker Punch</li><li>Disable</li></ul>
-![][442]<br>[Spiritomb]<br>Lv. 32 | ![][zoom-lens]<br>Zoom Lens       | Relaxed | Pressure | <ul><li>Shadow Ball</li><li>Will-O-Wisp</li><li>Dark Pulse</li><li>Disable</li></ul>
-![][094]<br>[Gengar]<br>Lv. 32    | ![][wise-glasses]<br>Wise Glasses | Naive   | Levitate | <ul><li>Shadow Ball</li><li>Will-O-Wisp</li><li>Sludge Bomb</li><li>Dazzling Gleam</li></ul>
-![][429]<br>[Mismagius]<br>Lv. 33 | ![][sitrus-berry]<br>Sitrus Berry | Naive   | Levitate | <ul><li>Shadow Ball</li><li>Power Gem</li><li>Calm Mind</li><li>Dazzling Gleam</li></ul>
+![][426]<br>[Drifblim]<br>Nv. 32  | ![][starf-berry]<br>Baya Arabol   | Ingenua   | Liviano | <ul><li>Bola Sombra</li><li>Tajo Aéreo</li><li>Relevo</li><li>Paz Mental</li></ul>
+![][356]<br>[Dusclops]<br>Nv. 32  | ![][leftovers]<br>Restos       | Agitada  | Presión | <ul><li>Puño Sombra</li><li>Fuego Fatuo</li><li>Protección</li><li>Divide Dolor</li></ul>
+![][354]<br>[Banette]<br>Nv. 32   | ![][muscle-band]<br>Cinta Fuerte   | Firme | Insomnio | <ul><li>Garra Umbría</li><li>Fuego Fatuo</li><li>Golpe Bajo</li><li>Anulación</li></ul>
+![][442]<br>[Spiritomb]<br>Nv. 32 | ![][zoom-lens]<br>Telescopio       | Plácida | Presión | <ul><li>Bola Sombra</li><li>Fuego Fatuo</li><li>Pulso Umbrío</li><li>Anulación</li></ul>
+![][094]<br>[Gengar]<br>Nv. 32    | ![][wise-glasses]<br>Gafas Especiales | Ingenua   | Levitación | <ul><li>Bola Sombra</li><li>Fuego Fatuo</li><li>Bomba Lodo</li><li>Brillo Mágico</li></ul>
+![][429]<br>[Mismagius]<br>Nv. 33 | ![][sitrus-berry]<br>Baya Zidra | Ingenua   | Levitación | <ul><li>Bola Sombra</li><li>Joya de Luz</li><li>Paz Mental</li><li>Brillo Mágico</li></ul>
 
-## PKMN Trainer Barry
+## Entrenador Pokémon Israel {: #pkmn-trainer-barry }
 
 === "Planta"
     ![][barry]                        | Objeto                              | Naturaleza | Habilidad   | Movimientos
     ---                               | ---                               | ---    | ---       | ---
-    ![][397]<br>[Staravia]<br>Lv. 32  | ![][muscle-band]<br>Muscle Band   | ?      | Reckless  | <ul><li>Facade</li><li>Aerial Ace</li><li>Double Team</li><li>Endeavor</li></ul>
-    ![][214]<br>[Heracross]<br>Lv. 32 | ![][coba-berry]<br>Coba Berry     | ?      | Guts      | <ul><li>Bug Bite</li><li>Brick Break</li><li>Aerial Ace</li><li>Knock Off</li></ul>
-    ![][143]<br>[Snorlax]<br>Lv. 32   | ![][leftovers]<br>Leftovers       | ?      | Thick Fat | <ul><li>Body Slam</li><li>Yawn</li><li>Amnesia</li><li>Rock Slide</li></ul>
-    ![][391]<br>[Monferno]<br>Lv. 33  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Iron Fist | <ul><li>Flamethrower</li><li>Low Kick</li><li>Grass Knot</li><li>Fake Out</li></ul>
+    ![][397]<br>[Staravia]<br>Nv. 32  | ![][muscle-band]<br>Cinta Fuerte   | ?      | Audaz  | <ul><li>Fachada</li><li>Golpe Aéreo</li><li>Doble Equipo</li><li>Esfuerzo</li></ul>
+    ![][214]<br>[Heracross]<br>Nv. 32 | ![][coba-berry]<br>Baya Kouba     | ?      | Agallas      | <ul><li>Picadura</li><li>Demolición</li><li>Golpe Aéreo</li><li>Desarme</li></ul>
+    ![][143]<br>[Snorlax]<br>Nv. 32   | ![][leftovers]<br>Restos       | ?      | Sebo | <ul><li>Golpe Cuerpo</li><li>Bostezo</li><li>Amnesia</li><li>Avalancha</li></ul>
+    ![][391]<br>[Monferno]<br>Nv. 33  | ![][sitrus-berry]<br>Baya Zidra | ?      | Puño Férreo | <ul><li>Lanzallamas</li><li>Patada Baja</li><li>Hierba Lazo</li><li>Sorpresa</li></ul>
 
 === "Fuego"
     ![][barry]                        | Objeto                              | Naturaleza | Habilidad   | Movimientos
     ---                               | ---                               | ---    | ---       | ---
-    ![][397]<br>[Staravia]<br>Lv. 32  | ![][muscle-band]<br>Muscle Band   | ?      | Reckless  | <ul><li>Facade</li><li>Aerial Ace</li><li>Double Team</li><li>Endeavor</li></ul>
-    ![][214]<br>[Heracross]<br>Lv. 32 | ![][coba-berry]<br>Coba Berry     | ?      | Guts      | <ul><li>Bug Bite</li><li>Brick Break</li><li>Aerial Ace</li><li>Knock Off</li></ul>
-    ![][143]<br>[Snorlax]<br>Lv. 32   | ![][leftovers]<br>Leftovers       | ?      | Thick Fat | <ul><li>Body Slam</li><li>Yawn</li><li>Amnesia</li><li>Rock Slide</li></ul>
-    ![][394]<br>[Prinplup]<br>Lv. 33  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Torrent   | <ul><li>Scald</li><li>Icy Wind</li><li>Grass Knot</li><li>Aerial Ace</li></ul>
+    ![][397]<br>[Staravia]<br>Nv. 32  | ![][muscle-band]<br>Cinta Fuerte   | ?      | Audaz  | <ul><li>Fachada</li><li>Golpe Aéreo</li><li>Doble Equipo</li><li>Esfuerzo</li></ul>
+    ![][214]<br>[Heracross]<br>Nv. 32 | ![][coba-berry]<br>Baya Kouba     | ?      | Agallas      | <ul><li>Picadura</li><li>Demolición</li><li>Golpe Aéreo</li><li>Desarme</li></ul>
+    ![][143]<br>[Snorlax]<br>Nv. 32   | ![][leftovers]<br>Restos       | ?      | Sebo | <ul><li>Golpe Cuerpo</li><li>Bostezo</li><li>Amnesia</li><li>Avalancha</li></ul>
+    ![][394]<br>[Prinplup]<br>Nv. 33  | ![][sitrus-berry]<br>Baya Zidra | ?      | Torrente   | <ul><li>Escaldar</li><li>Viento Hielo</li><li>Hierba Lazo</li><li>Golpe Aéreo</li></ul>
 
 === "Agua"
     ![][barry]                        | Objeto                              | Naturaleza | Habilidad   | Movimientos
     ---                               | ---                               | ---    | ---       | ---
-    ![][397]<br>[Staravia]<br>Lv. 32  | ![][muscle-band]<br>Muscle Band   | ?      | Reckless  | <ul><li>Facade</li><li>Aerial Ace</li><li>Double Team</li><li>Endeavor</li></ul>
-    ![][214]<br>[Heracross]<br>Lv. 32 | ![][coba-berry]<br>Coba Berry     | ?      | Guts      | <ul><li>Bug Bite</li><li>Brick Break</li><li>Aerial Ace</li><li>Knock Off</li></ul>
-    ![][143]<br>[Snorlax]<br>Lv. 32   | ![][leftovers]<br>Leftovers       | ?      | Thick Fat | <ul><li>Body Slam</li><li>Yawn</li><li>Amnesia</li><li>Rock Slide</li></ul>
-    ![][388]<br>[Grotle]<br>Lv. 33    | ![][sitrus-berry]<br>Sitrus Berry | ?      | Overgrow  | <ul><li>Seed Bomb</li><li>Crunch</li><li>Leech Seed</li><li>Protect</li></ul>
+    ![][397]<br>[Staravia]<br>Nv. 32  | ![][muscle-band]<br>Cinta Fuerte   | ?      | Audaz  | <ul><li>Fachada</li><li>Golpe Aéreo</li><li>Doble Equipo</li><li>Esfuerzo</li></ul>
+    ![][214]<br>[Heracross]<br>Nv. 32 | ![][coba-berry]<br>Baya Kouba     | ?      | Agallas      | <ul><li>Picadura</li><li>Demolición</li><li>Golpe Aéreo</li><li>Desarme</li></ul>
+    ![][143]<br>[Snorlax]<br>Nv. 32   | ![][leftovers]<br>Restos       | ?      | Sebo | <ul><li>Golpe Cuerpo</li><li>Bostezo</li><li>Amnesia</li><li>Avalancha</li></ul>
+    ![][388]<br>[Grotle]<br>Nv. 33    | ![][sitrus-berry]<br>Baya Zidra | ?      | Espesura  | <ul><li>Bomba Germen</li><li>Triturar</li><li>Drenadoras</li><li>Protección</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -70,8 +70,8 @@ Ace Trainer Catherine            | ![][093]<br>[Haunter]<br>Lv. 29    | ![][479]
 
 --8<-- "includes/natures.md"
 
-[Leader Fantina]: #leader-fantina
-[PKMN Trainer Barry]: #pkmn-trainer-barry
+[Líder Fantina]: #leader-fantina
+[Entrenador Pokémon Israel]: #pkmn-trainer-barry
 [Gastly]: ../../pokemons/092/
 [Haunter]: ../../pokemons/093/
 [Gengar]: ../../pokemons/094/

@@ -1,25 +1,25 @@
-# Canalave Gym
+# Gimnasio de Ciudad Canal {: #canalave-gym }
 
 Entrenador                      | 1                                 | 2                                  | 3                                 | 4                                  | 5                                | 6
 ---                          | ---                               | ---                                | ---                               | ---                                | ---                              | ---
-Black Belt Ricky             | ![][208]<br>[Steelix]<br>Lv. 51   | &nbsp;                             | &nbsp;                            | &nbsp;                             | &nbsp;                           | &nbsp;
-Worker Gary                  | ![][081]<br>[Magnemite]<br>Lv. 46 | ![][304]<br>[Aron]<br>Lv. 46       | ![][436]<br>[Bronzor]<br>Lv. 46   | ![][374]<br>[Beldum]<br>Lv. 46     | ![][410]<br>[Shieldon]<br>Lv. 46 | &nbsp;
-Worker Jackson               | ![][082]<br>[Magneton]<br>Lv. 48  | ![][305]<br>[Lairon]<br>Lv. 48     | ![][375]<br>[Metang]<br>Lv. 48    | &nbsp;                             | &nbsp;                           | &nbsp;
-Ace Trainer Cesar            | ![][395]<br>[Empoleon]<br>Lv. 50  | ![][212]<br>[Scizor]<br>Lv. 50     | ![][376]<br>[Metagross]<br>Lv. 50 | &nbsp;                             | &nbsp;                           | &nbsp;
-Worker Gerardo               | ![][476]<br>[Probopass]<br>Lv. 49 | ![][205]<br>[Forretress]<br>Lv. 49 | &nbsp;                            | &nbsp;                             | &nbsp;                           | &nbsp;
-Black Belt David             | ![][448]<br>[Lucario]<br>Lv. 51   | &nbsp;                             | &nbsp;                            | &nbsp;                             | &nbsp;                           | &nbsp;
-Ace Trainer Breanna          | ![][227]<br>[Skarmory]<br>Lv. 50  | ![][303]<br>[Mawile]<br>Lv. 50     | ![][413]<br>[Wormadam]<br>Lv. 50  | &nbsp;                             | &nbsp;                           | &nbsp;
-[Leader Byron]<br>![][byron] | ![][437]<br>[Bronzong]<br>Lv. 52  | ![][462]<br>[Magnezone]<br>Lv. 52  | ![][208]<br>[Steelix]<br>Lv. 52   | ![][205]<br>[Forretress]<br>Lv. 52 | ![][306]<br>[Aggron]<br>Lv. 52   | ![][411]<br>[Bastiodon]<br>Lv. 53
+Karateka Ricky             | ![][208]<br>[Steelix]<br>Nv. 51   | &nbsp;                             | &nbsp;                            | &nbsp;                             | &nbsp;                           | &nbsp;
+Obrero Gary                  | ![][081]<br>[Magnemite]<br>Nv. 46 | ![][304]<br>[Aron]<br>Nv. 46       | ![][436]<br>[Bronzor]<br>Nv. 46   | ![][374]<br>[Beldum]<br>Nv. 46     | ![][410]<br>[Shieldon]<br>Nv. 46 | &nbsp;
+Obrero Jackson               | ![][082]<br>[Magneton]<br>Nv. 48  | ![][305]<br>[Lairon]<br>Nv. 48     | ![][375]<br>[Metang]<br>Nv. 48    | &nbsp;                             | &nbsp;                           | &nbsp;
+Entrenador guay Cesar            | ![][395]<br>[Empoleon]<br>Nv. 50  | ![][212]<br>[Scizor]<br>Nv. 50     | ![][376]<br>[Metagross]<br>Nv. 50 | &nbsp;                             | &nbsp;                           | &nbsp;
+Obrero Gerardo               | ![][476]<br>[Probopass]<br>Nv. 49 | ![][205]<br>[Forretress]<br>Nv. 49 | &nbsp;                            | &nbsp;                             | &nbsp;                           | &nbsp;
+Karateka David             | ![][448]<br>[Lucario]<br>Nv. 51   | &nbsp;                             | &nbsp;                            | &nbsp;                             | &nbsp;                           | &nbsp;
+Entrenador guay Breanna          | ![][227]<br>[Skarmory]<br>Nv. 50  | ![][303]<br>[Mawile]<br>Nv. 50     | ![][413]<br>[Wormadam]<br>Nv. 50  | &nbsp;                             | &nbsp;                           | &nbsp;
+[Líder Acerón]<br>![][byron] | ![][437]<br>[Bronzong]<br>Nv. 52  | ![][462]<br>[Magnezone]<br>Nv. 52  | ![][208]<br>[Steelix]<br>Nv. 52   | ![][205]<br>[Forretress]<br>Nv. 52 | ![][306]<br>[Aggron]<br>Nv. 52   | ![][411]<br>[Bastiodon]<br>Nv. 53
 
-## Líder Byron {: #leader-byron }
+## Líder Acerón {: #leader-byron }
 ![][byron]                         | Objeto                              | Naturaleza  | Habilidad     | Movimientos
 ---                                | ---                               | ---     | ---         | ---
-![][437]<br>[Bronzong]<br>Lv. 52   | ![][light-clay]<br>Light Clay     | Impish  | Levitate    | <ul><li>Gyro Ball</li><li>Stealth Rock</li><li>Reflect</li><li>Light Screen</li></ul>
-![][462]<br>[Magnezone]<br>Lv. 52  | ![][wise-glasses]<br>Wise Glasses | Quiet   | Magnet Pull | <ul><li>Thunderbolt</li><li>Flash Cannon</li><li>Signal Beam</li><li>Thunder Wave</li></ul>
-![][208]<br>[Steelix]<br>Lv. 52    | ![][muscle-band]<br>Muscle Band   | Adamant | Rock Head   | <ul><li>Gyro Ball</li><li>Earthquake</li><li>Stone Edge</li><li>Explosion</li></ul>
-![][205]<br>[Forretress]<br>Lv. 52 | ![][sitrus-berry]<br>Sitrus Berry | Impish  | Sturdy      | <ul><li>Gyro Ball</li><li>Spikes</li><li>Toxic Spikes</li><li>Explosion</li></ul>
-![][306]<br>[Aggron]<br>Lv. 52     | ![][focus-sash]<br>Focus Sash     | Naughty | Rock Head   | <ul><li>Head Smash</li><li>Iron Head</li><li>Aqua Tail</li><li>Low Kick</li></ul>
-![][411]<br>[Bastiodon]<br>Lv. 53  | ![][leftovers]<br>Leftovers       | Sassy   | Soundproof  | <ul><li>Iron Head</li><li>Toxic</li><li>Protect</li><li>Metal Burst</li></ul>
+![][437]<br>[Bronzong]<br>Nv. 52   | ![][light-clay]<br>Refleluz     | Agitada  | Levitación    | <ul><li>Giro Bola</li><li>Trampa Rocas</li><li>Reflejo</li><li>Pantalla de Luz</li></ul>
+![][462]<br>[Magnezone]<br>Nv. 52  | ![][wise-glasses]<br>Gafas Especiales | Mansa   | Imán | <ul><li>Rayo</li><li>Cañón Resplandor</li><li>Rayo Señal</li><li>Onda Trueno</li></ul>
+![][208]<br>[Steelix]<br>Nv. 52    | ![][muscle-band]<br>Cinta Fuerte   | Firme | Cabeza Roca   | <ul><li>Giro Bola</li><li>Terremoto</li><li>Roca Afilada</li><li>Explosión</li></ul>
+![][205]<br>[Forretress]<br>Nv. 52 | ![][sitrus-berry]<br>Baya Zidra | Agitada  | Robustez      | <ul><li>Giro Bola</li><li>Púas</li><li>Púas Tóxicas</li><li>Explosión</li></ul>
+![][306]<br>[Aggron]<br>Nv. 52     | ![][focus-sash]<br>Banda Aguante     | Pícara | Cabeza Roca   | <ul><li>Testarazo</li><li>Cabeza de Hierro</li><li>Acua Cola</li><li>Patada Baja</li></ul>
+![][411]<br>[Bastiodon]<br>Nv. 53  | ![][leftovers]<br>Restos       | Grosera   | Insonorizar  | <ul><li>Cabeza de Hierro</li><li>Tóxico</li><li>Protección</li><li>Represión Metal</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -27,7 +27,7 @@ Ace Trainer Breanna          | ![][227]<br>[Skarmory]<br>Lv. 50  | ![][303]<br>[
 
 --8<-- "includes/natures.md"
 
-[Leader Byron]: #leader-byron
+[Líder Acerón]: #leader-byron
 [Magnemite]: ../../pokemons/081/
 [Magneton]: ../../pokemons/082/
 [Forretress]: ../../pokemons/205/

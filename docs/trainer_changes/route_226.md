@@ -1,37 +1,37 @@
 # Ruta 226 {: #route-226 }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_226/).
 
 
 Entrenador                             | 1                                 | 2                                  | 3                                 | 4                                 | 5                                | 6
 ---                                 | ---                               | ---                                | ---                               | ---                               | ---                              | ---
-Swimmer Lydia                       | ![][184]<br>[Azumarill]<br>Lv. 73 | ![][087]<br>[Dewgong]<br>Lv. 73    | ![][321]<br>[Wailord]<br>Lv. 73   | &nbsp;                            | &nbsp;                           | &nbsp;
-Ace Trainer Graham                  | ![][236]<br>[Tyrogue]<br>Lv. 74   | ![][107]<br>[Hitmonchan]<br>Lv. 74 | ![][106]<br>[Hitmonlee]<br>Lv. 74 | ![][237]<br>[Hitmontop]<br>Lv. 74 | &nbsp;                           | &nbsp;
-Bird Keeper Geneva                  | ![][022]<br>[Fearow]<br>Lv. 74    | ![][178]<br>[Xatu]<br>Lv. 74       | ![][277]<br>[Swellow]<br>Lv. 74   | &nbsp;                            | &nbsp;                           | &nbsp;
-Dragon Tamer Stanley                | ![][230]<br>[Kingdra]<br>Lv. 76   | &nbsp;                             | &nbsp;                            | &nbsp;                            | &nbsp;                           | &nbsp;
-Swimmer Wade                        | ![][319]<br>[Sharpedo]<br>Lv. 74  | ![][340]<br>[Whiscash]<br>Lv. 74   | &nbsp;                            | &nbsp;                            | &nbsp;                           | &nbsp;
-[Ace Trainer Wyver]<br>![][ace_m_2] | ![][230]<br>[Kingdra]<br>Lv. 76   | ![][330]<br>[Flygon]<br>Lv. 76     | ![][334]<br>[Altaria]<br>Lv. 76   | ![][149]<br>[Dragonite]<br>Lv. 76 | ![][445]<br>[Garchomp]<br>Lv. 76 | ![][373]<br>[Salamence]<br>Lv. 77
+Nadador Lydia                       | ![][184]<br>[Azumarill]<br>Nv. 73 | ![][087]<br>[Dewgong]<br>Nv. 73    | ![][321]<br>[Wailord]<br>Nv. 73   | &nbsp;                            | &nbsp;                           | &nbsp;
+Entrenador guay Graham                  | ![][236]<br>[Tyrogue]<br>Nv. 74   | ![][107]<br>[Hitmonchan]<br>Nv. 74 | ![][106]<br>[Hitmonlee]<br>Nv. 74 | ![][237]<br>[Hitmontop]<br>Nv. 74 | &nbsp;                           | &nbsp;
+Ornitólogo Geneva                  | ![][022]<br>[Fearow]<br>Nv. 74    | ![][178]<br>[Xatu]<br>Nv. 74       | ![][277]<br>[Swellow]<br>Nv. 74   | &nbsp;                            | &nbsp;                           | &nbsp;
+Domadragón Stanley                | ![][230]<br>[Kingdra]<br>Nv. 76   | &nbsp;                             | &nbsp;                            | &nbsp;                            | &nbsp;                           | &nbsp;
+Nadador Wade                        | ![][319]<br>[Sharpedo]<br>Nv. 74  | ![][340]<br>[Whiscash]<br>Nv. 74   | &nbsp;                            | &nbsp;                            | &nbsp;                           | &nbsp;
+[Entrenador guay Wyver]<br>![][ace_m_2] | ![][230]<br>[Kingdra]<br>Nv. 76   | ![][330]<br>[Flygon]<br>Nv. 76     | ![][334]<br>[Altaria]<br>Nv. 76   | ![][149]<br>[Dragonite]<br>Nv. 76 | ![][445]<br>[Garchomp]<br>Nv. 76 | ![][373]<br>[Salamence]<br>Nv. 77
 
-## Ace Trainer Wyver
+## Entrenador guay Wyver {: #ace-trainer-wyver }
 
-!!! note
-    Hay que vencer a este entrenador para avanzar en Stark Mountain
+!!! note "Nota"
+    Hay que vencer a este entrenador para avanzar en Montaña Dura
 
 ![][ace_m_2]                      | Objeto                              | Naturaleza | Habilidad            | Movimientos
 ---                               | ---                               | ---    | ---                | ---
-![][230]<br>[Kingdra]<br>Lv. 76   | ![][haban-berry]<br>Haban Berry   | ?      | Swift Swim         | <ul><li>Waterfall</li><li>Outrage</li><li>Yawn</li><li>Dragon Dance</li></ul>
-![][330]<br>[Flygon]<br>Lv. 76    | ![][white-herb]<br>White Herb     | ?      | Compound Eyes [^1] | <ul><li>Draco Meteor</li><li>Earth Power</li><li>Bug Buzz</li><li>Fire Blast</li></ul>
-![][334]<br>[Altaria]<br>Lv. 76   | ![][leftovers]<br>Leftovers       | ?      | Cloud Nine         | <ul><li>Dragon Claw</li><li>Toxic</li><li>Rest</li><li>Sleep Talk</li></ul>
-![][149]<br>[Dragonite]<br>Lv. 76 | ![][sitrus-berry]<br>Sitrus Berry | ?      | Marvel Scale [^1]  | <ul><li>Outrage</li><li>Earthquake</li><li>Extreme Speed</li><li>Iron Tail</li></ul>
-![][445]<br>[Garchomp]<br>Lv. 76  | ![][choice-scarf]<br>Choice Scarf | ?      | Rough Skin         | <ul><li>Outrage</li><li>Earthquake</li><li>Poison Jab</li><li>Fire Fang</li></ul>
-![][373]<br>[Salamence]<br>Lv. 77 | ![][focus-sash]<br>Focus Sash     | ?      | Intimidate         | <ul><li>Outrage</li><li>Aerial Ace</li><li>Dragon Dance</li><li>Earthquake</li></ul>
+![][230]<br>[Kingdra]<br>Nv. 76   | ![][haban-berry]<br>Baya Anjiro   | ?      | Nado Rápido         | <ul><li>Cascada</li><li>Enfado</li><li>Bostezo</li><li>Danza Dragón</li></ul>
+![][330]<br>[Flygon]<br>Nv. 76    | ![][white-herb]<br>Hierba Blanca     | ?      | Ojo Compuesto [^1] | <ul><li>Cometa Draco</li><li>Tierra Viva</li><li>Zumbido</li><li>Llamarada</li></ul>
+![][334]<br>[Altaria]<br>Nv. 76   | ![][leftovers]<br>Restos       | ?      | Aclimatación         | <ul><li>Garra Dragón</li><li>Tóxico</li><li>Descanso</li><li>Sonámbulo</li></ul>
+![][149]<br>[Dragonite]<br>Nv. 76 | ![][sitrus-berry]<br>Baya Zidra | ?      | Escama Especial [^1]  | <ul><li>Enfado</li><li>Terremoto</li><li>Velocidad Extrema</li><li>Cola Férrea</li></ul>
+![][445]<br>[Garchomp]<br>Nv. 76  | ![][choice-scarf]<br>Pañuelo Elección | ?      | Piel Tosca         | <ul><li>Enfado</li><li>Terremoto</li><li>Puya Nociva</li><li>Colmillo Ígneo</li></ul>
+![][373]<br>[Salamence]<br>Nv. 77 | ![][focus-sash]<br>Banda Aguante     | ?      | Intimidación         | <ul><li>Enfado</li><li>Golpe Aéreo</li><li>Danza Dragón</li><li>Terremoto</li></ul>
 
 ## Maestro de tipo {: #master-trainer }
 
-Ace Trainer Edmund<br>![][ace_m] | Objeto | Naturaleza | Habilidad | Movimientos
+Entrenador guay Edmund<br>![][ace_m] | Objeto | Naturaleza | Habilidad | Movimientos
 ---                              | ---  | ---    | ---     | ---
-![][219]<br>[Magcargo]<br>Lv. 85 | Ninguno | ?      | ?       | <ul><li>Power Gem</li><li>Earth Power</li><li>Iron Defence</li><li>-</li></ul>
+![][219]<br>[Magcargo]<br>Nv. 85 | Ninguno | ?      | ?       | <ul><li>Joya de Luz</li><li>Tierra Viva</li><li>Defensa Férrea</li><li>-</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -39,8 +39,8 @@ Ace Trainer Edmund<br>![][ace_m] | Objeto | Naturaleza | Habilidad | Movimientos
 
 --8<-- "includes/natures.md"
 
-[^1]: Only in Complete version
-[Ace Trainer Wyver]: #ace-trainer-wyver
+[^1]: Solo en la versión Complete
+[Entrenador guay Wyver]: #ace-trainer-wyver
 [Fearow]: ../../pokemons/022/
 [Dewgong]: ../../pokemons/087/
 [Hitmonlee]: ../../pokemons/106/

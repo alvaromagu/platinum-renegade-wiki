@@ -1,24 +1,24 @@
-# Valley Windworks
+# Valle Eólico {: #valley-windworks }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/valley_windworks/).
 
 
 Entrenador                       | 1                                 | 2                               | 3                                | 4
 ---                           | ---                               | ---                             | ---                              | ---
-Galactic Grunt                | ![][261]<br>[Poochyena]<br>Lv. 14 | ![][316]<br>[Gulpin]<br>Lv. 14  | ![][228]<br>[Houndour]<br>Lv. 14 | &nbsp;
-Galactic Grunt                | ![][088]<br>[Grimer]<br>Lv. 15    | ![][109]<br>[Koffing]<br>Lv. 15 | &nbsp;                           | &nbsp;
-Galactic Grunt                | ![][014]<br>[Kakuna]<br>Lv. 14    | ![][204]<br>[Pineco]<br>Lv. 14  | ![][011]<br>[Metapod]<br>Lv. 14  | &nbsp;
-[Commander Mars]<br>![][mars] | ![][041]<br>[Zubat]<br>Lv. 18     | ![][436]<br>[Bronzor]<br>Lv. 18 | ![][193]<br>[Yanma]<br>Lv. 18    | ![][432]<br>[Purugly]<br>Lv. 19
+Recluta Galaxia                | ![][261]<br>[Poochyena]<br>Nv. 14 | ![][316]<br>[Gulpin]<br>Nv. 14  | ![][228]<br>[Houndour]<br>Nv. 14 | &nbsp;
+Recluta Galaxia                | ![][088]<br>[Grimer]<br>Nv. 15    | ![][109]<br>[Koffing]<br>Nv. 15 | &nbsp;                           | &nbsp;
+Recluta Galaxia                | ![][014]<br>[Kakuna]<br>Nv. 14    | ![][204]<br>[Pineco]<br>Nv. 14  | ![][011]<br>[Metapod]<br>Nv. 14  | &nbsp;
+[Comandante Venus]<br>![][mars] | ![][041]<br>[Zubat]<br>Nv. 18     | ![][436]<br>[Bronzor]<br>Nv. 18 | ![][193]<br>[Yanma]<br>Nv. 18    | ![][432]<br>[Purugly]<br>Nv. 19
 
-## Comandante Mars {: #commander-mars }
+## Comandante Venus {: #commander-mars }
 
 ![][mars]                       | Objeto                              | Naturaleza | Habilidad     | Movimientos
 ---                             | ---                               | ---    | ---         | ---
-![][041]<br>[Zubat]<br>Lv. 18   | Ninguno                              | Naive  | Inner Focus | <ul><li>Poison Fang</li><li>Wing Attack</li><li>Toxic</li><li>Confuse Ray</li></ul>
-![][436]<br>[Bronzor]<br>Lv. 18 | ![][sitrus-berry]<br>Sitrus Berry | Brave  | Levitate    | <ul><li>Hypnosis</li><li>Extrasensory</li><li>Gyro Ball</li><li>Confuse Ray</li></ul>
-![][193]<br>[Yanma]<br>Lv. 18   | Ninguno                              | Timid  | Speed Boost | <ul><li>Silver Wind</li><li>Air Cutter</li><li>Detect</li><li>Sonic Boom</li></ul>
-![][432]<br>[Purugly]<br>Lv. 19 | ![][sitrus-berry]<br>Sitrus Berry | Jolly  | Thick Fat   | <ul><li>Fake Out</li><li>Hypnosis</li><li>Facade</li><li>Feint Attack</li></ul>
+![][041]<br>[Zubat]<br>Nv. 18   | Ninguno                              | Ingenua  | Fuerza Mental | <ul><li>Colmillo Veneno</li><li>Ataque Ala</li><li>Tóxico</li><li>Rayo Confuso</li></ul>
+![][436]<br>[Bronzor]<br>Nv. 18 | ![][sitrus-berry]<br>Baya Zidra | Audaz  | Levitación    | <ul><li>Hipnosis</li><li>Paranormal</li><li>Giro Bola</li><li>Rayo Confuso</li></ul>
+![][193]<br>[Yanma]<br>Nv. 18   | Ninguno                              | Miedosa  | Impulso | <ul><li>Viento Plata</li><li>Aire Afilado</li><li>Detección</li><li>Bomba Sónica</li></ul>
+![][432]<br>[Purugly]<br>Nv. 19 | ![][sitrus-berry]<br>Baya Zidra | Alegre  | Sebo   | <ul><li>Sorpresa</li><li>Hipnosis</li><li>Fachada</li><li>Finta</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -26,7 +26,7 @@ Galactic Grunt                | ![][014]<br>[Kakuna]<br>Lv. 14    | ![][204]<br>
 
 --8<-- "includes/natures.md"
 
-[Commander Mars]: #commander-mars
+[Comandante Venus]: #commander-mars
 [Metapod]: ../../pokemons/011/
 [Kakuna]: ../../pokemons/014/
 [Zubat]: ../../pokemons/041/

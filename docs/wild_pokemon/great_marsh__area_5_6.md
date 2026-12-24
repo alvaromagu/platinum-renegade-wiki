@@ -1,14 +1,14 @@
-# Gran Pantano ~ Area 5/6 {: #great-marsh-area-56 }
+# Gran Pantano ~ Zona 5/6 {: #great-marsh-area-56 }
 
-Area                                  | Pokémon                       | &nbsp;                        | &nbsp;                         | &nbsp;                      | &nbsp;                       | &nbsp;
+Zona                                  | Pokémon                       | &nbsp;                        | &nbsp;                         | &nbsp;                      | &nbsp;                       | &nbsp;
 ---                                   | ---                           | ---                           | ---                            | ---                         | ---                          | ---
-🌅<br>Mañana<br>Lv. 33 - 36           | ![][451]<br>[Skorupi]<br>30%  | ![][316]<br>[Gulpin]<br>20%   | ![][285]<br>[Shroomish]<br>20% | ![][317]<br>[Swalot]<br>10% | ![][286]<br>[Breloom]<br>10% | ![][452]<br>[Drapion]<br>10%
-🌞<br>Día<br>Lv. 33 - 36               | ![][451]<br>[Skorupi]<br>30%  | ![][316]<br>[Gulpin]<br>20%   | ![][285]<br>[Shroomish]<br>20% | ![][317]<br>[Swalot]<br>10% | ![][286]<br>[Breloom]<br>10% | ![][452]<br>[Drapion]<br>10%
-🌙<br>Noche<br>Lv. 33 - 36             | ![][451]<br>[Skorupi]<br>30%  | ![][316]<br>[Gulpin]<br>20%   | ![][285]<br>[Shroomish]<br>20% | ![][317]<br>[Swalot]<br>10% | ![][286]<br>[Breloom]<br>10% | ![][452]<br>[Drapion]<br>10%
-🌊<br>Surf<br>Lv. 20 - 40              | ![][194]<br>[Wooper]<br>90%   | ![][195]<br>[Quagsire]<br>10% | &nbsp;                         | &nbsp;                      | &nbsp;                       | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Lv. 10     | ![][129]<br>[Magikarp]<br>60% | ![][339]<br>[Barboach]<br>30% | ![][318]<br>[Carvanha]<br>10%  | &nbsp;                      | &nbsp;                       | &nbsp;
-![][good-rod]<br>Caña Buena<br>Lv. 25   | ![][129]<br>[Magikarp]<br>60% | ![][339]<br>[Barboach]<br>30% | ![][318]<br>[Carvanha]<br>10%  | &nbsp;                      | &nbsp;                       | &nbsp;
-![][super-rod]<br>Supercaña<br>Lv. 50 | ![][130]<br>[Gyarados]<br>60% | ![][340]<br>[Whiscash]<br>30% | ![][319]<br>[Sharpedo]<br>10%  | &nbsp;                      | &nbsp;                       | &nbsp;
+🌅<br>Mañana<br>Nv. 33 - 36           | ![][451]<br>[Skorupi]<br>30%  | ![][316]<br>[Gulpin]<br>20%   | ![][285]<br>[Shroomish]<br>20% | ![][317]<br>[Swalot]<br>10% | ![][286]<br>[Breloom]<br>10% | ![][452]<br>[Drapion]<br>10%
+🌞<br>Día<br>Nv. 33 - 36               | ![][451]<br>[Skorupi]<br>30%  | ![][316]<br>[Gulpin]<br>20%   | ![][285]<br>[Shroomish]<br>20% | ![][317]<br>[Swalot]<br>10% | ![][286]<br>[Breloom]<br>10% | ![][452]<br>[Drapion]<br>10%
+🌙<br>Noche<br>Nv. 33 - 36             | ![][451]<br>[Skorupi]<br>30%  | ![][316]<br>[Gulpin]<br>20%   | ![][285]<br>[Shroomish]<br>20% | ![][317]<br>[Swalot]<br>10% | ![][286]<br>[Breloom]<br>10% | ![][452]<br>[Drapion]<br>10%
+🌊<br>Surf<br>Nv. 20 - 40              | ![][194]<br>[Wooper]<br>90%   | ![][195]<br>[Quagsire]<br>10% | &nbsp;                         | &nbsp;                      | &nbsp;                       | &nbsp;
+![][old-rod]<br>Caña Vieja<br>Nv. 10     | ![][129]<br>[Magikarp]<br>60% | ![][339]<br>[Barboach]<br>30% | ![][318]<br>[Carvanha]<br>10%  | &nbsp;                      | &nbsp;                       | &nbsp;
+![][good-rod]<br>Caña Buena<br>Nv. 25   | ![][129]<br>[Magikarp]<br>60% | ![][339]<br>[Barboach]<br>30% | ![][318]<br>[Carvanha]<br>10%  | &nbsp;                      | &nbsp;                       | &nbsp;
+![][super-rod]<br>Supercaña<br>Nv. 50 | ![][130]<br>[Gyarados]<br>60% | ![][340]<br>[Whiscash]<br>30% | ![][319]<br>[Sharpedo]<br>10%  | &nbsp;                      | &nbsp;                       | &nbsp;
 
 [Magikarp]: ../../pokemons/129/
 [Gyarados]: ../../pokemons/130/

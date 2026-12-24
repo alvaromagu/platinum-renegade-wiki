@@ -1,31 +1,31 @@
 # Ruta 217 {: #route-217 }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_217/).
 
 
 Entrenador                                   | 1                                 | 2                                 | 3
 ---                                       | ---                               | ---                               | ---
-:repeat: [Ace Trainer Dalton](#rematches) | ![][467]<br>[Magmortar]<br>Lv. 52 | ![][003]<br>[Venusaur]<br>Lv. 52  | ![][230]<br>[Kingdra]<br>Lv. 52
-Skier Shawn                               | ![][459]<br>[Snover]<br>Lv. 49    | ![][459]<br>[Snover]<br>Lv. 49    | ![][460]<br>[Abomasnow]<br>Lv. 52
-Ninja Boy Matthew                         | ![][169]<br>[Crobat]<br>Lv. 51    | &nbsp;                            | &nbsp;
-:repeat: [Skier Madison](#rematches)      | ![][238]<br>[Smoochum]<br>Lv. 49  | ![][361]<br>[Snorunt]<br>Lv. 49   | ![][124]<br>[Jynx]<br>Lv. 52
-Ninja Boy Ethan                           | ![][452]<br>[Drapion]<br>Lv. 51   | &nbsp;                            | &nbsp;
-:repeat: [Skier Bjorn](#rematches)        | ![][220]<br>[Swinub]<br>Lv. 49    | ![][220]<br>[Swinub]<br>Lv. 49    | ![][221]<br>[Piloswine]<br>Lv. 52
-Skier Lexie                               | ![][087]<br>[Dewgong]<br>Lv. 51   | ![][471]<br>[Glaceon]<br>Lv. 51   | &nbsp;
-Black Belt Luke                           | ![][068]<br>[Machamp]<br>Lv. 51   | ![][454]<br>[Toxicroak]<br>Lv. 51 | ![][448]<br>[Lucario]<br>Lv. 51
-:repeat: [Ace Trainer Olivia](#rematches) | ![][275]<br>[Shiftry]<br>Lv. 52   | ![][334]<br>[Altaria]<br>Lv. 52   | ![][242]<br>[Blissey]<br>Lv. 52
+:repeat: [Entrenador guay Dalton](#rematches) | ![][467]<br>[Magmortar]<br>Nv. 52 | ![][003]<br>[Venusaur]<br>Nv. 52  | ![][230]<br>[Kingdra]<br>Nv. 52
+Esquiador Shawn                               | ![][459]<br>[Snover]<br>Nv. 49    | ![][459]<br>[Snover]<br>Nv. 49    | ![][460]<br>[Abomasnow]<br>Nv. 52
+Chico ninja Matthew                         | ![][169]<br>[Crobat]<br>Nv. 51    | &nbsp;                            | &nbsp;
+:repeat: [Esquiador Madison](#rematches)      | ![][238]<br>[Smoochum]<br>Nv. 49  | ![][361]<br>[Snorunt]<br>Nv. 49   | ![][124]<br>[Jynx]<br>Nv. 52
+Chico ninja Ethan                           | ![][452]<br>[Drapion]<br>Nv. 51   | &nbsp;                            | &nbsp;
+:repeat: [Esquiador Bjorn](#rematches)        | ![][220]<br>[Swinub]<br>Nv. 49    | ![][220]<br>[Swinub]<br>Nv. 49    | ![][221]<br>[Piloswine]<br>Nv. 52
+Esquiador Lexie                               | ![][087]<br>[Dewgong]<br>Nv. 51   | ![][471]<br>[Glaceon]<br>Nv. 51   | &nbsp;
+Karateka Luke                           | ![][068]<br>[Machamp]<br>Nv. 51   | ![][454]<br>[Toxicroak]<br>Nv. 51 | ![][448]<br>[Lucario]<br>Nv. 51
+:repeat: [Entrenador guay Olivia](#rematches) | ![][275]<br>[Shiftry]<br>Nv. 52   | ![][334]<br>[Altaria]<br>Nv. 52   | ![][242]<br>[Blissey]<br>Nv. 52
 
 ## Revanchas {: #rematches }
 
 Entrenador                                              | 1                                 | 2                                 | 3
 ---                                                  | ---                               | ---                               | ---
-Ace Trainer Dalton :material-alpha-c-circle-outline: | ![][467]<br>[Magmortar]<br>Lv. 72 | ![][003]<br>[Venusaur]<br>Lv. 72  | ![][230]<br>[Kingdra]<br>Lv. 72
-Skier Madison :material-numeric-8-circle-outline:    | ![][124]<br>[Jynx]<br>Lv. 59      | ![][478]<br>[Froslass]<br>Lv. 59  | ![][124]<br>[Jynx]<br>Lv. 59
-Skier Madison :material-alpha-c-circle-outline:      | ![][124]<br>[Jynx]<br>Lv. 70      | ![][478]<br>[Froslass]<br>Lv. 70  | ![][124]<br>[Jynx]<br>Lv. 70
-Skier Bjorn :material-numeric-8-circle-outline:      | ![][221]<br>[Piloswine]<br>Lv. 59 | ![][221]<br>[Piloswine]<br>Lv. 59 | ![][473]<br>[Mamoswine]<br>Lv. 59
-Skier Bjorn :material-alpha-c-circle-outline:        | ![][473]<br>[Mamoswine]<br>Lv. 72 | ![][473]<br>[Mamoswine]<br>Lv. 72 | ![][473]<br>[Mamoswine]<br>Lv. 72
-Ace Trainer Olivia :material-alpha-c-circle-outline: | ![][275]<br>[Shiftry]<br>Lv. 72   | ![][334]<br>[Altaria]<br>Lv. 72   | ![][242]<br>[Blissey]<br>Lv. 72
+Entrenador guay Dalton :material-alpha-c-circle-outline: | ![][467]<br>[Magmortar]<br>Nv. 72 | ![][003]<br>[Venusaur]<br>Nv. 72  | ![][230]<br>[Kingdra]<br>Nv. 72
+Esquiador Madison :material-numeric-8-circle-outline:    | ![][124]<br>[Jynx]<br>Nv. 59      | ![][478]<br>[Froslass]<br>Nv. 59  | ![][124]<br>[Jynx]<br>Nv. 59
+Esquiador Madison :material-alpha-c-circle-outline:      | ![][124]<br>[Jynx]<br>Nv. 70      | ![][478]<br>[Froslass]<br>Nv. 70  | ![][124]<br>[Jynx]<br>Nv. 70
+Esquiador Bjorn :material-numeric-8-circle-outline:      | ![][221]<br>[Piloswine]<br>Nv. 59 | ![][221]<br>[Piloswine]<br>Nv. 59 | ![][473]<br>[Mamoswine]<br>Nv. 59
+Esquiador Bjorn :material-alpha-c-circle-outline:        | ![][473]<br>[Mamoswine]<br>Nv. 72 | ![][473]<br>[Mamoswine]<br>Nv. 72 | ![][473]<br>[Mamoswine]<br>Nv. 72
+Entrenador guay Olivia :material-alpha-c-circle-outline: | ![][275]<br>[Shiftry]<br>Nv. 72   | ![][334]<br>[Altaria]<br>Nv. 72   | ![][242]<br>[Blissey]<br>Nv. 72
 
 [Venusaur]: ../../pokemons/003/
 [Machamp]: ../../pokemons/068/

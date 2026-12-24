@@ -1,15 +1,15 @@
-# Snowpoint City
+# Ciudad Puntaneva {: #snowpoint-city }
 
 Entrenador              | 1                                 | 2                                  | 3
 ---                  | ---                               | ---                                | ---
-Ace Trainer Aran     | ![][214]<br>[Heracross]<br>Lv. 54 | ![][157]<br>[Typhlosion]<br>Lv. 54 | ![][248]<br>[Tyranitar]<br>Lv. 54
-Ace Trainer Nephenee | ![][242]<br>[Blissey]<br>Lv. 54   | ![][154]<br>[Meganium]<br>Lv. 54   | ![][160]<br>[Feraligatr]<br>Lv. 54
+Entrenador guay Aran     | ![][214]<br>[Heracross]<br>Nv. 54 | ![][157]<br>[Typhlosion]<br>Nv. 54 | ![][248]<br>[Tyranitar]<br>Nv. 54
+Entrenador guay Nephenee | ![][242]<br>[Blissey]<br>Nv. 54   | ![][154]<br>[Meganium]<br>Nv. 54   | ![][160]<br>[Feraligatr]<br>Nv. 54
 
 ## Maestro de tipo {: #master-trainer }
 
-Ace Trainer ???<br>![][ace_f]   | Objeto | Naturaleza | Habilidad | Movimientos
+Ace Entrenador ???<br>![][ace_f]   | Objeto | Naturaleza | Habilidad | Movimientos
 ---                             | ---  | ---    | ---     | ---
-![][461]<br>[Weavile]<br>Lv. 85 | Ninguno | ?      | ?       | <ul><li>Low Kick</li><li>Night Slash</li><li>Quick Attack</li><li>X-Scissor</li></ul>
+![][461]<br>[Weavile]<br>Nv. 85 | Ninguno | ?      | ?       | <ul><li>Patada Baja</li><li>Tajo Umbrío</li><li>Ataque Rápido</li><li>Tijera X</li></ul>
 
 [Meganium]: ../../pokemons/154/
 [Typhlosion]: ../../pokemons/157/

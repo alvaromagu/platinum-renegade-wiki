@@ -1,15 +1,15 @@
 # Ruta 223 {: #route-223 }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_223/).
 
 
-Area                                  | Pokémon                         | &nbsp;                        | &nbsp;                        | &nbsp;
+Zona                                  | Pokémon                         | &nbsp;                        | &nbsp;                        | &nbsp;
 ---                                   | ---                             | ---                           | ---                           | ---
-🌊<br>Surf<br>Lv. 50 - 60              | ![][073]<br>[Tentacruel]<br>60% | ![][279]<br>[Pelipper]<br>30% | ![][226]<br>[Mantine]<br>10%  | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Lv. 10     | ![][129]<br>[Magikarp]<br>60%   | ![][223]<br>[Remoraid]<br>30% | ![][320]<br>[Wailmer]<br>10%  | &nbsp;
-![][good-rod]<br>Caña Buena<br>Lv. 25   | ![][129]<br>[Magikarp]<br>60%   | ![][223]<br>[Remoraid]<br>30% | ![][320]<br>[Wailmer]<br>10%  | &nbsp;
-![][super-rod]<br>Supercaña<br>Lv. 50 | ![][130]<br>[Gyarados]<br>60%   | ![][320]<br>[Wailmer]<br>30%  | ![][224]<br>[Octillery]<br>5% | ![][321]<br>[Wailord]<br>5%
+🌊<br>Surf<br>Nv. 50 - 60              | ![][073]<br>[Tentacruel]<br>60% | ![][279]<br>[Pelipper]<br>30% | ![][226]<br>[Mantine]<br>10%  | &nbsp;
+![][old-rod]<br>Caña Vieja<br>Nv. 10     | ![][129]<br>[Magikarp]<br>60%   | ![][223]<br>[Remoraid]<br>30% | ![][320]<br>[Wailmer]<br>10%  | &nbsp;
+![][good-rod]<br>Caña Buena<br>Nv. 25   | ![][129]<br>[Magikarp]<br>60%   | ![][223]<br>[Remoraid]<br>30% | ![][320]<br>[Wailmer]<br>10%  | &nbsp;
+![][super-rod]<br>Supercaña<br>Nv. 50 | ![][130]<br>[Gyarados]<br>60%   | ![][320]<br>[Wailmer]<br>30%  | ![][224]<br>[Octillery]<br>5% | ![][321]<br>[Wailord]<br>5%
 
 [Tentacruel]: ../../pokemons/073/
 [Magikarp]: ../../pokemons/129/

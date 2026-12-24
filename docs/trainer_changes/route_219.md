@@ -1,19 +1,19 @@
 # Ruta 219 {: #route-219 }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_219/).
 
 
 Entrenador       | 1                                 | 2                                 | 3
 ---           | ---                               | ---                               | ---
-Tuber Mariel  | ![][184]<br>[Azumarill]<br>Lv. 43 | ![][134]<br>[Vaporeon]<br>Lv. 43  | &nbsp;
-Tuber Trenton | ![][061]<br>[Poliwhirl]<br>Lv. 42 | ![][423]<br>[Gastrodon]<br>Lv. 42 | ![][400]<br>[Bibarel]<br>Lv. 42
+Bañista Mariel  | ![][184]<br>[Azumarill]<br>Nv. 43 | ![][134]<br>[Vaporeon]<br>Nv. 43  | &nbsp;
+Bañista Trenton | ![][061]<br>[Poliwhirl]<br>Nv. 42 | ![][423]<br>[Gastrodon]<br>Nv. 42 | ![][400]<br>[Bibarel]<br>Nv. 42
 
 ## Maestro de tipo {: #master-trainer }
 
-Beauty Tessa<br>![][beauty]      | Objeto | Naturaleza | Habilidad | Movimientos
+Guapa Tessa<br>![][beauty]      | Objeto | Naturaleza | Habilidad | Movimientos
 ---                              | ---  | ---    | ---     | ---
-![][272]<br>[Ludicolo]<br>Lv. 85 | Ninguno | ?      | ?       | <ul><li>Giga Drain</li><li>Leech Seed</li><li>Protect</li><li>Thunder Punch</li></ul>
+![][272]<br>[Ludicolo]<br>Nv. 85 | Ninguno | ?      | ?       | <ul><li>Gigadrenado</li><li>Drenadoras</li><li>Protección</li><li>Puño Trueno</li></ul>
 
 [Poliwhirl]: ../../pokemons/061/
 [Vaporeon]: ../../pokemons/134/

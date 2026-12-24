@@ -1,30 +1,30 @@
-# Sunyshore City
+# Ciudad Marina {: #sunyshore-city }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/sunyshore_city/).
 
 
 Entrenador                             | 1                                | 2                                | 3                                | 4                                | 5                                | 6
 ---                                 | ---                              | ---                              | ---                              | ---                              | ---                              | ---
-[Arcade Star Dahlia]<br>![][dahlia] | ![][257]<br>[Blaziken]<br>Lv. 63 | ![][477]<br>[Dusknoir]<br>Lv. 63 | ![][308]<br>[Medicham]<br>Lv. 63 | ![][468]<br>[Togekiss]<br>Lv. 63 | ![][272]<br>[Ludicolo]<br>Lv. 63 | ![][145]<br>[Zapdos]<br>Lv. 63
+[As del Azar Dahlia]<br>![][dahlia] | ![][257]<br>[Blaziken]<br>Nv. 63 | ![][477]<br>[Dusknoir]<br>Nv. 63 | ![][308]<br>[Medicham]<br>Nv. 63 | ![][468]<br>[Togekiss]<br>Nv. 63 | ![][272]<br>[Ludicolo]<br>Nv. 63 | ![][145]<br>[Zapdos]<br>Nv. 63
 
-## Arcade Star Dahlia
+## As del Azar Dahlia {: #arcade-star-dahlia }
 
 ![][dahlia]                      | Objeto                              | Naturaleza | Habilidad        | Movimientos
 ---                              | ---                               | ---    | ---            | ---
-![][257]<br>[Blaziken]<br>Lv. 63 | ![][focus-sash]<br>Focus Sash     | ?      | Speed Boost    | <ul><li>Swords Dance</li><li>Baton Pass</li><li>High Jump Kick</li><li>Blaze Kick</li></ul>
-![][477]<br>[Dusknoir]<br>Lv. 63 | ![][lum-berry]<br>Lum Berry       | ?      | Iron Fist [^1] | <ul><li>Shadow Punch</li><li>Thunder Punch</li><li>Ice Punch</li><li>Drain Punch</li></ul>
-![][308]<br>[Medicham]<br>Lv. 63 | ![][choice-scarf]<br>Choice Scarf | ?      | Pure Power     | <ul><li>High Jump Kick</li><li>Zen Headbutt</li><li>Ice Punch</li><li>Fire Punch</li></ul>
-![][468]<br>[Togekiss]<br>Lv. 63 | ![][wise-glasses]<br>Wise Glasses | ?      | Serene Grace   | <ul><li>Hurricane</li><li>Moonblast</li><li>Aura Sphere</li><li>Flamethrower</li></ul>
-![][272]<br>[Ludicolo]<br>Lv. 63 | ![][life-orb]<br>Life Orb         | ?      | Swift Swim     | <ul><li>Hydro Pump</li><li>Giga Drain</li><li>Ice Beam</li><li>Fake Out</li></ul>
-![][145]<br>[Zapdos]<br>Lv. 63   | ![][sitrus-berry]<br>Sitrus Berry | ?      | Pressure       | <ul><li>Thunderbolt</li><li>Heat Wave</li><li>Drill Peck</li><li>Light Screen</li></ul>
+![][257]<br>[Blaziken]<br>Nv. 63 | ![][focus-sash]<br>Banda Aguante     | ?      | Impulso    | <ul><li>Danza Espada</li><li>Relevo</li><li>Patada Salto Alta</li><li>Patada Ígnea</li></ul>
+![][477]<br>[Dusknoir]<br>Nv. 63 | ![][lum-berry]<br>Baya Ziuela       | ?      | Puño Férreo [^1] | <ul><li>Puño Sombra</li><li>Puño Trueno</li><li>Puño Hielo</li><li>Puño Drenaje</li></ul>
+![][308]<br>[Medicham]<br>Nv. 63 | ![][choice-scarf]<br>Pañuelo Elección | ?      | Energía Pura     | <ul><li>Patada Salto Alta</li><li>Cabezazo Zen</li><li>Puño Hielo</li><li>Puño Fuego</li></ul>
+![][468]<br>[Togekiss]<br>Nv. 63 | ![][wise-glasses]<br>Gafas Especiales | ?      | Dicha   | <ul><li>Vendaval</li><li>Fuerza Lunar</li><li>Esfera Aural</li><li>Lanzallamas</li></ul>
+![][272]<br>[Ludicolo]<br>Nv. 63 | ![][life-orb]<br>Vidasfera         | ?      | Nado Rápido     | <ul><li>Hidrobomba</li><li>Gigadrenado</li><li>Rayo Hielo</li><li>Sorpresa</li></ul>
+![][145]<br>[Zapdos]<br>Nv. 63   | ![][sitrus-berry]<br>Baya Zidra | ?      | Presión       | <ul><li>Rayo</li><li>Onda Ígnea</li><li>Pico Taladro</li><li>Pantalla de Luz</li></ul>
 
 
 ## Maestro de tipo {: #master-trainer }
 
 Guitarist ???<br>![][guitarist]    | Objeto | Naturaleza | Habilidad | Movimientos
 ---                                | ---  | ---    | ---     | ---
-![][466]<br>[Electivire]<br>Lv. 85 | Ninguno | ?      | ?       | <ul><li>Earthquake</li><li>Close Combat</li><li>Ice Punch</li></ul>
+![][466]<br>[Electivire]<br>Nv. 85 | Ninguno | ?      | ?       | <ul><li>Terremoto</li><li>A Bocajarro</li><li>Puño Hielo</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -32,8 +32,8 @@ Guitarist ???<br>![][guitarist]    | Objeto | Naturaleza | Habilidad | Movimient
 
 --8<-- "includes/natures.md"
 
-[^1]: Only in Complete version
-[Arcade Star Dahlia]: #arcade-star-dahlia
+[^1]: Solo en la versión Complete
+[As del Azar Dahlia]: #arcade-star-dahlia
 [Zapdos]: ../../pokemons/145/
 [Blaziken]: ../../pokemons/257/
 [Ludicolo]: ../../pokemons/272/

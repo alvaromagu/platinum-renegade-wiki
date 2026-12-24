@@ -1,13 +1,13 @@
-# Mt. Coronet ~ 6F
+# Monte Corona ~ 6F {: #mt-coronet-6f }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/mt_coronet__6f/).
 
 
 Entrenador        | 1                               | 2                                | 3
 ---            | ---                             | ---                              | ---
-Galactic Grunt | ![][042]<br>[Golbat]<br>Lv. 55  | ![][229]<br>[Houndoom]<br>Lv. 55 | ![][469]<br>[Yanmega]<br>Lv. 55
-Galactic Grunt | ![][168]<br>[Ariados]<br>Lv. 55 | ![][053]<br>[Persian]<br>Lv. 55  | ![][205]<br>[Forretress]<br>Lv. 55
+Recluta Galaxia | ![][042]<br>[Golbat]<br>Nv. 55  | ![][229]<br>[Houndoom]<br>Nv. 55 | ![][469]<br>[Yanmega]<br>Nv. 55
+Recluta Galaxia | ![][168]<br>[Ariados]<br>Nv. 55 | ![][053]<br>[Persian]<br>Nv. 55  | ![][205]<br>[Forretress]<br>Nv. 55
 
 [Golbat]: ../../pokemons/042/
 [Persian]: ../../pokemons/053/

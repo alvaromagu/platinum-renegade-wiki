@@ -1,22 +1,22 @@
-# Ruta 204 ~ North {: #route-204-north }
+# Ruta 204 ~ norte {: #route-204-north }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_204__north/).
 
 
 Entrenador                                    | 1                               | 2                                  | 3
 ---                                        | ---                             | ---                                | ---
-Aroma Lady Taylor                          | ![][420]<br>[Cherubi]<br>Lv. 13 | ![][187]<br>[Hoppip]<br>Lv. 13     | ![][285]<br>[Shroomish]<br>Lv. 13
-:repeat: [Bug Catcher Brandon](#rematches) | ![][265]<br>[Wurmple]<br>Lv. 14 | ![][402]<br>[Kricketune]<br>Lv. 14 | &nbsp;
-Twins Liv & Liz                            | ![][311]<br>[Plusle]<br>Lv. 15  | ![][312]<br>[Minun]<br>Lv. 15      | &nbsp;
+Dama Aroma Taylor                          | ![][420]<br>[Cherubi]<br>Nv. 13 | ![][187]<br>[Hoppip]<br>Nv. 13     | ![][285]<br>[Shroomish]<br>Nv. 13
+:repeat: [Cazabichos Brandon](#rematches) | ![][265]<br>[Wurmple]<br>Nv. 14 | ![][402]<br>[Kricketune]<br>Nv. 14 | &nbsp;
+Gemelas Liv & Liz                            | ![][311]<br>[Plusle]<br>Nv. 15  | ![][312]<br>[Minun]<br>Nv. 15      | &nbsp;
 
 ## Revanchas {: #rematches }
 
 Entrenador                                                 | 1                              | 2                                  | 3
 ---                                                     | ---                            | ---                                | ---
-Bug Catcher Brandon :material-numeric-3-circle-outline: | ![][269]<br>[Dustox]<br>Lv. 27 | ![][402]<br>[Kricketune]<br>Lv. 27 | &nbsp;
-Bug Catcher Brandon :material-numeric-5-circle-outline: | ![][269]<br>[Dustox]<br>Lv. 38 | ![][402]<br>[Kricketune]<br>Lv. 38 | ![][123]<br>[Scyther]<br>Lv. 38
-Bug Catcher Brandon :material-alpha-c-circle-outline:   | ![][269]<br>[Dustox]<br>Lv. 70 | ![][402]<br>[Kricketune]<br>Lv. 70 | ![][212]<br>[Scizor]<br>Lv. 70
+Cazabichos Brandon :material-numeric-3-circle-outline: | ![][269]<br>[Dustox]<br>Nv. 27 | ![][402]<br>[Kricketune]<br>Nv. 27 | &nbsp;
+Cazabichos Brandon :material-numeric-5-circle-outline: | ![][269]<br>[Dustox]<br>Nv. 38 | ![][402]<br>[Kricketune]<br>Nv. 38 | ![][123]<br>[Scyther]<br>Nv. 38
+Cazabichos Brandon :material-alpha-c-circle-outline:   | ![][269]<br>[Dustox]<br>Nv. 70 | ![][402]<br>[Kricketune]<br>Nv. 70 | ![][212]<br>[Scizor]<br>Nv. 70
 
 [Scyther]: ../../pokemons/123/
 [Hoppip]: ../../pokemons/187/

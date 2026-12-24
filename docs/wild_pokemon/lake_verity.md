@@ -1,18 +1,18 @@
-# Lake Verity
+# Lago Veraz {: #lake-verity }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/lake_verity/).
 
-Area                                       | Pokémon                        | &nbsp;                          | &nbsp;                       | &nbsp;                       | &nbsp;                       | &nbsp;
+Zona                                       | Pokémon                        | &nbsp;                          | &nbsp;                       | &nbsp;                       | &nbsp;                       | &nbsp;
 ---                                        | ---                            | ---                             | ---                          | ---                          | ---                          | ---
-🌅<br>Mañana<br>Lv. 4 - 5                  | ![][396]<br>[Starly]<br>30%    | ![][399]<br>[Bidoof]<br>20%     | ![][283]<br>[Surskit]<br>20% | ![][298]<br>[Azurill]<br>10% | ![][054]<br>[Psyduck]<br>10% | ![][278]<br>[Wingull]<br>10%
-🌞<br>Día<br>Lv. 4 - 5                      | ![][396]<br>[Starly]<br>30%    | ![][399]<br>[Bidoof]<br>20%     | ![][283]<br>[Surskit]<br>20% | ![][298]<br>[Azurill]<br>10% | ![][054]<br>[Psyduck]<br>10% | ![][278]<br>[Wingull]<br>10%
-🌙<br>Noche<br>Lv. 4 - 5                    | ![][396]<br>[Starly]<br>30%    | ![][399]<br>[Bidoof]<br>20%     | ![][283]<br>[Surskit]<br>20% | ![][298]<br>[Azurill]<br>10% | ![][054]<br>[Psyduck]<br>10% | ![][278]<br>[Wingull]<br>10%
-![][poke-radar]<br>Poké Radar<br>Lv. 4 - 5 | ![][360]<br>[Wynaut]<br>22%    | &nbsp;                          | &nbsp;                       | &nbsp;                       | &nbsp;                       | &nbsp;
-🌊<br>Surf<br>Lv. 20 - 40                   | ![][283]<br>[Surskit]<br>90%   | ![][284]<br>[Masquerain]<br>10% | &nbsp;                       | &nbsp;                       | &nbsp;                       | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Lv. 10          | ![][129]<br>[Magikarp]<br>100% | &nbsp;                          | &nbsp;                       | &nbsp;                       | &nbsp;                       | &nbsp;
-![][good-rod]<br>Caña Buena<br>Lv. 25        | ![][129]<br>[Magikarp]<br>100% | &nbsp;                          | &nbsp;                       | &nbsp;                       | &nbsp;                       | &nbsp;
-![][super-rod]<br>Supercaña<br>Lv. 50      | ![][130]<br>[Gyarados]<br>100% | &nbsp;                          | &nbsp;                       | &nbsp;                       | &nbsp;                       | &nbsp;
+🌅<br>Mañana<br>Nv. 4 - 5                  | ![][396]<br>[Starly]<br>30%    | ![][399]<br>[Bidoof]<br>20%     | ![][283]<br>[Surskit]<br>20% | ![][298]<br>[Azurill]<br>10% | ![][054]<br>[Psyduck]<br>10% | ![][278]<br>[Wingull]<br>10%
+🌞<br>Día<br>Nv. 4 - 5                      | ![][396]<br>[Starly]<br>30%    | ![][399]<br>[Bidoof]<br>20%     | ![][283]<br>[Surskit]<br>20% | ![][298]<br>[Azurill]<br>10% | ![][054]<br>[Psyduck]<br>10% | ![][278]<br>[Wingull]<br>10%
+🌙<br>Noche<br>Nv. 4 - 5                    | ![][396]<br>[Starly]<br>30%    | ![][399]<br>[Bidoof]<br>20%     | ![][283]<br>[Surskit]<br>20% | ![][298]<br>[Azurill]<br>10% | ![][054]<br>[Psyduck]<br>10% | ![][278]<br>[Wingull]<br>10%
+![][poke-radar]<br>Pokéradar<br>Nv. 4 - 5 | ![][360]<br>[Wynaut]<br>22%    | &nbsp;                          | &nbsp;                       | &nbsp;                       | &nbsp;                       | &nbsp;
+🌊<br>Surf<br>Nv. 20 - 40                   | ![][283]<br>[Surskit]<br>90%   | ![][284]<br>[Masquerain]<br>10% | &nbsp;                       | &nbsp;                       | &nbsp;                       | &nbsp;
+![][old-rod]<br>Caña Vieja<br>Nv. 10          | ![][129]<br>[Magikarp]<br>100% | &nbsp;                          | &nbsp;                       | &nbsp;                       | &nbsp;                       | &nbsp;
+![][good-rod]<br>Caña Buena<br>Nv. 25        | ![][129]<br>[Magikarp]<br>100% | &nbsp;                          | &nbsp;                       | &nbsp;                       | &nbsp;                       | &nbsp;
+![][super-rod]<br>Supercaña<br>Nv. 50      | ![][130]<br>[Gyarados]<br>100% | &nbsp;                          | &nbsp;                       | &nbsp;                       | &nbsp;                       | &nbsp;
 
 [Psyduck]: ../../pokemons/054/
 [Magikarp]: ../../pokemons/129/

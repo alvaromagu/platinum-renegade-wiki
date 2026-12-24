@@ -1,15 +1,15 @@
-# Pastoria City
+# Ciudad Pradera {: #pastoria-city }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/pastoria_city/).
 
 
-Area                                  | Pokémon                        | &nbsp;                         | &nbsp;                         | &nbsp;
+Zona                                  | Pokémon                        | &nbsp;                         | &nbsp;                         | &nbsp;
 ---                                   | ---                            | ---                            | ---                            | ---
-🌊<br>Surf<br>Lv. 20 - 40              | ![][072]<br>[Tentacool]<br>60% | ![][422]<br>[Shellos]<br>30%   | ![][073]<br>[Tentacruel]<br>5% | ![][423]<br>[Gastrodon]<br>5%
-![][old-rod]<br>Caña Vieja<br>Lv. 10     | ![][129]<br>[Magikarp]<br>60%  | ![][060]<br>[Poliwag]<br>30%   | ![][318]<br>[Carvanha]<br>10%  | &nbsp;
-![][good-rod]<br>Caña Buena<br>Lv. 25   | ![][129]<br>[Magikarp]<br>60%  | ![][060]<br>[Poliwag]<br>30%   | ![][318]<br>[Carvanha]<br>10%  | &nbsp;
-![][super-rod]<br>Supercaña<br>Lv. 50 | ![][130]<br>[Gyarados]<br>60%  | ![][061]<br>[Poliwhirl]<br>30% | ![][319]<br>[Sharpedo]<br>10%  | &nbsp;
+🌊<br>Surf<br>Nv. 20 - 40              | ![][072]<br>[Tentacool]<br>60% | ![][422]<br>[Shellos]<br>30%   | ![][073]<br>[Tentacruel]<br>5% | ![][423]<br>[Gastrodon]<br>5%
+![][old-rod]<br>Caña Vieja<br>Nv. 10     | ![][129]<br>[Magikarp]<br>60%  | ![][060]<br>[Poliwag]<br>30%   | ![][318]<br>[Carvanha]<br>10%  | &nbsp;
+![][good-rod]<br>Caña Buena<br>Nv. 25   | ![][129]<br>[Magikarp]<br>60%  | ![][060]<br>[Poliwag]<br>30%   | ![][318]<br>[Carvanha]<br>10%  | &nbsp;
+![][super-rod]<br>Supercaña<br>Nv. 50 | ![][130]<br>[Gyarados]<br>60%  | ![][061]<br>[Poliwhirl]<br>30% | ![][319]<br>[Sharpedo]<br>10%  | &nbsp;
 
 [Poliwag]: ../../pokemons/060/
 [Poliwhirl]: ../../pokemons/061/

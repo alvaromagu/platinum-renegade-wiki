@@ -1,22 +1,22 @@
-# Ruta 204 ~ South {: #route-204-south }
+# Ruta 204 ~ sur {: #route-204-south }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_204__south/).
 
 
-Area                                       | Pokémon                       | &nbsp;                         | &nbsp;                          | &nbsp;                     | &nbsp;                        | &nbsp;
+Zona                                       | Pokémon                       | &nbsp;                         | &nbsp;                          | &nbsp;                     | &nbsp;                        | &nbsp;
 ---                                        | ---                           | ---                            | ---                             | ---                        | ---                           | ---
-🌅<br>Mañana<br>Lv. 6 - 7                  | ![][396]<br>[Starly]<br>20%   | ![][406]<br>[Budew]<br>20%     | ![][069]<br>[Bellsprout]<br>10% | ![][280]<br>[Ralts]<br>10% | ![][010]<br>[Caterpie]<br>10% | ![][013]<br>[Weedle]<br>10%
+🌅<br>Mañana<br>Nv. 6 - 7                  | ![][396]<br>[Starly]<br>20%   | ![][406]<br>[Budew]<br>20%     | ![][069]<br>[Bellsprout]<br>10% | ![][280]<br>[Ralts]<br>10% | ![][010]<br>[Caterpie]<br>10% | ![][013]<br>[Weedle]<br>10%
 &nbsp;                                     | ![][265]<br>[Wurmple]<br>10%  | ![][165]<br>[Ledyba]<br>10%    | &nbsp;                          | &nbsp;                     | &nbsp;                        | &nbsp;
-🌞<br>Día<br>Lv. 6 - 7                      | ![][396]<br>[Starly]<br>20%   | ![][406]<br>[Budew]<br>20%     | ![][069]<br>[Bellsprout]<br>10% | ![][280]<br>[Ralts]<br>10% | ![][010]<br>[Caterpie]<br>10% | ![][013]<br>[Weedle]<br>10%
+🌞<br>Día<br>Nv. 6 - 7                      | ![][396]<br>[Starly]<br>20%   | ![][406]<br>[Budew]<br>20%     | ![][069]<br>[Bellsprout]<br>10% | ![][280]<br>[Ralts]<br>10% | ![][010]<br>[Caterpie]<br>10% | ![][013]<br>[Weedle]<br>10%
 &nbsp;                                     | ![][265]<br>[Wurmple]<br>10%  | ![][191]<br>[Sunkern]<br>10%   | &nbsp;                          | &nbsp;                     | &nbsp;                        | &nbsp;
-🌙<br>Noche<br>Lv. 6 - 7                    | ![][396]<br>[Starly]<br>20%   | ![][406]<br>[Budew]<br>20%     | ![][069]<br>[Bellsprout]<br>10% | ![][280]<br>[Ralts]<br>10% | ![][010]<br>[Caterpie]<br>10% | ![][013]<br>[Weedle]<br>10%
+🌙<br>Noche<br>Nv. 6 - 7                    | ![][396]<br>[Starly]<br>20%   | ![][406]<br>[Budew]<br>20%     | ![][069]<br>[Bellsprout]<br>10% | ![][280]<br>[Ralts]<br>10% | ![][010]<br>[Caterpie]<br>10% | ![][013]<br>[Weedle]<br>10%
 &nbsp;                                     | ![][043]<br>[Oddish]<br>10%   | ![][167]<br>[Spinarak]<br>10%  | &nbsp;                          | &nbsp;                     | &nbsp;                        | &nbsp;
-![][poke-radar]<br>Poké Radar<br>Lv. 6 - 7 | ![][315]<br>[Roselia]<br>22%  | &nbsp;                         | &nbsp;                          | &nbsp;                     | &nbsp;                        | &nbsp;
-🌊<br>Surf<br>Lv. 20 - 40                   | ![][183]<br>[Marill]<br>90%   | ![][184]<br>[Azumarill]<br>10% | &nbsp;                          | &nbsp;                     | &nbsp;                        | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Lv. 10          | ![][129]<br>[Magikarp]<br>60% | ![][118]<br>[Goldeen]<br>30%   | ![][341]<br>[Corphish]<br>10%   | &nbsp;                     | &nbsp;                        | &nbsp;
-![][good-rod]<br>Caña Buena<br>Lv. 25        | ![][129]<br>[Magikarp]<br>60% | ![][118]<br>[Goldeen]<br>30%   | ![][341]<br>[Corphish]<br>10%   | &nbsp;                     | &nbsp;                        | &nbsp;
-![][super-rod]<br>Supercaña<br>Lv. 50      | ![][130]<br>[Gyarados]<br>60% | ![][119]<br>[Seaking]<br>30%   | ![][342]<br>[Crawdaunt]<br>10%  | &nbsp;                     | &nbsp;                        | &nbsp;
+![][poke-radar]<br>Pokéradar<br>Nv. 6 - 7 | ![][315]<br>[Roselia]<br>22%  | &nbsp;                         | &nbsp;                          | &nbsp;                     | &nbsp;                        | &nbsp;
+🌊<br>Surf<br>Nv. 20 - 40                   | ![][183]<br>[Marill]<br>90%   | ![][184]<br>[Azumarill]<br>10% | &nbsp;                          | &nbsp;                     | &nbsp;                        | &nbsp;
+![][old-rod]<br>Caña Vieja<br>Nv. 10          | ![][129]<br>[Magikarp]<br>60% | ![][118]<br>[Goldeen]<br>30%   | ![][341]<br>[Corphish]<br>10%   | &nbsp;                     | &nbsp;                        | &nbsp;
+![][good-rod]<br>Caña Buena<br>Nv. 25        | ![][129]<br>[Magikarp]<br>60% | ![][118]<br>[Goldeen]<br>30%   | ![][341]<br>[Corphish]<br>10%   | &nbsp;                     | &nbsp;                        | &nbsp;
+![][super-rod]<br>Supercaña<br>Nv. 50      | ![][130]<br>[Gyarados]<br>60% | ![][119]<br>[Seaking]<br>30%   | ![][342]<br>[Crawdaunt]<br>10%  | &nbsp;                     | &nbsp;                        | &nbsp;
 
 [Caterpie]: ../../pokemons/010/
 [Weedle]: ../../pokemons/013/

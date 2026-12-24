@@ -1,21 +1,21 @@
 # Ruta 230 {: #route-230 }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_230/).
 
 
-Area                                  | Pokémon                       | &nbsp;                          | &nbsp;                         | &nbsp;                       | &nbsp;                       | &nbsp;
+Zona                                  | Pokémon                       | &nbsp;                          | &nbsp;                         | &nbsp;                       | &nbsp;                       | &nbsp;
 ---                                   | ---                           | ---                             | ---                            | ---                          | ---                          | ---
-🌅<br>Mañana<br>Lv. 65 - 67           | ![][279]<br>[Pelipper]<br>20% | ![][419]<br>[Floatzel]<br>20%   | ![][423]<br>[Gastrodon]<br>15% | ![][055]<br>[Golduck]<br>10% | ![][357]<br>[Tropius]<br>10% | ![][335]<br>[Zangoose]<br>10%
+🌅<br>Mañana<br>Nv. 65 - 67           | ![][279]<br>[Pelipper]<br>20% | ![][419]<br>[Floatzel]<br>20%   | ![][423]<br>[Gastrodon]<br>15% | ![][055]<br>[Golduck]<br>10% | ![][357]<br>[Tropius]<br>10% | ![][335]<br>[Zangoose]<br>10%
 &nbsp;                                | ![][336]<br>[Seviper]<br>10%  | ![][176]<br>[Togetic]<br>5%     | &nbsp;                         | &nbsp;                       | &nbsp;                       | &nbsp;
-🌞<br>Día<br>Lv. 65 - 67               | ![][279]<br>[Pelipper]<br>20% | ![][419]<br>[Floatzel]<br>20%   | ![][423]<br>[Gastrodon]<br>15% | ![][055]<br>[Golduck]<br>10% | ![][357]<br>[Tropius]<br>10% | ![][335]<br>[Zangoose]<br>10%
+🌞<br>Día<br>Nv. 65 - 67               | ![][279]<br>[Pelipper]<br>20% | ![][419]<br>[Floatzel]<br>20%   | ![][423]<br>[Gastrodon]<br>15% | ![][055]<br>[Golduck]<br>10% | ![][357]<br>[Tropius]<br>10% | ![][335]<br>[Zangoose]<br>10%
 &nbsp;                                | ![][336]<br>[Seviper]<br>10%  | ![][176]<br>[Togetic]<br>5%     | &nbsp;                         | &nbsp;                       | &nbsp;                       | &nbsp;
-🌙<br>Noche<br>Lv. 65 - 67             | ![][279]<br>[Pelipper]<br>20% | ![][419]<br>[Floatzel]<br>20%   | ![][423]<br>[Gastrodon]<br>15% | ![][055]<br>[Golduck]<br>10% | ![][357]<br>[Tropius]<br>10% | ![][335]<br>[Zangoose]<br>10%
+🌙<br>Noche<br>Nv. 65 - 67             | ![][279]<br>[Pelipper]<br>20% | ![][419]<br>[Floatzel]<br>20%   | ![][423]<br>[Gastrodon]<br>15% | ![][055]<br>[Golduck]<br>10% | ![][357]<br>[Tropius]<br>10% | ![][335]<br>[Zangoose]<br>10%
 &nbsp;                                | ![][336]<br>[Seviper]<br>10%  | ![][176]<br>[Togetic]<br>5%     | &nbsp;                         | &nbsp;                       | &nbsp;                       | &nbsp;
-🌊<br>Surf<br>Lv. 65 - 67              | ![][364]<br>[Sealeo]<br>60%   | ![][073]<br>[Tentacruel]<br>40% | &nbsp;                         | &nbsp;                       | &nbsp;                       | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Lv. 10     | ![][129]<br>[Magikarp]<br>60% | ![][222]<br>[Corsola]<br>30%    | ![][320]<br>[Wailmer]<br>10%   | &nbsp;                       | &nbsp;                       | &nbsp;
-![][good-rod]<br>Caña Buena<br>Lv. 25   | ![][129]<br>[Magikarp]<br>65% | ![][222]<br>[Corsola]<br>30%    | ![][320]<br>[Wailmer]<br>10%   | &nbsp;                       | &nbsp;                       | &nbsp;
-![][super-rod]<br>Supercaña<br>Lv. 50 | ![][130]<br>[Gyarados]<br>65% | ![][222]<br>[Corsola]<br>30%    | ![][321]<br>[Wailord]<br>10%   | &nbsp;                       | &nbsp;                       | &nbsp;
+🌊<br>Surf<br>Nv. 65 - 67              | ![][364]<br>[Sealeo]<br>60%   | ![][073]<br>[Tentacruel]<br>40% | &nbsp;                         | &nbsp;                       | &nbsp;                       | &nbsp;
+![][old-rod]<br>Caña Vieja<br>Nv. 10     | ![][129]<br>[Magikarp]<br>60% | ![][222]<br>[Corsola]<br>30%    | ![][320]<br>[Wailmer]<br>10%   | &nbsp;                       | &nbsp;                       | &nbsp;
+![][good-rod]<br>Caña Buena<br>Nv. 25   | ![][129]<br>[Magikarp]<br>65% | ![][222]<br>[Corsola]<br>30%    | ![][320]<br>[Wailmer]<br>10%   | &nbsp;                       | &nbsp;                       | &nbsp;
+![][super-rod]<br>Supercaña<br>Nv. 50 | ![][130]<br>[Gyarados]<br>65% | ![][222]<br>[Corsola]<br>30%    | ![][321]<br>[Wailord]<br>10%   | &nbsp;                       | &nbsp;                       | &nbsp;
 
 [Golduck]: ../../pokemons/055/
 [Tentacruel]: ../../pokemons/073/

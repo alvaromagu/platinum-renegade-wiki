@@ -1,22 +1,22 @@
 # Ruta 218 {: #route-218 }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_218/).
 
 
-Area                                  | Pokémon                         | &nbsp;                          | &nbsp;                         | &nbsp;                        | &nbsp;                         | &nbsp;
+Zona                                  | Pokémon                         | &nbsp;                          | &nbsp;                         | &nbsp;                        | &nbsp;                         | &nbsp;
 ---                                   | ---                             | ---                             | ---                            | ---                           | ---                            | ---
-🌅<br>Mañana<br>Lv. 38 - 39           | ![][419]<br>[Floatzel]<br>20%   | ![][423]<br>[Gastrodon]<br>20%  | ![][432]<br>[Purugly]<br>10%   | ![][122]<br>[Mr. Mime]<br>10% | ![][101]<br>[Electrode]<br>10% | ![][132]<br>[Ditto]<br>10%
+🌅<br>Mañana<br>Nv. 38 - 39           | ![][419]<br>[Floatzel]<br>20%   | ![][423]<br>[Gastrodon]<br>20%  | ![][432]<br>[Purugly]<br>10%   | ![][122]<br>[Mr. Mime]<br>10% | ![][101]<br>[Electrode]<br>10% | ![][132]<br>[Ditto]<br>10%
 &nbsp;                                | ![][125]<br>[Electabuzz]<br>10% | ![][441]<br>[Chatot]<br>10%     | &nbsp;                         | &nbsp;                        | &nbsp;                         | &nbsp;
-🌞<br>Día<br>Lv. 38 - 39               | ![][419]<br>[Floatzel]<br>20%   | ![][423]<br>[Gastrodon]<br>20%  | ![][432]<br>[Purugly]<br>10%   | ![][122]<br>[Mr. Mime]<br>10% | ![][101]<br>[Electrode]<br>10% | ![][132]<br>[Ditto]<br>10%
+🌞<br>Día<br>Nv. 38 - 39               | ![][419]<br>[Floatzel]<br>20%   | ![][423]<br>[Gastrodon]<br>20%  | ![][432]<br>[Purugly]<br>10%   | ![][122]<br>[Mr. Mime]<br>10% | ![][101]<br>[Electrode]<br>10% | ![][132]<br>[Ditto]<br>10%
 &nbsp;                                | ![][125]<br>[Electabuzz]<br>10% | ![][441]<br>[Chatot]<br>10%     | &nbsp;                         | &nbsp;                        | &nbsp;                         | &nbsp;
-🌙<br>Noche<br>Lv. 38 - 39             | ![][419]<br>[Floatzel]<br>20%   | ![][423]<br>[Gastrodon]<br>20%  | ![][432]<br>[Purugly]<br>20%   | ![][122]<br>[Mr. Mime]<br>10% | ![][101]<br>[Electrode]<br>10% | ![][132]<br>[Ditto]<br>10%
+🌙<br>Noche<br>Nv. 38 - 39             | ![][419]<br>[Floatzel]<br>20%   | ![][423]<br>[Gastrodon]<br>20%  | ![][432]<br>[Purugly]<br>20%   | ![][122]<br>[Mr. Mime]<br>10% | ![][101]<br>[Electrode]<br>10% | ![][132]<br>[Ditto]<br>10%
 &nbsp;                                | ![][125]<br>[Electabuzz]<br>10% | &nbsp;                          | &nbsp;                         | &nbsp;                        | &nbsp;                         | &nbsp;
-🌊<br>Surf<br>Lv. 20 - 45              | ![][072]<br>[Tentacool]<br>60%  | ![][422]<br>[Shellos]<br>30%    | ![][073]<br>[Tentacruel]<br>5% | ![][423]<br>[Gastrodon]<br>5% | &nbsp;                         | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Lv. 10     | ![][129]<br>[Magikarp]<br>60%   | ![][456]<br>[Finneon]<br>30%    | ![][120]<br>[Staryu]<br>10%    | &nbsp;                        | &nbsp;                         | &nbsp;
-![][good-rod]<br>Caña Buena<br>Lv. 25   | ![][129]<br>[Magikarp]<br>60%   | ![][456]<br>[Finneon]<br>30%    | ![][120]<br>[Staryu]<br>10%    | &nbsp;                        | &nbsp;                         | &nbsp;
-![][super-rod]<br>Supercaña<br>Lv. 50 | ![][130]<br>[Gyarados]<br>60%   | ![][457]<br>[Lumineon]<br>30%   | ![][121]<br>[Starmie]<br>10%   | &nbsp;                        | &nbsp;                         | &nbsp;
-![][honey]<br>Árbol de miel<br>Lv. 39    | ![][415]<br>[Combee]<br>30%     | ![][205]<br>[Forretress]<br>10% | ![][413]<br>[Wormadam]<br>10%  | ![][414]<br>[Mothim]<br>10%   | ![][267]<br>[Beautifly]<br>10% | ![][269]<br>[Dustox]<br>10%
+🌊<br>Surf<br>Nv. 20 - 45              | ![][072]<br>[Tentacool]<br>60%  | ![][422]<br>[Shellos]<br>30%    | ![][073]<br>[Tentacruel]<br>5% | ![][423]<br>[Gastrodon]<br>5% | &nbsp;                         | &nbsp;
+![][old-rod]<br>Caña Vieja<br>Nv. 10     | ![][129]<br>[Magikarp]<br>60%   | ![][456]<br>[Finneon]<br>30%    | ![][120]<br>[Staryu]<br>10%    | &nbsp;                        | &nbsp;                         | &nbsp;
+![][good-rod]<br>Caña Buena<br>Nv. 25   | ![][129]<br>[Magikarp]<br>60%   | ![][456]<br>[Finneon]<br>30%    | ![][120]<br>[Staryu]<br>10%    | &nbsp;                        | &nbsp;                         | &nbsp;
+![][super-rod]<br>Supercaña<br>Nv. 50 | ![][130]<br>[Gyarados]<br>60%   | ![][457]<br>[Lumineon]<br>30%   | ![][121]<br>[Starmie]<br>10%   | &nbsp;                        | &nbsp;                         | &nbsp;
+![][honey]<br>Árbol de miel<br>Nv. 39    | ![][415]<br>[Combee]<br>30%     | ![][205]<br>[Forretress]<br>10% | ![][413]<br>[Wormadam]<br>10%  | ![][414]<br>[Mothim]<br>10%   | ![][267]<br>[Beautifly]<br>10% | ![][269]<br>[Dustox]<br>10%
 &nbsp;                                | ![][214]<br>[Heracross]<br>10%  | ![][416]<br>[Vespiquen]<br>10%  | &nbsp;                         | &nbsp;                        | &nbsp;                         | &nbsp;
 
 [Tentacool]: ../../pokemons/072/

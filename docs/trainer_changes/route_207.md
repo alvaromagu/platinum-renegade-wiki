@@ -1,111 +1,111 @@
 # Ruta 207 {: #route-207 }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_207/).
 
 
 Entrenador                                  | 1                                 | 2                                 | 3
 ---                                      | ---                               | ---                               | ---
-Camper Anthony                           | ![][240]<br>[Magby]<br>Lv. 24     | ![][328]<br>[Trapinch]<br>Lv. 24  | ![][004]<br>[Charmander]<br>Lv. 24
-Picnicker Lauren                         | ![][238]<br>[Smoochum]<br>Lv. 24  | ![][209]<br>[Snubbull]<br>Lv. 24  | ![][252]<br>[Treecko]<br>Lv. 24
-Youngster Austin                         | ![][271]<br>[Lombre]<br>Lv. 25    | ![][207]<br>[Gligar]<br>Lv. 25    | &nbsp;
-Hiker Justin                             | ![][075]<br>[Graveler]<br>Lv. 25  | ![][028]<br>[Sandslash]<br>Lv. 25 | &nbsp;
-Hiker Kevin                              | ![][206]<br>[Dunsparce]<br>Lv. 25 | ![][206]<br>[Dunsparce]<br>Lv. 25 | &nbsp;
-:repeat: [Battle Girl Helen](#rematches) | ![][236]<br>[Tyrogue]<br>Lv. 26   | ![][307]<br>[Meditite]<br>Lv. 26  | ![][297]<br>[Hariyama]<br>Lv. 26
+Campista Anthony                           | ![][240]<br>[Magby]<br>Nv. 24     | ![][328]<br>[Trapinch]<br>Nv. 24  | ![][004]<br>[Charmander]<br>Nv. 24
+Dominguera Lauren                         | ![][238]<br>[Smoochum]<br>Nv. 24  | ![][209]<br>[Snubbull]<br>Nv. 24  | ![][252]<br>[Treecko]<br>Nv. 24
+Joven Austin                         | ![][271]<br>[Lombre]<br>Nv. 25    | ![][207]<br>[Gligar]<br>Nv. 25    | &nbsp;
+Montañero Justin                             | ![][075]<br>[Graveler]<br>Nv. 25  | ![][028]<br>[Sandslash]<br>Nv. 25 | &nbsp;
+Montañero Kevin                              | ![][206]<br>[Dunsparce]<br>Nv. 25 | ![][206]<br>[Dunsparce]<br>Nv. 25 | &nbsp;
+:repeat: [Luchadora Helen](#rematches) | ![][236]<br>[Tyrogue]<br>Nv. 26   | ![][307]<br>[Meditite]<br>Nv. 26  | ![][297]<br>[Hariyama]<br>Nv. 26
 
-=== "Lucas"
+=== "León"
     === "Planta"
         Entrenador                            | 1                                 | 2                                | 3                                  | 4
         ---                                | ---                               | ---                              | ---                                | ---
-        [PKMN Trainer Lucas]<br>![][lucas] | ![][221]<br>[Piloswine]<br>Lv. 29 | ![][210]<br>[Granbull]<br>Lv. 29 | ![][463]<br>[Lickilicky]<br>Lv. 29 | ![][394]<br>[Prinplup]<br>Lv. 30
+        [Entrenador Pokémon León]<br>![][lucas] | ![][221]<br>[Piloswine]<br>Nv. 29 | ![][210]<br>[Granbull]<br>Nv. 29 | ![][463]<br>[Lickilicky]<br>Nv. 29 | ![][394]<br>[Prinplup]<br>Nv. 30
     === "Fuego"
         Entrenador                            | 1                                 | 2                                | 3                                  | 4
         ---                                | ---                               | ---                              | ---                                | ---
-        [PKMN Trainer Lucas]<br>![][lucas] | ![][221]<br>[Piloswine]<br>Lv. 29 | ![][210]<br>[Granbull]<br>Lv. 29 | ![][463]<br>[Lickilicky]<br>Lv. 29 | ![][388]<br>[Grotle]<br>Lv. 30
+        [Entrenador Pokémon León]<br>![][lucas] | ![][221]<br>[Piloswine]<br>Nv. 29 | ![][210]<br>[Granbull]<br>Nv. 29 | ![][463]<br>[Lickilicky]<br>Nv. 29 | ![][388]<br>[Grotle]<br>Nv. 30
     === "Agua"
         Entrenador                            | 1                                 | 2                                | 3                                  | 4
         ---                                | ---                               | ---                              | ---                                | ---
-        [PKMN Trainer Lucas]<br>![][lucas] | ![][221]<br>[Piloswine]<br>Lv. 29 | ![][210]<br>[Granbull]<br>Lv. 29 | ![][463]<br>[Lickilicky]<br>Lv. 29 | ![][391]<br>[Monferno]<br>Lv. 30
-=== "Dawn"
+        [Entrenador Pokémon León]<br>![][lucas] | ![][221]<br>[Piloswine]<br>Nv. 29 | ![][210]<br>[Granbull]<br>Nv. 29 | ![][463]<br>[Lickilicky]<br>Nv. 29 | ![][391]<br>[Monferno]<br>Nv. 30
+=== "Maya"
     === "Planta"
         Entrenador                          | 1                                 | 2                                | 3                               | 4
         ---                              | ---                               | ---                              | ---                             | ---
-        [PKMN Trainer Dawn]<br>![][dawn] | ![][221]<br>[Piloswine]<br>Lv. 29 | ![][036]<br>[Clefable]<br>Lv. 29 | ![][428]<br>[Lopunny]<br>Lv. 29 | ![][394]<br>[Prinplup]<br>Lv. 30
+        [Entrenador Pokémon Maya]<br>![][dawn] | ![][221]<br>[Piloswine]<br>Nv. 29 | ![][036]<br>[Clefable]<br>Nv. 29 | ![][428]<br>[Lopunny]<br>Nv. 29 | ![][394]<br>[Prinplup]<br>Nv. 30
     === "Fuego"
         Entrenador                          | 1                                 | 2                                | 3                               | 4
         ---                              | ---                               | ---                              | ---                             | ---
-        [PKMN Trainer Dawn]<br>![][dawn] | ![][221]<br>[Piloswine]<br>Lv. 29 | ![][036]<br>[Clefable]<br>Lv. 29 | ![][428]<br>[Lopunny]<br>Lv. 29 | ![][388]<br>[Grotle]<br>Lv. 30
+        [Entrenador Pokémon Maya]<br>![][dawn] | ![][221]<br>[Piloswine]<br>Nv. 29 | ![][036]<br>[Clefable]<br>Nv. 29 | ![][428]<br>[Lopunny]<br>Nv. 29 | ![][388]<br>[Grotle]<br>Nv. 30
     === "Agua"
         Entrenador                          | 1                                 | 2                                | 3                               | 4
         ---                              | ---                               | ---                              | ---                             | ---
-        [PKMN Trainer Dawn]<br>![][dawn] | ![][221]<br>[Piloswine]<br>Lv. 29 | ![][036]<br>[Clefable]<br>Lv. 29 | ![][428]<br>[Lopunny]<br>Lv. 29 | ![][391]<br>[Monferno]<br>Lv. 30
+        [Entrenador Pokémon Maya]<br>![][dawn] | ![][221]<br>[Piloswine]<br>Nv. 29 | ![][036]<br>[Clefable]<br>Nv. 29 | ![][428]<br>[Lopunny]<br>Nv. 29 | ![][391]<br>[Monferno]<br>Nv. 30
 
 
-## PKMN Trainer Dawn
+## Entrenador Pokémon Maya {: #pkmn-trainer-dawn }
 
 === "Planta"
     ![][dawn]                         | Objeto                              | Naturaleza | Habilidad      | Movimientos
     ---                               | ---                               | ---    | ---          | ---
-    ![][221]<br>[Piloswine]<br>Lv. 29 | ![][focus-sash]<br>Focus Sash     | ?      | Thick Fat    | <ul><li>Avalanche</li><li>Take Down</li><li>Rock Slide</li><li>Ice Shard</li></ul>
-    ![][036]<br>[Clefable]<br>Lv. 29  | ![][leftovers]<br>Leftovers       | ?      | Cute Charm   | <ul><li>Moonblast</li><li>Moonlight</li><li>Encore</li><li>Thunder Wave</li></ul>
-    ![][428]<br>[Lopunny]<br>Lv. 29   | ![][muscle-band]<br>Muscle Band   | ?      | Scrappy [^1] | <ul><li>Dizzy Punch</li><li>Fake Out</li><li>Jump Kick</li><li>Quick Attack</li></ul>
-    ![][394]<br>[Prinplup]<br>Lv. 30  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Torrent      | <ul><li>Bubble Beam</li><li>Icy Wind</li><li>Brick Break</li><li>Shadow Claw</li></ul>
+    ![][221]<br>[Piloswine]<br>Nv. 29 | ![][focus-sash]<br>Banda Aguante     | ?      | Sebo    | <ul><li>Alud</li><li>Derribo</li><li>Avalancha</li><li>Esquirla Helada</li></ul>
+    ![][036]<br>[Clefable]<br>Nv. 29  | ![][leftovers]<br>Restos       | ?      | Gran Encanto   | <ul><li>Fuerza Lunar</li><li>Luz Lunar</li><li>Otra Vez</li><li>Onda Trueno</li></ul>
+    ![][428]<br>[Lopunny]<br>Nv. 29   | ![][muscle-band]<br>Cinta Fuerte   | ?      | Intrépido [^1] | <ul><li>Puño Mareo</li><li>Sorpresa</li><li>Patada Salto</li><li>Ataque Rápido</li></ul>
+    ![][394]<br>[Prinplup]<br>Nv. 30  | ![][sitrus-berry]<br>Baya Zidra | ?      | Torrente      | <ul><li>Rayo Burbuja</li><li>Viento Hielo</li><li>Demolición</li><li>Garra Umbría</li></ul>
 
 === "Fuego"
     ![][dawn]                         | Objeto                              | Naturaleza | Habilidad      | Movimientos
     ---                               | ---                               | ---    | ---          | ---
-    ![][221]<br>[Piloswine]<br>Lv. 29 | ![][focus-sash]<br>Focus Sash     | ?      | Thick Fat    | <ul><li>Avalanche</li><li>Take Down</li><li>Rock Slide</li><li>Ice Shard</li></ul>
-    ![][036]<br>[Clefable]<br>Lv. 29  | ![][leftovers]<br>Leftovers       | ?      | Cute Charm   | <ul><li>Moonblast</li><li>Moonlight</li><li>Encore</li><li>Thunder Wave</li></ul>
-    ![][428]<br>[Lopunny]<br>Lv. 29   | ![][muscle-band]<br>Muscle Band   | ?      | Scrappy [^1] | <ul><li>Dizzy Punch</li><li>Fake Out</li><li>Jump Kick</li><li>Quick Attack</li></ul>
-    ![][388]<br>[Grotle]<br>Lv. 30    | ![][sitrus-berry]<br>Sitrus Berry | ?      | Overgrow     | <ul><li>Seed Bomb</li><li>Body Slam</li><li>Leech Seed</li><li>Sand Tomb</li></ul>
+    ![][221]<br>[Piloswine]<br>Nv. 29 | ![][focus-sash]<br>Banda Aguante     | ?      | Sebo    | <ul><li>Alud</li><li>Derribo</li><li>Avalancha</li><li>Esquirla Helada</li></ul>
+    ![][036]<br>[Clefable]<br>Nv. 29  | ![][leftovers]<br>Restos       | ?      | Gran Encanto   | <ul><li>Fuerza Lunar</li><li>Luz Lunar</li><li>Otra Vez</li><li>Onda Trueno</li></ul>
+    ![][428]<br>[Lopunny]<br>Nv. 29   | ![][muscle-band]<br>Cinta Fuerte   | ?      | Intrépido [^1] | <ul><li>Puño Mareo</li><li>Sorpresa</li><li>Patada Salto</li><li>Ataque Rápido</li></ul>
+    ![][388]<br>[Grotle]<br>Nv. 30    | ![][sitrus-berry]<br>Baya Zidra | ?      | Espesura     | <ul><li>Bomba Germen</li><li>Golpe Cuerpo</li><li>Drenadoras</li><li>Bucle Arena</li></ul>
 
 === "Agua"
     ![][dawn]                         | Objeto                              | Naturaleza | Habilidad      | Movimientos
     ---                               | ---                               | ---    | ---          | ---
-    ![][221]<br>[Piloswine]<br>Lv. 29 | ![][focus-sash]<br>Focus Sash     | ?      | Thick Fat    | <ul><li>Avalanche</li><li>Take Down</li><li>Rock Slide</li><li>Ice Shard</li></ul>
-    ![][036]<br>[Clefable]<br>Lv. 29  | ![][leftovers]<br>Leftovers       | ?      | Cute Charm   | <ul><li>Moonblast</li><li>Moonlight</li><li>Encore</li><li>Thunder Wave</li></ul>
-    ![][428]<br>[Lopunny]<br>Lv. 29   | ![][muscle-band]<br>Muscle Band   | ?      | Scrappy [^1] | <ul><li>Dizzy Punch</li><li>Fake Out</li><li>Jump Kick</li><li>Quick Attack</li></ul>
-    ![][391]<br>[Monferno]<br>Lv. 30  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Iron Fist    | <ul><li>Flamethrower</li><li>Fake Out</li><li>Mach Punch</li><li>Grass Knot</li></ul>
+    ![][221]<br>[Piloswine]<br>Nv. 29 | ![][focus-sash]<br>Banda Aguante     | ?      | Sebo    | <ul><li>Alud</li><li>Derribo</li><li>Avalancha</li><li>Esquirla Helada</li></ul>
+    ![][036]<br>[Clefable]<br>Nv. 29  | ![][leftovers]<br>Restos       | ?      | Gran Encanto   | <ul><li>Fuerza Lunar</li><li>Luz Lunar</li><li>Otra Vez</li><li>Onda Trueno</li></ul>
+    ![][428]<br>[Lopunny]<br>Nv. 29   | ![][muscle-band]<br>Cinta Fuerte   | ?      | Intrépido [^1] | <ul><li>Puño Mareo</li><li>Sorpresa</li><li>Patada Salto</li><li>Ataque Rápido</li></ul>
+    ![][391]<br>[Monferno]<br>Nv. 30  | ![][sitrus-berry]<br>Baya Zidra | ?      | Puño Férreo    | <ul><li>Lanzallamas</li><li>Sorpresa</li><li>Ultrapuño</li><li>Hierba Lazo</li></ul>
 
-## PKMN Trainer Lucas
+## Entrenador Pokémon León {: #pkmn-trainer-lucas }
 
 === "Planta"
     ![][lucas]                         | Objeto                              | Naturaleza | Habilidad    | Movimientos
     ---                                | ---                               | ---    | ---        | ---
-    ![][221]<br>[Piloswine]<br>Lv. 29  | ![][focus-sash]<br>Focus Sash     | ?      | Thick Fat  | <ul><li>Avalanche</li><li>Take Down</li><li>Rock Slide</li><li>Ice Shard</li></ul>
-    ![][210]<br>[Granbull]<br>Lv. 29   | ![][muscle-band]<br>Muscle Band   | ?      | Intimidate | <ul><li>Play Rough</li><li>Fire Fang</li><li>Thunder Fang</li><li>Ice Fang</li></ul>
-    ![][463]<br>[Lickilicky]<br>Lv. 29 | ![][leftovers]<br>Leftovers       | ?      | Own Tempo  | <ul><li>Slam</li><li>Magnitude</li><li>Knock Off</li><li>Protect</li></ul>
-    ![][394]<br>[Prinplup]<br>Lv. 30   | ![][sitrus-berry]<br>Sitrus Berry | ?      | Torrent    | <ul><li>Bubble Beam</li><li>Icy Wind</li><li>Brick Break</li><li>Shadow Claw</li></ul>
+    ![][221]<br>[Piloswine]<br>Nv. 29  | ![][focus-sash]<br>Banda Aguante     | ?      | Sebo  | <ul><li>Alud</li><li>Derribo</li><li>Avalancha</li><li>Esquirla Helada</li></ul>
+    ![][210]<br>[Granbull]<br>Nv. 29   | ![][muscle-band]<br>Cinta Fuerte   | ?      | Intimidación | <ul><li>Carantoña</li><li>Colmillo Ígneo</li><li>Colmillo Rayo</li><li>Colmillo Hielo</li></ul>
+    ![][463]<br>[Lickilicky]<br>Nv. 29 | ![][leftovers]<br>Restos       | ?      | Ritmo Propio  | <ul><li>Atizar</li><li>Magnitud</li><li>Desarme</li><li>Protección</li></ul>
+    ![][394]<br>[Prinplup]<br>Nv. 30   | ![][sitrus-berry]<br>Baya Zidra | ?      | Torrente    | <ul><li>Rayo Burbuja</li><li>Viento Hielo</li><li>Demolición</li><li>Garra Umbría</li></ul>
 
 === "Fuego"
     ![][lucas]                         | Objeto                              | Naturaleza | Habilidad    | Movimientos
     ---                                | ---                               | ---    | ---        | ---
-    ![][221]<br>[Piloswine]<br>Lv. 29  | ![][focus-sash]<br>Focus Sash     | ?      | Thick Fat  | <ul><li>Avalanche</li><li>Take Down</li><li>Rock Slide</li><li>Ice Shard</li></ul>
-    ![][210]<br>[Granbull]<br>Lv. 29   | ![][muscle-band]<br>Muscle Band   | ?      | Intimidate | <ul><li>Play Rough</li><li>Fire Fang</li><li>Thunder Fang</li><li>Ice Fang</li></ul>
-    ![][463]<br>[Lickilicky]<br>Lv. 29 | ![][leftovers]<br>Leftovers       | ?      | Own Tempo  | <ul><li>Slam</li><li>Magnitude</li><li>Knock Off</li><li>Protect</li></ul>
-    ![][388]<br>[Grotle]<br>Lv. 30     | ![][sitrus-berry]<br>Sitrus Berry | ?      | Overgrow   | <ul><li>Seed Bomb</li><li>Body Slam</li><li>Leech Seed</li><li>Sand Tomb</li></ul>
+    ![][221]<br>[Piloswine]<br>Nv. 29  | ![][focus-sash]<br>Banda Aguante     | ?      | Sebo  | <ul><li>Alud</li><li>Derribo</li><li>Avalancha</li><li>Esquirla Helada</li></ul>
+    ![][210]<br>[Granbull]<br>Nv. 29   | ![][muscle-band]<br>Cinta Fuerte   | ?      | Intimidación | <ul><li>Carantoña</li><li>Colmillo Ígneo</li><li>Colmillo Rayo</li><li>Colmillo Hielo</li></ul>
+    ![][463]<br>[Lickilicky]<br>Nv. 29 | ![][leftovers]<br>Restos       | ?      | Ritmo Propio  | <ul><li>Atizar</li><li>Magnitud</li><li>Desarme</li><li>Protección</li></ul>
+    ![][388]<br>[Grotle]<br>Nv. 30     | ![][sitrus-berry]<br>Baya Zidra | ?      | Espesura   | <ul><li>Bomba Germen</li><li>Golpe Cuerpo</li><li>Drenadoras</li><li>Bucle Arena</li></ul>
 
 === "Agua"
     ![][lucas]                         | Objeto                              | Naturaleza | Habilidad    | Movimientos
     ---                                | ---                               | ---    | ---        | ---
-    ![][221]<br>[Piloswine]<br>Lv. 29  | ![][focus-sash]<br>Focus Sash     | ?      | Thick Fat  | <ul><li>Avalanche</li><li>Take Down</li><li>Rock Slide</li><li>Ice Shard</li></ul>
-    ![][210]<br>[Granbull]<br>Lv. 29   | ![][muscle-band]<br>Muscle Band   | ?      | Intimidate | <ul><li>Play Rough</li><li>Fire Fang</li><li>Thunder Fang</li><li>Ice Fang</li></ul>
-    ![][463]<br>[Lickilicky]<br>Lv. 29 | ![][leftovers]<br>Leftovers       | ?      | Own Tempo  | <ul><li>Slam</li><li>Magnitude</li><li>Knock Off</li><li>Protect</li></ul>
-    ![][391]<br>[Monferno]<br>Lv. 30   | ![][sitrus-berry]<br>Sitrus Berry | ?      | Iron Fist  | <ul><li>Flamethrower</li><li>Fake Out</li><li>Mach Punch</li><li>Grass Knot</li></ul>
+    ![][221]<br>[Piloswine]<br>Nv. 29  | ![][focus-sash]<br>Banda Aguante     | ?      | Sebo  | <ul><li>Alud</li><li>Derribo</li><li>Avalancha</li><li>Esquirla Helada</li></ul>
+    ![][210]<br>[Granbull]<br>Nv. 29   | ![][muscle-band]<br>Cinta Fuerte   | ?      | Intimidación | <ul><li>Carantoña</li><li>Colmillo Ígneo</li><li>Colmillo Rayo</li><li>Colmillo Hielo</li></ul>
+    ![][463]<br>[Lickilicky]<br>Nv. 29 | ![][leftovers]<br>Restos       | ?      | Ritmo Propio  | <ul><li>Atizar</li><li>Magnitud</li><li>Desarme</li><li>Protección</li></ul>
+    ![][391]<br>[Monferno]<br>Nv. 30   | ![][sitrus-berry]<br>Baya Zidra | ?      | Puño Férreo  | <ul><li>Lanzallamas</li><li>Sorpresa</li><li>Ultrapuño</li><li>Hierba Lazo</li></ul>
 
 ## Revanchas {: #rematches }
 
 Entrenador                                               | 1                                 | 2                                | 3
 ---                                                   | ---                               | ---                              | ---
-Battle Girl Helen :material-numeric-3-circle-outline: | ![][236]<br>[Tyrogue]<br>Lv. 28   | ![][307]<br>[Meditite]<br>Lv. 28 | ![][297]<br>[Hariyama]<br>Lv. 28
-Battle Girl Helen :material-numeric-7-circle-outline: | ![][237]<br>[Hitmontop]<br>Lv. 54 | ![][308]<br>[Medicham]<br>Lv. 54 | ![][297]<br>[Hariyama]<br>Lv. 54
-Battle Girl Helen :material-alpha-c-circle-outline:   | ![][237]<br>[Hitmontop]<br>Lv. 72 | ![][308]<br>[Medicham]<br>Lv. 72 | ![][297]<br>[Hariyama]<br>Lv. 72
+Luchadora Helen :material-numeric-3-circle-outline: | ![][236]<br>[Tyrogue]<br>Nv. 28   | ![][307]<br>[Meditite]<br>Nv. 28 | ![][297]<br>[Hariyama]<br>Nv. 28
+Luchadora Helen :material-numeric-7-circle-outline: | ![][237]<br>[Hitmontop]<br>Nv. 54 | ![][308]<br>[Medicham]<br>Nv. 54 | ![][297]<br>[Hariyama]<br>Nv. 54
+Luchadora Helen :material-alpha-c-circle-outline:   | ![][237]<br>[Hitmontop]<br>Nv. 72 | ![][308]<br>[Medicham]<br>Nv. 72 | ![][297]<br>[Hariyama]<br>Nv. 72
 
 ## Maestro de tipo {: #master-trainer }
 
 Hiker ???<br>![][hiker]           | Objeto | Naturaleza | Habilidad | Movimientos
 ---                               | ---  | ---    | ---     | ---
-![][464]<br>[Rhyperior]<br>Lv. 85 | Ninguno | ?      | ?       | <ul><li>Earthquake</li><li>Stone Edge</li><li>Megahorn</li><li>Hammer Arm</li></ul>
+![][464]<br>[Rhyperior]<br>Nv. 85 | Ninguno | ?      | ?       | <ul><li>Terremoto</li><li>Roca Afilada</li><li>Megacuerno</li><li>Machada</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -113,9 +113,9 @@ Hiker ???<br>![][hiker]           | Objeto | Naturaleza | Habilidad | Movimiento
 
 --8<-- "includes/natures.md"
 
-[^1]: Only in Complete version
-[PKMN Trainer Dawn]: #pkmn-trainer-dawn
-[PKMN Trainer Lucas]: #pkmn-trainer-lucas
+[^1]: Solo en la versión Complete
+[Entrenador Pokémon Maya]: #pkmn-trainer-dawn
+[Entrenador Pokémon León]: #pkmn-trainer-lucas
 [Charmander]: ../../pokemons/004/
 [Sandslash]: ../../pokemons/028/
 [Clefable]: ../../pokemons/036/

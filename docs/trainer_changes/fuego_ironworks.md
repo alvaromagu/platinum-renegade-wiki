@@ -1,14 +1,14 @@
-# Fuego Ironworks
+# Ferrería Fuego {: #fuego-ironworks }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/fuego_ironworks/).
 
 
 Entrenador       | 1                                 | 2                                 | 3
 ---           | ---                               | ---                               | ---
-Worker Dillan | ![][066]<br>[Machop]<br>Lv. 42    | ![][067]<br>[Machoke]<br>Lv. 43   | ![][068]<br>[Machamp]<br>Lv. 44
-Worker Holden | ![][081]<br>[Magnemite]<br>Lv. 42 | ![][081]<br>[Magnemite]<br>Lv. 42 | ![][208]<br>[Steelix]<br>Lv. 45
-Worker Conrad | ![][126]<br>[Magmar]<br>Lv. 43    | ![][219]<br>[Magcargo]<br>Lv. 43  | ![][078]<br>[Rapidash]<br>Lv. 43
+Obrero Dillan | ![][066]<br>[Machop]<br>Nv. 42    | ![][067]<br>[Machoke]<br>Nv. 43   | ![][068]<br>[Machamp]<br>Nv. 44
+Obrero Holden | ![][081]<br>[Magnemite]<br>Nv. 42 | ![][081]<br>[Magnemite]<br>Nv. 42 | ![][208]<br>[Steelix]<br>Nv. 45
+Obrero Conrad | ![][126]<br>[Magmar]<br>Nv. 43    | ![][219]<br>[Magcargo]<br>Nv. 43  | ![][078]<br>[Rapidash]<br>Nv. 43
 
 [Machop]: ../../pokemons/066/
 [Machoke]: ../../pokemons/067/

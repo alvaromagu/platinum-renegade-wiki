@@ -7,7 +7,7 @@
 
 ## Resumen
 
-Pokémon Renegade Platinum es un hack de mejora de Pokémon Edición Platino, en la línea de mis otros hacks como [Sacred Gold & Storm Silver](https://gbatemp.net/threads/pokemon-sacred-gold-storm-silver.327567/) y [Blaze Black & Volt White](https://projectpokemon.org/home/forums/topic/13244-pok%C3%A9mon-blaze-black-pok%C3%A9mon-volt-white/). En pocas palabras, mantiene en general el hilo de la historia original, pero añade muchas diferencias jugables: acceso a los 493 Pokémon, entrenadores renovados con jefes más difíciles, muchos cambios (opcionales) a los Pokémon más débiles para que sean más fáciles de usar, la eliminación de las evoluciones por intercambio y otras mejoras de comodidad. Cada parte se explica a continuación.
+Pokémon Renegade Platinum es un hack de mejora de Pokémon Edición Platino, en la línea de mis otros hacks como [Sacred Gold & Storm Silver](https://gbatemp.net/threads/pokemon-sacred-gold-storm-silver.327567/) y [Mar Llamas Black & Volt White](https://projectpokemon.org/home/forums/topic/13244-pok%C3%A9mon-blaze-black-pok%C3%A9mon-volt-white/). En pocas palabras, mantiene en general el hilo de la historia original, pero añade muchas diferencias jugables: acceso a los 493 Pokémon, entrenadores renovados con jefes más difíciles, muchos cambios (opcionales) a los Pokémon más débiles para que sean más fáciles de usar, la eliminación de las evoluciones por intercambio y otras mejoras de comodidad. Cada parte se explica a continuación.
 
 ## Características
 
@@ -35,13 +35,13 @@ Los detalles de todos estos combates están en las páginas de entrenadores.
 
 ### Modificaciones de Pokémon
 
-Se ha añadido el tipo Hada de la 6.ª generación, que sustituye al antiguo tipo ???. Los tipos, las características base y los objetos de los Pokémon salvajes se han actualizado a Ultra Sun y Ultra Moon, así que puedes usar, por ejemplo, a Clefairy y Ralts con su tipo Hada. Pelipper y Torkoal ganan las habilidades Drizzle y Drought de la 7.ª generación, y muchos Pokémon reciben como segunda habilidad normal su habilidad oculta de la 5.ª generación o posteriores.
+Se ha añadido el tipo Hada de la 6.ª generación, que sustituye al antiguo tipo ???. Los tipos, las características base y los objetos de los Pokémon salvajes se han actualizado a Ultra Sun y Ultra Moon, así que puedes usar, por ejemplo, a Clefairy y Ralts con su tipo Hada. Pelipper y Torkoal ganan las habilidades Llovizna y Sequía de la 7.ª generación, y muchos Pokémon reciben como segunda habilidad normal su habilidad oculta de la 5.ª generación o posteriores.
 
-También se han renovado por completo los movimientos por nivel de todos los Pokémon. Aprenden los habituales y además otros que les permiten rendir al máximo, como movimientos de MT, movimientos huevo y movimientos que solo tienen en generaciones anteriores o posteriores, hasta Let's Go, Pikachu! y Let's Go, Eevee! Algunos aprenden incluso movimientos que nunca habían podido, como Megahorn para Pinsir o Earth Power para Typhlosion. Los niveles están pensados para que los consigas jugando con normalidad (no hay movimientos a niveles altísimos).
+También se han renovado por completo los movimientos por nivel de todos los Pokémon. Aprenden los habituales y además otros que les permiten rendir al máximo, como movimientos de MT, movimientos huevo y movimientos que solo tienen en generaciones anteriores o posteriores, hasta Let's Go, Pikachu! y Let's Go, Eevee! Algunos aprenden incluso movimientos que nunca habían podido, como Megacuerno para Pinsir o Tierra Viva para Typhlosion. Los niveles están pensados para que los consigas jugando con normalidad (no hay movimientos a niveles altísimos).
 
-Algunos Pokémon han cambiado su compatibilidad con MT y MO: a veces incorporan movimientos que solo aprendían en generaciones posteriores (como Drain Punch para Toxicroak) y otras acceden por MT a movimientos totalmente nuevos para ellos (como Drain Punch para Dusknoir). Además, varias MT tienen movimientos nuevos, como Scald, Wild Charge, Bug Buzz, Hyper Voice, Dazzling Gleam y Hurricane. La compatibilidad se ha ajustado a la de generaciones posteriores y, en el caso de Bug Buzz y Hurricane, he estimado con generosidad quién podría aprenderlos. También hay muchos más Pokémon que pueden aprender Fly, así que casi no necesitas uno de tipo Volador para moverte con comodidad.
+Algunos Pokémon han cambiado su compatibilidad con MT y MO: a veces incorporan movimientos que solo aprendían en generaciones posteriores (como Puño Drenaje para Toxicroak) y otras acceden por MT a movimientos totalmente nuevos para ellos (como Puño Drenaje para Dusknoir). Además, varias MT tienen movimientos nuevos, como Escaldar, Voltio Cruel, Zumbido, Vozarrón, Brillo Mágico y Vendaval. La compatibilidad se ha ajustado a la de generaciones posteriores y, en el caso de Zumbido y Vendaval, he estimado con generosidad quién podría aprenderlos. También hay muchos más Pokémon que pueden aprender Vuelo, así que casi no necesitas uno de tipo Volador para moverte con comodidad.
 
-Además, hay cambios propios para que ciertos Pokémon sean únicos o más fáciles de usar. Muchos de los más flojos han mejorado sus características base, así que Butterfree o Ledian ahora pueden plantar cara. A otros con buenas cifras mal repartidas se les han redistribuido, como Glaceon, que ahora es más rápido y menos defensivo. Algunos tienen tipos nuevos, como Flygon (Bicho y Dragón) o Mismagius (Fantasma y Hada). Otros ganan habilidades que normalmente no tienen, como Weavile con Technician.
+Además, hay cambios propios para que ciertos Pokémon sean únicos o más fáciles de usar. Muchos de los más flojos han mejorado sus características base, así que Butterfree o Ledian ahora pueden plantar cara. A otros con buenas cifras mal repartidas se les han redistribuido, como Glaceon, que ahora es más rápido y menos defensivo. Algunos tienen tipos nuevos, como Flygon (Bicho y Dragón) o Mismagius (Fantasma y Hada). Otros ganan habilidades que normalmente no tienen, como Weavile con Experto.
 
 Si no te gustan los cambios del último párrafo, hay un parche adicional, "ClassicVersion.xdelta", que los elimina y deja a los Pokémon como en Ultra Sun y Ultra Moon.
 
@@ -57,15 +57,15 @@ La pantalla de características muestra junto a la naturaleza qué sube y qué b
 
 Todos los Pokémon tienen 0 ciclos de huevo, así que eclosionan muy rápido.
 
-El Poké Radar se entrega cerca del principio. La bicicleta se recibe al empezar. El Pokétch, que se sigue recibiendo pronto, incluye las 25 aplicaciones desde el primer momento. Se ha quitado la minimisión de los tres cupones.
+El Pokéradar se entrega cerca del principio. La bicicleta se recibe al empezar. El Pokétch, que se sigue recibiendo pronto, incluye las 25 aplicaciones desde el primer momento. Se ha quitado la minimisión de los tres cupones.
 
-El recordador de movimientos y los tutores, que antes pedían Escamas Corazón y partes, ya no cobran: habla con ellos y lo harán gratis. Los tres tutores están en la misma casa, al sur de la Ruta 212. El quitamovimientos está disponible desde Oreburgh City, así que no hay que esperar a Canalave City para borrar una MO.
+El recordador de movimientos y los tutores, que antes pedían Escamas Corazón y partes, ya no cobran: habla con ellos y lo harán gratis. Los tres tutores están en la misma casa, al sur de la Ruta 212. El quitamovimientos está disponible desde Ciudad Pirita, así que no hay que esperar a Ciudad Canal para borrar una MO.
 
 Al pescar siempre pica algo, a diferencia de antes. Los árboles de miel se han rehecho: dan un Pokémon al instante, sin esperar horas. Sus encuentros son distintos porque ahora van por script; puedes ver qué hay en cada árbol en las páginas de Pokémon salvajes.
 
 Las MT son prácticamente infinitas: al conseguir una recibes 99 copias, que puedes reponer hablando con un PNJ nuevo en la Liga Pokémon. No se compran en tiendas ni se pueden vender. La mayoría han cambiado de sitio (mira los cambios de objetos) y solo se consiguen recogiéndolas del suelo o de manos de PNJ. (Hacerlas infinitas de verdad resultó imposible).
 
-Se ha eliminado la necesidad de usar MO siempre que ha sido posible. Surf, Waterfall y Rock Climb siguen siendo necesarios, pero los árboles de Cut, las rocas de Strength (salvo una en el Mundo Distorsión), las rocas de Rock Smash y la niebla han desaparecido. Donde hacía falta bloquear el paso hay PNJ que se quitan en su momento, así que a algunas zonas se puede llegar mucho antes. También se ha quitado la oscuridad, por lo que Flash ya no se necesita.
+Se ha eliminado la necesidad de usar MO siempre que ha sido posible. Surf, Cascada y Treparrocas siguen siendo necesarios, pero los árboles de Corte, las rocas de Fuerza (salvo una en el Mundo Distorsión), las rocas de Golpe Roca y la niebla han desaparecido. Donde hacía falta bloquear el paso hay PNJ que se quitan en su momento, así que a algunas zonas se puede llegar mucho antes. También se ha quitado la oscuridad, por lo que Destello ya no se necesita.
 
 Los sprites de los Pokémon son los de Heart Gold y Soul Silver, que en general se ven mejor que los de Platino. Hay excepciones en las que he dejado el sprite frontal de Platino, como Blastoise, Vaporeon, Jolteon, Tyranitar y Togekiss. Los minisprites del menú y las cajas son los iconos de la 6.ª generación (algunos con colores algo raros), gracias a MeroMero por distribuir un archivo ya preparado.
 
@@ -73,7 +73,7 @@ La mayoría de estos cambios no están documentados en ningún sitio, pero los i
 
 ### Más Pokémon variocolor
 
-Por defecto, la probabilidad de un Pokémon variocolor es de 1/512: siguen siendo bastante raros, pero es mucho más probable que veas alguno. No afecta a la hierba brillante del Poké Radar, pero sí a todos los demás encuentros (huevos, regalos, salvajes, etc.).
+Por defecto, la probabilidad de un Pokémon variocolor es de 1/512: siguen siendo bastante raros, pero es mucho más probable que veas alguno. No afecta a la hierba brillante del Pokéradar, pero sí a todos los demás encuentros (huevos, regalos, salvajes, etc.).
 
 Si no te interesa, la descarga incluye parches que la dejan en 1/4096 (como la 6.ª generación en adelante) o 1/8192 (la normal de Platino).
 
@@ -87,13 +87,13 @@ Estas funciones no vienen en el Renegade Platinum base: hay que aplicar uno de l
 
 Se han añadido pequeños eventos, como uno más con el Equipo Galaxia, otros para conseguir iniciales y legendarios, y otros más elaborados para singulares como Mew, Celebi y Arceus.
 
-Algunos cambian un poco el hilo de la historia. Por ejemplo, al llegar a Eterna City, Gardenia no está en su gimnasio y tienes que desviarte a la Ruta 216 (antes inaccesible hasta tener seis medallas), lo que permite conseguir Pokémon de tipo Hielo mucho antes. Otro ejemplo: ahora se visita el Parque Compi entre Celestic Town y Canalave City.
+Algunos cambian un poco el hilo de la historia. Por ejemplo, al llegar a Ciudad Vetusta, Gardenia no está en su gimnasio y tienes que desviarte a la Ruta 216 (antes inaccesible hasta tener seis medallas), lo que permite conseguir Pokémon de tipo Hielo mucho antes. Otro ejemplo: ahora se visita el Parque Compi entre Pueblo Caelestis y Ciudad Canal.
 
-También combates algunas veces contra Lucas o Dawn durante la aventura, y contra cada entrenador compañero (Cheryl, Mira, etc.) en sus propios eventos.
+También combates algunas veces contra León o Maya durante la aventura, y contra cada entrenador compañero (Malta, Maiza, etc.) en sus propios eventos.
 
-Hay muchos eventos pequeños para conseguir Pokémon. Por ejemplo, al principio puedes obtener un Eevee que cuida tu madre, una anciana de Pastoria City te da un Lapras tras contarte su historia y Steven, que ahora vive en Oreburgh City, te ofrece un Beldum. ¡Y mucho más!
+Hay muchos eventos pequeños para conseguir Pokémon. Por ejemplo, al principio puedes obtener un Eevee que cuida tu madre, una anciana de Ciudad Pradera te da un Lapras tras contarte su historia y Máximo, que ahora vive en Ciudad Pirita, te ofrece un Beldum. ¡Y mucho más!
 
-Además, hay PNJ nuevos que venden objetos evolutivos, regalan objetos propios de ciertos Pokémon como el Palo, y un entrenador en la Guardería de Solaceon Town que sube niveles o EV a tus Pokémon y acelera mucho el entrenamiento.
+Además, hay PNJ nuevos que venden objetos evolutivos, regalan objetos propios de ciertos Pokémon como el Palo, y un entrenador en la Guardería de Pueblo Sosiego que sube niveles o EV a tus Pokémon y acelera mucho el entrenamiento.
 
 Los detalles están en las páginas de cambios de PNJ y de eventos especiales.
 
@@ -109,15 +109,15 @@ Los detalles están en la página de cambios de evolución.
 
 ### Cambios de movimientos
 
-Varios movimientos inútiles o poco vistos se han sustituido por otros de generaciones posteriores, como Draining Kiss, Scald, Icicle Crash, Drill Run, Moonblast, Dazzling Gleam, Disarming Voice, Bulldoze, Play Rough, Hurricane y Wild Charge. Reutilizan animaciones de movimientos parecidos (Drill Run usa la de Horn Drill) o ligeramente modificadas (Moonblast usa Mist Ball con fondo de luna). Se aprenden por nivel o, en algunos casos, por MT.
+Varios movimientos inútiles o poco vistos se han sustituido por otros de generaciones posteriores, como Beso Drenaje, Escaldar, Chuzos, Taladradora, Fuerza Lunar, Brillo Mágico, Voz Cautivadora, Terratemblor, Carantoña, Vendaval y Voltio Cruel. Reutilizan animaciones de movimientos parecidos (Taladradora usa la de Perforador) o ligeramente modificadas (Fuerza Lunar usa Bola Neblina con fondo de luna). Se aprenden por nivel o, en algunos casos, por MT.
 
-Además, se han retocado las cifras de varios. Shadow Punch y Shadow Claw tienen ahora 80 de potencia base. Las MO se han mejorado para que merezca la pena usarlas en combate: Fly tiene un 100 % de precisión y Rock Climb es de tipo Roca.
+Además, se han retocado las cifras de varios. Puño Sombra y Garra Umbría tienen ahora 80 de potencia base. Las MO se han mejorado para que merezca la pena usarlas en combate: Vuelo tiene un 100 % de precisión y Treparrocas es de tipo Roca.
 
 Los detalles están en la página de cambios de movimientos.
 
 ### Cambios de objetos
 
-Muchos objetos han cambiado de sitio para que los consigas mejor a lo largo del juego. Los objetos evolutivos aparecen mucho antes y también se compran en el Centro Comercial de Veilstone, en su Casino o a un PNJ de Snowpoint City. La mayoría de ubicaciones están en los cambios de objetos. El Repartir Experiencia y el Cascabel Alivio se consiguen mucho antes.
+Muchos objetos han cambiado de sitio para que los consigas mejor a lo largo del juego. Los objetos evolutivos aparecen mucho antes y también se compran en el Centro Comercial de Rocavelo, en su Casino o a un PNJ de Ciudad Puntaneva. La mayoría de ubicaciones están en los cambios de objetos. El Repartir Experiencia y el Cascabel Alivio se consiguen mucho antes.
 
 Las MT son prácticamente infinitas, como se explica en las mejoras de comodidad.
 
@@ -129,7 +129,7 @@ Los detalles están en la página de cambios de objetos.
 
 ### Cambios de intercambios
 
-Los intercambios del juego te dan ahora Pokémon difíciles de encontrar en ese punto de la aventura. Por ejemplo, en Oreburgh City puedes conseguir un Spheal. Además, se ha desactivado la comprobación de obediencia, así que los Pokémon intercambiados te harán caso.
+Los intercambios del juego te dan ahora Pokémon difíciles de encontrar en ese punto de la aventura. Por ejemplo, en Ciudad Pirita puedes conseguir un Spheal. Además, se ha desactivado la comprobación de obediencia, así que los Pokémon intercambiados te harán caso.
 
 Los detalles están en la página de cambios de intercambios.
 
@@ -166,7 +166,7 @@ Casi todos los cambios del juego están documentados en archivos de texto, inclu
 
 ## Herramientas utilizadas
 
-**BTX Editor:** de KazoWAR, útil para meter nuevos personajes en el mapa, como Steven o algunos legendarios.
+**BTX Editor:** de KazoWAR, útil para meter nuevos personajes en el mapa, como Máximo o algunos legendarios.
 
 **crystaltile2:** imprescindible para importar, exportar y localizar archivos de los NARC, y muy útil para implementar el tipo Hada.
 
@@ -184,9 +184,9 @@ Casi todos los cambios del juego están documentados en archivos de texto, inclu
 
 **PPRE:** sobre todo para los scripts y colocar personajes, y algo de edición de texto. Usé las versiones 0.14b y 0.12 para evitar cuelgues al guardar scripts en la 0.14b.
 
-**SDSME:** para editar texto no ligado a un mapa y configurar el "clima" de sitios como Twinleaf Town y Wayward Cave.
+**SDSME:** para editar texto no ligado a un mapa y configurar el "clima" de sitios como Pueblo Hojaverde y Cueva Extravío.
 
-**Tinke:** muy útil para cambios gráficos, como el sprite de entrenador de Steven y el logo en la pantalla de título.
+**Tinke:** muy útil para cambios gráficos, como el sprite de entrenador de Máximo y el logo en la pantalla de título.
 
 También usé dos herramientas propias para los encuentros salvajes y los movimientos por nivel, porque las existentes tenían problemas. No son públicas, pero puedo pasarlas si me las piden, ¡aunque son un poco chapuceras!
 
@@ -208,19 +208,19 @@ También usé dos herramientas propias para los encuentros salvajes y los movimi
 
 **mikelan98:** un hacker de NDS de mucho talento, autor de tutoriales muy útiles y de los archivos para mostrar ubicaciones en la Pokédex y el icono Hada. ¡Sin él habría sido imposible!
 
-**sylphate:** artista gráfico que hizo el logo de Renegade Platinum y los de mis hacks Rising Ruby y Sinking Sapphire.
+**sylphate:** artista gráfico que hizo el logo de Renegade Platinum y los de mis hacks Rising Rubí y Sinking Zafiro.
 
 Gracias también a mis seguidores, siempre animando. ¡Hacer esto no sería ni la mitad de divertido sin vosotros!
 
 ## Errores conocidos
 
 - La chica de la Sala Unión, en la planta alta del Centro Pokémon, no tiene texto.
-- Moonblast no se puede usar si el usuario recibe Heal Block.
+- Fuerza Lunar no se puede usar si el usuario recibe Anticura.
 - Si un Wailmer evoluciona a Wailord en una zona conectada con una sala de los Regi, la entrada a la sala se desactiva hasta recargar el mapa.
 - El minisprite de Gengar se ve algo raro en el Pokétch.
 - Algunos nombres de entrenadores pueden verse raros (combates dobles o los Ases del Frente Batalla).
 - Algunos entrenadores (sobre todo Dawn/Lucas) dan 0 $ al vencerlos.
-- El evento del maletín de Rowan en su laboratorio puede fallar un poco si lo haces justo después del Mundo Distorsión.
+- El evento del maletín de Serbal en su laboratorio puede fallar un poco si lo haces justo después del Mundo Distorsión.
 
 ## Descarga
 

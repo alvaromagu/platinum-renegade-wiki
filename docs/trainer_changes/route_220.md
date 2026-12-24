@@ -1,18 +1,18 @@
 # Ruta 220 {: #route-220 }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_220/).
 
 
 Entrenador         | 1                                 | 2                                  | 3
 ---             | ---                               | ---                                | ---
-Swimmer Jessica | ![][117]<br>[Seadra]<br>Lv. 43    | ![][370]<br>[Luvdisc]<br>Lv. 43    | ![][119]<br>[Seaking]<br>Lv. 43
-Swimmer Erica   | ![][457]<br>[Lumineon]<br>Lv. 44  | ![][222]<br>[Corsola]<br>Lv. 44    | &nbsp;
-Swimmer Adrian  | ![][224]<br>[Octillery]<br>Lv. 43 | ![][073]<br>[Tentacruel]<br>Lv. 43 | ![][199]<br>[Slowking]<br>Lv. 43
-Swimmer Vincent | ![][321]<br>[Wailord]<br>Lv. 45   | &nbsp;                             | &nbsp;
-Swimmer Claire  | ![][121]<br>[Starmie]<br>Lv. 44   | ![][009]<br>[Blastoise]<br>Lv. 44  | &nbsp;
-Swimmer Erik    | ![][186]<br>[Politoed]<br>Lv. 44  | ![][171]<br>[Lanturn]<br>Lv. 44    | &nbsp;
-Swimmer Katelyn | ![][419]<br>[Floatzel]<br>Lv. 43  | ![][308]<br>[Medicham]<br>Lv. 43   | ![][119]<br>[Seaking]<br>Lv. 43
+Nadador Jessica | ![][117]<br>[Seadra]<br>Nv. 43    | ![][370]<br>[Luvdisc]<br>Nv. 43    | ![][119]<br>[Seaking]<br>Nv. 43
+Nadador Erica   | ![][457]<br>[Lumineon]<br>Nv. 44  | ![][222]<br>[Corsola]<br>Nv. 44    | &nbsp;
+Nadador Adrian  | ![][224]<br>[Octillery]<br>Nv. 43 | ![][073]<br>[Tentacruel]<br>Nv. 43 | ![][199]<br>[Slowking]<br>Nv. 43
+Nadador Vincent | ![][321]<br>[Wailord]<br>Nv. 45   | &nbsp;                             | &nbsp;
+Nadador Claire  | ![][121]<br>[Starmie]<br>Nv. 44   | ![][009]<br>[Blastoise]<br>Nv. 44  | &nbsp;
+Nadador Erik    | ![][186]<br>[Politoed]<br>Nv. 44  | ![][171]<br>[Lanturn]<br>Nv. 44    | &nbsp;
+Nadador Katelyn | ![][419]<br>[Floatzel]<br>Nv. 43  | ![][308]<br>[Medicham]<br>Nv. 43   | ![][119]<br>[Seaking]<br>Nv. 43
 
 [Blastoise]: ../../pokemons/009/
 [Tentacruel]: ../../pokemons/073/

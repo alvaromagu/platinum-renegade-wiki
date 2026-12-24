@@ -1,19 +1,19 @@
-# Fuego Ironworks
+# Ferrería Fuego {: #fuego-ironworks }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/fuego_ironworks/).
 
-Area                                         | Pokémon                        | &nbsp;                          | &nbsp;                        | &nbsp;                         | &nbsp;                          | &nbsp;
+Zona                                         | Pokémon                        | &nbsp;                          | &nbsp;                        | &nbsp;                         | &nbsp;                          | &nbsp;
 ---                                          | ---                            | ---                             | ---                           | ---                            | ---                             | ---
-🌅<br>Mañana<br>Lv. 36 - 40                  | ![][081]<br>[Magnemite]<br>30% | ![][126]<br>[Magmar]<br>20%     | ![][082]<br>[Magneton]<br>20% | ![][310]<br>[Manectric]<br>15% | ![][205]<br>[Forretress]<br>15% | &nbsp;
-🌞<br>Día<br>Lv. 36 - 40                      | ![][081]<br>[Magnemite]<br>30% | ![][126]<br>[Magmar]<br>20%     | ![][082]<br>[Magneton]<br>20% | ![][310]<br>[Manectric]<br>15% | ![][205]<br>[Forretress]<br>15% | &nbsp;
-🌙<br>Noche<br>Lv. 36 - 40                    | ![][081]<br>[Magnemite]<br>30% | ![][126]<br>[Magmar]<br>20%     | ![][082]<br>[Magneton]<br>20% | ![][310]<br>[Manectric]<br>15% | ![][205]<br>[Forretress]<br>15% | &nbsp;
-![][poke-radar]<br>Poké Radar<br>Lv. 36 - 40 | ![][110]<br>[Weezing]<br>22%   | &nbsp;                          | &nbsp;                        | &nbsp;                         | &nbsp;                          | &nbsp;
-🌊<br>Surf<br>Lv. 36 - 45                     | ![][422]<br>[Shellos]<br>60%   | ![][072]<br>[Tentacool]<br>30%  | ![][423]<br>[Gastrodon]<br>5% | ![][073]<br>[Tentacruel]<br>5% | &nbsp;                          | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Lv. 10            | ![][129]<br>[Magikarp]<br>100% | &nbsp;                          | &nbsp;                        | &nbsp;                         | &nbsp;                          | &nbsp;
-![][good-rod]<br>Caña Buena<br>Lv. 25          | ![][129]<br>[Magikarp]<br>65%  | ![][456]<br>[Finneon]<br>35%    | &nbsp;                        | &nbsp;                         | &nbsp;                          | &nbsp;
-![][super-rod]<br>Supercaña<br>Lv. 50        | ![][130]<br>[Gyarados]<br>60%  | ![][457]<br>[Lumineon]<br>35%   | ![][090]<br>[Shellder]<br>5%  | &nbsp;                         | &nbsp;                          | &nbsp;
-![][honey]<br>Árbol de miel<br>Lv. 40           | ![][415]<br>[Combee]<br>30%    | ![][205]<br>[Forretress]<br>10% | ![][413]<br>[Wormadam]<br>10% | ![][414]<br>[Mothim]<br>10%    | ![][267]<br>[Beautifly]<br>10%  | ![][269]<br>[Dustox]<br>10%
+🌅<br>Mañana<br>Nv. 36 - 40                  | ![][081]<br>[Magnemite]<br>30% | ![][126]<br>[Magmar]<br>20%     | ![][082]<br>[Magneton]<br>20% | ![][310]<br>[Manectric]<br>15% | ![][205]<br>[Forretress]<br>15% | &nbsp;
+🌞<br>Día<br>Nv. 36 - 40                      | ![][081]<br>[Magnemite]<br>30% | ![][126]<br>[Magmar]<br>20%     | ![][082]<br>[Magneton]<br>20% | ![][310]<br>[Manectric]<br>15% | ![][205]<br>[Forretress]<br>15% | &nbsp;
+🌙<br>Noche<br>Nv. 36 - 40                    | ![][081]<br>[Magnemite]<br>30% | ![][126]<br>[Magmar]<br>20%     | ![][082]<br>[Magneton]<br>20% | ![][310]<br>[Manectric]<br>15% | ![][205]<br>[Forretress]<br>15% | &nbsp;
+![][poke-radar]<br>Pokéradar<br>Nv. 36 - 40 | ![][110]<br>[Weezing]<br>22%   | &nbsp;                          | &nbsp;                        | &nbsp;                         | &nbsp;                          | &nbsp;
+🌊<br>Surf<br>Nv. 36 - 45                     | ![][422]<br>[Shellos]<br>60%   | ![][072]<br>[Tentacool]<br>30%  | ![][423]<br>[Gastrodon]<br>5% | ![][073]<br>[Tentacruel]<br>5% | &nbsp;                          | &nbsp;
+![][old-rod]<br>Caña Vieja<br>Nv. 10            | ![][129]<br>[Magikarp]<br>100% | &nbsp;                          | &nbsp;                        | &nbsp;                         | &nbsp;                          | &nbsp;
+![][good-rod]<br>Caña Buena<br>Nv. 25          | ![][129]<br>[Magikarp]<br>65%  | ![][456]<br>[Finneon]<br>35%    | &nbsp;                        | &nbsp;                         | &nbsp;                          | &nbsp;
+![][super-rod]<br>Supercaña<br>Nv. 50        | ![][130]<br>[Gyarados]<br>60%  | ![][457]<br>[Lumineon]<br>35%   | ![][090]<br>[Shellder]<br>5%  | &nbsp;                         | &nbsp;                          | &nbsp;
+![][honey]<br>Árbol de miel<br>Nv. 40           | ![][415]<br>[Combee]<br>30%    | ![][205]<br>[Forretress]<br>10% | ![][413]<br>[Wormadam]<br>10% | ![][414]<br>[Mothim]<br>10%    | ![][267]<br>[Beautifly]<br>10%  | ![][269]<br>[Dustox]<br>10%
 &nbsp;                                       | ![][214]<br>[Heracross]<br>10% | ![][416]<br>[Vespiquen]<br>10%  | &nbsp;                        | &nbsp;                         | &nbsp;                          | &nbsp;
 
 [Tentacool]: ../../pokemons/072/

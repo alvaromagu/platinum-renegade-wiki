@@ -1,17 +1,17 @@
 # Ruta 202 {: #route-202 }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_202/).
 
-Area                                       | Pokémon                       | &nbsp;                         | &nbsp;                        | &nbsp;                       | &nbsp;                         | &nbsp;
+Zona                                       | Pokémon                       | &nbsp;                         | &nbsp;                        | &nbsp;                       | &nbsp;                         | &nbsp;
 ---                                        | ---                           | ---                            | ---                           | ---                          | ---                            | ---
-🌅<br>Mañana<br>Lv. 5 - 6                  | ![][403]<br>[Shinx]<br>20%    | ![][263]<br>[Zigzagoon]<br>20% | ![][161]<br>[Sentret]<br>20%  | ![][019]<br>[Rattata]<br>10% | ![][261]<br>[Poochyena]<br>10% | ![][058]<br>[Growlithe]<br>10%
+🌅<br>Mañana<br>Nv. 5 - 6                  | ![][403]<br>[Shinx]<br>20%    | ![][263]<br>[Zigzagoon]<br>20% | ![][161]<br>[Sentret]<br>20%  | ![][019]<br>[Rattata]<br>10% | ![][261]<br>[Poochyena]<br>10% | ![][058]<br>[Growlithe]<br>10%
 &nbsp;                                     | ![][412]<br>[Burmy]<br>10%    | &nbsp;                         | &nbsp;                        | &nbsp;                       | &nbsp;                         | &nbsp;
-🌞<br>Día<br>Lv. 5 - 6                      | ![][403]<br>[Shinx]<br>20%    | ![][263]<br>[Zigzagoon]<br>20% | ![][161]<br>[Sentret]<br>20%  | ![][019]<br>[Rattata]<br>10% | ![][261]<br>[Poochyena]<br>10% | ![][058]<br>[Growlithe]<br>10%
+🌞<br>Día<br>Nv. 5 - 6                      | ![][403]<br>[Shinx]<br>20%    | ![][263]<br>[Zigzagoon]<br>20% | ![][161]<br>[Sentret]<br>20%  | ![][019]<br>[Rattata]<br>10% | ![][261]<br>[Poochyena]<br>10% | ![][058]<br>[Growlithe]<br>10%
 &nbsp;                                     | ![][412]<br>[Burmy]<br>10%    | &nbsp;                         | &nbsp;                        | &nbsp;                       | &nbsp;                         | &nbsp;
-🌙<br>Noche<br>Lv. 5 - 6                    | ![][403]<br>[Shinx]<br>20%    | ![][263]<br>[Zigzagoon]<br>20% | ![][163]<br>[Hoothoot]<br>20% | ![][019]<br>[Rattata]<br>10% | ![][261]<br>[Poochyena]<br>10% | ![][058]<br>[Growlithe]<br>10%
+🌙<br>Noche<br>Nv. 5 - 6                    | ![][403]<br>[Shinx]<br>20%    | ![][263]<br>[Zigzagoon]<br>20% | ![][163]<br>[Hoothoot]<br>20% | ![][019]<br>[Rattata]<br>10% | ![][261]<br>[Poochyena]<br>10% | ![][058]<br>[Growlithe]<br>10%
 &nbsp;                                     | ![][412]<br>[Burmy]<br>10%    | &nbsp;                         | &nbsp;                        | &nbsp;                       | &nbsp;                         | &nbsp;
-![][poke-radar]<br>Poké Radar<br>Lv. 5 - 6 | ![][228]<br>[Houndour]<br>22% | &nbsp;                         | &nbsp;                        | &nbsp;                       | &nbsp;                         | &nbsp;
+![][poke-radar]<br>Pokéradar<br>Nv. 5 - 6 | ![][228]<br>[Houndour]<br>22% | &nbsp;                         | &nbsp;                        | &nbsp;                       | &nbsp;                         | &nbsp;
 
 [Rattata]: ../../pokemons/019/
 [Growlithe]: ../../pokemons/058/

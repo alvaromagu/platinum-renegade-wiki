@@ -1,61 +1,61 @@
-# Pastoria City
+# Ciudad Pradera {: #pastoria-city }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/pastoria_city/).
 
 === "Planta"
     Entrenador              | 1                                 | 2                                 | 3                               | 4                                 | 5                               | 6
     ---                  | ---                               | ---                               | ---                             | ---                               | ---                             | ---
-    [PKMN Trainer Barry] | ![][398]<br>[Staraptor]<br>Lv. 41 | ![][214]<br>[Heracross]<br>Lv. 41 | ![][143]<br>[Snorlax]<br>Lv. 41 | ![][184]<br>[Azumarill]<br>Lv. 41 | ![][286]<br>[Breloom]<br>Lv. 41 | ![][392]<br>[Infernape]<br>Lv. 42
+    [Entrenador Pokémon Israel] | ![][398]<br>[Staraptor]<br>Nv. 41 | ![][214]<br>[Heracross]<br>Nv. 41 | ![][143]<br>[Snorlax]<br>Nv. 41 | ![][184]<br>[Azumarill]<br>Nv. 41 | ![][286]<br>[Breloom]<br>Nv. 41 | ![][392]<br>[Infernape]<br>Nv. 42
 
 === "Fuego"
     Entrenador              | 1                                 | 2                                 | 3                               | 4                               | 5                                | 6
     ---                  | ---                               | ---                               | ---                             | ---                             | ---                              | ---
-    [PKMN Trainer Barry] | ![][398]<br>[Staraptor]<br>Lv. 41 | ![][214]<br>[Heracross]<br>Lv. 41 | ![][143]<br>[Snorlax]<br>Lv. 41 | ![][286]<br>[Breloom]<br>Lv. 41 | ![][059]<br>[Arcanine]<br>Lv. 41 | ![][395]<br>[Empoleon]<br>Lv. 42
+    [Entrenador Pokémon Israel] | ![][398]<br>[Staraptor]<br>Nv. 41 | ![][214]<br>[Heracross]<br>Nv. 41 | ![][143]<br>[Snorlax]<br>Nv. 41 | ![][286]<br>[Breloom]<br>Nv. 41 | ![][059]<br>[Arcanine]<br>Nv. 41 | ![][395]<br>[Empoleon]<br>Nv. 42
 
 === "Agua"
     Entrenador              | 1                                 | 2                                 | 3                               | 4                                 | 5                                | 6
     ---                  | ---                               | ---                               | ---                             | ---                               | ---                              | ---
-    [PKMN Trainer Barry] | ![][398]<br>[Staraptor]<br>Lv. 41 | ![][214]<br>[Heracross]<br>Lv. 41 | ![][143]<br>[Snorlax]<br>Lv. 41 | ![][184]<br>[Azumarill]<br>Lv. 41 | ![][059]<br>[Arcanine]<br>Lv. 41 | ![][389]<br>[Torterra]<br>Lv. 42
+    [Entrenador Pokémon Israel] | ![][398]<br>[Staraptor]<br>Nv. 41 | ![][214]<br>[Heracross]<br>Nv. 41 | ![][143]<br>[Snorlax]<br>Nv. 41 | ![][184]<br>[Azumarill]<br>Nv. 41 | ![][059]<br>[Arcanine]<br>Nv. 41 | ![][389]<br>[Torterra]<br>Nv. 42
 
-## PKMN Trainer Barry
+## Entrenador Pokémon Israel {: #pkmn-trainer-barry }
 
 
 === "Planta"
     ![][barry]                        | Objeto                              | Naturaleza | Habilidad    | Movimientos
     ---                               | ---                               | ---    | ---        | ---
-    ![][398]<br>[Staraptor]<br>Lv. 41 | ![][muscle-band]<br>Muscle Band   | ?      | Reckless   | <ul><li>Double-Edge</li><li>Close Combat</li><li>Aerial Ace</li><li>Roost</li></ul>
-    ![][214]<br>[Heracross]<br>Lv. 41 | ![][coba-berry]<br>Coba Berry     | ?      | Guts       | <ul><li>Megahorn</li><li>Brick Break</li><li>Bullet Seed</li><li>Night Slash</li></ul>
-    ![][143]<br>[Snorlax]<br>Lv. 41   | ![][leftovers]<br>Leftovers       | ?      | Thick Fat  | <ul><li>Body Slam</li><li>Crunch</li><li>Rest</li><li>Sleep Talk</li></ul>
-    ![][184]<br>[Azumarill]<br>Lv. 41 | ![][life-orb]<br>Life Orb         | ?      | Huge Power | <ul><li>Aqua Tail</li><li>Play Rough</li><li>Body Slam</li><li>Aqua Jet</li></ul>
-    ![][286]<br>[Breloom]<br>Lv. 41   | ![][focus-sash]<br>Focus Sash     | ?      | Technician | <ul><li>Bullet Seed</li><li>Force Palm</li><li>Spore</li><li>Rock Tomb</li></ul>
-    ![][392]<br>[Infernape]<br>Lv. 42 | ![][sitrus-berry]<br>Sitrus Berry | ?      | Iron Fist  | <ul><li>Flamethrower</li><li>Close Combat</li><li>Fake Out</li><li>Thunder Punch</li></ul>
+    ![][398]<br>[Staraptor]<br>Nv. 41 | ![][muscle-band]<br>Cinta Fuerte   | ?      | Audaz   | <ul><li>Doble Filo</li><li>A Bocajarro</li><li>Golpe Aéreo</li><li>Respiro</li></ul>
+    ![][214]<br>[Heracross]<br>Nv. 41 | ![][coba-berry]<br>Baya Kouba     | ?      | Agallas       | <ul><li>Megacuerno</li><li>Demolición</li><li>Semilladora</li><li>Tajo Umbrío</li></ul>
+    ![][143]<br>[Snorlax]<br>Nv. 41   | ![][leftovers]<br>Restos       | ?      | Sebo  | <ul><li>Golpe Cuerpo</li><li>Triturar</li><li>Descanso</li><li>Sonámbulo</li></ul>
+    ![][184]<br>[Azumarill]<br>Nv. 41 | ![][life-orb]<br>Vidasfera         | ?      | Potencia | <ul><li>Acua Cola</li><li>Carantoña</li><li>Golpe Cuerpo</li><li>Acua Jet</li></ul>
+    ![][286]<br>[Breloom]<br>Nv. 41   | ![][focus-sash]<br>Banda Aguante     | ?      | Experto | <ul><li>Semilladora</li><li>Palmeo</li><li>Espora</li><li>Tumba Rocas</li></ul>
+    ![][392]<br>[Infernape]<br>Nv. 42 | ![][sitrus-berry]<br>Baya Zidra | ?      | Puño Férreo  | <ul><li>Lanzallamas</li><li>A Bocajarro</li><li>Sorpresa</li><li>Puño Trueno</li></ul>
 
 === "Fuego"
     ![][barry]                        | Objeto                              | Naturaleza | Habilidad    | Movimientos
     ---                               | ---                               | ---    | ---        | ---
-    ![][398]<br>[Staraptor]<br>Lv. 41 | ![][muscle-band]<br>Muscle Band   | ?      | Reckless   | <ul><li>Double-Edge</li><li>Close Combat</li><li>Aerial Ace</li><li>Roost</li></ul>
-    ![][214]<br>[Heracross]<br>Lv. 41 | ![][coba-berry]<br>Coba Berry     | ?      | Guts       | <ul><li>Megahorn</li><li>Brick Break</li><li>Bullet Seed</li><li>Night Slash</li></ul>
-    ![][143]<br>[Snorlax]<br>Lv. 41   | ![][leftovers]<br>Leftovers       | ?      | Thick Fat  | <ul><li>Body Slam</li><li>Crunch</li><li>Rest</li><li>Sleep Talk</li></ul>
-    ![][286]<br>[Breloom]<br>Lv. 41   | ![][focus-sash]<br>Focus Sash     | ?      | Technician | <ul><li>Bullet Seed</li><li>Force Palm</li><li>Spore</li><li>Rock Tomb</li></ul>
-    ![][059]<br>[Arcanine]<br>Lv. 41  | ![][expert-belt]<br>Expert Belt   | ?      | Intimidate | <ul><li>Heat Wave</li><li>Thunder Fang</li><li>Outrage</li><li>Crunch</li></ul>
-    ![][395]<br>[Empoleon]<br>Lv. 42  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Torrent    | <ul><li>Scald</li><li>Flash Cannon</li><li>Agility</li><li>Swagger</li></ul>
+    ![][398]<br>[Staraptor]<br>Nv. 41 | ![][muscle-band]<br>Cinta Fuerte   | ?      | Audaz   | <ul><li>Doble Filo</li><li>A Bocajarro</li><li>Golpe Aéreo</li><li>Respiro</li></ul>
+    ![][214]<br>[Heracross]<br>Nv. 41 | ![][coba-berry]<br>Baya Kouba     | ?      | Agallas       | <ul><li>Megacuerno</li><li>Demolición</li><li>Semilladora</li><li>Tajo Umbrío</li></ul>
+    ![][143]<br>[Snorlax]<br>Nv. 41   | ![][leftovers]<br>Restos       | ?      | Sebo  | <ul><li>Golpe Cuerpo</li><li>Triturar</li><li>Descanso</li><li>Sonámbulo</li></ul>
+    ![][286]<br>[Breloom]<br>Nv. 41   | ![][focus-sash]<br>Banda Aguante     | ?      | Experto | <ul><li>Semilladora</li><li>Palmeo</li><li>Espora</li><li>Tumba Rocas</li></ul>
+    ![][059]<br>[Arcanine]<br>Nv. 41  | ![][expert-belt]<br>Cinta Experto   | ?      | Intimidación | <ul><li>Onda Ígnea</li><li>Colmillo Rayo</li><li>Enfado</li><li>Triturar</li></ul>
+    ![][395]<br>[Empoleon]<br>Nv. 42  | ![][sitrus-berry]<br>Baya Zidra | ?      | Torrente    | <ul><li>Escaldar</li><li>Cañón Resplandor</li><li>Agilidad</li><li>Fanfarronear</li></ul>
 
 === "Agua"
     ![][barry]                        | Objeto                              | Naturaleza | Habilidad    | Movimientos
     ---                               | ---                               | ---    | ---        | ---
-    ![][398]<br>[Staraptor]<br>Lv. 41 | ![][muscle-band]<br>Muscle Band   | ?      | Reckless   | <ul><li>Double-Edge</li><li>Close Combat</li><li>Aerial Ace</li><li>Roost</li></ul>
-    ![][214]<br>[Heracross]<br>Lv. 41 | ![][coba-berry]<br>Coba Berry     | ?      | Guts       | <ul><li>Megahorn</li><li>Brick Break</li><li>Bullet Seed</li><li>Night Slash</li></ul>
-    ![][143]<br>[Snorlax]<br>Lv. 41   | ![][leftovers]<br>Leftovers       | ?      | Thick Fat  | <ul><li>Body Slam</li><li>Crunch</li><li>Rest</li><li>Sleep Talk</li></ul>
-    ![][184]<br>[Azumarill]<br>Lv. 41 | ![][life-orb]<br>Life Orb         | ?      | Huge Power | <ul><li>Aqua Tail</li><li>Play Rough</li><li>Body Slam</li><li>Aqua Jet</li></ul>
-    ![][059]<br>[Arcanine]<br>Lv. 41  | ![][expert-belt]<br>Expert Belt   | ?      | Intimidate | <ul><li>Heat Wave</li><li>Thunder Fang</li><li>Outrage</li><li>Crunch</li></ul>
-    ![][389]<br>[Torterra]<br>Lv. 42  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Overgrow   | <ul><li>Seed Bomb</li><li>Earthquake</li><li>Crunch</li><li>Iron Head</li></ul>
+    ![][398]<br>[Staraptor]<br>Nv. 41 | ![][muscle-band]<br>Cinta Fuerte   | ?      | Audaz   | <ul><li>Doble Filo</li><li>A Bocajarro</li><li>Golpe Aéreo</li><li>Respiro</li></ul>
+    ![][214]<br>[Heracross]<br>Nv. 41 | ![][coba-berry]<br>Baya Kouba     | ?      | Agallas       | <ul><li>Megacuerno</li><li>Demolición</li><li>Semilladora</li><li>Tajo Umbrío</li></ul>
+    ![][143]<br>[Snorlax]<br>Nv. 41   | ![][leftovers]<br>Restos       | ?      | Sebo  | <ul><li>Golpe Cuerpo</li><li>Triturar</li><li>Descanso</li><li>Sonámbulo</li></ul>
+    ![][184]<br>[Azumarill]<br>Nv. 41 | ![][life-orb]<br>Vidasfera         | ?      | Potencia | <ul><li>Acua Cola</li><li>Carantoña</li><li>Golpe Cuerpo</li><li>Acua Jet</li></ul>
+    ![][059]<br>[Arcanine]<br>Nv. 41  | ![][expert-belt]<br>Cinta Experto   | ?      | Intimidación | <ul><li>Onda Ígnea</li><li>Colmillo Rayo</li><li>Enfado</li><li>Triturar</li></ul>
+    ![][389]<br>[Torterra]<br>Nv. 42  | ![][sitrus-berry]<br>Baya Zidra | ?      | Espesura   | <ul><li>Bomba Germen</li><li>Terremoto</li><li>Triturar</li><li>Cabeza de Hierro</li></ul>
 
 ## Maestro de tipo {: #master-trainer }
 
-Scientist Donnie<br>![][scientist] | Objeto | Naturaleza | Habilidad | Movimientos
+Científico Donnie<br>![][scientist] | Objeto | Naturaleza | Habilidad | Movimientos
 ---                                | ---  | ---    | ---     | ---
-![][034]<br>[Nidoking]<br>Lv. 85   | Ninguno | ?      | ?       | <ul><li>Earthquake</li><li>Fire Blast</li><li>Thunderbolt</li><li>Amnesia</li></ul>
+![][034]<br>[Nidoking]<br>Nv. 85   | Ninguno | ?      | ?       | <ul><li>Terremoto</li><li>Llamarada</li><li>Rayo</li><li>Amnesia</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -63,7 +63,7 @@ Scientist Donnie<br>![][scientist] | Objeto | Naturaleza | Habilidad | Movimient
 
 --8<-- "includes/natures.md"
 
-[PKMN Trainer Barry]: #pkmn-trainer-barry
+[Entrenador Pokémon Israel]: #pkmn-trainer-barry
 [Nidoking]: ../../pokemons/034/
 [Arcanine]: ../../pokemons/059/
 [Snorlax]: ../../pokemons/143/

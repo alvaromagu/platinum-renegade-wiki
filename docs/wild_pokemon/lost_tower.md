@@ -1,16 +1,16 @@
 # Torre Perdida {: #lost-tower }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/lost_tower/).
 
 
-Area                        | Pokémon                      | &nbsp;                       | &nbsp;                      | &nbsp;                       | &nbsp;                       | &nbsp;
+Zona                        | Pokémon                      | &nbsp;                       | &nbsp;                      | &nbsp;                       | &nbsp;                       | &nbsp;
 ---                         | ---                          | ---                          | ---                         | ---                          | ---                          | ---
-🌅<br>Mañana<br>Lv. 26 - 30 | ![][353]<br>[Shuppet]<br>20% | ![][355]<br>[Duskull]<br>20% | ![][042]<br>[Golbat]<br>15% | ![][093]<br>[Haunter]<br>15% | ![][198]<br>[Murkrow]<br>10% | ![][200]<br>[Misdreavus]<br>10%
+🌅<br>Mañana<br>Nv. 26 - 30 | ![][353]<br>[Shuppet]<br>20% | ![][355]<br>[Duskull]<br>20% | ![][042]<br>[Golbat]<br>15% | ![][093]<br>[Haunter]<br>15% | ![][198]<br>[Murkrow]<br>10% | ![][200]<br>[Misdreavus]<br>10%
 &nbsp;                      | ![][356]<br>[Dusclops]<br>5% | ![][354]<br>[Banette]<br>5%  | &nbsp;                      | &nbsp;                       | &nbsp;                       | &nbsp;
-🌞<br>Día<br>Lv. 26 - 30     | ![][353]<br>[Shuppet]<br>20% | ![][355]<br>[Duskull]<br>20% | ![][042]<br>[Golbat]<br>15% | ![][093]<br>[Haunter]<br>15% | ![][198]<br>[Murkrow]<br>10% | ![][200]<br>[Misdreavus]<br>10%
+🌞<br>Día<br>Nv. 26 - 30     | ![][353]<br>[Shuppet]<br>20% | ![][355]<br>[Duskull]<br>20% | ![][042]<br>[Golbat]<br>15% | ![][093]<br>[Haunter]<br>15% | ![][198]<br>[Murkrow]<br>10% | ![][200]<br>[Misdreavus]<br>10%
 &nbsp;                      | ![][356]<br>[Dusclops]<br>5% | ![][354]<br>[Banette]<br>5%  | &nbsp;                      | &nbsp;                       | &nbsp;                       | &nbsp;
-🌙<br>Noche<br>Lv. 26 - 30   | ![][353]<br>[Shuppet]<br>20% | ![][355]<br>[Duskull]<br>20% | ![][042]<br>[Golbat]<br>15% | ![][093]<br>[Haunter]<br>15% | ![][198]<br>[Murkrow]<br>10% | ![][200]<br>[Misdreavus]<br>10%
+🌙<br>Noche<br>Nv. 26 - 30   | ![][353]<br>[Shuppet]<br>20% | ![][355]<br>[Duskull]<br>20% | ![][042]<br>[Golbat]<br>15% | ![][093]<br>[Haunter]<br>15% | ![][198]<br>[Murkrow]<br>10% | ![][200]<br>[Misdreavus]<br>10%
 &nbsp;                      | ![][356]<br>[Dusclops]<br>5% | ![][354]<br>[Banette]<br>5%  | &nbsp;                      | &nbsp;                       | &nbsp;                       | &nbsp;
 
 [Golbat]: ../../pokemons/042/

@@ -1,23 +1,23 @@
-# Veilstone Gym
+# Gimnasio de Ciudad Rocavelo {: #veilstone-gym }
 
 Entrenador                          | 1                                  | 2                                 | 3                                 | 4                                 | 5                                | 6
 ---                              | ---                                | ---                               | ---                               | ---                               | ---                              | ---
-Black Belt Colby                 | ![][066]<br>[Machop]<br>Lv. 33     | ![][307]<br>[Meditite]<br>Lv. 33  | ![][453]<br>[Croagunk]<br>Lv. 33  | ![][056]<br>[Mankey]<br>Lv. 33    | ![][296]<br>[Makuhita]<br>Lv. 33 | &nbsp;
-Black Belt Darren                | ![][057]<br>[Primeape]<br>Lv. 35   | ![][297]<br>[Hariyama]<br>Lv. 35  | ![][286]<br>[Breloom]<br>Lv. 35   | &nbsp;                            | &nbsp;                           | &nbsp;
-Black Belt Jeffery               | ![][214]<br>[Heracross]<br>Lv. 36  | ![][062]<br>[Poliwrath]<br>Lv. 36 | &nbsp;                            | &nbsp;                            | &nbsp;                           | &nbsp;
-Black Belt Rafael                | ![][107]<br>[Hitmonchan]<br>Lv. 35 | ![][106]<br>[Hitmonlee]<br>Lv. 35 | ![][237]<br>[Hitmontop]<br>Lv. 35 | &nbsp;                            | &nbsp;                           | &nbsp;
-[Leader Maylene]<br>![][maylene] | ![][308]<br>[Medicham]<br>Lv. 38   | ![][068]<br>[Machamp]<br>Lv. 38   | ![][392]<br>[Infernape]<br>Lv. 38 | ![][454]<br>[Toxicroak]<br>Lv. 38 | ![][475]<br>[Gallade]<br>Lv. 38  | ![][448]<br>[Lucario]<br>Lv. 39
+Karateka Colby                 | ![][066]<br>[Machop]<br>Nv. 33     | ![][307]<br>[Meditite]<br>Nv. 33  | ![][453]<br>[Croagunk]<br>Nv. 33  | ![][056]<br>[Mankey]<br>Nv. 33    | ![][296]<br>[Makuhita]<br>Nv. 33 | &nbsp;
+Karateka Darren                | ![][057]<br>[Primeape]<br>Nv. 35   | ![][297]<br>[Hariyama]<br>Nv. 35  | ![][286]<br>[Breloom]<br>Nv. 35   | &nbsp;                            | &nbsp;                           | &nbsp;
+Karateka Jeffery               | ![][214]<br>[Heracross]<br>Nv. 36  | ![][062]<br>[Poliwrath]<br>Nv. 36 | &nbsp;                            | &nbsp;                            | &nbsp;                           | &nbsp;
+Karateka Rafael                | ![][107]<br>[Hitmonchan]<br>Nv. 35 | ![][106]<br>[Hitmonlee]<br>Nv. 35 | ![][237]<br>[Hitmontop]<br>Nv. 35 | &nbsp;                            | &nbsp;                           | &nbsp;
+[Líder Brega]<br>![][maylene] | ![][308]<br>[Medicham]<br>Nv. 38   | ![][068]<br>[Machamp]<br>Nv. 38   | ![][392]<br>[Infernape]<br>Nv. 38 | ![][454]<br>[Toxicroak]<br>Nv. 38 | ![][475]<br>[Gallade]<br>Nv. 38  | ![][448]<br>[Lucario]<br>Nv. 39
 
-## Líder Maylene {: #leader-maylene }
+## Líder Brega {: #leader-maylene }
 
 ![][maylene]                      | Objeto                              | Naturaleza  | Habilidad           | Movimientos
 ---                               | ---                               | ---     | ---               | ---
-![][308]<br>[Medicham]<br>Lv. 38  | ![][sitrus-berry]<br>Sitrus Berry | Naive   | Pure Power        | <ul><li>High Jump Kick</li><li>Zen Headbutt</li><li>Ice Punch</li><li>Fake Out</li></ul>
-![][068]<br>[Machamp]<br>Lv. 38   | ![][toxic-orb]<br>Toxic Orb       | Relaxed | Guts              | <ul><li>Close Combat</li><li>Payback</li><li>Thunder Punch</li><li>Protect</li></ul>
-![][392]<br>[Infernape]<br>Lv. 38 | ![][life-orb]<br>Life Orb         | Hasty   | Iron Fist         | <ul><li>Close Combat</li><li>Rock Slide</li><li>Fire Punch</li><li>Mach Punch</li></ul>
-![][454]<br>[Toxicroak]<br>Lv. 38 | ![][big-root]<br>Big Root         | Lonely  | Dry Skin          | <ul><li>Drain Punch</li><li>Poison Jab</li><li>Ice Punch</li><li>Sucker Punch</li></ul>
-![][475]<br>[Gallade]<br>Lv. 38   | ![][light-clay]<br>Light Clay     | Brave   | Steadfast         | <ul><li>Drain Punch</li><li>Zen Headbutt</li><li>Light Screen</li><li>Reflect</li></ul>
-![][448]<br>[Lucario]<br>Lv. 39   | ![][focus-sash]<br>Focus Sash     | Timid   | Adaptability [^1] | <ul><li>Aura Sphere</li><li>Flash Cannon</li><li>Dark Pulse</li><li>Agility</li></ul>
+![][308]<br>[Medicham]<br>Nv. 38  | ![][sitrus-berry]<br>Baya Zidra | Ingenua   | Energía Pura        | <ul><li>Patada Salto Alta</li><li>Cabezazo Zen</li><li>Puño Hielo</li><li>Sorpresa</li></ul>
+![][068]<br>[Machamp]<br>Nv. 38   | ![][toxic-orb]<br>Toxisfera       | Plácida | Agallas              | <ul><li>A Bocajarro</li><li>Vendetta</li><li>Puño Trueno</li><li>Protección</li></ul>
+![][392]<br>[Infernape]<br>Nv. 38 | ![][life-orb]<br>Vidasfera         | Activa   | Puño Férreo         | <ul><li>A Bocajarro</li><li>Avalancha</li><li>Puño Fuego</li><li>Ultrapuño</li></ul>
+![][454]<br>[Toxicroak]<br>Nv. 38 | ![][big-root]<br>Raíz Grande         | Huraña  | Piel Seca          | <ul><li>Puño Drenaje</li><li>Puya Nociva</li><li>Puño Hielo</li><li>Golpe Bajo</li></ul>
+![][475]<br>[Gallade]<br>Nv. 38   | ![][light-clay]<br>Refleluz     | Audaz   | Impasible         | <ul><li>Puño Drenaje</li><li>Cabezazo Zen</li><li>Pantalla de Luz</li><li>Reflejo</li></ul>
+![][448]<br>[Lucario]<br>Nv. 39   | ![][focus-sash]<br>Banda Aguante     | Miedosa   | Adaptable [^1] | <ul><li>Esfera Aural</li><li>Cañón Resplandor</li><li>Pulso Umbrío</li><li>Agilidad</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -25,8 +25,8 @@ Black Belt Rafael                | ![][107]<br>[Hitmonchan]<br>Lv. 35 | ![][106]
 
 --8<-- "includes/natures.md"
 
-[^1]: Only in Complete version
-[Leader Maylene]: #leader-maylene
+[^1]: Solo en la versión Complete
+[Líder Brega]: #leader-maylene
 [Mankey]: ../../pokemons/056/
 [Primeape]: ../../pokemons/057/
 [Poliwrath]: ../../pokemons/062/

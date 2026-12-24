@@ -1,34 +1,34 @@
 # Ruta 223 {: #route-223 }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_223/).
 
 
 Entrenador                                  | 1                                  | 2                                 | 3                                  | 4
 ---                                      | ---                                | ---                               | ---                                | ---
-:repeat: [Swimmer Miranda](#rematches)   | ![][091]<br>[Cloyster]<br>Lv. 60   | ![][457]<br>[Lumineon]<br>Lv. 60  | &nbsp;                             | &nbsp;
-Swimmer Aubree                           | ![][400]<br>[Bibarel]<br>Lv. 60    | ![][195]<br>[Quagsire]<br>Lv. 60  | &nbsp;                             | &nbsp;
-Swimmer Oscar                            | ![][226]<br>[Mantine]<br>Lv. 59    | ![][009]<br>[Blastoise]<br>Lv. 59 | ![][340]<br>[Whiscash]<br>Lv. 59   | &nbsp;
-Swimmer Colton                           | ![][279]<br>[Pelipper]<br>Lv. 59   | ![][224]<br>[Octillery]<br>Lv. 59 | ![][160]<br>[Feraligatr]<br>Lv. 59 | &nbsp;
-Swimmer Paige                            | ![][184]<br>[Azumarill]<br>Lv. 59  | ![][080]<br>[Slowbro]<br>Lv. 59   | ![][368]<br>[Gorebyss]<br>Lv. 59   | &nbsp;
-Swimmer Ricardo                          | ![][073]<br>[Tentacruel]<br>Lv. 61 | &nbsp;                            | &nbsp;                             | &nbsp;
-:repeat: [Swimmer Crystal](#rematches)   | ![][321]<br>[Wailord]<br>Lv. 59    | ![][119]<br>[Seaking]<br>Lv. 59   | ![][222]<br>[Corsola]<br>Lv. 59    | &nbsp;
-:repeat: [Swimmer Wesley](#rematches)    | ![][419]<br>[Floatzel]<br>Lv. 59   | ![][319]<br>[Sharpedo]<br>Lv. 59  | ![][211]<br>[Qwilfish]<br>Lv. 59   | &nbsp;
-:repeat: [Sailor Zachariah](#rematches)  | ![][099]<br>[Kingler]<br>Lv. 58    | ![][068]<br>[Machamp]<br>Lv. 58   | ![][423]<br>[Gastrodon]<br>Lv. 58  | ![][199]<br>[Slowking]<br>Lv. 58
-Swimmer Gabrielle                        | ![][055]<br>[Golduck]<br>Lv. 59    | ![][131]<br>[Lapras]<br>Lv. 59    | ![][121]<br>[Starmie]<br>Lv. 59    | &nbsp;
-Swimmer Cassandra                        | ![][134]<br>[Vaporeon]<br>Lv. 61   | &nbsp;                            | &nbsp;                             | &nbsp;
-:repeat: [Swimmer Francisco](#rematches) | ![][272]<br>[Ludicolo]<br>Lv. 59   | ![][369]<br>[Relicanth]<br>Lv. 59 | ![][062]<br>[Poliwrath]<br>Lv. 59  | &nbsp;
-Swimmer Troy                             | ![][130]<br>[Gyarados]<br>Lv. 61   | &nbsp;                            | &nbsp;                             | &nbsp;
+:repeat: [Nadador Miranda](#rematches)   | ![][091]<br>[Cloyster]<br>Nv. 60   | ![][457]<br>[Lumineon]<br>Nv. 60  | &nbsp;                             | &nbsp;
+Nadador Aubree                           | ![][400]<br>[Bibarel]<br>Nv. 60    | ![][195]<br>[Quagsire]<br>Nv. 60  | &nbsp;                             | &nbsp;
+Nadador Oscar                            | ![][226]<br>[Mantine]<br>Nv. 59    | ![][009]<br>[Blastoise]<br>Nv. 59 | ![][340]<br>[Whiscash]<br>Nv. 59   | &nbsp;
+Nadador Colton                           | ![][279]<br>[Pelipper]<br>Nv. 59   | ![][224]<br>[Octillery]<br>Nv. 59 | ![][160]<br>[Feraligatr]<br>Nv. 59 | &nbsp;
+Nadador Paige                            | ![][184]<br>[Azumarill]<br>Nv. 59  | ![][080]<br>[Slowbro]<br>Nv. 59   | ![][368]<br>[Gorebyss]<br>Nv. 59   | &nbsp;
+Nadador Ricardo                          | ![][073]<br>[Tentacruel]<br>Nv. 61 | &nbsp;                            | &nbsp;                             | &nbsp;
+:repeat: [Nadador Crystal](#rematches)   | ![][321]<br>[Wailord]<br>Nv. 59    | ![][119]<br>[Seaking]<br>Nv. 59   | ![][222]<br>[Corsola]<br>Nv. 59    | &nbsp;
+:repeat: [Nadador Wesley](#rematches)    | ![][419]<br>[Floatzel]<br>Nv. 59   | ![][319]<br>[Sharpedo]<br>Nv. 59  | ![][211]<br>[Qwilfish]<br>Nv. 59   | &nbsp;
+:repeat: [Marinero Zachariah](#rematches)  | ![][099]<br>[Kingler]<br>Nv. 58    | ![][068]<br>[Machamp]<br>Nv. 58   | ![][423]<br>[Gastrodon]<br>Nv. 58  | ![][199]<br>[Slowking]<br>Nv. 58
+Nadador Gabrielle                        | ![][055]<br>[Golduck]<br>Nv. 59    | ![][131]<br>[Lapras]<br>Nv. 59    | ![][121]<br>[Starmie]<br>Nv. 59    | &nbsp;
+Nadador Cassandra                        | ![][134]<br>[Vaporeon]<br>Nv. 61   | &nbsp;                            | &nbsp;                             | &nbsp;
+:repeat: [Nadador Francisco](#rematches) | ![][272]<br>[Ludicolo]<br>Nv. 59   | ![][369]<br>[Relicanth]<br>Nv. 59 | ![][062]<br>[Poliwrath]<br>Nv. 59  | &nbsp;
+Nadador Troy                             | ![][130]<br>[Gyarados]<br>Nv. 61   | &nbsp;                            | &nbsp;                             | &nbsp;
 
 ## Revanchas {: #rematches }
 
 Entrenador                                             | 1                                | 2                                 | 3                                 | 4
 ---                                                 | ---                              | ---                               | ---                               | ---
-Swimmer Wesley :material-alpha-s-circle-outline:    | ![][419]<br>[Floatzel]<br>Lv. 75 | ![][319]<br>[Sharpedo]<br>Lv. 75  | ![][211]<br>[Qwilfish]<br>Lv. 75  | &nbsp;
-Swimmer Francisco :material-alpha-s-circle-outline: | ![][272]<br>[Ludicolo]<br>Lv. 75 | ![][369]<br>[Relicanth]<br>Lv. 75 | ![][062]<br>[Poliwrath]<br>Lv. 75 | &nbsp;
-Swimmer Miranda :material-alpha-s-circle-outline:   | ![][091]<br>[Cloyster]<br>Lv. 75 | ![][457]<br>[Lumineon]<br>Lv. 75  | ![][121]<br>[Starmie]<br>Lv. 75   | &nbsp;
-Swimmer Crystal :material-alpha-s-circle-outline:   | ![][321]<br>[Wailord]<br>Lv. 75  | ![][119]<br>[Seaking]<br>Lv. 75   | ![][222]<br>[Corsola]<br>Lv. 75   | &nbsp;
-Sailor Zachariah :material-alpha-s-circle-outline:  | ![][099]<br>[Kingler]<br>Lv. 74  | ![][068]<br>[Machamp]<br>Lv. 74   | ![][423]<br>[Gastrodon]<br>Lv. 74 | ![][199]<br>[Slowking]<br>Lv. 74
+Nadador Wesley :material-alpha-s-circle-outline:    | ![][419]<br>[Floatzel]<br>Nv. 75 | ![][319]<br>[Sharpedo]<br>Nv. 75  | ![][211]<br>[Qwilfish]<br>Nv. 75  | &nbsp;
+Nadador Francisco :material-alpha-s-circle-outline: | ![][272]<br>[Ludicolo]<br>Nv. 75 | ![][369]<br>[Relicanth]<br>Nv. 75 | ![][062]<br>[Poliwrath]<br>Nv. 75 | &nbsp;
+Nadador Miranda :material-alpha-s-circle-outline:   | ![][091]<br>[Cloyster]<br>Nv. 75 | ![][457]<br>[Lumineon]<br>Nv. 75  | ![][121]<br>[Starmie]<br>Nv. 75   | &nbsp;
+Nadador Crystal :material-alpha-s-circle-outline:   | ![][321]<br>[Wailord]<br>Nv. 75  | ![][119]<br>[Seaking]<br>Nv. 75   | ![][222]<br>[Corsola]<br>Nv. 75   | &nbsp;
+Marinero Zachariah :material-alpha-s-circle-outline:  | ![][099]<br>[Kingler]<br>Nv. 74  | ![][068]<br>[Machamp]<br>Nv. 74   | ![][423]<br>[Gastrodon]<br>Nv. 74 | ![][199]<br>[Slowking]<br>Nv. 74
 
 [Blastoise]: ../../pokemons/009/
 [Golduck]: ../../pokemons/055/

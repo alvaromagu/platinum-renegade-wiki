@@ -1,35 +1,35 @@
 # Ruta 216 {: #route-216 }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_216/).
 
 
 Entrenador                             | 1                                | 2                                | 3
 ---                                 | ---                              | ---                              | ---
-Ace Trainer Blake                   | ![][137]<br>[Porygon]<br>Lv. 23  | ![][288]<br>[Vigoroth]<br>Lv. 23 | &nbsp;
-Ace Trainer Maria                   | ![][195]<br>[Quagsire]<br>Lv. 22 | ![][156]<br>[Quilava]<br>Lv. 22  | ![][185]<br>[Sudowoodo]<br>Lv. 22
-Ace Trainer Laura                   | ![][176]<br>[Togetic]<br>Lv. 23  | ![][277]<br>[Swellow]<br>Lv. 23  | &nbsp;
-:repeat: [Skier Edward](#rematches) | ![][459]<br>[Snover]<br>Lv. 20   | ![][361]<br>[Snorunt]<br>Lv. 20  | ![][220]<br>[Swinub]<br>Lv. 20
-Ace Trainer Garrett                 | ![][122]<br>[Mr. Mime]<br>Lv. 22 | ![][274]<br>[Nuzleaf]<br>Lv. 22  | ![][123]<br>[Scyther]<br>Lv. 22
+Entrenador guay Blake                   | ![][137]<br>[Porygon]<br>Nv. 23  | ![][288]<br>[Vigoroth]<br>Nv. 23 | &nbsp;
+Entrenador guay Maria                   | ![][195]<br>[Quagsire]<br>Nv. 22 | ![][156]<br>[Quilava]<br>Nv. 22  | ![][185]<br>[Sudowoodo]<br>Nv. 22
+Entrenador guay Laura                   | ![][176]<br>[Togetic]<br>Nv. 23  | ![][277]<br>[Swellow]<br>Nv. 23  | &nbsp;
+:repeat: [Esquiador Edward](#rematches) | ![][459]<br>[Snover]<br>Nv. 20   | ![][361]<br>[Snorunt]<br>Nv. 20  | ![][220]<br>[Swinub]<br>Nv. 20
+Entrenador guay Garrett                 | ![][122]<br>[Mr. Mime]<br>Nv. 22 | ![][274]<br>[Nuzleaf]<br>Nv. 22  | ![][123]<br>[Scyther]<br>Nv. 22
 
-## Con Rock Climb {: #with-rock-climb }
+## Con Treparrocas {: #with-rock-climb }
 
 Entrenador                                  | 1                                 | 2
 ---                                      | ---                               | ---
-:repeat: [Black Belt Philip](#rematches) | ![][297]<br>[Hariyama]<br>Lv. 56  | ![][068]<br>[Machamp]<br>Lv. 56
-Skier Bradley                            | ![][221]<br>[Piloswine]<br>Lv. 54 | ![][362]<br>[Glalie]<br>Lv. 54
-Skier Kaitlyn                            | ![][131]<br>[Lapras]<br>Lv. 55    | &nbsp;
-:repeat: [Skier Andrea](#rematches)      | ![][460]<br>[Abomasnow]<br>Lv. 55 | &nbsp;
+:repeat: [Karateka Philip](#rematches) | ![][297]<br>[Hariyama]<br>Nv. 56  | ![][068]<br>[Machamp]<br>Nv. 56
+Esquiador Bradley                            | ![][221]<br>[Piloswine]<br>Nv. 54 | ![][362]<br>[Glalie]<br>Nv. 54
+Esquiador Kaitlyn                            | ![][131]<br>[Lapras]<br>Nv. 55    | &nbsp;
+:repeat: [Esquiador Andrea](#rematches)      | ![][460]<br>[Abomasnow]<br>Nv. 55 | &nbsp;
 
 ## Revanchas {: #rematches }
 
 Entrenador                                             | 1                                 | 2                               | 3
 ---                                                 | ---                               | ---                             | ---
-Skier Edward :material-numeric-8-circle-outline:    | ![][460]<br>[Abomasnow]<br>Lv. 59 | ![][362]<br>[Glalie]<br>Lv. 59  | ![][221]<br>[Piloswine]<br>Lv. 59
-Skier Edward :material-alpha-c-circle-outline:      | ![][460]<br>[Abomasnow]<br>Lv. 70 | ![][362]<br>[Glalie]<br>Lv. 70  | ![][473]<br>[Mamoswine]<br>Lv. 70
-Black Belt Philip :material-alpha-c-circle-outline: | ![][297]<br>[Hariyama]<br>Lv. 70  | ![][068]<br>[Machamp]<br>Lv. 70 | ![][062]<br>[Poliwrath]<br>Lv. 70
-Skier Andrea :material-numeric-8-circle-outline:    | ![][460]<br>[Abomasnow]<br>Lv. 61 | &nbsp;                          | &nbsp;
-Skier Andrea :material-alpha-c-circle-outline:      | ![][460]<br>[Abomasnow]<br>Lv. 72 | &nbsp;                          | &nbsp;
+Esquiador Edward :material-numeric-8-circle-outline:    | ![][460]<br>[Abomasnow]<br>Nv. 59 | ![][362]<br>[Glalie]<br>Nv. 59  | ![][221]<br>[Piloswine]<br>Nv. 59
+Esquiador Edward :material-alpha-c-circle-outline:      | ![][460]<br>[Abomasnow]<br>Nv. 70 | ![][362]<br>[Glalie]<br>Nv. 70  | ![][473]<br>[Mamoswine]<br>Nv. 70
+Karateka Philip :material-alpha-c-circle-outline: | ![][297]<br>[Hariyama]<br>Nv. 70  | ![][068]<br>[Machamp]<br>Nv. 70 | ![][062]<br>[Poliwrath]<br>Nv. 70
+Esquiador Andrea :material-numeric-8-circle-outline:    | ![][460]<br>[Abomasnow]<br>Nv. 61 | &nbsp;                          | &nbsp;
+Esquiador Andrea :material-alpha-c-circle-outline:      | ![][460]<br>[Abomasnow]<br>Nv. 72 | &nbsp;                          | &nbsp;
 
 [Poliwrath]: ../../pokemons/062/
 [Machamp]: ../../pokemons/068/

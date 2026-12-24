@@ -1,39 +1,39 @@
 # Ruta 230 {: #route-230 }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_230/).
 
 
 Entrenador                               | 1                                  | 2                                 | 3                                 | 4                                 | 5                              | 6
 ---                                   | ---                                | ---                               | ---                               | ---                               | ---                            | ---
-:repeat: [Swimmer Glenn](#rematches)  | ![][224]<br>[Octillery]<br>Lv. 73  | ![][186]<br>[Politoed]<br>Lv. 73  | &nbsp;                            | &nbsp;                            | &nbsp;                         | &nbsp;
-:repeat: [Swimmer Joanna](#rematches) | ![][370]<br>[Luvdisc]<br>Lv. 72    | ![][222]<br>[Corsola]<br>Lv. 72   | ![][134]<br>[Vaporeon]<br>Lv. 72  | &nbsp;                            | &nbsp;                         | &nbsp;
-Swimmer Kurt                          | ![][098]<br>[Krabby]<br>Lv. 70     | ![][341]<br>[Corphish]<br>Lv. 70  | ![][099]<br>[Kingler]<br>Lv. 72   | ![][342]<br>[Crawdaunt]<br>Lv. 72 | &nbsp;                         | &nbsp;
-Swimmer Sophia                        | ![][225]<br>[Delibird]<br>Lv. 73   | ![][226]<br>[Mantine]<br>Lv. 73   | &nbsp;                            | &nbsp;                            | &nbsp;                         | &nbsp;
-Swimmer Sam                           | ![][365]<br>[Walrein]<br>Lv. 72    | ![][423]<br>[Gastrodon]<br>Lv. 72 | ![][119]<br>[Seaking]<br>Lv. 72   | &nbsp;                            | &nbsp;                         | &nbsp;
-Swimmer Mallory                       | ![][284]<br>[Masquerain]<br>Lv. 73 | ![][272]<br>[Ludicolo]<br>Lv. 73  | &nbsp;                            | &nbsp;                            | &nbsp;                         | &nbsp;
-[Ace Trainer Luna]<br>![][ace_f_2]    | ![][040]<br>[Wigglytuff]<br>Lv. 76 | ![][036]<br>[Clefable]<br>Lv. 76  | ![][184]<br>[Azumarill]<br>Lv. 76 | ![][210]<br>[Granbull]<br>Lv. 76  | ![][303]<br>[Mawile]<br>Lv. 76 | ![][282]<br>[Gardevoir]<br>Lv. 77
+:repeat: [Nadador Glenn](#rematches)  | ![][224]<br>[Octillery]<br>Nv. 73  | ![][186]<br>[Politoed]<br>Nv. 73  | &nbsp;                            | &nbsp;                            | &nbsp;                         | &nbsp;
+:repeat: [Nadador Joanna](#rematches) | ![][370]<br>[Luvdisc]<br>Nv. 72    | ![][222]<br>[Corsola]<br>Nv. 72   | ![][134]<br>[Vaporeon]<br>Nv. 72  | &nbsp;                            | &nbsp;                         | &nbsp;
+Nadador Kurt                          | ![][098]<br>[Krabby]<br>Nv. 70     | ![][341]<br>[Corphish]<br>Nv. 70  | ![][099]<br>[Kingler]<br>Nv. 72   | ![][342]<br>[Crawdaunt]<br>Nv. 72 | &nbsp;                         | &nbsp;
+Nadador Sophia                        | ![][225]<br>[Delibird]<br>Nv. 73   | ![][226]<br>[Mantine]<br>Nv. 73   | &nbsp;                            | &nbsp;                            | &nbsp;                         | &nbsp;
+Nadador Sam                           | ![][365]<br>[Walrein]<br>Nv. 72    | ![][423]<br>[Gastrodon]<br>Nv. 72 | ![][119]<br>[Seaking]<br>Nv. 72   | &nbsp;                            | &nbsp;                         | &nbsp;
+Nadador Mallory                       | ![][284]<br>[Masquerain]<br>Nv. 73 | ![][272]<br>[Ludicolo]<br>Nv. 73  | &nbsp;                            | &nbsp;                            | &nbsp;                         | &nbsp;
+[Entrenador guay Luna]<br>![][ace_f_2]    | ![][040]<br>[Wigglytuff]<br>Nv. 76 | ![][036]<br>[Clefable]<br>Nv. 76  | ![][184]<br>[Azumarill]<br>Nv. 76 | ![][210]<br>[Granbull]<br>Nv. 76  | ![][303]<br>[Mawile]<br>Nv. 76 | ![][282]<br>[Gardevoir]<br>Nv. 77
 
-## Ace Trainer Luna
+## Entrenador guay Luna {: #ace-trainer-luna }
 
-!!! note
-    Hay que vencer a este entrenador para avanzar en Stark Mountain
+!!! note "Nota"
+    Hay que vencer a este entrenador para avanzar en Montaña Dura
 
 ![][ace_f_2]                       | Objeto                            | Naturaleza | Habilidad         | Movimientos
 ---                                | ---                             | ---    | ---             | ---
-![][040]<br>[Wigglytuff]<br>Lv. 76 | ![][expert-belt]<br>Expert Belt | ?      | Cute Charm      | <ul><li>Moonblast</li><li>Thunderbolt</li><li>Ice Beam</li><li>Flamethrower</li></ul>
-![][036]<br>[Clefable]<br>Lv. 76   | ![][leftovers]<br>Leftovers     | ?      | Cute Charm      | <ul><li>Moonblast</li><li>Soft-Boiled</li><li>Focus Blast</li><li>Reflect</li></ul>
-![][184]<br>[Azumarill]<br>Lv. 76  | ![][white-herb]<br>White Herb   | ?      | Huge Power      | <ul><li>Play Rough</li><li>Aqua Tail</li><li>Superpower</li><li>Aqua Jet</li></ul>
-![][210]<br>[Granbull]<br>Lv. 76   | ![][muscle-band]<br>Muscle Band | ?      | Intimidate      | <ul><li>Play Rough</li><li>Close Combat</li><li>Crunch</li><li>Lovely Kiss</li></ul>
-![][303]<br>[Mawile]<br>Lv. 76     | ![][focus-sash]<br>Focus Sash   | ?      | Huge Power [^1] | <ul><li>Play Rough</li><li>Iron Head</li><li>Sucker Punch</li><li>Swords Dance</li></ul>
-![][282]<br>[Gardevoir]<br>Lv. 77  | ![][life-orb]<br>Life Orb       | ?      | Synchronize     | <ul><li>Moonblast</li><li>Psychic</li><li>Thunderbolt</li><li>Aura Sphere</li></ul>
+![][040]<br>[Wigglytuff]<br>Nv. 76 | ![][expert-belt]<br>Cinta Experto | ?      | Gran Encanto      | <ul><li>Fuerza Lunar</li><li>Rayo</li><li>Rayo Hielo</li><li>Lanzallamas</li></ul>
+![][036]<br>[Clefable]<br>Nv. 76   | ![][leftovers]<br>Restos     | ?      | Gran Encanto      | <ul><li>Fuerza Lunar</li><li>Ovocuración</li><li>Onda Certera</li><li>Reflejo</li></ul>
+![][184]<br>[Azumarill]<br>Nv. 76  | ![][white-herb]<br>Hierba Blanca   | ?      | Potencia      | <ul><li>Carantoña</li><li>Acua Cola</li><li>Fuerza Bruta</li><li>Acua Jet</li></ul>
+![][210]<br>[Granbull]<br>Nv. 76   | ![][muscle-band]<br>Cinta Fuerte | ?      | Intimidación      | <ul><li>Carantoña</li><li>A Bocajarro</li><li>Triturar</li><li>Beso Amoroso</li></ul>
+![][303]<br>[Mawile]<br>Nv. 76     | ![][focus-sash]<br>Banda Aguante   | ?      | Potencia [^1] | <ul><li>Carantoña</li><li>Cabeza de Hierro</li><li>Golpe Bajo</li><li>Danza Espada</li></ul>
+![][282]<br>[Gardevoir]<br>Nv. 77  | ![][life-orb]<br>Vidasfera       | ?      | Sincronía     | <ul><li>Fuerza Lunar</li><li>Psíquico</li><li>Rayo</li><li>Esfera Aural</li></ul>
 
 ## Revanchas {: #rematches }
 
 Entrenador                                          | 1                                 | 2                                | 3
 ---                                              | ---                               | ---                              | ---
-Swimmer Glenn :material-alpha-s-circle-outline:  | ![][224]<br>[Octillery]<br>Lv. 76 | ![][186]<br>[Politoed]<br>Lv. 76 | &nbsp;
-Swimmer Joanna :material-alpha-s-circle-outline: | ![][370]<br>[Luvdisc]<br>Lv. 75   | ![][222]<br>[Corsola]<br>Lv. 75  | ![][134]<br>[Vaporeon]<br>Lv. 75
+Nadador Glenn :material-alpha-s-circle-outline:  | ![][224]<br>[Octillery]<br>Nv. 76 | ![][186]<br>[Politoed]<br>Nv. 76 | &nbsp;
+Nadador Joanna :material-alpha-s-circle-outline: | ![][370]<br>[Luvdisc]<br>Nv. 75   | ![][222]<br>[Corsola]<br>Nv. 75  | ![][134]<br>[Vaporeon]<br>Nv. 75
 
 --8<-- "includes/abilities.md"
 
@@ -41,8 +41,8 @@ Swimmer Joanna :material-alpha-s-circle-outline: | ![][370]<br>[Luvdisc]<br>Lv. 
 
 --8<-- "includes/natures.md"
 
-[^1]: Only in Complete version
-[Ace Trainer Luna]: #ace-trainer-luna
+[^1]: Solo en la versión Complete
+[Entrenador guay Luna]: #ace-trainer-luna
 [Clefable]: ../../pokemons/036/
 [Wigglytuff]: ../../pokemons/040/
 [Krabby]: ../../pokemons/098/

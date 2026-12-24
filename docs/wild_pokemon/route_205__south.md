@@ -1,19 +1,19 @@
-# Ruta 205 ~ South {: #route-205-south }
+# Ruta 205 ~ sur {: #route-205-south }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_205__south/).
 
-Area                                         | Pokémon                       | &nbsp;                         | &nbsp;                        | &nbsp;                         | &nbsp;
+Zona                                         | Pokémon                       | &nbsp;                         | &nbsp;                        | &nbsp;                         | &nbsp;
 ---                                          | ---                           | ---                            | ---                           | ---                            | ---
-🌅<br>Mañana<br>Lv. 11 - 13                  | ![][422]<br>[Shellos]<br>30%  | ![][179]<br>[Mareep]<br>20%    | ![][418]<br>[Buizel]<br>20%   | ![][187]<br>[Hoppip]<br>20%    | ![][417]<br>[Pachirisu]<br>10%
-🌞<br>Día<br>Lv. 11 - 13                      | ![][422]<br>[Shellos]<br>30%  | ![][179]<br>[Mareep]<br>20%    | ![][418]<br>[Buizel]<br>20%   | ![][187]<br>[Hoppip]<br>20%    | ![][417]<br>[Pachirisu]<br>10%
-🌙<br>Noche<br>Lv. 11 - 13                    | ![][422]<br>[Shellos]<br>30%  | ![][179]<br>[Mareep]<br>20%    | ![][418]<br>[Buizel]<br>20%   | ![][048]<br>[Venonat]<br>20%   | ![][417]<br>[Pachirisu]<br>10%
-![][poke-radar]<br>Poké Radar<br>Lv. 11 - 13 | ![][311]<br>[Plusle]<br>11%   | ![][312]<br>[Minun]<br>11%     | &nbsp;                        | &nbsp;                         | &nbsp;
-🌊<br>Surf<br>Lv. 20 - 40                     | ![][422]<br>[Shellos]<br>60%  | ![][072]<br>[Tentacool]<br>30% | ![][423]<br>[Gastrodon]<br>5% | ![][073]<br>[Tentacruel]<br>5% | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Lv. 10            | ![][129]<br>[Magikarp]<br>60% | ![][090]<br>[Shellder]<br>30%  | ![][170]<br>[Chinchou]<br>10% | &nbsp;                         | &nbsp;
-![][good-rod]<br>Caña Buena<br>Lv. 25          | ![][129]<br>[Magikarp]<br>60% | ![][090]<br>[Shellder]<br>30%  | ![][170]<br>[Chinchou]<br>10% | &nbsp;                         | &nbsp;
-![][super-rod]<br>Supercaña<br>Lv. 50        | ![][130]<br>[Gyarados]<br>60% | ![][091]<br>[Cloyster]<br>30%  | ![][171]<br>[Lanturn]<br>10%  | &nbsp;                         | &nbsp;
-![][honey]<br>Árbol de miel<br>Lv. 12           | ![][415]<br>[Combee]<br>30%   | ![][412]<br>[Burmy]<br>20%     | ![][204]<br>[Pineco]<br>20%   | ![][265]<br>[Wurmple]<br>20%   | ![][214]<br>[Heracross]<br>10%
+🌅<br>Mañana<br>Nv. 11 - 13                  | ![][422]<br>[Shellos]<br>30%  | ![][179]<br>[Mareep]<br>20%    | ![][418]<br>[Buizel]<br>20%   | ![][187]<br>[Hoppip]<br>20%    | ![][417]<br>[Pachirisu]<br>10%
+🌞<br>Día<br>Nv. 11 - 13                      | ![][422]<br>[Shellos]<br>30%  | ![][179]<br>[Mareep]<br>20%    | ![][418]<br>[Buizel]<br>20%   | ![][187]<br>[Hoppip]<br>20%    | ![][417]<br>[Pachirisu]<br>10%
+🌙<br>Noche<br>Nv. 11 - 13                    | ![][422]<br>[Shellos]<br>30%  | ![][179]<br>[Mareep]<br>20%    | ![][418]<br>[Buizel]<br>20%   | ![][048]<br>[Venonat]<br>20%   | ![][417]<br>[Pachirisu]<br>10%
+![][poke-radar]<br>Pokéradar<br>Nv. 11 - 13 | ![][311]<br>[Plusle]<br>11%   | ![][312]<br>[Minun]<br>11%     | &nbsp;                        | &nbsp;                         | &nbsp;
+🌊<br>Surf<br>Nv. 20 - 40                     | ![][422]<br>[Shellos]<br>60%  | ![][072]<br>[Tentacool]<br>30% | ![][423]<br>[Gastrodon]<br>5% | ![][073]<br>[Tentacruel]<br>5% | &nbsp;
+![][old-rod]<br>Caña Vieja<br>Nv. 10            | ![][129]<br>[Magikarp]<br>60% | ![][090]<br>[Shellder]<br>30%  | ![][170]<br>[Chinchou]<br>10% | &nbsp;                         | &nbsp;
+![][good-rod]<br>Caña Buena<br>Nv. 25          | ![][129]<br>[Magikarp]<br>60% | ![][090]<br>[Shellder]<br>30%  | ![][170]<br>[Chinchou]<br>10% | &nbsp;                         | &nbsp;
+![][super-rod]<br>Supercaña<br>Nv. 50        | ![][130]<br>[Gyarados]<br>60% | ![][091]<br>[Cloyster]<br>30%  | ![][171]<br>[Lanturn]<br>10%  | &nbsp;                         | &nbsp;
+![][honey]<br>Árbol de miel<br>Nv. 12           | ![][415]<br>[Combee]<br>30%   | ![][412]<br>[Burmy]<br>20%     | ![][204]<br>[Pineco]<br>20%   | ![][265]<br>[Wurmple]<br>20%   | ![][214]<br>[Heracross]<br>10%
 
 [Venonat]: ../../pokemons/048/
 [Tentacool]: ../../pokemons/072/

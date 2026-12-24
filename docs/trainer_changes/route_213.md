@@ -1,32 +1,32 @@
 # Ruta 213 {: #route-213 }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_213/).
 
 
 Entrenador                              | 1                                 | 2                                | 3
 ---                                  | ---                               | ---                              | ---
-:repeat: [Beauty Cyndy](#rematches)  | ![][301]<br>[Delcatty]<br>Lv. 37  | ![][053]<br>[Persian]<br>Lv. 37  | &nbsp;
-Fisherman Kenneth                    | ![][318]<br>[Carvanha]<br>Lv. 36  | ![][223]<br>[Remoraid]<br>Lv. 36 | ![][116]<br>[Horsea]<br>Lv. 36
-:repeat: [Tuber Jared](#rematches)   | ![][423]<br>[Gastrodon]<br>Lv. 37 | &nbsp;                           | &nbsp;
-:repeat: [Tuber Chelsea](#rematches) | ![][184]<br>[Azumarill]<br>Lv. 37 | &nbsp;                           | &nbsp;
-Swimmer Haley                        | ![][055]<br>[Golduck]<br>Lv. 43   | ![][226]<br>[Mantine]<br>Lv. 43  | ![][222]<br>[Corsola]<br>Lv. 43
-Swimmer Sheltin                      | ![][130]<br>[Gyarados]<br>Lv. 43  | ![][130]<br>[Gyarados]<br>Lv. 43 | ![][130]<br>[Gyarados]<br>Lv. 43
-Sailor Paul                          | ![][186]<br>[Politoed]<br>Lv. 45  | &nbsp;                           | &nbsp;
-Swimmer Evan                         | ![][195]<br>[Quagsire]<br>Lv. 44  | ![][319]<br>[Sharpedo]<br>Lv. 44 | &nbsp;
-Swimmer Mary                         | ![][279]<br>[Pelipper]<br>Lv. 44  | ![][457]<br>[Lumineon]<br>Lv. 44 | &nbsp;
-Galactic Grunt                       | ![][454]<br>[Toxicroak]<br>Lv. 41 | &nbsp;                           | &nbsp;
+:repeat: [Guapa Cyndy](#rematches)  | ![][301]<br>[Delcatty]<br>Nv. 37  | ![][053]<br>[Persian]<br>Nv. 37  | &nbsp;
+Pescador Kenneth                    | ![][318]<br>[Carvanha]<br>Nv. 36  | ![][223]<br>[Remoraid]<br>Nv. 36 | ![][116]<br>[Horsea]<br>Nv. 36
+:repeat: [Bañista Jared](#rematches)   | ![][423]<br>[Gastrodon]<br>Nv. 37 | &nbsp;                           | &nbsp;
+:repeat: [Bañista Chelsea](#rematches) | ![][184]<br>[Azumarill]<br>Nv. 37 | &nbsp;                           | &nbsp;
+Nadador Haley                        | ![][055]<br>[Golduck]<br>Nv. 43   | ![][226]<br>[Mantine]<br>Nv. 43  | ![][222]<br>[Corsola]<br>Nv. 43
+Nadador Sheltin                      | ![][130]<br>[Gyarados]<br>Nv. 43  | ![][130]<br>[Gyarados]<br>Nv. 43 | ![][130]<br>[Gyarados]<br>Nv. 43
+Marinero Paul                          | ![][186]<br>[Politoed]<br>Nv. 45  | &nbsp;                           | &nbsp;
+Nadador Evan                         | ![][195]<br>[Quagsire]<br>Nv. 44  | ![][319]<br>[Sharpedo]<br>Nv. 44 | &nbsp;
+Nadador Mary                         | ![][279]<br>[Pelipper]<br>Nv. 44  | ![][457]<br>[Lumineon]<br>Nv. 44 | &nbsp;
+Recluta Galaxia                       | ![][454]<br>[Toxicroak]<br>Nv. 41 | &nbsp;                           | &nbsp;
 
 ## Revanchas {: #rematches }
 
 Entrenador                                           | 1                                 | 2                               | 3
 ---                                               | ---                               | ---                             | ---
-Beauty Cyndy :material-numeric-8-circle-outline:  | ![][301]<br>[Delcatty]<br>Lv. 59  | ![][053]<br>[Persian]<br>Lv. 59 | ![][432]<br>[Purugly]<br>Lv. 59
-Beauty Cyndy :material-alpha-c-circle-outline:    | ![][301]<br>[Delcatty]<br>Lv. 70  | ![][053]<br>[Persian]<br>Lv. 70 | ![][432]<br>[Purugly]<br>Lv. 70
-Tuber Jared :material-numeric-5-circle-outline:   | ![][423]<br>[Gastrodon]<br>Lv. 39 | &nbsp;                          | &nbsp;
-Tuber Jared :material-alpha-c-circle-outline:     | ![][423]<br>[Gastrodon]<br>Lv. 69 | &nbsp;                          | &nbsp;
-Tuber Chelsea :material-numeric-8-circle-outline: | ![][184]<br>[Azumarill]<br>Lv. 59 | &nbsp;                          | &nbsp;
-Tuber Chelsea :material-alpha-c-circle-outline:   | ![][184]<br>[Azumarill]<br>Lv. 69 | &nbsp;                          | &nbsp;
+Guapa Cyndy :material-numeric-8-circle-outline:  | ![][301]<br>[Delcatty]<br>Nv. 59  | ![][053]<br>[Persian]<br>Nv. 59 | ![][432]<br>[Purugly]<br>Nv. 59
+Guapa Cyndy :material-alpha-c-circle-outline:    | ![][301]<br>[Delcatty]<br>Nv. 70  | ![][053]<br>[Persian]<br>Nv. 70 | ![][432]<br>[Purugly]<br>Nv. 70
+Bañista Jared :material-numeric-5-circle-outline:   | ![][423]<br>[Gastrodon]<br>Nv. 39 | &nbsp;                          | &nbsp;
+Bañista Jared :material-alpha-c-circle-outline:     | ![][423]<br>[Gastrodon]<br>Nv. 69 | &nbsp;                          | &nbsp;
+Bañista Chelsea :material-numeric-8-circle-outline: | ![][184]<br>[Azumarill]<br>Nv. 59 | &nbsp;                          | &nbsp;
+Bañista Chelsea :material-alpha-c-circle-outline:   | ![][184]<br>[Azumarill]<br>Nv. 69 | &nbsp;                          | &nbsp;
 
 [Persian]: ../../pokemons/053/
 [Golduck]: ../../pokemons/055/

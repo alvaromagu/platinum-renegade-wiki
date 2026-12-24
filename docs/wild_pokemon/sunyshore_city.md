@@ -1,15 +1,15 @@
-# Sunyshore City
+# Ciudad Marina {: #sunyshore-city }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/sunyshore_city/).
 
 
-Area                                  | Pokémon                         | &nbsp;                        | &nbsp;
+Zona                                  | Pokémon                         | &nbsp;                        | &nbsp;
 ---                                   | ---                             | ---                           | ---
-🌊<br>Surf<br>Lv. 50 - 60              | ![][073]<br>[Tentacruel]<br>60% | ![][279]<br>[Pelipper]<br>30% | ![][226]<br>[Mantine]<br>10%
-![][old-rod]<br>Caña Vieja<br>Lv. 10     | ![][129]<br>[Magikarp]<br>60%   | ![][098]<br>[Krabby]<br>30%   | ![][120]<br>[Staryu]<br>10%
-![][good-rod]<br>Caña Buena<br>Lv. 25   | ![][129]<br>[Magikarp]<br>60%   | ![][098]<br>[Krabby]<br>30%   | ![][120]<br>[Staryu]<br>10%
-![][super-rod]<br>Supercaña<br>Lv. 50 | ![][130]<br>[Gyarados]<br>60%   | ![][099]<br>[Kingler]<br>30%  | ![][121]<br>[Starmie]<br>10%
+🌊<br>Surf<br>Nv. 50 - 60              | ![][073]<br>[Tentacruel]<br>60% | ![][279]<br>[Pelipper]<br>30% | ![][226]<br>[Mantine]<br>10%
+![][old-rod]<br>Caña Vieja<br>Nv. 10     | ![][129]<br>[Magikarp]<br>60%   | ![][098]<br>[Krabby]<br>30%   | ![][120]<br>[Staryu]<br>10%
+![][good-rod]<br>Caña Buena<br>Nv. 25   | ![][129]<br>[Magikarp]<br>60%   | ![][098]<br>[Krabby]<br>30%   | ![][120]<br>[Staryu]<br>10%
+![][super-rod]<br>Supercaña<br>Nv. 50 | ![][130]<br>[Gyarados]<br>60%   | ![][099]<br>[Kingler]<br>30%  | ![][121]<br>[Starmie]<br>10%
 
 [Tentacruel]: ../../pokemons/073/
 [Krabby]: ../../pokemons/098/

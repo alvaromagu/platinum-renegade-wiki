@@ -2,61 +2,61 @@
 
 Entrenador                            | 1                                 | 2                                 | 3                                 | 4                                  | 5                                 | 6
 ---                                | ---                               | ---                               | ---                               | ---                                | ---                               | ---
-Leader Roark<br>![][roark]         | ![][185]<br>[Sudowoodo]<br>Lv. 81 | ![][476]<br>[Probopass]<br>Lv. 81 | ![][076]<br>[Golem]<br>Lv. 81     | ![][142]<br>[Aerodactyl]<br>Lv. 81 | ![][248]<br>[Tyranitar]<br>Lv. 81 | ![][409]<br>[Rampardos]<br>Lv. 82
-Leader Gardenia<br>![][gardenia]   | ![][421]<br>[Cherrim]<br>Lv. 81   | ![][465]<br>[Tangrowth]<br>Lv. 81 | ![][182]<br>[Bellossom]<br>Lv. 81 | ![][389]<br>[Torterra]<br>Lv. 81   | ![][286]<br>[Breloom]<br>Lv. 81   | ![][407]<br>[Roserade]<br>Lv. 82
-Leader Fantina<br>![][fantina]     | ![][426]<br>[Drifblim]<br>Lv. 81  | ![][477]<br>[Dusknoir]<br>Lv. 81  | ![][354]<br>[Banette]<br>Lv. 81   | ![][442]<br>[Spiritomb]<br>Lv. 81  | ![][094]<br>[Gengar]<br>Lv. 81    | ![][429]<br>[Mismagius]<br>Lv. 82
-Leader Maylene<br>![][maylene]     | ![][308]<br>[Medicham]<br>Lv. 82  | ![][068]<br>[Machamp]<br>Lv. 82   | ![][392]<br>[Infernape]<br>Lv. 82 | ![][454]<br>[Toxicroak]<br>Lv. 82  | ![][475]<br>[Gallade]<br>Lv. 82   | ![][448]<br>[Lucario]<br>Lv. 83
-Leader Wake<br>![][wake]           | ![][195]<br>[Quagsire]<br>Lv. 81  | ![][130]<br>[Gyarados]<br>Lv. 81  | ![][062]<br>[Poliwrath]<br>Lv. 81 | ![][272]<br>[Ludicolo]<br>Lv. 81   | ![][319]<br>[Sharpedo]<br>Lv. 81  | ![][419]<br>[Floatzel]<br>Lv. 82
-Leader Byron<br>![][byron]         | ![][437]<br>[Bronzong]<br>Lv. 81  | ![][462]<br>[Magnezone]<br>Lv. 81 | ![][208]<br>[Steelix]<br>Lv. 81   | ![][205]<br>[Forretress]<br>Lv. 81 | ![][306]<br>[Aggron]<br>Lv. 81    | ![][411]<br>[Bastiodon]<br>Lv. 82
-Leader Candice<br>![][candice]     | ![][460]<br>[Abomasnow]<br>Lv. 81 | ![][461]<br>[Weavile]<br>Lv. 81   | ![][471]<br>[Glaceon]<br>Lv. 81   | ![][365]<br>[Walrein]<br>Lv. 81    | ![][473]<br>[Mamoswine]<br>Lv. 81 | ![][478]<br>[Froslass]<br>Lv. 82
-Leader Volkner<br>![][volkner]     | ![][135]<br>[Jolteon]<br>Lv. 81   | ![][026]<br>[Raichu]<br>Lv. 81    | ![][479]<br>[Rotom]<br>Lv. 81     | ![][479]<br>[Rotom]<br>Lv. 81      | ![][405]<br>[Luxray]<br>Lv. 81    | ![][466]<br>[Electivire]<br>Lv. 82
-PKMN Trainer Cheryl<br>![][cheryl] | ![][202]<br>[Wobbuffet]<br>Lv. 81 | ![][143]<br>[Snorlax]<br>Lv. 81   | ![][426]<br>[Drifblim]<br>Lv. 81  | ![][297]<br>[Hariyama]<br>Lv. 81   | ![][321]<br>[Wailord]<br>Lv. 81   | ![][242]<br>[Blissey]<br>Lv. 82
-PKMN Trainer Mira<br>![][mira]     | ![][468]<br>[Togekiss]<br>Lv. 81  | ![][094]<br>[Gengar]<br>Lv. 81    | ![][103]<br>[Exeggutor]<br>Lv. 81 | ![][462]<br>[Magnezone]<br>Lv. 81  | ![][474]<br>[Porygon-Z]<br>Lv. 81 | ![][065]<br>[Alakazam]<br>Lv. 82
-PKMN Trainer Riley<br>![][riley]   | ![][359]<br>[Absol]<br>Lv. 81     | ![][217]<br>[Ursaring]<br>Lv. 81  | ![][376]<br>[Metagross]<br>Lv. 81 | ![][373]<br>[Salamence]<br>Lv. 81  | ![][289]<br>[Slaking]<br>Lv. 81   | ![][448]<br>[Lucario]<br>Lv. 82
-PKMN Trainer Marley<br>![][marley] | ![][121]<br>[Starmie]<br>Lv. 81   | ![][101]<br>[Electrode]<br>Lv. 81 | ![][254]<br>[Sceptile]<br>Lv. 81  | ![][169]<br>[Crobat]<br>Lv. 81     | ![][461]<br>[Weavile]<br>Lv. 81   | ![][059]<br>[Arcanine]<br>Lv. 82
-PKMN Trainer Buck<br>![][buck]     | ![][324]<br>[Torkoal]<br>Lv. 81   | ![][213]<br>[Shuckle]<br>Lv. 81   | ![][197]<br>[Umbreon]<br>Lv. 81   | ![][477]<br>[Dusknoir]<br>Lv. 81   | ![][091]<br>[Cloyster]<br>Lv. 81  | ![][344]<br>[Claydol]<br>Lv. 82
+Líder Roco<br>![][roark]         | ![][185]<br>[Sudowoodo]<br>Nv. 81 | ![][476]<br>[Probopass]<br>Nv. 81 | ![][076]<br>[Golem]<br>Nv. 81     | ![][142]<br>[Aerodactyl]<br>Nv. 81 | ![][248]<br>[Tyranitar]<br>Nv. 81 | ![][409]<br>[Rampardos]<br>Nv. 82
+Líder Gardenia<br>![][gardenia]   | ![][421]<br>[Cherrim]<br>Nv. 81   | ![][465]<br>[Tangrowth]<br>Nv. 81 | ![][182]<br>[Bellossom]<br>Nv. 81 | ![][389]<br>[Torterra]<br>Nv. 81   | ![][286]<br>[Breloom]<br>Nv. 81   | ![][407]<br>[Roserade]<br>Nv. 82
+Líder Fantina<br>![][fantina]     | ![][426]<br>[Drifblim]<br>Nv. 81  | ![][477]<br>[Dusknoir]<br>Nv. 81  | ![][354]<br>[Banette]<br>Nv. 81   | ![][442]<br>[Spiritomb]<br>Nv. 81  | ![][094]<br>[Gengar]<br>Nv. 81    | ![][429]<br>[Mismagius]<br>Nv. 82
+Líder Brega<br>![][maylene]     | ![][308]<br>[Medicham]<br>Nv. 82  | ![][068]<br>[Machamp]<br>Nv. 82   | ![][392]<br>[Infernape]<br>Nv. 82 | ![][454]<br>[Toxicroak]<br>Nv. 82  | ![][475]<br>[Gallade]<br>Nv. 82   | ![][448]<br>[Lucario]<br>Nv. 83
+Líder Mananti<br>![][wake]           | ![][195]<br>[Quagsire]<br>Nv. 81  | ![][130]<br>[Gyarados]<br>Nv. 81  | ![][062]<br>[Poliwrath]<br>Nv. 81 | ![][272]<br>[Ludicolo]<br>Nv. 81   | ![][319]<br>[Sharpedo]<br>Nv. 81  | ![][419]<br>[Floatzel]<br>Nv. 82
+Líder Acerón<br>![][byron]         | ![][437]<br>[Bronzong]<br>Nv. 81  | ![][462]<br>[Magnezone]<br>Nv. 81 | ![][208]<br>[Steelix]<br>Nv. 81   | ![][205]<br>[Forretress]<br>Nv. 81 | ![][306]<br>[Aggron]<br>Nv. 81    | ![][411]<br>[Bastiodon]<br>Nv. 82
+Líder Inverna<br>![][candice]     | ![][460]<br>[Abomasnow]<br>Nv. 81 | ![][461]<br>[Weavile]<br>Nv. 81   | ![][471]<br>[Glaceon]<br>Nv. 81   | ![][365]<br>[Walrein]<br>Nv. 81    | ![][473]<br>[Mamoswine]<br>Nv. 81 | ![][478]<br>[Froslass]<br>Nv. 82
+Líder Lectro<br>![][volkner]     | ![][135]<br>[Jolteon]<br>Nv. 81   | ![][026]<br>[Raichu]<br>Nv. 81    | ![][479]<br>[Rotom]<br>Nv. 81     | ![][479]<br>[Rotom]<br>Nv. 81      | ![][405]<br>[Luxray]<br>Nv. 81    | ![][466]<br>[Electivire]<br>Nv. 82
+Entrenador Pokémon Malta<br>![][cheryl] | ![][202]<br>[Wobbuffet]<br>Nv. 81 | ![][143]<br>[Snorlax]<br>Nv. 81   | ![][426]<br>[Drifblim]<br>Nv. 81  | ![][297]<br>[Hariyama]<br>Nv. 81   | ![][321]<br>[Wailord]<br>Nv. 81   | ![][242]<br>[Blissey]<br>Nv. 82
+Entrenador Pokémon Maiza<br>![][mira]     | ![][468]<br>[Togekiss]<br>Nv. 81  | ![][094]<br>[Gengar]<br>Nv. 81    | ![][103]<br>[Exeggutor]<br>Nv. 81 | ![][462]<br>[Magnezone]<br>Nv. 81  | ![][474]<br>[Porygon-Z]<br>Nv. 81 | ![][065]<br>[Alakazam]<br>Nv. 82
+Entrenador Pokémon Quinoa<br>![][riley]   | ![][359]<br>[Absol]<br>Nv. 81     | ![][217]<br>[Ursaring]<br>Nv. 81  | ![][376]<br>[Metagross]<br>Nv. 81 | ![][373]<br>[Salamence]<br>Nv. 81  | ![][289]<br>[Slaking]<br>Nv. 81   | ![][448]<br>[Lucario]<br>Nv. 82
+Entrenador Pokémon Sémola<br>![][marley] | ![][121]<br>[Starmie]<br>Nv. 81   | ![][101]<br>[Electrode]<br>Nv. 81 | ![][254]<br>[Sceptile]<br>Nv. 81  | ![][169]<br>[Crobat]<br>Nv. 81     | ![][461]<br>[Weavile]<br>Nv. 81   | ![][059]<br>[Arcanine]<br>Nv. 82
+Entrenador Pokémon Bulgur<br>![][buck]     | ![][324]<br>[Torkoal]<br>Nv. 81   | ![][213]<br>[Shuckle]<br>Nv. 81   | ![][197]<br>[Umbreon]<br>Nv. 81   | ![][477]<br>[Dusknoir]<br>Nv. 81   | ![][091]<br>[Cloyster]<br>Nv. 81  | ![][344]<br>[Claydol]<br>Nv. 82
 
 
 === "Planta"
     Entrenador                          | 1                                 | 2                                 | 3                               | 4                                 | 5                               | 6
     ---                              | ---                               | ---                               | ---                             | ---                               | ---                             | ---
-    PKMN Trainer Barry<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 84 | ![][214]<br>[Heracross]<br>Lv. 84 | ![][143]<br>[Snorlax]<br>Lv. 84 | ![][184]<br>[Azumarill]<br>Lv. 84 | ![][286]<br>[Breloom]<br>Lv. 84 | ![][392]<br>[Infernape]<br>Lv. 85
+    Entrenador Pokémon Israel<br>![][barry] | ![][398]<br>[Staraptor]<br>Nv. 84 | ![][214]<br>[Heracross]<br>Nv. 84 | ![][143]<br>[Snorlax]<br>Nv. 84 | ![][184]<br>[Azumarill]<br>Nv. 84 | ![][286]<br>[Breloom]<br>Nv. 84 | ![][392]<br>[Infernape]<br>Nv. 85
 === "Fuego"
     Entrenador                          | 1                                 | 2                                 | 3                               | 4                               | 5                                | 6
     ---                              | ---                               | ---                               | ---                             | ---                             | ---                              | ---
-    PKMN Trainer Barry<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 84 | ![][214]<br>[Heracross]<br>Lv. 84 | ![][143]<br>[Snorlax]<br>Lv. 84 | ![][286]<br>[Breloom]<br>Lv. 84 | ![][059]<br>[Arcanine]<br>Lv. 84 | ![][395]<br>[Empoleon]<br>Lv. 85
+    Entrenador Pokémon Israel<br>![][barry] | ![][398]<br>[Staraptor]<br>Nv. 84 | ![][214]<br>[Heracross]<br>Nv. 84 | ![][143]<br>[Snorlax]<br>Nv. 84 | ![][286]<br>[Breloom]<br>Nv. 84 | ![][059]<br>[Arcanine]<br>Nv. 84 | ![][395]<br>[Empoleon]<br>Nv. 85
 === "Agua"
     Entrenador                          | 1                                 | 2                                 | 3                               | 4                                 | 5                                | 6
     ---                              | ---                               | ---                               | ---                             | ---                               | ---                              | ---
-    PKMN Trainer Barry<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 84 | ![][214]<br>[Heracross]<br>Lv. 84 | ![][143]<br>[Snorlax]<br>Lv. 84 | ![][184]<br>[Azumarill]<br>Lv. 84 | ![][059]<br>[Arcanine]<br>Lv. 84 | ![][389]<br>[Torterra]<br>Lv. 85
+    Entrenador Pokémon Israel<br>![][barry] | ![][398]<br>[Staraptor]<br>Nv. 84 | ![][214]<br>[Heracross]<br>Nv. 84 | ![][143]<br>[Snorlax]<br>Nv. 84 | ![][184]<br>[Azumarill]<br>Nv. 84 | ![][059]<br>[Arcanine]<br>Nv. 84 | ![][389]<br>[Torterra]<br>Nv. 85
 
-===! "Lucas"
+===! "León"
     === "Planta"
         Entrenador                          | 1                                | 2                                 | 3                                | 4                                  | 5                               | 6
         ---                              | ---                              | ---                               | ---                              | ---                                | ---                             | ---
-        PKMN Trainer Lucas<br>![][lucas] | ![][065]<br>[Alakazam]<br>Lv. 83 | ![][473]<br>[Mamoswine]<br>Lv. 83 | ![][210]<br>[Granbull]<br>Lv. 83 | ![][463]<br>[Lickilicky]<br>Lv. 83 | ![][136]<br>[Flareon]<br>Lv. 83 | ![][395]<br>[Empoleon]<br>Lv. 84
+        Entrenador Pokémon León<br>![][lucas] | ![][065]<br>[Alakazam]<br>Nv. 83 | ![][473]<br>[Mamoswine]<br>Nv. 83 | ![][210]<br>[Granbull]<br>Nv. 83 | ![][463]<br>[Lickilicky]<br>Nv. 83 | ![][136]<br>[Flareon]<br>Nv. 83 | ![][395]<br>[Empoleon]<br>Nv. 84
     === "Fuego"
         Entrenador                          | 1                                | 2                                 | 3                                | 4                                  | 5                                | 6
         ---                              | ---                              | ---                               | ---                              | ---                                | ---                              | ---
-        PKMN Trainer Lucas<br>![][lucas] | ![][065]<br>[Alakazam]<br>Lv. 83 | ![][473]<br>[Mamoswine]<br>Lv. 83 | ![][210]<br>[Granbull]<br>Lv. 83 | ![][463]<br>[Lickilicky]<br>Lv. 83 | ![][134]<br>[Vaporeon]<br>Lv. 83 | ![][389]<br>[Torterra]<br>Lv. 84
+        Entrenador Pokémon León<br>![][lucas] | ![][065]<br>[Alakazam]<br>Nv. 83 | ![][473]<br>[Mamoswine]<br>Nv. 83 | ![][210]<br>[Granbull]<br>Nv. 83 | ![][463]<br>[Lickilicky]<br>Nv. 83 | ![][134]<br>[Vaporeon]<br>Nv. 83 | ![][389]<br>[Torterra]<br>Nv. 84
     === "Agua"
         Entrenador                          | 1                                | 2                                 | 3                                | 4                                  | 5                               | 6
         ---                              | ---                              | ---                               | ---                              | ---                                | ---                             | ---
-        PKMN Trainer Lucas<br>![][lucas] | ![][065]<br>[Alakazam]<br>Lv. 83 | ![][473]<br>[Mamoswine]<br>Lv. 83 | ![][210]<br>[Granbull]<br>Lv. 83 | ![][463]<br>[Lickilicky]<br>Lv. 83 | ![][135]<br>[Jolteon]<br>Lv. 83 | ![][392]<br>[Infernape]<br>Lv. 84
+        Entrenador Pokémon León<br>![][lucas] | ![][065]<br>[Alakazam]<br>Nv. 83 | ![][473]<br>[Mamoswine]<br>Nv. 83 | ![][210]<br>[Granbull]<br>Nv. 83 | ![][463]<br>[Lickilicky]<br>Nv. 83 | ![][135]<br>[Jolteon]<br>Nv. 83 | ![][392]<br>[Infernape]<br>Nv. 84
 
-=== "Dawn"
+=== "Maya"
     === "Planta"
         Entrenador                        | 1                                | 2                                 | 3                                | 4                               | 5                               | 6
         ---                            | ---                              | ---                               | ---                              | ---                             | ---                             | ---
-        PKMN Trainer Dawn<br>![][dawn] | ![][065]<br>[Alakazam]<br>Lv. 83 | ![][473]<br>[Mamoswine]<br>Lv. 83 | ![][036]<br>[Clefable]<br>Lv. 83 | ![][428]<br>[Lopunny]<br>Lv. 83 | ![][136]<br>[Flareon]<br>Lv. 83 | ![][395]<br>[Empoleon]<br>Lv. 84
+        Entrenador Pokémon Maya<br>![][dawn] | ![][065]<br>[Alakazam]<br>Nv. 83 | ![][473]<br>[Mamoswine]<br>Nv. 83 | ![][036]<br>[Clefable]<br>Nv. 83 | ![][428]<br>[Lopunny]<br>Nv. 83 | ![][136]<br>[Flareon]<br>Nv. 83 | ![][395]<br>[Empoleon]<br>Nv. 84
     === "Fuego"
         Entrenador                        | 1                                | 2                                 | 3                                | 4                               | 5                                | 6
         ---                            | ---                              | ---                               | ---                              | ---                             | ---                              | ---
-        PKMN Trainer Dawn<br>![][dawn] | ![][065]<br>[Alakazam]<br>Lv. 83 | ![][473]<br>[Mamoswine]<br>Lv. 83 | ![][036]<br>[Clefable]<br>Lv. 83 | ![][428]<br>[Lopunny]<br>Lv. 83 | ![][134]<br>[Vaporeon]<br>Lv. 83 | ![][389]<br>[Torterra]<br>Lv. 84
+        Entrenador Pokémon Maya<br>![][dawn] | ![][065]<br>[Alakazam]<br>Nv. 83 | ![][473]<br>[Mamoswine]<br>Nv. 83 | ![][036]<br>[Clefable]<br>Nv. 83 | ![][428]<br>[Lopunny]<br>Nv. 83 | ![][134]<br>[Vaporeon]<br>Nv. 83 | ![][389]<br>[Torterra]<br>Nv. 84
     === "Agua"
         Entrenador                        | 1                                | 2                                 | 3                                | 4                               | 5                               | 6
         ---                            | ---                              | ---                               | ---                              | ---                             | ---                             | ---
-        PKMN Trainer Dawn<br>![][dawn] | ![][065]<br>[Alakazam]<br>Lv. 83 | ![][473]<br>[Mamoswine]<br>Lv. 83 | ![][036]<br>[Clefable]<br>Lv. 83 | ![][428]<br>[Lopunny]<br>Lv. 83 | ![][135]<br>[Jolteon]<br>Lv. 83 | ![][392]<br>[Infernape]<br>Lv. 84
+        Entrenador Pokémon Maya<br>![][dawn] | ![][065]<br>[Alakazam]<br>Nv. 83 | ![][473]<br>[Mamoswine]<br>Nv. 83 | ![][036]<br>[Clefable]<br>Nv. 83 | ![][428]<br>[Lopunny]<br>Nv. 83 | ![][135]<br>[Jolteon]<br>Nv. 83 | ![][392]<br>[Infernape]<br>Nv. 84
 
 [Raichu]: ../../pokemons/026/
 [Clefable]: ../../pokemons/036/

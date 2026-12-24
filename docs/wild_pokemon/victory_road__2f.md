@@ -1,12 +1,12 @@
-# Victory Road ~ 2F
+# Calle Victoria ~ 2F {: #victory-road-2f }
 
-Area                   | Pokémon                      | &nbsp;                        | &nbsp;                        | &nbsp;                       | &nbsp;                         | &nbsp;
+Zona                   | Pokémon                      | &nbsp;                        | &nbsp;                        | &nbsp;                       | &nbsp;                         | &nbsp;
 ---                    | ---                          | ---                           | ---                           | ---                          | ---                            | ---
-🌅<br>Mañana<br>Lv. 59 | ![][208]<br>[Steelix]<br>20% | ![][082]<br>[Magneton]<br>20% | ![][075]<br>[Graveler]<br>10% | ![][064]<br>[Kadabra]<br>10% | ![][108]<br>[Lickitung]<br>10% | ![][042]<br>[Golbat]<br>10%
+🌅<br>Mañana<br>Nv. 59 | ![][208]<br>[Steelix]<br>20% | ![][082]<br>[Magneton]<br>20% | ![][075]<br>[Graveler]<br>10% | ![][064]<br>[Kadabra]<br>10% | ![][108]<br>[Lickitung]<br>10% | ![][042]<br>[Golbat]<br>10%
 &nbsp;                 | ![][105]<br>[Marowak]<br>10% | ![][444]<br>[Gabite]<br>10%   | &nbsp;                        | &nbsp;                       | &nbsp;                         | &nbsp;
-🌞<br>Día<br>Lv. 59     | ![][208]<br>[Steelix]<br>20% | ![][082]<br>[Magneton]<br>20% | ![][075]<br>[Graveler]<br>10% | ![][064]<br>[Kadabra]<br>10% | ![][108]<br>[Lickitung]<br>10% | ![][042]<br>[Golbat]<br>10%
+🌞<br>Día<br>Nv. 59     | ![][208]<br>[Steelix]<br>20% | ![][082]<br>[Magneton]<br>20% | ![][075]<br>[Graveler]<br>10% | ![][064]<br>[Kadabra]<br>10% | ![][108]<br>[Lickitung]<br>10% | ![][042]<br>[Golbat]<br>10%
 &nbsp;                 | ![][105]<br>[Marowak]<br>10% | ![][444]<br>[Gabite]<br>10%   | &nbsp;                        | &nbsp;                       | &nbsp;                         | &nbsp;
-🌙<br>Noche<br>Lv. 59   | ![][208]<br>[Steelix]<br>20% | ![][082]<br>[Magneton]<br>20% | ![][075]<br>[Graveler]<br>10% | ![][064]<br>[Kadabra]<br>10% | ![][108]<br>[Lickitung]<br>10% | ![][042]<br>[Golbat]<br>10%
+🌙<br>Noche<br>Nv. 59   | ![][208]<br>[Steelix]<br>20% | ![][082]<br>[Magneton]<br>20% | ![][075]<br>[Graveler]<br>10% | ![][064]<br>[Kadabra]<br>10% | ![][108]<br>[Lickitung]<br>10% | ![][042]<br>[Golbat]<br>10%
 &nbsp;                 | ![][105]<br>[Marowak]<br>10% | ![][444]<br>[Gabite]<br>10%   | &nbsp;                        | &nbsp;                       | &nbsp;                         | &nbsp;
 
 [Golbat]: ../../pokemons/042/

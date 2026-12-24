@@ -1,11 +1,11 @@
-# Valor Lakefront
+# Orilla Valor {: #valor-lakefront }
 
-Area                                         | Pokémon                        | &nbsp;                       | &nbsp;                        | &nbsp;                        | &nbsp;
+Zona                                         | Pokémon                        | &nbsp;                       | &nbsp;                        | &nbsp;                        | &nbsp;
 ---                                          | ---                            | ---                          | ---                           | ---                           | ---
-🌅<br>Mañana<br>Lv. 31 - 33                  | ![][203]<br>[Girafarig]<br>30% | ![][400]<br>[Bibarel]<br>20% | ![][030]<br>[Nidorina]<br>20% | ![][033]<br>[Nidorino]<br>20% | ![][402]<br>[Kricketune]<br>10%
-🌞<br>Día<br>Lv. 31 - 33                      | ![][203]<br>[Girafarig]<br>30% | ![][400]<br>[Bibarel]<br>20% | ![][030]<br>[Nidorina]<br>20% | ![][033]<br>[Nidorino]<br>20% | ![][402]<br>[Kricketune]<br>10%
-🌙<br>Noche<br>Lv. 31 - 33                    | ![][203]<br>[Girafarig]<br>30% | ![][400]<br>[Bibarel]<br>20% | ![][030]<br>[Nidorina]<br>20% | ![][033]<br>[Nidorino]<br>20% | ![][402]<br>[Kricketune]<br>10%
-![][poke-radar]<br>Poké Radar<br>Lv. 31 - 33 | ![][049]<br>[Venomoth]<br>22%  | &nbsp;                       | &nbsp;                        | &nbsp;                        | &nbsp;
+🌅<br>Mañana<br>Nv. 31 - 33                  | ![][203]<br>[Girafarig]<br>30% | ![][400]<br>[Bibarel]<br>20% | ![][030]<br>[Nidorina]<br>20% | ![][033]<br>[Nidorino]<br>20% | ![][402]<br>[Kricketune]<br>10%
+🌞<br>Día<br>Nv. 31 - 33                      | ![][203]<br>[Girafarig]<br>30% | ![][400]<br>[Bibarel]<br>20% | ![][030]<br>[Nidorina]<br>20% | ![][033]<br>[Nidorino]<br>20% | ![][402]<br>[Kricketune]<br>10%
+🌙<br>Noche<br>Nv. 31 - 33                    | ![][203]<br>[Girafarig]<br>30% | ![][400]<br>[Bibarel]<br>20% | ![][030]<br>[Nidorina]<br>20% | ![][033]<br>[Nidorino]<br>20% | ![][402]<br>[Kricketune]<br>10%
+![][poke-radar]<br>Pokéradar<br>Nv. 31 - 33 | ![][049]<br>[Venomoth]<br>22%  | &nbsp;                       | &nbsp;                        | &nbsp;                        | &nbsp;
 
 [Nidorina]: ../../pokemons/030/
 [Nidorino]: ../../pokemons/033/

@@ -1,21 +1,21 @@
-# Oreburgh Gym
+# Gimnasio de Ciudad Pirita {: #oreburgh-gym }
 
 Entrenador                      | 1                                | 2                               | 3                               | 4                            | 5                                | 6
 ---                          | ---                              | ---                             | ---                             | ---                          | ---                              | ---
-Youngster Jonathon           | ![][111]<br>[Rhyhorn]<br>Lv. 13  | ![][138]<br>[Omanyte]<br>Lv. 13 | ![][140]<br>[Kabuto]<br>Lv. 13  | &nbsp;                       | &nbsp;                           | &nbsp;
-Youngster Darius             | ![][304]<br>[Aron]<br>Lv. 13     | ![][347]<br>[Anorith]<br>Lv. 13 | ![][345]<br>[Lileep]<br>Lv. 13  | &nbsp;                       | &nbsp;                           | &nbsp;
-[Leader Roark]<br>![][roark] | ![][299]<br>[Nosepass]<br>Lv. 15 | ![][438]<br>[Bonsly]<br>Lv. 15  | ![][074]<br>[Geodude]<br>Lv. 15 | ![][095]<br>[Onix]<br>Lv. 15 | ![][246]<br>[Larvitar]<br>Lv. 15 | ![][408]<br>[Cranidos]<br>Lv. 16
+Joven Jonathon           | ![][111]<br>[Rhyhorn]<br>Nv. 13  | ![][138]<br>[Omanyte]<br>Nv. 13 | ![][140]<br>[Kabuto]<br>Nv. 13  | &nbsp;                       | &nbsp;                           | &nbsp;
+Joven Darius             | ![][304]<br>[Aron]<br>Nv. 13     | ![][347]<br>[Anorith]<br>Nv. 13 | ![][345]<br>[Lileep]<br>Nv. 13  | &nbsp;                       | &nbsp;                           | &nbsp;
+[Líder Roco]<br>![][roark] | ![][299]<br>[Nosepass]<br>Nv. 15 | ![][438]<br>[Bonsly]<br>Nv. 15  | ![][074]<br>[Geodude]<br>Nv. 15 | ![][095]<br>[Onix]<br>Nv. 15 | ![][246]<br>[Larvitar]<br>Nv. 15 | ![][408]<br>[Cranidos]<br>Nv. 16
 
-## Líder Roark {: #leader-roark }
+## Líder Roco {: #leader-roark }
 
 ![][roark]                       | Objeto                              | Naturaleza  | Habilidad        | Movimientos
 ---                              | ---                               | ---     | ---            | ---
-![][299]<br>[Nosepass]<br>Lv. 15 | ![][smooth-rock]<br>Smooth Rock   | Modest  | Sturdy         | <ul><li>Stealth Rock</li><li>Sandstorm</li><li>Thunder Wave</li><li>Shock Wave</li></ul>
-![][438]<br>[Bonsly]<br>Lv. 15   | ![][rindo-berry]<br>Rindo Berry   | Impish  | Rock Head      | <ul><li>Stealth Rock</li><li>Brick Break</li><li>Rollout</li><li>Defense Curl</li></ul>
-![][074]<br>[Geodude]<br>Lv. 15  | ![][expert-belt]<br>Expert Belt   | Adamant | Rock Head      | <ul><li>Bulldoze</li><li>Rock Tomb</li><li>Fire Punch</li><li>Thunder Punch</li></ul>
-![][095]<br>[Onix]<br>Lv. 15     | ![][muscle-band]<br>Muscle Band   | Jolly   | Rock Head      | <ul><li>Stealth Rock</li><li>Rock Tomb</li><li>Bulldoze</li><li>Sandstorm</li></ul>
-![][246]<br>[Larvitar]<br>Lv. 15 | ![][flame-orb]<br>Flame Orb       | Jolly   | Guts           | <ul><li>Rock Tomb</li><li>Bulldoze</li><li>Bite</li><li>Protect</li></ul>
-![][408]<br>[Cranidos]<br>Lv. 16 | ![][sitrus-berry]<br>Sitrus Berry | Hasty   | Rock Head [^1] | <ul><li>Zen Headbutt</li><li>Rock Tomb</li><li>Thunder Punch</li><li>Scary Face</li></ul>
+![][299]<br>[Nosepass]<br>Nv. 15 | ![][smooth-rock]<br>Roca Suave   | Modesta  | Robustez         | <ul><li>Trampa Rocas</li><li>Tormenta de Arena</li><li>Onda Trueno</li><li>Onda Voltio</li></ul>
+![][438]<br>[Bonsly]<br>Nv. 15   | ![][rindo-berry]<br>Baya Tamar   | Agitada  | Cabeza Roca      | <ul><li>Trampa Rocas</li><li>Demolición</li><li>Rodar</li><li>Rizo Defensa</li></ul>
+![][074]<br>[Geodude]<br>Nv. 15  | ![][expert-belt]<br>Cinta Experto   | Firme | Cabeza Roca      | <ul><li>Terratemblor</li><li>Tumba Rocas</li><li>Puño Fuego</li><li>Puño Trueno</li></ul>
+![][095]<br>[Onix]<br>Nv. 15     | ![][muscle-band]<br>Cinta Fuerte   | Alegre   | Cabeza Roca      | <ul><li>Trampa Rocas</li><li>Tumba Rocas</li><li>Terratemblor</li><li>Tormenta de Arena</li></ul>
+![][246]<br>[Larvitar]<br>Nv. 15 | ![][flame-orb]<br>Llamasfera       | Alegre   | Agallas           | <ul><li>Tumba Rocas</li><li>Terratemblor</li><li>Mordisco</li><li>Protección</li></ul>
+![][408]<br>[Cranidos]<br>Nv. 16 | ![][sitrus-berry]<br>Baya Zidra | Activa   | Cabeza Roca [^1] | <ul><li>Cabezazo Zen</li><li>Tumba Rocas</li><li>Puño Trueno</li><li>Cara Susto</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -23,8 +23,8 @@ Youngster Darius             | ![][304]<br>[Aron]<br>Lv. 13     | ![][347]<br>[A
 
 --8<-- "includes/natures.md"
 
-[^1]: Only in Complete version
-[Leader Roark]: #leader-roark
+[^1]: Solo en la versión Complete
+[Líder Roco]: #leader-roark
 [Geodude]: ../../pokemons/074/
 [Onix]: ../../pokemons/095/
 [Rhyhorn]: ../../pokemons/111/

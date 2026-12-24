@@ -1,22 +1,22 @@
-# Ruta 211 ~ West {: #route-211-west }
+# Ruta 211 ~ oeste {: #route-211-west }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_211__west/).
 
 
 Entrenador                               | 1                               | 2                               | 3
 ---                                   | ---                             | ---                             | ---
-:repeat: [Ninja Boy Zach](#rematches) | ![][041]<br>[Zubat]<br>Lv. 19   | ![][451]<br>[Skorupi]<br>Lv. 19 | ![][041]<br>[Zubat]<br>Lv. 19
-Hiker Louis                           | ![][074]<br>[Geodude]<br>Lv. 19 | ![][218]<br>[Slugma]<br>Lv. 19  | ![][374]<br>[Beldum]<br>Lv. 19
-Bird Keeper Alexandra                 | ![][177]<br>[Natu]<br>Lv. 20    | ![][333]<br>[Swablu]<br>Lv. 20  | ![][397]<br>[Staravia]<br>Lv. 20
+:repeat: [Chico ninja Zach](#rematches) | ![][041]<br>[Zubat]<br>Nv. 19   | ![][451]<br>[Skorupi]<br>Nv. 19 | ![][041]<br>[Zubat]<br>Nv. 19
+Montañero Louis                           | ![][074]<br>[Geodude]<br>Nv. 19 | ![][218]<br>[Slugma]<br>Nv. 19  | ![][374]<br>[Beldum]<br>Nv. 19
+Ornitólogo Alexandra                 | ![][177]<br>[Natu]<br>Nv. 20    | ![][333]<br>[Swablu]<br>Nv. 20  | ![][397]<br>[Staravia]<br>Nv. 20
 
 ## Revanchas {: #rematches }
 
 Entrenador                                            | 1                              | 2                               | 3
 ---                                                | ---                            | ---                             | ---
-Ninja Boy Zach :material-numeric-5-circle-outline: | ![][042]<br>[Golbat]<br>Lv. 38 | ![][451]<br>[Skorupi]<br>Lv. 38 | ![][042]<br>[Golbat]<br>Lv. 38
-Ninja Boy Zach :material-numeric-8-circle-outline: | ![][169]<br>[Crobat]<br>Lv. 59 | ![][452]<br>[Drapion]<br>Lv. 59 | ![][169]<br>[Crobat]<br>Lv. 59
-Ninja Boy Zach :material-alpha-c-circle-outline:   | ![][169]<br>[Crobat]<br>Lv. 70 | ![][452]<br>[Drapion]<br>Lv. 70 | ![][169]<br>[Crobat]<br>Lv. 70
+Chico ninja Zach :material-numeric-5-circle-outline: | ![][042]<br>[Golbat]<br>Nv. 38 | ![][451]<br>[Skorupi]<br>Nv. 38 | ![][042]<br>[Golbat]<br>Nv. 38
+Chico ninja Zach :material-numeric-8-circle-outline: | ![][169]<br>[Crobat]<br>Nv. 59 | ![][452]<br>[Drapion]<br>Nv. 59 | ![][169]<br>[Crobat]<br>Nv. 59
+Chico ninja Zach :material-alpha-c-circle-outline:   | ![][169]<br>[Crobat]<br>Nv. 70 | ![][452]<br>[Drapion]<br>Nv. 70 | ![][169]<br>[Crobat]<br>Nv. 70
 
 [Zubat]: ../../pokemons/041/
 [Golbat]: ../../pokemons/042/

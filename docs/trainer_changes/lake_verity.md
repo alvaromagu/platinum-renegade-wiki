@@ -1,26 +1,26 @@
-# Lake Verity
+# Lago Veraz {: #lake-verity }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/lake_verity/).
 
 
 Entrenador                       | 1                                 | 2                                  | 3                                | 4                                  | 5
 ---                           | ---                               | ---                                | ---                              | ---                                | ---
-Galactic Grunt                | ![][267]<br>[Beautifly]<br>Lv. 50 | ![][012]<br>[Butterfree]<br>Lv. 50 | &nbsp;                           | &nbsp;                             | &nbsp;
-Galactic Grunt                | ![][269]<br>[Dustox]<br>Lv. 50    | ![][015]<br>[Beedrill]<br>Lv. 50   | &nbsp;                           | &nbsp;                             | &nbsp;
-Galactic Grunt                | ![][033]<br>[Nidorino]<br>Lv. 49  | ![][042]<br>[Golbat]<br>Lv. 49     | ![][413]<br>[Wormadam]<br>Lv. 49 | &nbsp;                             | &nbsp;
-Galactic Grunt                | ![][030]<br>[Nidorina]<br>Lv. 49  | ![][042]<br>[Golbat]<br>Lv. 49     | ![][414]<br>[Mothim]<br>Lv. 49   | &nbsp;                             | &nbsp;
-[Commander Mars]<br>![][mars] | ![][169]<br>[Crobat]<br>Lv. 52    | ![][469]<br>[Yanmega]<br>Lv. 52    | ![][437]<br>[Bronzong]<br>Lv. 52 | ![][115]<br>[Kangaskhan]<br>Lv. 52 | ![][432]<br>[Purugly]<br>Lv. 53
+Recluta Galaxia                | ![][267]<br>[Beautifly]<br>Nv. 50 | ![][012]<br>[Butterfree]<br>Nv. 50 | &nbsp;                           | &nbsp;                             | &nbsp;
+Recluta Galaxia                | ![][269]<br>[Dustox]<br>Nv. 50    | ![][015]<br>[Beedrill]<br>Nv. 50   | &nbsp;                           | &nbsp;                             | &nbsp;
+Recluta Galaxia                | ![][033]<br>[Nidorino]<br>Nv. 49  | ![][042]<br>[Golbat]<br>Nv. 49     | ![][413]<br>[Wormadam]<br>Nv. 49 | &nbsp;                             | &nbsp;
+Recluta Galaxia                | ![][030]<br>[Nidorina]<br>Nv. 49  | ![][042]<br>[Golbat]<br>Nv. 49     | ![][414]<br>[Mothim]<br>Nv. 49   | &nbsp;                             | &nbsp;
+[Comandante Venus]<br>![][mars] | ![][169]<br>[Crobat]<br>Nv. 52    | ![][469]<br>[Yanmega]<br>Nv. 52    | ![][437]<br>[Bronzong]<br>Nv. 52 | ![][115]<br>[Kangaskhan]<br>Nv. 52 | ![][432]<br>[Purugly]<br>Nv. 53
 
-## Comandante Mars {: #commander-mars }
+## Comandante Venus {: #commander-mars }
 
 ![][mars]                          | Objeto                                | Naturaleza | Habilidad     | Movimientos
 ---                                | ---                                 | ---    | ---         | ---
-![][169]<br>[Crobat]<br>Lv. 52     | ![][bright-powder]<br>Bright Powder | ?      | Inner Focus | <ul><li>Brave Bird</li><li>Hypnosis</li><li>Double Team</li><li>Giga Drain</li></ul>
-![][469]<br>[Yanmega]<br>Lv. 52    | ![][wise-glasses]<br>Wise Glasses   | ?      | Speed Boost | <ul><li>Bug Buzz</li><li>Air Slash</li><li>Psychic</li><li>Detect</li></ul>
-![][437]<br>[Bronzong]<br>Lv. 52   | ![][leftovers]<br>Leftovers         | ?      | Levitate    | <ul><li>Stealth Rock</li><li>Gyro Ball</li><li>Payback</li><li>Explosion</li></ul>
-![][115]<br>[Kangaskhan]<br>Lv. 52 | ![][muscle-band]<br>Muscle Band     | ?      | Scrappy     | <ul><li>Double-Edge</li><li>Hammer Arm</li><li>Crunch</li><li>Fake Out</li></ul>
-![][432]<br>[Purugly]<br>Lv. 53    | ![][sitrus-berry]<br>Sitrus Berry   | ?      | Thick Fat   | <ul><li>Body Slam</li><li>Play Rough</li><li>Hypnosis</li><li>Fake Out</li></ul>
+![][169]<br>[Crobat]<br>Nv. 52     | ![][bright-powder]<br>Polvo Brillo | ?      | Fuerza Mental | <ul><li>Pájaro Osado</li><li>Hipnosis</li><li>Doble Equipo</li><li>Gigadrenado</li></ul>
+![][469]<br>[Yanmega]<br>Nv. 52    | ![][wise-glasses]<br>Gafas Especiales   | ?      | Impulso | <ul><li>Zumbido</li><li>Tajo Aéreo</li><li>Psíquico</li><li>Detección</li></ul>
+![][437]<br>[Bronzong]<br>Nv. 52   | ![][leftovers]<br>Restos         | ?      | Levitación    | <ul><li>Trampa Rocas</li><li>Giro Bola</li><li>Vendetta</li><li>Explosión</li></ul>
+![][115]<br>[Kangaskhan]<br>Nv. 52 | ![][muscle-band]<br>Cinta Fuerte     | ?      | Intrépido     | <ul><li>Doble Filo</li><li>Machada</li><li>Triturar</li><li>Sorpresa</li></ul>
+![][432]<br>[Purugly]<br>Nv. 53    | ![][sitrus-berry]<br>Baya Zidra   | ?      | Sebo   | <ul><li>Golpe Cuerpo</li><li>Carantoña</li><li>Hipnosis</li><li>Sorpresa</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -28,7 +28,7 @@ Galactic Grunt                | ![][030]<br>[Nidorina]<br>Lv. 49  | ![][042]<br>
 
 --8<-- "includes/natures.md"
 
-[Commander Mars]: #commander-mars
+[Comandante Venus]: #commander-mars
 [Butterfree]: ../../pokemons/012/
 [Beedrill]: ../../pokemons/015/
 [Nidorina]: ../../pokemons/030/

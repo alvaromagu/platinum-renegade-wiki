@@ -1,11 +1,11 @@
-# Twinleaf Town
+# Pueblo Hojaverde {: #twinleaf-town }
 
-Area                                  | Pokémon                       | &nbsp;
+Zona                                  | Pokémon                       | &nbsp;
 ---                                   | ---                           | ---
-🌊<br>Surf<br>Lv. 20 - 40              | ![][054]<br>[Psyduck]<br>90%  | ![][055]<br>[Golduck]<br>10%
-![][old-rod]<br>Caña Vieja<br>Lv. 10     | ![][129]<br>[Magikarp]<br>65% | ![][060]<br>[Poliwag]<br>35%
-![][good-rod]<br>Caña Buena<br>Lv. 25   | ![][129]<br>[Magikarp]<br>65% | ![][060]<br>[Poliwag]<br>35%
-![][super-rod]<br>Supercaña<br>Lv. 50 | ![][130]<br>[Gyarados]<br>65% | ![][061]<br>[Poliwhirl]<br>35%
+🌊<br>Surf<br>Nv. 20 - 40              | ![][054]<br>[Psyduck]<br>90%  | ![][055]<br>[Golduck]<br>10%
+![][old-rod]<br>Caña Vieja<br>Nv. 10     | ![][129]<br>[Magikarp]<br>65% | ![][060]<br>[Poliwag]<br>35%
+![][good-rod]<br>Caña Buena<br>Nv. 25   | ![][129]<br>[Magikarp]<br>65% | ![][060]<br>[Poliwag]<br>35%
+![][super-rod]<br>Supercaña<br>Nv. 50 | ![][130]<br>[Gyarados]<br>65% | ![][061]<br>[Poliwhirl]<br>35%
 
 [Psyduck]: ../../pokemons/054/
 [Golduck]: ../../pokemons/055/

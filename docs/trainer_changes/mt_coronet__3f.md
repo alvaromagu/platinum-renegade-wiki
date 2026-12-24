@@ -1,13 +1,13 @@
-# Mt. Coronet ~ 3F
+# Monte Corona ~ 3F {: #mt-coronet-3f }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/mt_coronet__3f/).
 
 
 Entrenador        | 1                                | 2                               | 3
 ---            | ---                              | ---                             | ---
-Galactic Grunt | ![][030]<br>[Nidorina]<br>Lv. 54 | ![][317]<br>[Swalot]<br>Lv. 54  | ![][053]<br>[Persian]<br>Lv. 54
-Galactic Grunt | ![][033]<br>[Nidorino]<br>Lv. 54 | ![][452]<br>[Drapion]<br>Lv. 54 | ![][402]<br>[Kricketune]<br>Lv. 54
+Recluta Galaxia | ![][030]<br>[Nidorina]<br>Nv. 54 | ![][317]<br>[Swalot]<br>Nv. 54  | ![][053]<br>[Persian]<br>Nv. 54
+Recluta Galaxia | ![][033]<br>[Nidorino]<br>Nv. 54 | ![][452]<br>[Drapion]<br>Nv. 54 | ![][402]<br>[Kricketune]<br>Nv. 54
 
 [Nidorina]: ../../pokemons/030/
 [Nidorino]: ../../pokemons/033/

@@ -1,11 +1,11 @@
-# Mt. Coronet ~ Summit
+# Monte Corona ~ Summit {: #mt-coronet-summit }
 
-Area                                         | Pokémon                        | &nbsp;                        | &nbsp;                       | &nbsp;                     | &nbsp;                       | &nbsp;
+Zona                                         | Pokémon                        | &nbsp;                        | &nbsp;                       | &nbsp;                     | &nbsp;                       | &nbsp;
 ---                                          | ---                            | ---                           | ---                          | ---                        | ---                          | ---
-🌅<br>Mañana<br>Lv. 51 - 53                  | ![][460]<br>[Abomasnow]<br>30% | ![][308]<br>[Medicham]<br>20% | ![][294]<br>[Loudred]<br>20% | ![][359]<br>[Absol]<br>10% | ![][232]<br>[Donphan]<br>10% | ![][217]<br>[Ursaring]<br>10%
-🌞<br>Día<br>Lv. 51 - 53                      | ![][460]<br>[Abomasnow]<br>30% | ![][308]<br>[Medicham]<br>20% | ![][294]<br>[Loudred]<br>20% | ![][359]<br>[Absol]<br>10% | ![][232]<br>[Donphan]<br>10% | ![][217]<br>[Ursaring]<br>10%
-🌙<br>Noche<br>Lv. 51 - 53                    | ![][460]<br>[Abomasnow]<br>30% | ![][308]<br>[Medicham]<br>20% | ![][294]<br>[Loudred]<br>20% | ![][359]<br>[Absol]<br>10% | ![][232]<br>[Donphan]<br>10% | ![][217]<br>[Ursaring]<br>10%
-![][poke-radar]<br>Poké Radar<br>Lv. 51 - 53 | ![][036]<br>[Clefable]<br>22%  | &nbsp;                        | &nbsp;                       | &nbsp;                     | &nbsp;                       | &nbsp;
+🌅<br>Mañana<br>Nv. 51 - 53                  | ![][460]<br>[Abomasnow]<br>30% | ![][308]<br>[Medicham]<br>20% | ![][294]<br>[Loudred]<br>20% | ![][359]<br>[Absol]<br>10% | ![][232]<br>[Donphan]<br>10% | ![][217]<br>[Ursaring]<br>10%
+🌞<br>Día<br>Nv. 51 - 53                      | ![][460]<br>[Abomasnow]<br>30% | ![][308]<br>[Medicham]<br>20% | ![][294]<br>[Loudred]<br>20% | ![][359]<br>[Absol]<br>10% | ![][232]<br>[Donphan]<br>10% | ![][217]<br>[Ursaring]<br>10%
+🌙<br>Noche<br>Nv. 51 - 53                    | ![][460]<br>[Abomasnow]<br>30% | ![][308]<br>[Medicham]<br>20% | ![][294]<br>[Loudred]<br>20% | ![][359]<br>[Absol]<br>10% | ![][232]<br>[Donphan]<br>10% | ![][217]<br>[Ursaring]<br>10%
+![][poke-radar]<br>Pokéradar<br>Nv. 51 - 53 | ![][036]<br>[Clefable]<br>22%  | &nbsp;                        | &nbsp;                       | &nbsp;                     | &nbsp;                       | &nbsp;
 
 [Clefable]: ../../pokemons/036/
 [Ursaring]: ../../pokemons/217/

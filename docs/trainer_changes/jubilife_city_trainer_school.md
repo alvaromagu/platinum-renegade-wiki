@@ -1,9 +1,9 @@
-# Jubilife City Trainer School
+# Ciudad Jubileo Escuela de Entrenadores {: #jubilife-city-trainer-school }
 
 Entrenador             | 1                            | 2
 ---                 | ---                          | ---
-Schoolkid Harrison  | ![][063]<br>[Abra]<br>Lv. 8  | ![][054]<br>[Psyduck]<br>Lv. 8
-Schoolkid Christine | ![][280]<br>[Ralts]<br>Lv. 8 | ![][120]<br>[Staryu]<br>Lv. 8
+Escolar Harrison  | ![][063]<br>[Abra]<br>Nv. 8  | ![][054]<br>[Psyduck]<br>Nv. 8
+Escolar Christine | ![][280]<br>[Ralts]<br>Nv. 8 | ![][120]<br>[Staryu]<br>Nv. 8
 
 [Psyduck]: ../../pokemons/054/
 [Abra]: ../../pokemons/063/

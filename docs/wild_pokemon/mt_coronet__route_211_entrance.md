@@ -1,12 +1,12 @@
-# Mt. Coronet ~ Ruta 211 Entrance {: #mt-coronet-route-211-entrance }
+# Monte Corona ~ Ruta 211 entrada {: #mt-coronet-route-211-entrance }
 
-Area                        | Pokémon                      | &nbsp;                       | &nbsp;                       | &nbsp;                        | &nbsp;                         | &nbsp;
+Zona                        | Pokémon                      | &nbsp;                       | &nbsp;                       | &nbsp;                        | &nbsp;                         | &nbsp;
 ---                         | ---                          | ---                          | ---                          | ---                           | ---                            | ---
-🌅<br>Mañana<br>Lv. 16 - 18 | ![][074]<br>[Geodude]<br>20% | ![][436]<br>[Bronzor]<br>20% | ![][173]<br>[Cleffa]<br>10%  | ![][299]<br>[Nosepass]<br>10% | ![][433]<br>[Chingling]<br>10% | ![][041]<br>[Zubat]<br>10%
+🌅<br>Mañana<br>Nv. 16 - 18 | ![][074]<br>[Geodude]<br>20% | ![][436]<br>[Bronzor]<br>20% | ![][173]<br>[Cleffa]<br>10%  | ![][299]<br>[Nosepass]<br>10% | ![][433]<br>[Chingling]<br>10% | ![][041]<br>[Zubat]<br>10%
 &nbsp;                      | ![][374]<br>[Beldum]<br>10%  | ![][338]<br>[Solrock]<br>5%  | ![][337]<br>[Lunatone]<br>5% | &nbsp;                        | &nbsp;                         | &nbsp;
-🌞<br>Día<br>Lv. 16 - 18     | ![][074]<br>[Geodude]<br>20% | ![][436]<br>[Bronzor]<br>20% | ![][173]<br>[Cleffa]<br>10%  | ![][299]<br>[Nosepass]<br>10% | ![][433]<br>[Chingling]<br>10% | ![][041]<br>[Zubat]<br>10%
+🌞<br>Día<br>Nv. 16 - 18     | ![][074]<br>[Geodude]<br>20% | ![][436]<br>[Bronzor]<br>20% | ![][173]<br>[Cleffa]<br>10%  | ![][299]<br>[Nosepass]<br>10% | ![][433]<br>[Chingling]<br>10% | ![][041]<br>[Zubat]<br>10%
 &nbsp;                      | ![][374]<br>[Beldum]<br>10%  | ![][338]<br>[Solrock]<br>5%  | ![][337]<br>[Lunatone]<br>5% | &nbsp;                        | &nbsp;                         | &nbsp;
-🌙<br>Noche<br>Lv. 16 - 18   | ![][074]<br>[Geodude]<br>20% | ![][436]<br>[Bronzor]<br>20% | ![][173]<br>[Cleffa]<br>10%  | ![][299]<br>[Nosepass]<br>10% | ![][433]<br>[Chingling]<br>10% | ![][041]<br>[Zubat]<br>10%
+🌙<br>Noche<br>Nv. 16 - 18   | ![][074]<br>[Geodude]<br>20% | ![][436]<br>[Bronzor]<br>20% | ![][173]<br>[Cleffa]<br>10%  | ![][299]<br>[Nosepass]<br>10% | ![][433]<br>[Chingling]<br>10% | ![][041]<br>[Zubat]<br>10%
 &nbsp;                      | ![][374]<br>[Beldum]<br>10%  | ![][338]<br>[Solrock]<br>5%  | ![][337]<br>[Lunatone]<br>5% | &nbsp;                        | &nbsp;                         | &nbsp;
 
 [Zubat]: ../../pokemons/041/

@@ -1,45 +1,45 @@
 # Ruta 225 {: #route-225 }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_225/).
 
 
 Entrenador                                      | 1                                  | 2                                | 3                                  | 4                                 | 5                               | 6
 ---                                          | ---                                | ---                              | ---                                | ---                               | ---                             | ---
-:repeat: [Ace Trainer Rodolfo](#rematches)   | ![][121]<br>[Starmie]<br>Lv. 73    | ![][212]<br>[Scizor]<br>Lv. 73   | ![][254]<br>[Sceptile]<br>Lv. 73   | ![][038]<br>[Ninetales]<br>Lv. 73 | &nbsp;                          | &nbsp;
-:repeat: [PKMN Ranger Ashlee](#rematches)    | ![][264]<br>[Linoone]<br>Lv. 73    | ![][024]<br>[Arbok]<br>Lv. 73    | ![][012]<br>[Butterfree]<br>Lv. 73 | &nbsp;                            | &nbsp;                          | &nbsp;
-:repeat: [Bird Keeper Audrey](#rematches)    | ![][083]<br>[Farfetch'd]<br>Lv. 73 | ![][277]<br>[Swellow]<br>Lv. 73  | ![][018]<br>[Pidgeot]<br>Lv. 73    | &nbsp;                            | &nbsp;                          | &nbsp;
-:repeat: [Psychic Daisy](#rematches)         | ![][080]<br>[Slowbro]<br>Lv. 74    | ![][199]<br>[Slowking]<br>Lv. 74 | &nbsp;                             | &nbsp;                            | &nbsp;                          | &nbsp;
-:repeat: [Dragon Tamer Geoffrey](#rematches) | ![][334]<br>[Altaria]<br>Lv. 75    | &nbsp;                           | &nbsp;                             | &nbsp;                            | &nbsp;                          | &nbsp;
-:repeat: [Ace Trainer Deanna](#rematches)    | ![][181]<br>[Ampharos]<br>Lv. 73   | ![][357]<br>[Tropius]<br>Lv. 73  | ![][131]<br>[Lapras]<br>Lv. 73     | ![][241]<br>[Miltank]<br>Lv. 73   | &nbsp;                          | &nbsp;
-PKMN Ranger Dwayne                           | ![][227]<br>[Skarmory]<br>Lv. 73   | ![][055]<br>[Golduck]<br>Lv. 73  | ![][232]<br>[Donphan]<br>Lv. 73    | &nbsp;                            | &nbsp;                          | &nbsp;
-Ace Trainer Quinn                            | ![][127]<br>[Pinsir]<br>Lv. 73     | ![][171]<br>[Lanturn]<br>Lv. 73  | ![][076]<br>[Golem]<br>Lv. 73      | ![][295]<br>[Exploud]<br>Lv. 73   | &nbsp;                          | &nbsp;
-[Ace Trainer Heather]<br>![][ace_f_2]        | ![][279]<br>[Pelipper]<br>Lv. 76   | ![][468]<br>[Togekiss]<br>Lv. 76 | ![][142]<br>[Aerodactyl]<br>Lv. 76 | ![][018]<br>[Pidgeot]<br>Lv. 76   | ![][357]<br>[Tropius]<br>Lv. 76 | ![][149]<br>[Dragonite]<br>Lv. 77
+:repeat: [Entrenador guay Rodolfo](#rematches)   | ![][121]<br>[Starmie]<br>Nv. 73    | ![][212]<br>[Scizor]<br>Nv. 73   | ![][254]<br>[Sceptile]<br>Nv. 73   | ![][038]<br>[Ninetales]<br>Nv. 73 | &nbsp;                          | &nbsp;
+:repeat: [Pokémon Ranger Ashlee](#rematches)    | ![][264]<br>[Linoone]<br>Nv. 73    | ![][024]<br>[Arbok]<br>Nv. 73    | ![][012]<br>[Butterfree]<br>Nv. 73 | &nbsp;                            | &nbsp;                          | &nbsp;
+:repeat: [Ornitólogo Audrey](#rematches)    | ![][083]<br>[Farfetch'd]<br>Nv. 73 | ![][277]<br>[Swellow]<br>Nv. 73  | ![][018]<br>[Pidgeot]<br>Nv. 73    | &nbsp;                            | &nbsp;                          | &nbsp;
+:repeat: [Psíquico Daisy](#rematches)         | ![][080]<br>[Slowbro]<br>Nv. 74    | ![][199]<br>[Slowking]<br>Nv. 74 | &nbsp;                             | &nbsp;                            | &nbsp;                          | &nbsp;
+:repeat: [Domadragón Geoffrey](#rematches) | ![][334]<br>[Altaria]<br>Nv. 75    | &nbsp;                           | &nbsp;                             | &nbsp;                            | &nbsp;                          | &nbsp;
+:repeat: [Entrenador guay Deanna](#rematches)    | ![][181]<br>[Ampharos]<br>Nv. 73   | ![][357]<br>[Tropius]<br>Nv. 73  | ![][131]<br>[Lapras]<br>Nv. 73     | ![][241]<br>[Miltank]<br>Nv. 73   | &nbsp;                          | &nbsp;
+Pokémon Ranger Dwayne                           | ![][227]<br>[Skarmory]<br>Nv. 73   | ![][055]<br>[Golduck]<br>Nv. 73  | ![][232]<br>[Donphan]<br>Nv. 73    | &nbsp;                            | &nbsp;                          | &nbsp;
+Entrenador guay Quinn                            | ![][127]<br>[Pinsir]<br>Nv. 73     | ![][171]<br>[Lanturn]<br>Nv. 73  | ![][076]<br>[Golem]<br>Nv. 73      | ![][295]<br>[Exploud]<br>Nv. 73   | &nbsp;                          | &nbsp;
+[Entrenador guay Heather]<br>![][ace_f_2]        | ![][279]<br>[Pelipper]<br>Nv. 76   | ![][468]<br>[Togekiss]<br>Nv. 76 | ![][142]<br>[Aerodactyl]<br>Nv. 76 | ![][018]<br>[Pidgeot]<br>Nv. 76   | ![][357]<br>[Tropius]<br>Nv. 76 | ![][149]<br>[Dragonite]<br>Nv. 77
 
-## Ace Trainer Heather
+## Entrenador guay Heather {: #ace-trainer-heather }
 
-!!! note
-    Hay que vencer a este entrenador para avanzar en Stark Mountain
+!!! note "Nota"
+    Hay que vencer a este entrenador para avanzar en Montaña Dura
 
 ![][ace_f_2]                       | Objeto                              | Naturaleza | Habilidad           | Movimientos
 ---                                | ---                               | ---    | ---               | ---
-![][279]<br>[Pelipper]<br>Lv. 76   | ![][focus-sash]<br>Focus Sash     | ?      | Drizzle           | <ul><li>Hydro Pump</li><li>Hurricane</li><li>Ice Beam</li><li>Tailwind</li></ul>
-![][468]<br>[Togekiss]<br>Lv. 76   | ![][expert-belt]<br>Expert Belt   | ?      | Serene Grace      | <ul><li>Hurricane</li><li>Moonblast</li><li>Shadow Ball</li><li>Roost</li></ul>
-![][142]<br>[Aerodactyl]<br>Lv. 76 | ![][life-orb]<br>Life Orb         | ?      | Rock Head         | <ul><li>Brave Bird</li><li>Stone Edge</li><li>Crunch</li><li>Earthquake</li></ul>
-![][018]<br>[Pidgeot]<br>Lv. 76    | ![][wise-glasses]<br>Wise Glasses | ?      | No Guard [^1]     | <ul><li>Hurricane</li><li>Hyper Beam</li><li>Heat Wave</li><li>Tailwind</li></ul>
-![][357]<br>[Tropius]<br>Lv. 76    | ![][leftovers]<br>Leftovers       | ?      | Chlorophyll       | <ul><li>Hurricane</li><li>Energy Ball</li><li>Dragon Pulse</li><li>Roost</li></ul>
-![][149]<br>[Dragonite]<br>Lv. 77  | ![][white-herb]<br>White Herb     | ?      | Marvel Scale [^1] | <ul><li>Hurricane</li><li>Draco Meteor</li><li>Thunder</li><li>Ice Beam</li></ul>
+![][279]<br>[Pelipper]<br>Nv. 76   | ![][focus-sash]<br>Banda Aguante     | ?      | Llovizna           | <ul><li>Hidrobomba</li><li>Vendaval</li><li>Rayo Hielo</li><li>Viento Afín</li></ul>
+![][468]<br>[Togekiss]<br>Nv. 76   | ![][expert-belt]<br>Cinta Experto   | ?      | Dicha      | <ul><li>Vendaval</li><li>Fuerza Lunar</li><li>Bola Sombra</li><li>Respiro</li></ul>
+![][142]<br>[Aerodactyl]<br>Nv. 76 | ![][life-orb]<br>Vidasfera         | ?      | Cabeza Roca         | <ul><li>Pájaro Osado</li><li>Roca Afilada</li><li>Triturar</li><li>Terremoto</li></ul>
+![][018]<br>[Pidgeot]<br>Nv. 76    | ![][wise-glasses]<br>Gafas Especiales | ?      | Indefenso [^1]     | <ul><li>Vendaval</li><li>Hiperrayo</li><li>Onda Ígnea</li><li>Viento Afín</li></ul>
+![][357]<br>[Tropius]<br>Nv. 76    | ![][leftovers]<br>Restos       | ?      | Clorofila       | <ul><li>Vendaval</li><li>Energibola</li><li>Pulso Dragón</li><li>Respiro</li></ul>
+![][149]<br>[Dragonite]<br>Nv. 77  | ![][white-herb]<br>Hierba Blanca     | ?      | Escama Especial [^1] | <ul><li>Vendaval</li><li>Cometa Draco</li><li>Trueno</li><li>Rayo Hielo</li></ul>
 
 ## Revanchas {: #rematches }
 
 Entrenador                                                 | 1                                  | 2                                | 3                                  | 4
 ---                                                     | ---                                | ---                              | ---                                | ---
-Ace Trainer Rodolfo :material-alpha-s-circle-outline:   | ![][121]<br>[Starmie]<br>Lv. 79    | ![][212]<br>[Scizor]<br>Lv. 79   | ![][254]<br>[Sceptile]<br>Lv. 79   | ![][038]<br>[Ninetales]<br>Lv. 79
-PKMN Ranger Ashlee :material-alpha-s-circle-outline:    | ![][264]<br>[Linoone]<br>Lv. 78    | ![][024]<br>[Arbok]<br>Lv. 78    | ![][012]<br>[Butterfree]<br>Lv. 78 | &nbsp;
-Bird Keeper Audrey :material-alpha-s-circle-outline:    | ![][083]<br>[Farfetch'd]<br>Lv. 78 | ![][277]<br>[Swellow]<br>Lv. 78  | ![][018]<br>[Pidgeot]<br>Lv. 78    | &nbsp;
-Psychic Daisy :material-alpha-s-circle-outline:         | ![][080]<br>[Slowbro]<br>Lv. 79    | ![][199]<br>[Slowking]<br>Lv. 79 | &nbsp;                             | &nbsp;
-Dragon Tamer Geoffrey :material-alpha-s-circle-outline: | ![][334]<br>[Altaria]<br>Lv. 79    | ![][445]<br>[Garchomp]<br>Lv. 79 | &nbsp;                             | &nbsp;
-Ace Trainer Deanna :material-alpha-s-circle-outline:    | ![][181]<br>[Ampharos]<br>Lv. 79   | ![][357]<br>[Tropius]<br>Lv. 79  | ![][131]<br>[Lapras]<br>Lv. 79     | ![][241]<br>[Miltank]<br>Lv. 79
+Entrenador guay Rodolfo :material-alpha-s-circle-outline:   | ![][121]<br>[Starmie]<br>Nv. 79    | ![][212]<br>[Scizor]<br>Nv. 79   | ![][254]<br>[Sceptile]<br>Nv. 79   | ![][038]<br>[Ninetales]<br>Nv. 79
+Pokémon Ranger Ashlee :material-alpha-s-circle-outline:    | ![][264]<br>[Linoone]<br>Nv. 78    | ![][024]<br>[Arbok]<br>Nv. 78    | ![][012]<br>[Butterfree]<br>Nv. 78 | &nbsp;
+Ornitólogo Audrey :material-alpha-s-circle-outline:    | ![][083]<br>[Farfetch'd]<br>Nv. 78 | ![][277]<br>[Swellow]<br>Nv. 78  | ![][018]<br>[Pidgeot]<br>Nv. 78    | &nbsp;
+Psíquico Daisy :material-alpha-s-circle-outline:         | ![][080]<br>[Slowbro]<br>Nv. 79    | ![][199]<br>[Slowking]<br>Nv. 79 | &nbsp;                             | &nbsp;
+Domadragón Geoffrey :material-alpha-s-circle-outline: | ![][334]<br>[Altaria]<br>Nv. 79    | ![][445]<br>[Garchomp]<br>Nv. 79 | &nbsp;                             | &nbsp;
+Entrenador guay Deanna :material-alpha-s-circle-outline:    | ![][181]<br>[Ampharos]<br>Nv. 79   | ![][357]<br>[Tropius]<br>Nv. 79  | ![][131]<br>[Lapras]<br>Nv. 79     | ![][241]<br>[Miltank]<br>Nv. 79
 
 
 --8<-- "includes/abilities.md"
@@ -48,8 +48,8 @@ Ace Trainer Deanna :material-alpha-s-circle-outline:    | ![][181]<br>[Ampharos]
 
 --8<-- "includes/natures.md"
 
-[^1]: Only in Complete version
-[Ace Trainer Heather]: #ace-trainer-heather
+[^1]: Solo en la versión Complete
+[Entrenador guay Heather]: #ace-trainer-heather
 [Butterfree]: ../../pokemons/012/
 [Pidgeot]: ../../pokemons/018/
 [Arbok]: ../../pokemons/024/

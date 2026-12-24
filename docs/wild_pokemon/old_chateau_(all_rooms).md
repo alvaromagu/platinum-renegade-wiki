@@ -1,10 +1,10 @@
-# Old Chateau (All Rooms)
+# Vieja Mansión (todas las salas) {: #old-chateau-all-rooms }
 
-Area                        | Pokémon                     | &nbsp;                       | &nbsp;                       | &nbsp;                       | &nbsp;                       | &nbsp;
+Zona                        | Pokémon                     | &nbsp;                       | &nbsp;                       | &nbsp;                       | &nbsp;                       | &nbsp;
 ---                         | ---                         | ---                          | ---                          | ---                          | ---                          | ---
-🌅<br>Mañana<br>Lv. 15 - 18 | ![][092]<br>[Gastly]<br>40% | ![][019]<br>[Rattata]<br>30% | ![][355]<br>[Duskull]<br>10% | ![][353]<br>[Shuppet]<br>10% | ![][020]<br>[Raticate]<br>5% | ![][093]<br>[Haunter]<br>5%
-🌞<br>Día<br>Lv. 15 - 18     | ![][092]<br>[Gastly]<br>40% | ![][019]<br>[Rattata]<br>30% | ![][355]<br>[Duskull]<br>10% | ![][353]<br>[Shuppet]<br>10% | ![][020]<br>[Raticate]<br>5% | ![][093]<br>[Haunter]<br>5%
-🌙<br>Noche<br>Lv. 15 - 18   | ![][092]<br>[Gastly]<br>40% | ![][019]<br>[Rattata]<br>30% | ![][355]<br>[Duskull]<br>10% | ![][353]<br>[Shuppet]<br>10% | ![][020]<br>[Raticate]<br>5% | ![][093]<br>[Haunter]<br>5%
+🌅<br>Mañana<br>Nv. 15 - 18 | ![][092]<br>[Gastly]<br>40% | ![][019]<br>[Rattata]<br>30% | ![][355]<br>[Duskull]<br>10% | ![][353]<br>[Shuppet]<br>10% | ![][020]<br>[Raticate]<br>5% | ![][093]<br>[Haunter]<br>5%
+🌞<br>Día<br>Nv. 15 - 18     | ![][092]<br>[Gastly]<br>40% | ![][019]<br>[Rattata]<br>30% | ![][355]<br>[Duskull]<br>10% | ![][353]<br>[Shuppet]<br>10% | ![][020]<br>[Raticate]<br>5% | ![][093]<br>[Haunter]<br>5%
+🌙<br>Noche<br>Nv. 15 - 18   | ![][092]<br>[Gastly]<br>40% | ![][019]<br>[Rattata]<br>30% | ![][355]<br>[Duskull]<br>10% | ![][353]<br>[Shuppet]<br>10% | ![][020]<br>[Raticate]<br>5% | ![][093]<br>[Haunter]<br>5%
 
 [Rattata]: ../../pokemons/019/
 [Raticate]: ../../pokemons/020/

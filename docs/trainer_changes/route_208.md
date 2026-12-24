@@ -1,37 +1,37 @@
 # Ruta 208 {: #route-208 }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_208/).
 
 
 Entrenador                               | 1                                  | 2                                 | 3                                | 4                              | 5
 ---                                   | ---                                | ---                               | ---                              | ---                            | ---
-Hiker Robert                          | ![][105]<br>[Marowak]<br>Lv. 28    | &nbsp;                            | &nbsp;                           | &nbsp;                         | &nbsp;
-Hiker Jonathan                        | ![][449]<br>[Hippopotas]<br>Lv. 26 | ![][213]<br>[Shuckle]<br>Lv. 26   | ![][436]<br>[Bronzor]<br>Lv. 26  | &nbsp;                         | &nbsp;
-Black Belt Kyle                       | ![][067]<br>[Machoke]<br>Lv. 29    | &nbsp;                            | &nbsp;                           | &nbsp;                         | &nbsp;
-Aroma Lady Hannah                     | ![][315]<br>[Roselia]<br>Lv. 27    | ![][192]<br>[Sunflora]<br>Lv. 27  | &nbsp;                           | &nbsp;                         | &nbsp;
-:repeat: [Artist William](#rematches) | ![][235]<br>[Smeargle]<br>Lv. 26   | ![][235]<br>[Smeargle]<br>Lv. 26  | ![][235]<br>[Smeargle]<br>Lv. 26 | &nbsp;                         | &nbsp;
-Fisherman Cody                        | ![][340]<br>[Whiscash]<br>Lv. 44   | ![][130]<br>[Gyarados]<br>Lv. 44  | &nbsp;                           | &nbsp;                         | &nbsp;
-Hiker Alexander                       | ![][075]<br>[Graveler]<br>Lv. 28   | &nbsp;                            | &nbsp;                           | &nbsp;                         | &nbsp;
-[Elite Four Aaron]<br>![][aaron]      | ![][269]<br>[Dustox]<br>Lv. 31     | ![][267]<br>[Beautifly]<br>Lv. 31 | ![][049]<br>[Venomoth]<br>Lv. 31 | ![][212]<br>[Scizor]<br>Lv. 31 | ![][452]<br>[Drapion]<br>Lv. 32
+Montañero Robert                          | ![][105]<br>[Marowak]<br>Nv. 28    | &nbsp;                            | &nbsp;                           | &nbsp;                         | &nbsp;
+Montañero Jonathan                        | ![][449]<br>[Hippopotas]<br>Nv. 26 | ![][213]<br>[Shuckle]<br>Nv. 26   | ![][436]<br>[Bronzor]<br>Nv. 26  | &nbsp;                         | &nbsp;
+Karateka Kyle                       | ![][067]<br>[Machoke]<br>Nv. 29    | &nbsp;                            | &nbsp;                           | &nbsp;                         | &nbsp;
+Dama Aroma Hannah                     | ![][315]<br>[Roselia]<br>Nv. 27    | ![][192]<br>[Sunflora]<br>Nv. 27  | &nbsp;                           | &nbsp;                         | &nbsp;
+:repeat: [Artist William](#rematches) | ![][235]<br>[Smeargle]<br>Nv. 26   | ![][235]<br>[Smeargle]<br>Nv. 26  | ![][235]<br>[Smeargle]<br>Nv. 26 | &nbsp;                         | &nbsp;
+Pescador Cody                        | ![][340]<br>[Whiscash]<br>Nv. 44   | ![][130]<br>[Gyarados]<br>Nv. 44  | &nbsp;                           | &nbsp;                         | &nbsp;
+Montañero Alexander                       | ![][075]<br>[Graveler]<br>Nv. 28   | &nbsp;                            | &nbsp;                           | &nbsp;                         | &nbsp;
+[Alto Mando Aaron]<br>![][aaron]      | ![][269]<br>[Dustox]<br>Nv. 31     | ![][267]<br>[Beautifly]<br>Nv. 31 | ![][049]<br>[Venomoth]<br>Nv. 31 | ![][212]<br>[Scizor]<br>Nv. 31 | ![][452]<br>[Drapion]<br>Nv. 32
 
 ## Alto Mando Aaron {: #elite-four-aaron }
 
 ![][aaron]                        | Objeto                              | Naturaleza  | Habilidad     | Movimientos
 ---                               | ---                               | ---     | ---         | ---
-![][269]<br>[Dustox]<br>Lv. 31    | ![][leftovers]<br>Leftovers       | Calm    | Shield Dust | <ul><li>Bug Buzz</li><li>Toxic</li><li>Protect</li><li>Moonlight</li></ul>
-![][267]<br>[Beautifly]<br>Lv. 31 | ![][focus-sash]<br>Focus Sash     | Mild    | Swarm       | <ul><li>Bug Buzz</li><li>Air Slash</li><li>Energy Ball</li><li>Psychic</li></ul>
-![][049]<br>[Venomoth]<br>Lv. 31  | ![][wise-glasses]<br>Wise Glasses | Naive   | Tinted Lens | <ul><li>Bug Buzz</li><li>Psychic</li><li>Sludge Bomb</li><li>Sleep Powder</li></ul>
-![][212]<br>[Scizor]<br>Lv. 31    | ![][muscle-band]<br>Muscle Band   | Adamant | Technician  | <ul><li>X-Scissor</li><li>Bullet Punch</li><li>Iron Head</li><li>Swords Dance</li></ul>
-![][452]<br>[Drapion]<br>Lv. 32   | ![][scope-lens]<br>Scope Lens     | Jolly   | Sniper      | <ul><li>Cross Poison</li><li>X-Scissor</li><li>Night Slash</li><li>Swords Dance</li></ul>
+![][269]<br>[Dustox]<br>Nv. 31    | ![][leftovers]<br>Restos       | Serena    | Polvo Escudo | <ul><li>Zumbido</li><li>Tóxico</li><li>Protección</li><li>Luz Lunar</li></ul>
+![][267]<br>[Beautifly]<br>Nv. 31 | ![][focus-sash]<br>Banda Aguante     | Afable    | Enjambre       | <ul><li>Zumbido</li><li>Tajo Aéreo</li><li>Energibola</li><li>Psíquico</li></ul>
+![][049]<br>[Venomoth]<br>Nv. 31  | ![][wise-glasses]<br>Gafas Especiales | Ingenua   | Cromolente | <ul><li>Zumbido</li><li>Psíquico</li><li>Bomba Lodo</li><li>Somnífero</li></ul>
+![][212]<br>[Scizor]<br>Nv. 31    | ![][muscle-band]<br>Cinta Fuerte   | Firme | Experto  | <ul><li>Tijera X</li><li>Puño Bala</li><li>Cabeza de Hierro</li><li>Danza Espada</li></ul>
+![][452]<br>[Drapion]<br>Nv. 32   | ![][scope-lens]<br>Periscopio     | Alegre   | Francotirador      | <ul><li>Veneno X</li><li>Tijera X</li><li>Tajo Umbrío</li><li>Danza Espada</li></ul>
 
 ## Revanchas {: #rematches }
 
 Entrenador                                            | 1                                | 2                                | 3
 ---                                                | ---                              | ---                              | ---
-Artist William :material-numeric-5-circle-outline: | ![][235]<br>[Smeargle]<br>Lv. 38 | ![][235]<br>[Smeargle]<br>Lv. 38 | ![][235]<br>[Smeargle]<br>Lv. 38
-Artist William :material-numeric-8-circle-outline: | ![][235]<br>[Smeargle]<br>Lv. 53 | ![][235]<br>[Smeargle]<br>Lv. 53 | ![][235]<br>[Smeargle]<br>Lv. 53
-Artist William :material-alpha-c-circle-outline:   | ![][235]<br>[Smeargle]<br>Lv. 70 | ![][235]<br>[Smeargle]<br>Lv. 70 | ![][235]<br>[Smeargle]<br>Lv. 70
+Artist William :material-numeric-5-circle-outline: | ![][235]<br>[Smeargle]<br>Nv. 38 | ![][235]<br>[Smeargle]<br>Nv. 38 | ![][235]<br>[Smeargle]<br>Nv. 38
+Artist William :material-numeric-8-circle-outline: | ![][235]<br>[Smeargle]<br>Nv. 53 | ![][235]<br>[Smeargle]<br>Nv. 53 | ![][235]<br>[Smeargle]<br>Nv. 53
+Artist William :material-alpha-c-circle-outline:   | ![][235]<br>[Smeargle]<br>Nv. 70 | ![][235]<br>[Smeargle]<br>Nv. 70 | ![][235]<br>[Smeargle]<br>Nv. 70
 
 
 --8<-- "includes/abilities.md"
@@ -40,7 +40,7 @@ Artist William :material-alpha-c-circle-outline:   | ![][235]<br>[Smeargle]<br>L
 
 --8<-- "includes/natures.md"
 
-[Elite Four Aaron]: #elite-four-aaron
+[Alto Mando Aaron]: #elite-four-aaron
 [Venomoth]: ../../pokemons/049/
 [Machoke]: ../../pokemons/067/
 [Graveler]: ../../pokemons/075/

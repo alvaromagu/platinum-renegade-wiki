@@ -1,21 +1,21 @@
-# Mt. Coronet ~ 4F
+# Monte Corona ~ 4F {: #mt-coronet-4f }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/mt_coronet__4f/).
 
 
-Area                                  | Pokémon                       | &nbsp;                        | &nbsp;                         | &nbsp;                        | &nbsp;                        | &nbsp;
+Zona                                  | Pokémon                       | &nbsp;                        | &nbsp;                         | &nbsp;                        | &nbsp;                        | &nbsp;
 ---                                   | ---                           | ---                           | ---                            | ---                           | ---                           | ---
-🌅<br>Mañana<br>Lv. 50 - 52           | ![][075]<br>[Graveler]<br>20% | ![][437]<br>[Bronzong]<br>20% | ![][035]<br>[Clefairy]<br>10%  | ![][299]<br>[Nosepass]<br>10% | ![][358]<br>[Chimecho]<br>10% | ![][042]<br>[Golbat]<br>10%
+🌅<br>Mañana<br>Nv. 50 - 52           | ![][075]<br>[Graveler]<br>20% | ![][437]<br>[Bronzong]<br>20% | ![][035]<br>[Clefairy]<br>10%  | ![][299]<br>[Nosepass]<br>10% | ![][358]<br>[Chimecho]<br>10% | ![][042]<br>[Golbat]<br>10%
 &nbsp;                                | ![][375]<br>[Metang]<br>10%   | ![][338]<br>[Solrock]<br>5%   | ![][337]<br>[Lunatone]<br>5%   | &nbsp;                        | &nbsp;                        | &nbsp;
-🌞<br>Día<br>Lv. 50 - 52               | ![][075]<br>[Graveler]<br>20% | ![][437]<br>[Bronzong]<br>20% | ![][035]<br>[Clefairy]<br>10%  | ![][299]<br>[Nosepass]<br>10% | ![][358]<br>[Chimecho]<br>10% | ![][042]<br>[Golbat]<br>10%
+🌞<br>Día<br>Nv. 50 - 52               | ![][075]<br>[Graveler]<br>20% | ![][437]<br>[Bronzong]<br>20% | ![][035]<br>[Clefairy]<br>10%  | ![][299]<br>[Nosepass]<br>10% | ![][358]<br>[Chimecho]<br>10% | ![][042]<br>[Golbat]<br>10%
 &nbsp;                                | ![][375]<br>[Metang]<br>10%   | ![][338]<br>[Solrock]<br>5%   | ![][337]<br>[Lunatone]<br>5%   | &nbsp;                        | &nbsp;                        | &nbsp;
-🌙<br>Noche<br>Lv. 50 - 52             | ![][075]<br>[Graveler]<br>20% | ![][437]<br>[Bronzong]<br>20% | ![][035]<br>[Clefairy]<br>10%  | ![][299]<br>[Nosepass]<br>10% | ![][358]<br>[Chimecho]<br>10% | ![][042]<br>[Golbat]<br>10%
+🌙<br>Noche<br>Nv. 50 - 52             | ![][075]<br>[Graveler]<br>20% | ![][437]<br>[Bronzong]<br>20% | ![][035]<br>[Clefairy]<br>10%  | ![][299]<br>[Nosepass]<br>10% | ![][358]<br>[Chimecho]<br>10% | ![][042]<br>[Golbat]<br>10%
 &nbsp;                                | ![][375]<br>[Metang]<br>10%   | ![][338]<br>[Solrock]<br>5%   | ![][337]<br>[Lunatone]<br>5%   | &nbsp;                        | &nbsp;                        | &nbsp;
-🌊<br>Surf<br>Lv. 35 - 55              | ![][041]<br>[Zubat]<br>90%    | ![][042]<br>[Golbat]<br>10%   | &nbsp;                         | &nbsp;                        | &nbsp;                        | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Lv. 10     | ![][129]<br>[Magikarp]<br>60% | ![][116]<br>[Horsea]<br>30%   | ![][147]<br>[Dratini]<br>10%   | &nbsp;                        | &nbsp;                        | &nbsp;
-![][good-rod]<br>Caña Buena<br>Lv. 25   | ![][129]<br>[Magikarp]<br>60% | ![][116]<br>[Horsea]<br>30%   | ![][147]<br>[Dratini]<br>10%   | &nbsp;                        | &nbsp;                        | &nbsp;
-![][super-rod]<br>Supercaña<br>Lv. 50 | ![][130]<br>[Gyarados]<br>60% | ![][117]<br>[Seadra]<br>30%   | ![][148]<br>[Dragonair]<br>10% | &nbsp;                        | &nbsp;                        | &nbsp;
+🌊<br>Surf<br>Nv. 35 - 55              | ![][041]<br>[Zubat]<br>90%    | ![][042]<br>[Golbat]<br>10%   | &nbsp;                         | &nbsp;                        | &nbsp;                        | &nbsp;
+![][old-rod]<br>Caña Vieja<br>Nv. 10     | ![][129]<br>[Magikarp]<br>60% | ![][116]<br>[Horsea]<br>30%   | ![][147]<br>[Dratini]<br>10%   | &nbsp;                        | &nbsp;                        | &nbsp;
+![][good-rod]<br>Caña Buena<br>Nv. 25   | ![][129]<br>[Magikarp]<br>60% | ![][116]<br>[Horsea]<br>30%   | ![][147]<br>[Dratini]<br>10%   | &nbsp;                        | &nbsp;                        | &nbsp;
+![][super-rod]<br>Supercaña<br>Nv. 50 | ![][130]<br>[Gyarados]<br>60% | ![][117]<br>[Seadra]<br>30%   | ![][148]<br>[Dragonair]<br>10% | &nbsp;                        | &nbsp;                        | &nbsp;
 
 [Clefairy]: ../../pokemons/035/
 [Zubat]: ../../pokemons/041/

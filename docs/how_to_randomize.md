@@ -50,7 +50,7 @@ Los archivos son:
 ## Limitaciones {: #caveats }
 - Los cambios de texto no se traspasan porque Renegade Platinum añade MUCHAS cadenas nuevas y cambia las existentes (nombres de movimientos, de Pokémon, etc.).
 
-- Si randomizas los iniciales, las imágenes del maletín de Rowan no cambiarán. El texto tampoco, así que solo tendrás los gritos para saber cuáles son. ¡Suerte!
+- Si randomizas los iniciales, las imágenes del maletín de Serbal no cambiarán. El texto tampoco, así que solo tendrás los gritos para saber cuáles son. ¡Suerte!
 
 - Si randomizas los Pokémon pedidos en los intercambios, te costará mucho saber qué quieren, porque el texto seguirá siendo el original.
 

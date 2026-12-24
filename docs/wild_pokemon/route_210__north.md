@@ -1,23 +1,23 @@
-# Ruta 210 ~ North {: #route-210-north }
+# Ruta 210 ~ norte {: #route-210-north }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_210__north/).
 
 
-Area                                         | Pokémon                       | &nbsp;                         | &nbsp;                         | &nbsp;                        | &nbsp;                          | &nbsp;
+Zona                                         | Pokémon                       | &nbsp;                         | &nbsp;                         | &nbsp;                        | &nbsp;                          | &nbsp;
 ---                                          | ---                           | ---                            | ---                            | ---                           | ---                             | ---
-🌅<br>Mañana<br>Lv. 34 - 38                  | ![][333]<br>[Swablu]<br>20%   | ![][022]<br>[Fearow]<br>20%    | ![][067]<br>[Machoke]<br>10%   | ![][426]<br>[Drifblim]<br>10% | ![][335]<br>[Zangoose]<br>10%   | ![][336]<br>[Seviper]<br>10%
+🌅<br>Mañana<br>Nv. 34 - 38                  | ![][333]<br>[Swablu]<br>20%   | ![][022]<br>[Fearow]<br>20%    | ![][067]<br>[Machoke]<br>10%   | ![][426]<br>[Drifblim]<br>10% | ![][335]<br>[Zangoose]<br>10%   | ![][336]<br>[Seviper]<br>10%
 &nbsp;                                       | ![][227]<br>[Skarmory]<br>10% | ![][372]<br>[Shelgon]<br>10%   | &nbsp;                         | &nbsp;                        | &nbsp;                          | &nbsp;
-🌞<br>Día<br>Lv. 34 - 38                      | ![][333]<br>[Swablu]<br>20%   | ![][022]<br>[Fearow]<br>20%    | ![][067]<br>[Machoke]<br>10%   | ![][426]<br>[Drifblim]<br>10% | ![][335]<br>[Zangoose]<br>10%   | ![][336]<br>[Seviper]<br>10%
+🌞<br>Día<br>Nv. 34 - 38                      | ![][333]<br>[Swablu]<br>20%   | ![][022]<br>[Fearow]<br>20%    | ![][067]<br>[Machoke]<br>10%   | ![][426]<br>[Drifblim]<br>10% | ![][335]<br>[Zangoose]<br>10%   | ![][336]<br>[Seviper]<br>10%
 &nbsp;                                       | ![][227]<br>[Skarmory]<br>10% | ![][372]<br>[Shelgon]<br>10%   | &nbsp;                         | &nbsp;                        | &nbsp;                          | &nbsp;
-🌙<br>Noche<br>Lv. 34 - 38                    | ![][333]<br>[Swablu]<br>20%   | ![][022]<br>[Fearow]<br>20%    | ![][067]<br>[Machoke]<br>10%   | ![][426]<br>[Drifblim]<br>10% | ![][335]<br>[Zangoose]<br>10%   | ![][336]<br>[Seviper]<br>10%
+🌙<br>Noche<br>Nv. 34 - 38                    | ![][333]<br>[Swablu]<br>20%   | ![][022]<br>[Fearow]<br>20%    | ![][067]<br>[Machoke]<br>10%   | ![][426]<br>[Drifblim]<br>10% | ![][335]<br>[Zangoose]<br>10%   | ![][336]<br>[Seviper]<br>10%
 &nbsp;                                       | ![][227]<br>[Skarmory]<br>10% | ![][372]<br>[Shelgon]<br>10%   | &nbsp;                         | &nbsp;                        | &nbsp;                          | &nbsp;
-![][poke-radar]<br>Poké Radar<br>Lv. 34 - 38 | ![][334]<br>[Altaria]<br>22%  | &nbsp;                         | &nbsp;                         | &nbsp;                        | &nbsp;                          | &nbsp;
-🌊<br>Surf<br>Lv. 20 - 40                     | ![][054]<br>[Psyduck]<br>90%  | ![][055]<br>[Golduck]<br>10%   | &nbsp;                         | &nbsp;                        | &nbsp;                          | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Lv. 10            | ![][129]<br>[Magikarp]<br>60% | ![][116]<br>[Horsea]<br>30%    | ![][147]<br>[Dratini]<br>10%   | &nbsp;                        | &nbsp;                          | &nbsp;
-![][good-rod]<br>Caña Buena<br>Lv. 25          | ![][129]<br>[Magikarp]<br>60% | ![][116]<br>[Horsea]<br>30%    | ![][147]<br>[Dratini]<br>10%   | &nbsp;                        | &nbsp;                          | &nbsp;
-![][super-rod]<br>Supercaña<br>Lv. 50        | ![][130]<br>[Gyarados]<br>60% | ![][117]<br>[Seadra]<br>30%    | ![][148]<br>[Dragonair]<br>10% | &nbsp;                        | &nbsp;                          | &nbsp;
-![][honey]<br>Árbol de miel<br>Lv. 37           | ![][397]<br>[Staravia]<br>30% | ![][017]<br>[Pidgeotto]<br>20% | ![][164]<br>[Noctowl]<br>20%   | ![][277]<br>[Swellow]<br>20%  | ![][083]<br>[Farfetch'd]<br>10% | &nbsp;
+![][poke-radar]<br>Pokéradar<br>Nv. 34 - 38 | ![][334]<br>[Altaria]<br>22%  | &nbsp;                         | &nbsp;                         | &nbsp;                        | &nbsp;                          | &nbsp;
+🌊<br>Surf<br>Nv. 20 - 40                     | ![][054]<br>[Psyduck]<br>90%  | ![][055]<br>[Golduck]<br>10%   | &nbsp;                         | &nbsp;                        | &nbsp;                          | &nbsp;
+![][old-rod]<br>Caña Vieja<br>Nv. 10            | ![][129]<br>[Magikarp]<br>60% | ![][116]<br>[Horsea]<br>30%    | ![][147]<br>[Dratini]<br>10%   | &nbsp;                        | &nbsp;                          | &nbsp;
+![][good-rod]<br>Caña Buena<br>Nv. 25          | ![][129]<br>[Magikarp]<br>60% | ![][116]<br>[Horsea]<br>30%    | ![][147]<br>[Dratini]<br>10%   | &nbsp;                        | &nbsp;                          | &nbsp;
+![][super-rod]<br>Supercaña<br>Nv. 50        | ![][130]<br>[Gyarados]<br>60% | ![][117]<br>[Seadra]<br>30%    | ![][148]<br>[Dragonair]<br>10% | &nbsp;                        | &nbsp;                          | &nbsp;
+![][honey]<br>Árbol de miel<br>Nv. 37           | ![][397]<br>[Staravia]<br>30% | ![][017]<br>[Pidgeotto]<br>20% | ![][164]<br>[Noctowl]<br>20%   | ![][277]<br>[Swellow]<br>20%  | ![][083]<br>[Farfetch'd]<br>10% | &nbsp;
 
 [Pidgeotto]: ../../pokemons/017/
 [Fearow]: ../../pokemons/022/

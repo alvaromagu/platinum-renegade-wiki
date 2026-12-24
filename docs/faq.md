@@ -32,7 +32,7 @@
 - Sustituye la ROM antigua por la nueva.
 - Arranca la ROM nueva en el emulador y tu partida debería estar ahí.
 
-- Si actualizas desde la v1.0.0, v1.0.1, v1.0.2 o v1.0.3 conservando la partida, tienes que hablar con el PNJ de cualquier Centro Pokémon de Jubilife, Eterna, Hearthome o Veilstone para que todo quede en su sitio.
+- Si actualizas desde la v1.0.0, v1.0.1, v1.0.2 o v1.0.3 conservando la partida, tienes que hablar con el PNJ de cualquier Centro Pokémon de Jubileo, Vetusta, Corazón o Rocavelo para que todo quede en su sitio.
 
 ## ¿Puedo randomizar Renegade Platinum? {: #can-i-randomise-renegade-platinum }
 
@@ -41,9 +41,9 @@
 - Es imposible añadir soporte.
 - Sí puedes hacerlo a mano trasplantando archivos desde un Platino randomizado. Consulta [Cómo randomizar](how_to_randomize.md).
 
-## ¿La mayor probabilidad de variocolor afecta a la hierba brillante del Poké Radar? {: #does-the-boost-to-the-shiny-rate-affect-the-poke-radar-shiny-patches }
+## ¿La mayor probabilidad de variocolor afecta a la hierba brillante del Pokéradar? {: #does-the-boost-to-the-shiny-rate-affect-the-poke-radar-shiny-patches }
 
-- No, el Poké Radar usa su propio generador aleatorio y este cambio no le afecta.
+- No, el Pokéradar usa su propio generador aleatorio y este cambio no le afecta.
 
 ## ¿Puedo conseguir <nombre del Pokémon> variocolor? {: #can-i-get-pokemon-name-here-as-a-shiny }
 
@@ -56,13 +56,13 @@
 - Es inofensivo y desaparece al refrescarse la pantalla.
 - También pasa en el Platino original.
 
-## He terminado los eventos Galaxia de Eterna City y estoy atascado. ¿Qué hago? {: #i-finished-the-galactic-events-in-eterna-city-and-am-now-stuck-what-do-i-do }
+## He terminado los eventos Galaxia de Ciudad Vetusta y estoy atascado. ¿Qué hago? {: #i-finished-the-galactic-events-in-eterna-city-and-am-now-stuck-what-do-i-do }
 
-- Ve a la tienda de bicis de Eterna City y habla con el dueño. Después podrás pasar de la Ruta 206.
+- Ve a la tienda de bicis de Ciudad Vetusta y habla con el dueño. Después podrás pasar de la Ruta 206.
 
-## ¿Por qué no puedo entrar en Canalave City? ¿Adónde tengo que ir? {: #why-cant-i-get-into-canalave-city-where-am-i-meant-to-go }
+## ¿Por qué no puedo entrar en Ciudad Canal? ¿Adónde tengo que ir? {: #why-cant-i-get-into-canalave-city-where-am-i-meant-to-go }
 
-- Ahora hay que visitar el Parque Compi antes de entrar en Canalave City.
+- Ahora hay que visitar el Parque Compi antes de entrar en Ciudad Canal.
 - Habla con todos los PNJ del Parque Compi. Buscas un objeto concreto para pasar al guardia que te bloquea.
 
 ## ¿Dónde encuentro la ROM base? {: #where-can-i-find-the-rom-base-for-renegade-platinum }

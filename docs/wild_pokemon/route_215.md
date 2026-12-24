@@ -1,19 +1,19 @@
 # Ruta 215 {: #route-215 }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_215/).
 
 
-Area                                         | Pokémon                     | &nbsp;                        | &nbsp;                         | &nbsp;                       | &nbsp;                         | &nbsp;
+Zona                                         | Pokémon                     | &nbsp;                        | &nbsp;                         | &nbsp;                       | &nbsp;                         | &nbsp;
 ---                                          | ---                         | ---                           | ---                            | ---                          | ---                            | ---
-🌅<br>Mañana<br>Lv. 27 - 30                  | ![][183]<br>[Marill]<br>25% | ![][096]<br>[Drowzee]<br>20%  | ![][108]<br>[Lickitung]<br>15% | ![][064]<br>[Kadabra]<br>15% | ![][262]<br>[Mightyena]<br>10% | ![][264]<br>[Linoone]<br>10%
+🌅<br>Mañana<br>Nv. 27 - 30                  | ![][183]<br>[Marill]<br>25% | ![][096]<br>[Drowzee]<br>20%  | ![][108]<br>[Lickitung]<br>15% | ![][064]<br>[Kadabra]<br>15% | ![][262]<br>[Mightyena]<br>10% | ![][264]<br>[Linoone]<br>10%
 &nbsp;                                       | ![][097]<br>[Hypno]<br>5%   | &nbsp;                        | &nbsp;                         | &nbsp;                       | &nbsp;                         | &nbsp;
-🌞<br>Día<br>Lv. 27 - 30                      | ![][183]<br>[Marill]<br>25% | ![][096]<br>[Drowzee]<br>20%  | ![][108]<br>[Lickitung]<br>15% | ![][064]<br>[Kadabra]<br>15% | ![][262]<br>[Mightyena]<br>10% | ![][264]<br>[Linoone]<br>10%
+🌞<br>Día<br>Nv. 27 - 30                      | ![][183]<br>[Marill]<br>25% | ![][096]<br>[Drowzee]<br>20%  | ![][108]<br>[Lickitung]<br>15% | ![][064]<br>[Kadabra]<br>15% | ![][262]<br>[Mightyena]<br>10% | ![][264]<br>[Linoone]<br>10%
 &nbsp;                                       | ![][097]<br>[Hypno]<br>5%   | &nbsp;                        | &nbsp;                         | &nbsp;                       | &nbsp;                         | &nbsp;
-🌙<br>Noche<br>Lv. 27 - 30                    | ![][183]<br>[Marill]<br>25% | ![][096]<br>[Drowzee]<br>20%  | ![][108]<br>[Lickitung]<br>15% | ![][064]<br>[Kadabra]<br>15% | ![][262]<br>[Mightyena]<br>10% | ![][264]<br>[Linoone]<br>10%
+🌙<br>Noche<br>Nv. 27 - 30                    | ![][183]<br>[Marill]<br>25% | ![][096]<br>[Drowzee]<br>20%  | ![][108]<br>[Lickitung]<br>15% | ![][064]<br>[Kadabra]<br>15% | ![][262]<br>[Mightyena]<br>10% | ![][264]<br>[Linoone]<br>10%
 &nbsp;                                       | ![][097]<br>[Hypno]<br>5%   | &nbsp;                        | &nbsp;                         | &nbsp;                       | &nbsp;                         | &nbsp;
-![][poke-radar]<br>Poké Radar<br>Lv. 27 - 30 | ![][359]<br>[Absol]<br>22%  | &nbsp;                        | &nbsp;                         | &nbsp;                       | &nbsp;                         | &nbsp;
-![][honey]<br>Árbol de miel<br>Lv. 28           | ![][190]<br>[Aipom]<br>30%  | ![][288]<br>[Vigoroth]<br>20% | ![][011]<br>[Metapod]<br>20%   | ![][014]<br>[Kakuna]<br>20%  | ![][446]<br>[Munchlax]<br>10%  | &nbsp;
+![][poke-radar]<br>Pokéradar<br>Nv. 27 - 30 | ![][359]<br>[Absol]<br>22%  | &nbsp;                        | &nbsp;                         | &nbsp;                       | &nbsp;                         | &nbsp;
+![][honey]<br>Árbol de miel<br>Nv. 28           | ![][190]<br>[Aipom]<br>30%  | ![][288]<br>[Vigoroth]<br>20% | ![][011]<br>[Metapod]<br>20%   | ![][014]<br>[Kakuna]<br>20%  | ![][446]<br>[Munchlax]<br>10%  | &nbsp;
 
 [Metapod]: ../../pokemons/011/
 [Kakuna]: ../../pokemons/014/

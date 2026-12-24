@@ -1,14 +1,14 @@
-# Ruta 211 ~ West {: #route-211-west }
+# Ruta 211 ~ oeste {: #route-211-west }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_211__west/).
 
-Area                                         | Pokémon                       | &nbsp;                      | &nbsp;                      | &nbsp;                         | &nbsp;                    | &nbsp;
+Zona                                         | Pokémon                       | &nbsp;                      | &nbsp;                      | &nbsp;                         | &nbsp;                    | &nbsp;
 ---                                          | ---                           | ---                         | ---                         | ---                            | ---                       | ---
-🌅<br>Mañana<br>Lv. 16 - 18                  | ![][307]<br>[Meditite]<br>30% | ![][066]<br>[Machop]<br>20% | ![][333]<br>[Swablu]<br>20% | ![][216]<br>[Teddiursa]<br>10% | ![][177]<br>[Natu]<br>10% | ![][433]<br>[Chingling]<br>10%
-🌞<br>Día<br>Lv. 16 - 18                      | ![][307]<br>[Meditite]<br>30% | ![][066]<br>[Machop]<br>20% | ![][333]<br>[Swablu]<br>20% | ![][216]<br>[Teddiursa]<br>10% | ![][177]<br>[Natu]<br>10% | ![][433]<br>[Chingling]<br>10%
-🌙<br>Noche<br>Lv. 16 - 18                    | ![][307]<br>[Meditite]<br>30% | ![][066]<br>[Machop]<br>20% | ![][333]<br>[Swablu]<br>20% | ![][216]<br>[Teddiursa]<br>10% | ![][177]<br>[Natu]<br>10% | ![][433]<br>[Chingling]<br>10%
-![][poke-radar]<br>Poké Radar<br>Lv. 16 - 18 | ![][236]<br>[Tyrogue]<br>22%  | &nbsp;                      | &nbsp;                      | &nbsp;                         | &nbsp;                    | &nbsp;
+🌅<br>Mañana<br>Nv. 16 - 18                  | ![][307]<br>[Meditite]<br>30% | ![][066]<br>[Machop]<br>20% | ![][333]<br>[Swablu]<br>20% | ![][216]<br>[Teddiursa]<br>10% | ![][177]<br>[Natu]<br>10% | ![][433]<br>[Chingling]<br>10%
+🌞<br>Día<br>Nv. 16 - 18                      | ![][307]<br>[Meditite]<br>30% | ![][066]<br>[Machop]<br>20% | ![][333]<br>[Swablu]<br>20% | ![][216]<br>[Teddiursa]<br>10% | ![][177]<br>[Natu]<br>10% | ![][433]<br>[Chingling]<br>10%
+🌙<br>Noche<br>Nv. 16 - 18                    | ![][307]<br>[Meditite]<br>30% | ![][066]<br>[Machop]<br>20% | ![][333]<br>[Swablu]<br>20% | ![][216]<br>[Teddiursa]<br>10% | ![][177]<br>[Natu]<br>10% | ![][433]<br>[Chingling]<br>10%
+![][poke-radar]<br>Pokéradar<br>Nv. 16 - 18 | ![][236]<br>[Tyrogue]<br>22%  | &nbsp;                      | &nbsp;                      | &nbsp;                         | &nbsp;                    | &nbsp;
 
 [Machop]: ../../pokemons/066/
 [Natu]: ../../pokemons/177/

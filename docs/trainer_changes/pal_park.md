@@ -2,18 +2,18 @@
 
 Entrenador                              | 1                               | 2                                | 3                                | 4                                 | 5                                 | 6
 ---                                  | ---                             | ---                              | ---                              | ---                               | ---                               | ---
-[Castle Valet Darach]<br>![][darach] | ![][475]<br>[Gallade]<br>Lv. 48 | ![][395]<br>[Empoleon]<br>Lv. 48 | ![][065]<br>[Alakazam]<br>Lv. 48 | ![][376]<br>[Metagross]<br>Lv. 48 | ![][398]<br>[Staraptor]<br>Lv. 48 | ![][244]<br>[Entei]<br>Lv. 48
+[Mayordomo Darach]<br>![][darach] | ![][475]<br>[Gallade]<br>Nv. 48 | ![][395]<br>[Empoleon]<br>Nv. 48 | ![][065]<br>[Alakazam]<br>Nv. 48 | ![][376]<br>[Metagross]<br>Nv. 48 | ![][398]<br>[Staraptor]<br>Nv. 48 | ![][244]<br>[Entei]<br>Nv. 48
 
-## Castle Valet Darach
+## Mayordomo Darach {: #castle-valet-darach }
 
 ![][darach]                       | Objeto                              | Naturaleza | Habilidad        | Movimientos
 ---                               | ---                               | ---    | ---            | ---
-![][475]<br>[Gallade]<br>Lv. 48   | ![][scope-lens]<br>Scope Lens     | ?      | Steadfast      | <ul><li>Psycho Cut</li><li>Night Slash</li><li>Close Combat</li><li>Leaf Blade</li></ul>
-![][395]<br>[Empoleon]<br>Lv. 48  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Torrent        | <ul><li>Hydro Pump</li><li>Flash Cannon</li><li>Ice Beam</li><li>Aqua Jet</li></ul>
-![][065]<br>[Alakazam]<br>Lv. 48  | ![][expert-belt]<br>Expert Belt   | ?      | Magic Guard    | <ul><li>Psychic</li><li>Dazzling Gleam</li><li>Focus Blast</li><li>Energy Ball</li></ul>
-![][376]<br>[Metagross]<br>Lv. 48 | ![][life-orb]<br>Life Orb         | ?      | Iron Fist [^1] | <ul><li>Meteor Mash</li><li>Zen Headbutt</li><li>Earthquake</li><li>Hammer Arm</li></ul>
-![][398]<br>[Staraptor]<br>Lv. 48 | ![][kings-rock]<br>King's Rock    | ?      | Reckless       | <ul><li>Return</li><li>Brave Bird</li><li>Close Combat</li><li>Roost</li></ul>
-![][244]<br>[Entei]<br>Lv. 48     | ![][shuca-berry]<br>Shuca Berry   | ?      | Pressure       | <ul><li>Sacred Fire</li><li>Stone Edge</li><li>Extreme Speed</li><li>Iron Head</li></ul>
+![][475]<br>[Gallade]<br>Nv. 48   | ![][scope-lens]<br>Periscopio     | ?      | Impasible      | <ul><li>Psicocorte</li><li>Tajo Umbrío</li><li>A Bocajarro</li><li>Hoja Aguda</li></ul>
+![][395]<br>[Empoleon]<br>Nv. 48  | ![][sitrus-berry]<br>Baya Zidra | ?      | Torrente        | <ul><li>Hidrobomba</li><li>Cañón Resplandor</li><li>Rayo Hielo</li><li>Acua Jet</li></ul>
+![][065]<br>[Alakazam]<br>Nv. 48  | ![][expert-belt]<br>Cinta Experto   | ?      | Muro Mágico    | <ul><li>Psíquico</li><li>Brillo Mágico</li><li>Onda Certera</li><li>Energibola</li></ul>
+![][376]<br>[Metagross]<br>Nv. 48 | ![][life-orb]<br>Vidasfera         | ?      | Puño Férreo [^1] | <ul><li>Puño Meteoro</li><li>Cabezazo Zen</li><li>Terremoto</li><li>Machada</li></ul>
+![][398]<br>[Staraptor]<br>Nv. 48 | ![][kings-rock]<br>Roca del Rey    | ?      | Audaz       | <ul><li>Retribución</li><li>Pájaro Osado</li><li>A Bocajarro</li><li>Respiro</li></ul>
+![][244]<br>[Entei]<br>Nv. 48     | ![][shuca-berry]<br>Baya Acardo   | ?      | Presión       | <ul><li>Fuego Sagrado</li><li>Roca Afilada</li><li>Velocidad Extrema</li><li>Cabeza de Hierro</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -21,8 +21,8 @@ Entrenador                              | 1                               | 2   
 
 --8<-- "includes/natures.md"
 
-[^1]: Only in Complete version
-[Castle Valet Darach]: #castle-valet-darach
+[^1]: Solo en la versión Complete
+[Mayordomo Darach]: #castle-valet-darach
 [Alakazam]: ../../pokemons/065/
 [Entei]: ../../pokemons/244/
 [Metagross]: ../../pokemons/376/

@@ -1,25 +1,25 @@
-# Snowpoint Gym
+# Gimnasio de Ciudad Puntaneva {: #snowpoint-gym }
 
 Entrenador                          | 1                                 | 2                                 | 3                                 | 4                               | 5                                 | 6
 ---                              | ---                               | ---                               | ---                               | ---                             | ---                               | ---
-Ace Trainer Anton                | ![][361]<br>[Snorunt]<br>Lv. 51   | ![][362]<br>[Glalie]<br>Lv. 54    | ![][362]<br>[Glalie]<br>Lv. 54    | &nbsp;                          | &nbsp;                            | &nbsp;
-Ace Trainer Savannah             | ![][086]<br>[Seel]<br>Lv. 51      | ![][124]<br>[Jynx]<br>Lv. 54      | ![][087]<br>[Dewgong]<br>Lv. 54   | &nbsp;                          | &nbsp;                            | &nbsp;
-Ace Trainer Alicia               | ![][363]<br>[Spheal]<br>Lv. 51    | ![][364]<br>[Sealeo]<br>Lv. 53    | ![][365]<br>[Walrein]<br>Lv. 55   | &nbsp;                          | &nbsp;                            | &nbsp;
-Ace Trainer Isaiah               | ![][460]<br>[Abomasnow]<br>Lv. 54 | ![][225]<br>[Delibird]<br>Lv. 54  | &nbsp;                            | &nbsp;                          | &nbsp;                            | &nbsp;
-Ace Trainer Brenna               | ![][087]<br>[Dewgong]<br>Lv. 53   | ![][091]<br>[Cloyster]<br>Lv. 53  | ![][131]<br>[Lapras]<br>Lv. 53    | &nbsp;                          | &nbsp;                            | &nbsp;
-Ace Trainer Sergio               | ![][220]<br>[Swinub]<br>Lv. 51    | ![][221]<br>[Piloswine]<br>Lv. 53 | ![][473]<br>[Mamoswine]<br>Lv. 55 | &nbsp;                          | &nbsp;                            | &nbsp;
-[Leader Candice]<br>![][candice] | ![][460]<br>[Abomasnow]<br>Lv. 55 | ![][461]<br>[Weavile]<br>Lv. 55   | ![][471]<br>[Glaceon]<br>Lv. 55   | ![][365]<br>[Walrein]<br>Lv. 55 | ![][473]<br>[Mamoswine]<br>Lv. 55 | ![][478]<br>[Froslass]<br>Lv. 56
+Entrenador guay Anton                | ![][361]<br>[Snorunt]<br>Nv. 51   | ![][362]<br>[Glalie]<br>Nv. 54    | ![][362]<br>[Glalie]<br>Nv. 54    | &nbsp;                          | &nbsp;                            | &nbsp;
+Entrenador guay Savannah             | ![][086]<br>[Seel]<br>Nv. 51      | ![][124]<br>[Jynx]<br>Nv. 54      | ![][087]<br>[Dewgong]<br>Nv. 54   | &nbsp;                          | &nbsp;                            | &nbsp;
+Entrenador guay Alicia               | ![][363]<br>[Spheal]<br>Nv. 51    | ![][364]<br>[Sealeo]<br>Nv. 53    | ![][365]<br>[Walrein]<br>Nv. 55   | &nbsp;                          | &nbsp;                            | &nbsp;
+Entrenador guay Isaiah               | ![][460]<br>[Abomasnow]<br>Nv. 54 | ![][225]<br>[Delibird]<br>Nv. 54  | &nbsp;                            | &nbsp;                          | &nbsp;                            | &nbsp;
+Entrenador guay Brenna               | ![][087]<br>[Dewgong]<br>Nv. 53   | ![][091]<br>[Cloyster]<br>Nv. 53  | ![][131]<br>[Lapras]<br>Nv. 53    | &nbsp;                          | &nbsp;                            | &nbsp;
+Entrenador guay Sergio               | ![][220]<br>[Swinub]<br>Nv. 51    | ![][221]<br>[Piloswine]<br>Nv. 53 | ![][473]<br>[Mamoswine]<br>Nv. 55 | &nbsp;                          | &nbsp;                            | &nbsp;
+[Líder Inverna]<br>![][candice] | ![][460]<br>[Abomasnow]<br>Nv. 55 | ![][461]<br>[Weavile]<br>Nv. 55   | ![][471]<br>[Glaceon]<br>Nv. 55   | ![][365]<br>[Walrein]<br>Nv. 55 | ![][473]<br>[Mamoswine]<br>Nv. 55 | ![][478]<br>[Froslass]<br>Nv. 56
 
-## Líder Candice {: #leader-candice }
+## Líder Inverna {: #leader-candice }
 
 ![][candice]                      | Objeto                                | Naturaleza  | Habilidad         | Movimientos
 ---                               | ---                                 | ---     | ---             | ---
-![][460]<br>[Abomasnow]<br>Lv. 55 | ![][expert-belt]<br>Expert Belt     | Brave   | Snow Warning    | <ul><li>Wood Hammer</li><li>Earthquake</li><li>Blizzard</li><li>Ice Shard</li></ul>
-![][461]<br>[Weavile]<br>Lv. 55   | ![][focus-sash]<br>Focus Sash       | Naughty | Technician [^1] | <ul><li>Crunch</li><li>Icicle Crash</li><li>Aerial Ace</li><li>Swords Dance</li></ul>
-![][471]<br>[Glaceon]<br>Lv. 55   | ![][bright-powder]<br>Bright Powder | Bold    | Snow Cloak      | <ul><li>Blizzard</li><li>Shadow Ball</li><li>Earth Power</li><li>Double Team</li></ul>
-![][365]<br>[Walrein]<br>Lv. 55   | ![][chople-berry]<br>Chople Berry   | Quiet   | Thick Fat       | <ul><li>Blizzard</li><li>Surf</li><li>Yawn</li><li>Aqua Ring</li></ul>
-![][473]<br>[Mamoswine]<br>Lv. 55 | ![][passho-berry]<br>Passho Berry   | Naive   | Thick Fat       | <ul><li>Earthquake</li><li>Avalanche</li><li>Stone Edge</li><li>Ice Shard</li></ul>
-![][478]<br>[Froslass]<br>Lv. 56  | ![][life-orb]<br>Life Orb           | Modest  | Levitate [^1]   | <ul><li>Blizzard</li><li>Shadow Ball</li><li>Thunderbolt</li><li>Attract</li></ul>
+![][460]<br>[Abomasnow]<br>Nv. 55 | ![][expert-belt]<br>Cinta Experto     | Audaz   | Nevada    | <ul><li>Mazazo</li><li>Terremoto</li><li>Ventisca</li><li>Esquirla Helada</li></ul>
+![][461]<br>[Weavile]<br>Nv. 55   | ![][focus-sash]<br>Banda Aguante       | Pícara | Experto [^1] | <ul><li>Triturar</li><li>Chuzos</li><li>Golpe Aéreo</li><li>Danza Espada</li></ul>
+![][471]<br>[Glaceon]<br>Nv. 55   | ![][bright-powder]<br>Polvo Brillo | Osada    | Manto Níveo      | <ul><li>Ventisca</li><li>Bola Sombra</li><li>Tierra Viva</li><li>Doble Equipo</li></ul>
+![][365]<br>[Walrein]<br>Nv. 55   | ![][chople-berry]<br>Baya Pomaro   | Mansa   | Sebo       | <ul><li>Ventisca</li><li>Surf</li><li>Bostezo</li><li>Acua Aro</li></ul>
+![][473]<br>[Mamoswine]<br>Nv. 55 | ![][passho-berry]<br>Baya Pasio   | Ingenua   | Sebo       | <ul><li>Terremoto</li><li>Alud</li><li>Roca Afilada</li><li>Esquirla Helada</li></ul>
+![][478]<br>[Froslass]<br>Nv. 56  | ![][life-orb]<br>Vidasfera           | Modesta  | Levitación [^1]   | <ul><li>Ventisca</li><li>Bola Sombra</li><li>Rayo</li><li>Atracción</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -27,8 +27,8 @@ Ace Trainer Sergio               | ![][220]<br>[Swinub]<br>Lv. 51    | ![][221]<
 
 --8<-- "includes/natures.md"
 
-[^1]: Only in Complete version
-[Leader Candice]: #leader-candice
+[^1]: Solo en la versión Complete
+[Líder Inverna]: #leader-candice
 [Seel]: ../../pokemons/086/
 [Dewgong]: ../../pokemons/087/
 [Cloyster]: ../../pokemons/091/

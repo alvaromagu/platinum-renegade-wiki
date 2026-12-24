@@ -1,16 +1,16 @@
 # Ruta 207 {: #route-207 }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_207/).
 
 
-Area                                        | Pokémon                       | &nbsp;                       | &nbsp;                       | &nbsp;                      | &nbsp;
+Zona                                        | Pokémon                       | &nbsp;                       | &nbsp;                       | &nbsp;                      | &nbsp;
 ---                                         | ---                           | ---                          | ---                          | ---                         | ---
-🌅<br>Mañana<br>Lv. 9 - 10                  | ![][066]<br>[Machop]<br>30%   | ![][111]<br>[Rhyhorn]<br>20% | ![][077]<br>[Ponyta]<br>20%  | ![][231]<br>[Phanpy]<br>20% | ![][246]<br>[Larvitar]<br>10%
-🌞<br>Día<br>Lv. 9 - 10                      | ![][066]<br>[Machop]<br>30%   | ![][111]<br>[Rhyhorn]<br>20% | ![][077]<br>[Ponyta]<br>20%  | ![][231]<br>[Phanpy]<br>20% | ![][246]<br>[Larvitar]<br>10%
-🌙<br>Noche<br>Lv. 9 - 10                    | ![][066]<br>[Machop]<br>30%   | ![][111]<br>[Rhyhorn]<br>20% | ![][077]<br>[Ponyta]<br>20%  | ![][231]<br>[Phanpy]<br>20% | ![][246]<br>[Larvitar]<br>10%
-![][poke-radar]<br>Poké Radar<br>Lv. 9 - 10 | ![][234]<br>[Stantler]<br>22% | &nbsp;                       | &nbsp;                       | &nbsp;                      | &nbsp;
-![][honey]<br>Árbol de miel<br>Lv. 21          | ![][190]<br>[Aipom]<br>30%    | ![][287]<br>[Slakoth]<br>20% | ![][011]<br>[Metapod]<br>20% | ![][014]<br>[Kakuna]<br>20% | ![][446]<br>[Munchlax]<br>10%
+🌅<br>Mañana<br>Nv. 9 - 10                  | ![][066]<br>[Machop]<br>30%   | ![][111]<br>[Rhyhorn]<br>20% | ![][077]<br>[Ponyta]<br>20%  | ![][231]<br>[Phanpy]<br>20% | ![][246]<br>[Larvitar]<br>10%
+🌞<br>Día<br>Nv. 9 - 10                      | ![][066]<br>[Machop]<br>30%   | ![][111]<br>[Rhyhorn]<br>20% | ![][077]<br>[Ponyta]<br>20%  | ![][231]<br>[Phanpy]<br>20% | ![][246]<br>[Larvitar]<br>10%
+🌙<br>Noche<br>Nv. 9 - 10                    | ![][066]<br>[Machop]<br>30%   | ![][111]<br>[Rhyhorn]<br>20% | ![][077]<br>[Ponyta]<br>20%  | ![][231]<br>[Phanpy]<br>20% | ![][246]<br>[Larvitar]<br>10%
+![][poke-radar]<br>Pokéradar<br>Nv. 9 - 10 | ![][234]<br>[Stantler]<br>22% | &nbsp;                       | &nbsp;                       | &nbsp;                      | &nbsp;
+![][honey]<br>Árbol de miel<br>Nv. 21          | ![][190]<br>[Aipom]<br>30%    | ![][287]<br>[Slakoth]<br>20% | ![][011]<br>[Metapod]<br>20% | ![][014]<br>[Kakuna]<br>20% | ![][446]<br>[Munchlax]<br>10%
 
 [Metapod]: ../../pokemons/011/
 [Kakuna]: ../../pokemons/014/

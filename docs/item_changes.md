@@ -6,25 +6,25 @@ Estos objetos tienen ahora la opción "Usar", como las piedras evolutivas. Mira 
 
 Objeto                | Nombre
 ---                 | ---
-![][kings-rock]     | King's Rock
-![][metal-coat]     | Metal Coat
+![][kings-rock]     | Roca del Rey
+![][metal-coat]     | Revest. Metálico
 ![][protector]      | Protector
-![][dragon-scale]   | Dragon Scale
-![][electirizer]    | Electirizer
-![][magmarizer]     | Magmarizer
+![][dragon-scale]   | Escama Dragón
+![][electirizer]    | Electrizador
+![][magmarizer]     | Magmatizador
 ![][up-grade]       | Up-Grade
-![][dubious-disc]   | Dubious Disc
-![][prism-scale]    | Prism Scale
-![][reaper-cloth]   | Reaper Cloth
-![][deep-sea-scale] | Deep Sea Tooth
-![][deep-sea-tooth] | Deep Sea Scale
+![][dubious-disc]   | Disco Extraño
+![][prism-scale]    | Escama Bella
+![][reaper-cloth]   | Tela Terrible
+![][deep-sea-scale] | Diente Marino
+![][deep-sea-tooth] | Escama Marina
 
 Se han ajustado los precios de estos objetos:
 
 Objeto                          | precio antiguo | precio nuevo
 ---                           | ---       | ---
 ![][poke-ball]<br>Poké Ball   | $200      | $50
-![][great-ball]<br>Great Ball | $600      | $150
+![][great-ball]<br>Super Ball | $600      | $150
 ![][ultra-ball]<br>Ultra Ball | $1200     | $300
 
 Estos objetos ahora cuestan cero y no se pueden vender:
@@ -37,12 +37,12 @@ Estas MT tienen movimientos nuevos (compatibilidad de Ultra Sun y Ultra Moon má
 
 TM   | Antes          | Ahora
 ---  | ---          | ---
-TM55 | Brine        | [Scald]
-TM57 | Charge Beam  | [Wild Charge]
-TM62 | Silver Wind  | Bug Buzz
-TM83 | Natural Gift | Hyper Voice
-TM85 | Dream Eater  | Dazzling Gleam
-TM88 | Pluck        | [Hurricane]
+MT55 | Salmuera        | [Escaldar]
+MT57 | Rayo Carga  | [Voltio Cruel]
+MT62 | Viento Plata  | Zumbido
+MT83 | Don Natural | Vozarrón
+MT85 | Comesueños  | Brillo Mágico
+MT88 | Picoteo        | [Vendaval]
 
 Además, al conseguir una MT tendrás 99 unidades.
 
@@ -53,295 +53,295 @@ Además, al conseguir una MT tendrás 99 unidades.
 
 Objeto                | Nombre           | Lugares
 ---                 | ---            | ---
-![][adamant-orb]    | Adamant Orb    | Mt. Coronet
-![][amulet-coin]    | Amulet Coin    | Amity Square
-![][big-root]       | Big Root       | Ruta 214
-![][black-belt]     | Black Belt     | Ruta 221
-![][black-flute]    | Black Flute    | Mt. Coronet
-![][black-glasses]  | Black Glasses  | Ruta 215, Celestic Town
-![][black-sludge]   | Black Sludge   | Gran Pantano
-![][blue-flute]     | Blue Flute     | Ruta 216
-![][blue-scarf]     | Blue Scarf     | Pastoria City
-![][bright-powder]  | Bright Powder  | Mt. Coronet
-![][charcoal]       | Charcoal       | Ruta 227, equipado en los regalos Charmander, Cyndaquil y Torchic
-![][choice-band]    | Choice Band    | Ruta 214
-![][choice-scarf]   | Choice Scarf   | Solaceon Ruins
-![][choice-specs]   | Choice Specs   | Celestic Town (de un PNJ por la mañana)
-![][cleanse-tag]    | Cleanse Tag    | Torre Perdida
-![][damp-rock]      | Damp Rock      | Ruta 220
-![][dawn-stone]     | Dawn Stone     | Eterna City (regalo del dueño de la tienda de bicis), Mt. Coronet, Ruta 212 (sur) (oculto), Ruta 225, Centro Comercial de Veilstone (a la venta)
-![][deep-sea-scale] | Deep Sea Scale | Floaroma Town, Premio del Casino de Veilstone (a la venta)
-![][deep-sea-tooth] | Deep Sea Tooth | Floaroma Town, Premio del Casino de Veilstone (a la venta)
-![][destiny-knot]   | Destiny Knot   | Ruta 205, Ruta 224
-![][dragon-fang]    | Dragon Fang    | Celestic Town
-![][dragon-scale]   | Dragon Scale   | Veilstone City (PNJ del Centro Pokémon), Victory Road, Snowpoint City (a la venta)
-![][dubious-disc]   | Dubious Disc   | Veilstone City, Snowpoint City (a la venta)
-![][dusk-stone]     | Dusk Stone     | Wayward Cave (oculto), Wayward Cave, Almacén Galaxia, Victory Road, Centro Comercial de Veilstone (a la venta)
-![][electirizer]    | Electirizer    | Hotel Grand Lake (Ruta 213), Snowpoint City (a la venta)
-![][everstone]      | Everstone      | Centro Comercial de Veilstone (a la venta)
-![][exp-share]      | Exp. Share     | Ruta 203
-![][expert-belt]    | Expert Belt    | Ravaged Path, Premio del Casino de Veilstone
-![][fire-stone]     | Fire Stone     | Oreburgh Mine, Ruta 211 (este), Fuego Ironworks, Solaceon Ruins (oculto), Stark Mountain (oculto), Centro Comercial de Veilstone (a la venta)
-![][flame-orb]      | Flame Orb      | Premio del Casino de Veilstone (a la venta)
-![][focus-band]     | Focus Band     | Wayward Cave
-![][focus-sash]     | Focus Sash     | Ruta 221, Premio del Casino de Veilstone (a la venta)
-![][full-incense]   | Full Incense   | Veilstone City
-![][green-scarf]    | Green Scarf    | Pastoria City
-![][grip-claw]      | Grip Claw      | Wayward Cave
-![][griseous-orb]   | Griseous Orb   | Mundo Distorsión
-![][hard-stone]     | Hard Stone     | Ruta 207
-![][heat-rock]      | Heat Rock      | Ruta 214
--                   | Ice Stone      | Oreburgh Mine, Ruta 216, Ruta 217 (Ice Rock), Snowpoint Temple, Centro Comercial de Veilstone (a la venta)
-![][icy-rock]       | Icy Rock       | Ruta 217
-![][iron-ball]      | Iron Ball      | Iron Island
-![][kings-rock]     | King's Rock    | Wayward Cave, Celestic Town (oculto), Premio del Casino de Veilstone (a la venta)
-![][lagging-tail]   | Lagging Tail   | Ruta 226
-![][lax-incense]    | Lax Incense    | Ruta 225
-![][leaf-stone]     | Leaf Stone     | Oreburgh Mine, Eterna Forest (Moss Rock), Floaroma Meadow, Gran Pantano (oculto), Ruta 225 (oculto), Centro Comercial de Veilstone (a la venta)
-![][leftovers]      | Leftovers      | Victory Road, Premio del Casino de Veilstone (a la venta)
-![][life-orb]       | Life Orb       | Ruta 210 (sur), Stark Mountain, Premio del Casino de Veilstone (a la venta)
-![][light-ball]     | Light Ball     | Floaroma Town
-![][light-clay]     | Light Clay     | Oreburgh Gate, Premio del Casino de Veilstone (a la venta)
-![][luck-incense]   | Luck Incense   | Ravaged Path
-![][lucky-egg]      | Lucky Egg      | Mansión Pokémon
-![][lucky-punch]    | Lucky Punch    | Floaroma Town
-![][lustrous-orb]   | Lustrous Orb   | Mt. Coronet
-![][macho-brace]    | Macho Brace    | Pastoria City
-![][magmarizer]     | Magmarizer     | Hotel Grand Lake (Ruta 213), Snowpoint City (a la venta)
-![][magnet]         | Magnet         | Valley Windworks
-![][mental-herb]    | Mental Herb    | Ruta 216, Premio del Casino de Veilstone (a la venta)
-![][metal-coat]     | Metal Coat     | Ruta 207, Iron Island, Premio del Casino de Veilstone (a la venta), Sunyshore City
-![][metal-powder]   | Metal Powder   | Floaroma Town
-![][metronome]      | Metronome      | Amity Square, Premio del Casino de Veilstone (a la venta)
-![][miracle-seed]   | Miracle Seed   | Ruta 204 (norte), Floaroma Meadow, equipado en los regalos Bulbasaur, Chikorita y Treecko
-![][moon-stone]     | Moon Stone     | Oreburgh Mine, Mt. Coronet (Ruta 211 entrance), Eterna City (oculto), Mt. Coronet (oculto), Centro Comercial de Veilstone (a la venta)
-![][muscle-band]    | Muscle Band    | Oreburgh Mine, Premio del Casino de Veilstone (a la venta)
-![][mystic-water]   | Mystic Water   | Pastoria City, equipado en los regalos Squirtle, Totodile y Mudkip
-![][never-melt-ice] | Never-Melt Ice | Snowpoint Temple, Intercambio por Spheal en Oreburgh
-![][odd-incense]    | Odd Incense    | Solaceon Ruins
-![][oval-stone]     | Oval Stone     | Oreburgh City, Torre Perdida, Centro Comercial de Veilstone (a la venta)
-![][pink-scarf]     | Pink Scarf     | Pastoria City
-![][poison-barb]    | Poison Barb    | Ruta 206, Intercambio por Skorupi en Floaroma
-![][power-anklet]   | Power Anklet   | Solaceon Town
-![][power-band]     | Power Band     | Solaceon Town
-![][power-belt]     | Power Belt     | Solaceon Town
-![][power-bracer]   | Power Bracer   | Solaceon Town
-![][power-herb]     | Power Herb     | Premio del Casino de Veilstone (a la venta)
-![][power-lens]     | Power Lens     | Solaceon Town
-![][power-weight]   | Power Weight   | Solaceon Town
-![][prism-scale]    | Prism Scale    | Mt. Coronet, Snowpoint City (a la venta)
-![][protector]      | Protector      | Iron Island, Ruta 228, Snowpoint City (a la venta)
-![][pure-incense]   | Pure Incense   | Ruta 221
-![][quick-claw]     | Quick Claw     | Jubilife City
-![][quick-powder]   | Quick Powder   | Floaroma Town
-![][razor-claw]     | Razor Claw     | Ruta 215, Veilstone Sede Galaxia, Ruta 224, Victory Road, Snowpoint City (a la venta)
-![][razor-fang]     | Razor Fang     | Ruta 215, Ruta 214 (oculto), Snowpoint City (a la venta)
-![][reaper-cloth]   | Reaper Cloth   | Torre Perdida, Acuity Lakefront, Ruta 229, Snowpoint City (a la venta)
-![][red-flute]      | Red Flute      | Ruta 211 (este)
-![][red-scarf]      | Red Scarf      | Pastoria City
-![][rock-incense]   | Rock Incense   | Fuego Ironworks
-![][rose-incense]   | Rose Incense   | Ruta 212
-![][scope-lens]     | Scope Lens     | Jubilife City, Fight Area
-![][sea-incense]    | Sea Incense    | Ruta 204
-![][sharp-beak]     | Sharp Beak     | Intercambio por Chatot en Eterna, Valor Lakefront
-![][shed-shell]     | Shed Shell     | Gran Pantano, Ruta 228
-![][shell-bell]     | Shell Bell     | Hearthome City
-![][shiny-stone]    | Shiny Stone    | Hearthome City, Iron Island, Ruta 210 (norte) (oculto), Centro Comercial de Veilstone (a la venta)
-![][silk-scarf]     | Silk Scarf     | Ruta 203
-![][silver-powder]  | Silver Powder  | Eterna Forest
-![][smoke-ball]     | Smoke Ball     | Ruta 210
-![][smooth-rock]    | Smooth Rock    | Iron Island
-![][soft-sand]      | Soft Sand      | Mt. Coronet
-![][soothe-bell]    | Soothe Bell    | Ruta 203, Mansión Pokémon
-![][soul-dew]       | Soul Dew       | Oreburgh City
-![][spell-tag]      | Spell Tag      | Old Chateau, Ruta 217
-![][stick]          | Stick          | Floaroma Town
-![][sticky-barb]    | Sticky Barb    | Centro Comercial de Veilstone
-![][sun-stone]      | Sun Stone      | Oreburgh Mine, Eterna City, Valor Lakefront (oculto), Mt. Coronet (oculto), Centro Comercial de Veilstone (a la venta)
-![][thick-club]     | Thick Club     | Floaroma Town
-![][thunder-stone]  | Thunder Stone  | Oreburgh Mine, Ruta 206, Solaceon Ruins (oculto), Sunyshore City, Ruta 229 (oculto), Centro Comercial de Veilstone (a la venta)
-![][toxic-orb]      | Toxic Orb      | Sede Galaxia, Premio del Casino de Veilstone (a la venta)
-![][twisted-spoon]  | Twisted Spoon  | Ruta 209
-![][up-grade]       | Up-Grade       | Hearthome City, Snowpoint City (a la venta)
-![][water-stone]    | Water Stone    | Oreburgh Mine, Ruta 205, Solaceon Ruins (oculto), Ruta 213, Ruta 230 (oculto), Centro Comercial de Veilstone (a la venta)
-![][wave-incense]   | Wave Incense   | Ruta 210 (norte)
-![][white-flute]    | White Flute    | Valor Lakefront
-![][white-herb]     | White Herb     | Floaroma Meadow, Premio del Casino de Veilstone (a la venta)
-![][wide-lens]      | Wide Lens      | Premio del Casino de Veilstone
-![][wise-glasses]   | Wise Glasses   | Eterna Galactic Building, Premio del Casino de Veilstone (a la venta), Celestic Town
-![][yellow-flute]   | Yellow Flute   | Ruta 210 (norte)
-![][yellow-scarf]   | Yellow Scarf   | Pastoria City
-![][zoom-lens]      | Zoom Lens      | Premio del Casino de Veilstone (a la venta)
+![][adamant-orb]    | Diamansfera    | Monte Corona
+![][amulet-coin]    | Moneda Amuleto    | Plaza Amistad
+![][big-root]       | Raíz Grande       | Ruta 214
+![][black-belt]     | Cinturón Negro     | Ruta 221
+![][black-flute]    | Flauta Negra    | Monte Corona
+![][black-glasses]  | Gafas de Sol  | Ruta 215, Pueblo Caelestis
+![][black-sludge]   | Lodo Negro   | Gran Pantano
+![][blue-flute]     | Flauta Azul     | Ruta 216
+![][blue-scarf]     | Pañuelo Azul     | Ciudad Pradera
+![][bright-powder]  | Polvo Brillo  | Monte Corona
+![][charcoal]       | Carbón       | Ruta 227, equipado en los regalos Charmander, Cyndaquil y Torchic
+![][choice-band]    | Cinta Elección    | Ruta 214
+![][choice-scarf]   | Pañuelo Elección   | Ruinas Sosiego
+![][choice-specs]   | Gafas Elección   | Pueblo Caelestis (de un PNJ por la mañana)
+![][cleanse-tag]    | Amuleto    | Torre Perdida
+![][damp-rock]      | Roca Lluvia      | Ruta 220
+![][dawn-stone]     | Piedra Alba     | Ciudad Vetusta (regalo del dueño de la tienda de bicis), Monte Corona, Ruta 212 (sur) (oculto), Ruta 225, Centro Comercial de Rocavelo (a la venta)
+![][deep-sea-scale] | Escama Marina | Pueblo Aromaflor, Premio del Casino de Rocavelo (a la venta)
+![][deep-sea-tooth] | Diente Marino | Pueblo Aromaflor, Premio del Casino de Rocavelo (a la venta)
+![][destiny-knot]   | Lazo Destino   | Ruta 205, Ruta 224
+![][dragon-fang]    | Colmillo de Dragón    | Pueblo Caelestis
+![][dragon-scale]   | Escama Dragón   | Ciudad Rocavelo (PNJ del Centro Pokémon), Calle Victoria, Ciudad Puntaneva (a la venta)
+![][dubious-disc]   | Disco Extraño   | Ciudad Rocavelo, Ciudad Puntaneva (a la venta)
+![][dusk-stone]     | Piedra Noche     | Cueva Extravío (oculto), Cueva Extravío, Almacén Galaxia, Calle Victoria, Centro Comercial de Rocavelo (a la venta)
+![][electirizer]    | Electrizador    | Hotel Grand Lake (Ruta 213), Ciudad Puntaneva (a la venta)
+![][everstone]      | Piedra Eterna      | Centro Comercial de Rocavelo (a la venta)
+![][exp-share]      | Repartir Exp     | Ruta 203
+![][expert-belt]    | Cinta Experto    | Senda Desolada, Premio del Casino de Rocavelo
+![][fire-stone]     | Piedra Fuego     | Mina Pirita, Ruta 211 (este), Ferrería Fuego, Ruinas Sosiego (oculto), Montaña Dura (oculto), Centro Comercial de Rocavelo (a la venta)
+![][flame-orb]      | Llamasfera      | Premio del Casino de Rocavelo (a la venta)
+![][focus-band]     | Cinta Aguante     | Cueva Extravío
+![][focus-sash]     | Banda Aguante     | Ruta 221, Premio del Casino de Rocavelo (a la venta)
+![][full-incense]   | Incienso Lento   | Ciudad Rocavelo
+![][green-scarf]    | Pañuelo Verde    | Ciudad Pradera
+![][grip-claw]      | Garra Garfio      | Cueva Extravío
+![][griseous-orb]   | Griseosfera   | Mundo Distorsión
+![][hard-stone]     | Piedra Dura     | Ruta 207
+![][heat-rock]      | Roca Calor      | Ruta 214
+-                   | Piedra Hielo      | Mina Pirita, Ruta 216, Ruta 217 (Ice Rock), Templo Puntaneva, Centro Comercial de Rocavelo (a la venta)
+![][icy-rock]       | Roca Helada       | Ruta 217
+![][iron-ball]      | Bola Férrea      | Isla Hierro
+![][kings-rock]     | Roca del Rey    | Cueva Extravío, Pueblo Caelestis (oculto), Premio del Casino de Rocavelo (a la venta)
+![][lagging-tail]   | Cola Plúmbea   | Ruta 226
+![][lax-incense]    | Incienso Suave    | Ruta 225
+![][leaf-stone]     | Piedra Hoja     | Mina Pirita, Bosque Vetusto (Moss Rock), Prado Aromaflor, Gran Pantano (oculto), Ruta 225 (oculto), Centro Comercial de Rocavelo (a la venta)
+![][leftovers]      | Restos      | Calle Victoria, Premio del Casino de Rocavelo (a la venta)
+![][life-orb]       | Vidasfera       | Ruta 210 (sur), Montaña Dura, Premio del Casino de Rocavelo (a la venta)
+![][light-ball]     | Bola Luminosa     | Pueblo Aromaflor
+![][light-clay]     | Refleluz     | Puerta Pirita, Premio del Casino de Rocavelo (a la venta)
+![][luck-incense]   | Incienso Duplo   | Senda Desolada
+![][lucky-egg]      | Huevo Suerte      | Mansión Pokémon
+![][lucky-punch]    | Puño Suerte    | Pueblo Aromaflor
+![][lustrous-orb]   | Lustresfera   | Monte Corona
+![][macho-brace]    | Brazal Firme    | Ciudad Pradera
+![][magmarizer]     | Magmatizador     | Hotel Grand Lake (Ruta 213), Ciudad Puntaneva (a la venta)
+![][magnet]         | Imán         | Valle Eólico
+![][mental-herb]    | Hierba Mental    | Ruta 216, Premio del Casino de Rocavelo (a la venta)
+![][metal-coat]     | Revest. Metálico     | Ruta 207, Isla Hierro, Premio del Casino de Rocavelo (a la venta), Ciudad Marina
+![][metal-powder]   | Polvo Metálico   | Pueblo Aromaflor
+![][metronome]      | Metrónomo      | Plaza Amistad, Premio del Casino de Rocavelo (a la venta)
+![][miracle-seed]   | Semilla Milagro   | Ruta 204 (norte), Prado Aromaflor, equipado en los regalos Bulbasaur, Chikorita y Treecko
+![][moon-stone]     | Piedra Lunar     | Mina Pirita, Monte Corona (Ruta 211 entrance), Ciudad Vetusta (oculto), Monte Corona (oculto), Centro Comercial de Rocavelo (a la venta)
+![][muscle-band]    | Cinta Fuerte    | Mina Pirita, Premio del Casino de Rocavelo (a la venta)
+![][mystic-water]   | Agua Mística   | Ciudad Pradera, equipado en los regalos Squirtle, Totodile y Mudkip
+![][never-melt-ice] | Hielo Perpetuo | Templo Puntaneva, Intercambio por Spheal en Pirita
+![][odd-incense]    | Incienso Raro    | Ruinas Sosiego
+![][oval-stone]     | Piedra Oval     | Ciudad Pirita, Torre Perdida, Centro Comercial de Rocavelo (a la venta)
+![][pink-scarf]     | Pañuelo Rosa     | Ciudad Pradera
+![][poison-barb]    | Flecha Venenosa    | Ruta 206, Intercambio por Skorupi en Aromaflor
+![][power-anklet]   | Franja Recia   | Pueblo Sosiego
+![][power-band]     | Banda Recia     | Pueblo Sosiego
+![][power-belt]     | Cinto Recio     | Pueblo Sosiego
+![][power-bracer]   | Brazal Recio   | Pueblo Sosiego
+![][power-herb]     | Hierba Única     | Premio del Casino de Rocavelo (a la venta)
+![][power-lens]     | Lente Recia     | Pueblo Sosiego
+![][power-weight]   | Pesa Recia   | Pueblo Sosiego
+![][prism-scale]    | Escama Bella    | Monte Corona, Ciudad Puntaneva (a la venta)
+![][protector]      | Protector      | Isla Hierro, Ruta 228, Ciudad Puntaneva (a la venta)
+![][pure-incense]   | Incienso Puro   | Ruta 221
+![][quick-claw]     | Garra Rápida     | Ciudad Jubileo
+![][quick-powder]   | Polvo Veloz   | Pueblo Aromaflor
+![][razor-claw]     | Garra Afilada     | Ruta 215, Rocavelo Sede Galaxia, Ruta 224, Calle Victoria, Ciudad Puntaneva (a la venta)
+![][razor-fang]     | Colmillo Agudo     | Ruta 215, Ruta 214 (oculto), Ciudad Puntaneva (a la venta)
+![][reaper-cloth]   | Tela Terrible   | Torre Perdida, Orilla Agudeza, Ruta 229, Ciudad Puntaneva (a la venta)
+![][red-flute]      | Flauta Roja      | Ruta 211 (este)
+![][red-scarf]      | Pañuelo Rojo      | Ciudad Pradera
+![][rock-incense]   | Incienso Roca   | Ferrería Fuego
+![][rose-incense]   | Incienso Floral   | Ruta 212
+![][scope-lens]     | Periscopio     | Ciudad Jubileo, Zona Combate
+![][sea-incense]    | Incienso Marino    | Ruta 204
+![][sharp-beak]     | Pico Afilado     | Intercambio por Chatot en Vetusta, Orilla Valor
+![][shed-shell]     | Muda Concha     | Gran Pantano, Ruta 228
+![][shell-bell]     | Cascabel Concha     | Ciudad Corazón
+![][shiny-stone]    | Piedra Día    | Ciudad Corazón, Isla Hierro, Ruta 210 (norte) (oculto), Centro Comercial de Rocavelo (a la venta)
+![][silk-scarf]     | Pañuelo de Seda     | Ruta 203
+![][silver-powder]  | Polvo Plata  | Bosque Vetusto
+![][smoke-ball]     | Bola de Humo     | Ruta 210
+![][smooth-rock]    | Roca Suave    | Isla Hierro
+![][soft-sand]      | Arena Fina      | Monte Corona
+![][soothe-bell]    | Cascabel Alivio    | Ruta 203, Mansión Pokémon
+![][soul-dew]       | Rocío Bondad       | Ciudad Pirita
+![][spell-tag]      | Hechizo      | Vieja Mansión, Ruta 217
+![][stick]          | Stick          | Pueblo Aromaflor
+![][sticky-barb]    | Toxiestrella    | Centro Comercial de Rocavelo
+![][sun-stone]      | Piedra Solar      | Mina Pirita, Ciudad Vetusta, Orilla Valor (oculto), Monte Corona (oculto), Centro Comercial de Rocavelo (a la venta)
+![][thick-club]     | Hueso Grueso     | Pueblo Aromaflor
+![][thunder-stone]  | Piedra Trueno  | Mina Pirita, Ruta 206, Ruinas Sosiego (oculto), Ciudad Marina, Ruta 229 (oculto), Centro Comercial de Rocavelo (a la venta)
+![][toxic-orb]      | Toxisfera      | Sede Galaxia, Premio del Casino de Rocavelo (a la venta)
+![][twisted-spoon]  | Cuchara Torcida  | Ruta 209
+![][up-grade]       | Up-Grade       | Ciudad Corazón, Ciudad Puntaneva (a la venta)
+![][water-stone]    | Piedra Agua    | Mina Pirita, Ruta 205, Ruinas Sosiego (oculto), Ruta 213, Ruta 230 (oculto), Centro Comercial de Rocavelo (a la venta)
+![][wave-incense]   | Incienso Acua   | Ruta 210 (norte)
+![][white-flute]    | Flauta Blanca    | Orilla Valor
+![][white-herb]     | Hierba Blanca     | Prado Aromaflor, Premio del Casino de Rocavelo (a la venta)
+![][wide-lens]      | Lupa      | Premio del Casino de Rocavelo
+![][wise-glasses]   | Gafas Especiales   | Edificio Galaxia de Ciudad Vetusta, Premio del Casino de Rocavelo (a la venta), Pueblo Caelestis
+![][yellow-flute]   | Flauta Amarilla   | Ruta 210 (norte)
+![][yellow-scarf]   | Pañuelo Amarillo   | Ciudad Pradera
+![][zoom-lens]      | Telescopio      | Premio del Casino de Rocavelo (a la venta)
 
 ## Ubicación de MT {: #tm-locations }
 
 TM   | Nombre           | Lugar                   | Obtención
 ---  | ---            | ---                        | ---
-TM01 | Focus Punch    | Oreburgh Gate              | Objeto en el suelo
-TM02 | Dragon Claw    | Mt. Coronet                | Objeto en el suelo
-TM03 | Water Pulse    | Ruta 218                  | Objeto en el suelo        [^1]
-TM04 | Calm Mind      | Solaceon Ruins             | Objeto en el suelo        [^1]
-TM05 | Roar           | Ruta 213                  | Objeto en el suelo
-TM06 | Toxic          | Ruta 212 (sur)          | Objeto en el suelo
-TM07 | Hail           | Ruta 217                  | Objeto en el suelo
-TM08 | Bulk Up        | Ruta 205 (sur)          | Objeto en el suelo        [^1]
-TM09 | Bullet Seed    | Ruta 204 (norte)          | Objeto en el suelo
-TM10 | Hidden Power   | Jubilife City              | Regalo de un PNJ         [^1]
-TM11 | Sunny Day      | Ruta 212 (norte)          | Objeto en el suelo
-TM12 | Taunt          | Ruta 211 (oeste)           | Objeto en el suelo
-TM13 | Ice Beam       | Ruta 216                  | Regalo de un PNJ         [^1]
-TM14 | Blizzard       | Lake Acuity                | Objeto en el suelo
-TM15 | Hyper Beam     | Sunyshore City             | Regalo de un PNJ         [^1]
-TM16 | Light Screen   | Eterna Galactic Building   | Objeto en el suelo        [^1]
-TM17 | Protect        | Gran Pantano                | Regalo de un PNJ         [^1]
-TM18 | Rain Dance     | Ruta 223                  | Objeto en el suelo
-TM19 | Giga Drain     | Ruta 209                  | Objeto en el suelo
-TM20 | Safeguard      | Ruta 212 (norte)          | Objeto en el suelo        [^1]
-TM21 | Frustration    | Sede Galaxia                | Objeto en el suelo
-TM22 | Solar Beam     | Ruta 210                  | Objeto en el suelo        [^1]
-TM23 | Iron Tail      | Iron Island                | Objeto en el suelo
-TM24 | Thunderbolt    | Valley Windworks           | Objeto en el suelo
-TM25 | Thunder        | Lake Valor                 | Objeto en el suelo
-TM26 | Earthquake     | Veilstone Centro Comercial | Regalo de Bertha      [^1]
-TM27 | Return         | Eterna Forest              | Regalo de Cheryl      [^1]
-TM28 | Dig            | Eterna City                | Regalo de un PNJ         [^1]
-TM29 | Psychic        | Solaceon Town              | Regalo de Lucian      [^1]
-TM30 | Shadow Ball    | Hearthome City             | Regalo de Fantina     [^1]
-TM31 | Brick Break    | Oreburgh Gate              | Objeto en el suelo
-TM32 | Double Team    | Wayward Cave               | Objeto en el suelo
-TM33 | Reflect        | Eterna Galactic Building   | Objeto en el suelo        [^1]
-TM34 | Shock Wave     | Valley Windworks           | Objeto en el suelo        [^1]
-TM35 | Flamethrower   | Fuego Ironworks            | Objeto en el suelo
-TM36 | Sludge Bomb    | Gran Pantano                | Objeto en el suelo        [^1]
-TM37 | Sandstorm      | Ruta 228                  | Objeto en el suelo
-TM38 | Fire Blast     | Lake Verity                | Objeto en el suelo
-TM39 | Rock Tomb      | Ravaged Path               | Objeto en el suelo
-TM40 | Aerial Ace     | Floaroma Town              | Regalo de un PNJ         [^1]
-TM41 | Torment        | Ruta 213                  | Objeto en el suelo        [^1]
-TM42 | Facade         | Jubilife City              | Regalo de un PNJ         [^1]
-TM43 | Secret Power   | Amity Square               | Objeto en el suelo
-TM44 | Rest           | Hearthome City             | Regalo de un PNJ         [^1]
-TM45 | Attract        | Amity Square               | Objeto en el suelo
-TM46 | Thief          | Eterna City                | Objeto en el suelo
-TM47 | Steel Wing     | Ruta 209                  | Objeto en el suelo
-TM48 | Skill Swap     | Canalave City              | Regalo de un PNJ
-TM49 | Snatch         | Almacén Galaxia         | Objeto en el suelo
-TM50 | Overheat       | Sunyshore City             | Regalo de Flint       [^1]
-TM51 | Roost          | Ruta 210 (sur)          | Regalo de un PNJ
-TM52 | Focus Blast    | Ruta 217                  | Regalo de Maylene     [^1]
-TM53 | Energy Ball    | Valor Lakefront            | Objeto en el suelo        [^1]
-TM54 | False Swipe    | Eterna City                | Regalo de un PNJ         [^1]
-TM55 | [Scald]        | Hearthome City             | Regalo de un PNJ         [^1]
-TM56 | Fling          | Ruta 222                  | Objeto en el suelo
-TM57 | [Wild Charge]  | Sunyshore Gym              | Regalo de Volkner
-TM58 | Endure         | Ruta 203                  | Objeto en el suelo        [^1]
-TM59 | Dragon Pulse   | Túnel del Ruinamaníaco              | Objeto en el suelo        [^1]
-TM60 | Drain Punch    | Veilstone Gym              | Regalo de Maylene
-TM61 | Will-O-Wisp    | Torre Perdida                 | Objeto en el suelo        [^1]
-TM62 | Bug Buzz       | Ruta 212 (sur)          | Objeto en el suelo
-TM63 | Embargo        | Veilstone City             | Regalo de un PNJ
-TM64 | Explosion      | Casino                | Regalo de un PNJ
-TM65 | [Shadow Claw]  | Old Chateau                | Objeto en el suelo        [^1]
-TM66 | Payback        | Ruta 215                  | Objeto en el suelo
-TM67 | Recycle        | Eterna City                | Regalo de un PNJ
-TM68 | Giga Impact    | Victory Road               | Objeto en el suelo        [^1]
-TM69 | Rock Polish    | Mt. Coronet                | Objeto en el suelo
-TM70 | Flash          | Oreburgh Gate              | Objeto en el suelo
-TM71 | Stone Edge     | Ravaged Path               | Objeto en el suelo        [^1]
-TM72 | Avalanche      | Snowpoint City             | Regalo de Candice
-TM73 | Thunder Wave   | Eterna Galactic Bldg       | Objeto en el suelo        [^1]
-TM74 | Gyro Ball      | Ruta 206                  | Objeto en el suelo        [^1]
-TM75 | Swords Dance   | Ruta 208                  | Objeto en el suelo        [^1]
-TM76 | Stealth Rock   | Oreburgh Gym               | Regalo de Roark
-TM77 | Psych Up       | Ruta 211                  | Regalo de un PNJ
-TM78 | Captivate      | Eterna Forest Outside      | Regalo de un PNJ
-TM79 | Dark Pulse     | Veilstone City             | Objeto en el suelo        [^1]
-TM80 | Rock Slide     | Eterna City                | [Regalo de un PNJ](## "Enseña un Aerodactyl a la científica de la casa del Señor del Subsuelo") [^1]
-TM81 | X-Scissor      | Ruta 208                  | Regalo de Aaron       [^1]
-TM82 | Sleep Talk     | Eterna Forest Outside      | Objeto en el suelo
-TM83 | Hyper Voice    | Ruta 215                  | Objeto en el suelo        [^1]
-TM84 | Poison Jab     | Ruta 212 (sur)          | Objeto en el suelo
-TM85 | Dazzling Gleam | Wayward Cave               | Regalo de Mira        [^1]
-TM86 | Grass Knot     | Eterna Gym                 | Regalo de Gardenia
-TM87 | Swagger        | Mansión Pokémon            | Regalo de un PNJ
-TM88 | [Hurricane]    | Ruta 210 (norte)          | Objeto en el suelo        [^1]
-TM89 | U-turn         | Canalave City              | Objeto en el suelo
-TM90 | Substitute     | Old Chateau                | Objeto en el suelo
-TM91 | Flash Cannon   | Canalave Gym               | Regalo de Byron
-TM92 | Trick Room     | Ruta 213                  | Regalo de un PNJ
-HM01 | [Cut]          | Eterna City                | Regalo de Cynthia
-HM02 | [Fly]          | Almacén Galaxia         | Objeto en el suelo
-HM03 | Surf           | Celestic Town              | Regalo de un PNJ
-HM04 | [Strength]     | Iron Island                | Regalo de Riley
-HM05 | Defog          | Solaceon Ruins             | Objeto en el suelo
-HM06 | [Rock Smash]   | Oreburgh Gate              | Regalo de un PNJ
-HM07 | Waterfall      | Pastoria Gym               | Regalo de Wake        [^1]
-HM08 | [Rock Climb]   | Snowpoint City             | Regalo de Candice     [^1]
+MT01 | Puño Certero    | Puerta Pirita              | Objeto en el suelo
+MT02 | Garra Dragón    | Monte Corona                | Objeto en el suelo
+MT03 | Hidropulso    | Ruta 218                  | Objeto en el suelo        [^1]
+MT04 | Paz Mental      | Ruinas Sosiego             | Objeto en el suelo        [^1]
+MT05 | Rugido           | Ruta 213                  | Objeto en el suelo
+MT06 | Tóxico          | Ruta 212 (sur)          | Objeto en el suelo
+MT07 | Granizo           | Ruta 217                  | Objeto en el suelo
+MT08 | Corpulencia        | Ruta 205 (sur)          | Objeto en el suelo        [^1]
+MT09 | Semilladora    | Ruta 204 (norte)          | Objeto en el suelo
+MT10 | Poder Oculto   | Ciudad Jubileo              | Regalo de un PNJ         [^1]
+MT11 | Día Soleado      | Ruta 212 (norte)          | Objeto en el suelo
+MT12 | Mofa          | Ruta 211 (oeste)           | Objeto en el suelo
+MT13 | Rayo Hielo       | Ruta 216                  | Regalo de un PNJ         [^1]
+MT14 | Ventisca       | Lago Agudeza                | Objeto en el suelo
+MT15 | Hiperrayo     | Ciudad Marina             | Regalo de un PNJ         [^1]
+MT16 | Pantalla de Luz   | Edificio Galaxia de Ciudad Vetusta   | Objeto en el suelo        [^1]
+MT17 | Protección        | Gran Pantano                | Regalo de un PNJ         [^1]
+MT18 | Danza Lluvia     | Ruta 223                  | Objeto en el suelo
+MT19 | Gigadrenado     | Ruta 209                  | Objeto en el suelo
+MT20 | Velo Sagrado      | Ruta 212 (norte)          | Objeto en el suelo        [^1]
+MT21 | Frustración    | Sede Galaxia                | Objeto en el suelo
+MT22 | Rayo Solar     | Ruta 210                  | Objeto en el suelo        [^1]
+MT23 | Cola Férrea      | Isla Hierro                | Objeto en el suelo
+MT24 | Rayo    | Valle Eólico           | Objeto en el suelo
+MT25 | Trueno        | Lago Valor                 | Objeto en el suelo
+MT26 | Terremoto     | Rocavelo Centro Comercial | Regalo de Gaia      [^1]
+MT27 | Retribución         | Bosque Vetusto              | Regalo de Malta      [^1]
+MT28 | Excavar            | Ciudad Vetusta                | Regalo de un PNJ         [^1]
+MT29 | Psíquico        | Pueblo Sosiego              | Regalo de Delos      [^1]
+MT30 | Bola Sombra    | Ciudad Corazón             | Regalo de Fantina     [^1]
+MT31 | Demolición    | Puerta Pirita              | Objeto en el suelo
+MT32 | Doble Equipo    | Cueva Extravío               | Objeto en el suelo
+MT33 | Reflejo        | Edificio Galaxia de Ciudad Vetusta   | Objeto en el suelo        [^1]
+MT34 | Onda Voltio     | Valle Eólico           | Objeto en el suelo        [^1]
+MT35 | Lanzallamas   | Ferrería Fuego            | Objeto en el suelo
+MT36 | Bomba Lodo    | Gran Pantano                | Objeto en el suelo        [^1]
+MT37 | Tormenta de Arena      | Ruta 228                  | Objeto en el suelo
+MT38 | Llamarada     | Lago Veraz                | Objeto en el suelo
+MT39 | Tumba Rocas      | Senda Desolada               | Objeto en el suelo
+MT40 | Golpe Aéreo     | Pueblo Aromaflor              | Regalo de un PNJ         [^1]
+MT41 | Tormento        | Ruta 213                  | Objeto en el suelo        [^1]
+MT42 | Fachada         | Ciudad Jubileo              | Regalo de un PNJ         [^1]
+MT43 | Daño Secreto   | Plaza Amistad               | Objeto en el suelo
+MT44 | Descanso           | Ciudad Corazón             | Regalo de un PNJ         [^1]
+MT45 | Atracción        | Plaza Amistad               | Objeto en el suelo
+MT46 | Ladrón          | Ciudad Vetusta                | Objeto en el suelo
+MT47 | Ala de Acero     | Ruta 209                  | Objeto en el suelo
+MT48 | Intercambio     | Ciudad Canal              | Regalo de un PNJ
+MT49 | Robo         | Almacén Galaxia         | Objeto en el suelo
+MT50 | Sofoco       | Ciudad Marina             | Regalo de Fausto       [^1]
+MT51 | Respiro          | Ruta 210 (sur)          | Regalo de un PNJ
+MT52 | Onda Certera    | Ruta 217                  | Regalo de Brega     [^1]
+MT53 | Energibola    | Orilla Valor            | Objeto en el suelo        [^1]
+MT54 | Falso Tortazo    | Ciudad Vetusta                | Regalo de un PNJ         [^1]
+MT55 | [Escaldar]        | Ciudad Corazón             | Regalo de un PNJ         [^1]
+MT56 | Lanzamiento          | Ruta 222                  | Objeto en el suelo
+MT57 | [Voltio Cruel]  | Gimnasio de Ciudad Marina              | Regalo de Lectro
+MT58 | Aguante         | Ruta 203                  | Objeto en el suelo        [^1]
+MT59 | Pulso Dragón   | Túnel del Ruinamaníaco              | Objeto en el suelo        [^1]
+MT60 | Puño Drenaje    | Gimnasio de Ciudad Rocavelo              | Regalo de Brega
+MT61 | Fuego Fatuo    | Torre Perdida                 | Objeto en el suelo        [^1]
+MT62 | Zumbido       | Ruta 212 (sur)          | Objeto en el suelo
+MT63 | Embargo        | Ciudad Rocavelo             | Regalo de un PNJ
+MT64 | Explosión      | Casino                | Regalo de un PNJ
+MT65 | [Garra Umbría]  | Vieja Mansión                | Objeto en el suelo        [^1]
+MT66 | Vendetta        | Ruta 215                  | Objeto en el suelo
+MT67 | Reciclaje        | Ciudad Vetusta                | Regalo de un PNJ
+MT68 | Gigaimpacto    | Calle Victoria               | Objeto en el suelo        [^1]
+MT69 | Pulimento    | Monte Corona                | Objeto en el suelo
+MT70 | Destello          | Puerta Pirita              | Objeto en el suelo
+MT71 | Roca Afilada     | Senda Desolada               | Objeto en el suelo        [^1]
+MT72 | Alud      | Ciudad Puntaneva             | Regalo de Inverna
+MT73 | Onda Trueno   | Edificio Galaxia de Ciudad Vetusta       | Objeto en el suelo        [^1]
+MT74 | Giro Bola      | Ruta 206                  | Objeto en el suelo        [^1]
+MT75 | Danza Espada   | Ruta 208                  | Objeto en el suelo        [^1]
+MT76 | Trampa Rocas   | Gimnasio de Ciudad Pirita               | Regalo de Roco
+MT77 | Autosugestión       | Ruta 211                  | Regalo de un PNJ
+MT78 | Seducción      | Bosque Vetusto Outside      | Regalo de un PNJ
+MT79 | Pulso Umbrío     | Ciudad Rocavelo             | Objeto en el suelo        [^1]
+MT80 | Avalancha     | Ciudad Vetusta                | [Regalo de un PNJ](## "Enseña un Aerodactyl a la científica de la casa del Señor del Subsuelo") [^1]
+MT81 | Tijera X      | Ruta 208                  | Regalo de Aaron       [^1]
+MT82 | Sonámbulo     | Bosque Vetusto Outside      | Objeto en el suelo
+MT83 | Vozarrón    | Ruta 215                  | Objeto en el suelo        [^1]
+MT84 | Puya Nociva     | Ruta 212 (sur)          | Objeto en el suelo
+MT85 | Brillo Mágico | Cueva Extravío               | Regalo de Maiza        [^1]
+MT86 | Hierba Lazo     | Gimnasio de Ciudad Vetusta                 | Regalo de Gardenia
+MT87 | Fanfarronear        | Mansión Pokémon            | Regalo de un PNJ
+MT88 | [Vendaval]    | Ruta 210 (norte)          | Objeto en el suelo        [^1]
+MT89 | Ida y Vuelta         | Ciudad Canal              | Objeto en el suelo
+MT90 | Sustituto     | Vieja Mansión                | Objeto en el suelo
+MT91 | Cañón Resplandor   | Gimnasio de Ciudad Canal               | Regalo de Acerón
+MT92 | Espacio Raro     | Ruta 213                  | Regalo de un PNJ
+MO01 | [Corte]          | Ciudad Vetusta                | Regalo de Cintia
+MO02 | [Vuelo]          | Almacén Galaxia         | Objeto en el suelo
+MO03 | Surf           | Pueblo Caelestis              | Regalo de un PNJ
+MO04 | [Fuerza]     | Isla Hierro                | Regalo de Quinoa
+MO05 | Despejar          | Ruinas Sosiego             | Objeto en el suelo
+MO06 | [Golpe Roca]   | Puerta Pirita              | Regalo de un PNJ
+MO07 | Cascada      | Gimnasio de Ciudad Pradera               | Regalo de Mananti        [^1]
+MO08 | [Treparrocas]   | Ciudad Puntaneva             | Regalo de Inverna     [^1]
 
 ## Ubicación de tablas {: #plate-locations }
 
 Las dieciséis tablas de Arceus (no se ha añadido la Tabla Duende) ya no están en sus lugares habituales.
 Se consiguen en el Subsuelo o derrotando al Maestro de ese tipo.
-Los Maestros aparecen tras hablar con la anciana del Foreign Building de Hearthome después de ser Campeón.
+Los Maestros aparecen tras hablar con la anciana del Edificio Extranjero de Corazón después de ser Campeón.
 
 Objeto              | Nombre         | Lugar del Maestro
 ---               | ---          | ---
-![][draco-plate]  | Draco Plate  | Celestic Town - Ruinas
-![][dread-plate]  | Dread Plate  | Sendoff Spring - Entrada
-![][earth-plate]  | Earth Plate  | Oreburgh Gate - 1F
-![][fist-plate]   | Fist Plate   | Veilstone City - Casa del masajista
-![][flame-plate]  | Flame Plate  | Ruta 226 - Zona Supervivencia 
-![][icicle-plate] | Icicle Plate | Snowpoint City - A la derecha del gimnasio
-![][insect-plate] | Insect Plate | Ruta 202 - Sur de la ruta
-![][iron-plate]   | Iron Plate   | Iron Island - Fuera de la entrada de la cueva
-![][meadow-plate] | Meadow Plate | Floaroma Meadow - A la derecha de la casa
-![][mind-plate]   | Mind Plate   | Solaceon Ruins - Entrada
-![][sky-plate]    | Sky Plate    | Liga Pokémon - A la derecha de la entrada de la Liga
-![][splash-plate] | Splash Plate | Ruta 219 - Lado de Sandgem
-![][spooky-plate] | Spooky Plate | Torre Perdida - 1F
-![][stone-plate]  | Stone Plate  | Ruta 207 - Sobre la pendiente de barro, a la derecha
-![][toxic-plate]  | Toxic Plate  | Gran Pantano - Mirador de la planta alta
-![][zap-plate]    | Zap Plate    | Sunyshore City - Faro
+![][draco-plate]  | Tabla Draco  | Pueblo Caelestis - Ruinas
+![][dread-plate]  | Tabla Oscura  | Fuente Despedida - Entrada
+![][earth-plate]  | Tabla Terrax  | Puerta Pirita - 1F
+![][fist-plate]   | Tabla Fuerte   | Ciudad Rocavelo - Casa del masajista
+![][flame-plate]  | Tabla Llama  | Ruta 226 - Zona Supervivencia 
+![][icicle-plate] | Tabla Helada | Ciudad Puntaneva - A la derecha del gimnasio
+![][insect-plate] | Tabla Bicho | Ruta 202 - Sur de la ruta
+![][iron-plate]   | Tabla Acero   | Isla Hierro - Fuera de la entrada de la cueva
+![][meadow-plate] | Tabla Pradal | Prado Aromaflor - A la derecha de la casa
+![][mind-plate]   | Tabla Mental   | Ruinas Sosiego - Entrada
+![][sky-plate]    | Tabla Cielo    | Liga Pokémon - A la derecha de la entrada de la Liga
+![][splash-plate] | Tabla Linfa | Ruta 219 - Lado de Pueblo Arena
+![][spooky-plate] | Tabla Terror | Torre Perdida - 1F
+![][stone-plate]  | Tabla Pétrea  | Ruta 207 - Sobre la pendiente de barro, a la derecha
+![][toxic-plate]  | Tabla Tóxica  | Gran Pantano - Mirador de la planta alta
+![][zap-plate]    | Tabla Trueno    | Ciudad Marina - Faro
 
 ## Objetos Clave {: #key-items }
 
 Objeto               | Nombre                  | Lugar                          | Obtención                   | Tags
 ---                | ---                   | ---                               | ---                        | ---
-![][azure-flute]   | Azure Flute           | Hearthome City - Foreign Building | Regalo de un PNJ         [^1] | &nbsp;
-![][vs-recorder]   | Vs. Recorder          | Jubilife City                     | Regalo de Looker           | &nbsp;
-![][bicycle]       | Bicycle               | Twinleaf Town                     | Regalo de mamá         [^1] | &nbsp;
-![][blue-orb]      | Blue Orb              | Oreburgh City                     | Regalo de Steven      [^2] | &nbsp;
-![][coin-case]     | Coin Case             | Veilstone City                    | Regalo de un PNJ              | &nbsp;
-![][fashion-case]  | Fashion Case          | Jubilife City                     | Regalo de un PNJ              | &nbsp;
-![][galactic-key]  | Galactic Key          | Sede Galaxia                       | Objeto en el suelo             | &nbsp;
-![][gracidea]      | Gracidea Flower       | Floaroma Town                     | Regalo de un PNJ              | &nbsp;
-![][good-rod]      | Good Rod              | Ruta 209                         | Regalo de un PNJ              | &nbsp;
--                  | GS Ball               | Celestic Town                     | Regalo de evento       [^2] | &nbsp;
-![][jade-orb]      | Jade Orb              | Oreburgh City                     | Regalo de Steven      [^2] | &nbsp;
-![][journal]       | Journal               | Twinleaf Town                     | Regalo de mamá              | &nbsp;
-![][lunar-wing]    | Lunar Wing            | Fullmoon Island                   | Regalo de evento            | &nbsp;
-![][member-card]   | Member Card           | Ruta 217                         | Regalo de un PNJ         [^1] | &nbsp;
+![][azure-flute]   | Flauta Azur           | Ciudad Corazón - Edificio Extranjero | Regalo de un PNJ         [^1] | &nbsp;
+![][vs-recorder]   | Cámara Lucha          | Ciudad Jubileo                     | Regalo de Handsome           | &nbsp;
+![][bicycle]       | Bici               | Pueblo Hojaverde                     | Regalo de mamá         [^1] | &nbsp;
+![][blue-orb]      | Prisma Azul              | Ciudad Pirita                     | Regalo de Máximo      [^2] | &nbsp;
+![][coin-case]     | Monedero             | Ciudad Rocavelo                    | Regalo de un PNJ              | &nbsp;
+![][fashion-case]  | Caja Corazón          | Ciudad Jubileo                     | Regalo de un PNJ              | &nbsp;
+![][galactic-key]  | Llave Galaxia          | Sede Galaxia                       | Objeto en el suelo             | &nbsp;
+![][gracidea]      | Gracídea Flower       | Pueblo Aromaflor                     | Regalo de un PNJ              | &nbsp;
+![][good-rod]      | Caña Buena              | Ruta 209                         | Regalo de un PNJ              | &nbsp;
+-                  | GS Ball               | Pueblo Caelestis                     | Regalo de evento       [^2] | &nbsp;
+![][jade-orb]      | Esfera Verde              | Ciudad Pirita                     | Regalo de Máximo      [^2] | &nbsp;
+![][journal]       | Diario               | Pueblo Hojaverde                     | Regalo de mamá              | &nbsp;
+![][lunar-wing]    | Pluma Lunar            | Isla Plenilunio                   | Regalo de evento            | &nbsp;
+![][member-card]   | Carné Socio           | Ruta 217                         | Regalo de un PNJ         [^1] | &nbsp;
 -                  | Mysterious Invitation | Zona Supervivencia - Campo de Batalla      | Regalo de un PNJ         [^2] | &nbsp;
-![][oaks-letter]   | Oak's Letter          | Eterna City                       | Regalo de Oak         [^1] | &nbsp;
-![][old-charm]     | Old Charm             | Ruta 210                         | Regalo de Cynthia          | &nbsp;
-![][old-rod]       | Old Rod               | Ruta 218                         | Regalo de un PNJ              | &nbsp;
-![][pal-pad]       | Pal Pad               | Pokémon Center Basement           | Regalo de un PNJ              | &nbsp;
-![][parcel]        | Parcel                | Twinleaf Town                     | Regalo de un PNJ              | &nbsp;
-![][poffin-case]   | Poffin Case           | Hearthome City                    | Regalo de un PNJ              | &nbsp;
-![][poke-radar]    | Poké Radar            | Sandgem Town                      | Regalo de Rowan       [^1] | &nbsp;
-![][rainbow-wing]  | Rainbow Wing          | Eterna City                       | Regalo de Oak         [^2] | &nbsp;
-![][red-orb]       | Red Orb               | Oreburgh City                     | Regalo de Steven      [^2] | &nbsp;
-![][seal-case]     | Seal Case             | Solaceon Town                     | Regalo de un PNJ              | &nbsp;
-![][secret-key]    | Secret Key            | Galactic Eterna Building          | Objeto en el suelo             | &nbsp;
-![][secret-potion] | Secret Potion         | Valor Lakefront                   | Regalo de Cynthia          | &nbsp;
-![][silver-wing]   | Silver Wing           | Eterna City                       | Regalo de Oak         [^2] | &nbsp;
-![][sprayduck]     | Sprayduck             | Floaroma Town                     | Regalo de un PNJ              | &nbsp;
-![][suite-key]     | Suite Key             | Ruta 213                         | Objeto en el suelo (oculto)    | &nbsp;
-![][super-rod]     | Super Rod             | Snowpoint City                    | Regalo de un PNJ         [^1] | &nbsp;
-![][tea]           | Tea                   | Parque Compi                          | Regalo de Darach      [^2] | &nbsp;
-![][town-map]      | Town Map              | Jubilife City                     | Regalo del rival            | &nbsp;
+![][oaks-letter]   | Carta Prof. Oak          | Ciudad Vetusta                       | Regalo de Oak         [^1] | &nbsp;
+![][old-charm]     | Talismán             | Ruta 210                         | Regalo de Cintia          | &nbsp;
+![][old-rod]       | Caña Vieja               | Ruta 218                         | Regalo de un PNJ              | &nbsp;
+![][pal-pad]       | Bloc amigos               | Pokémon Center Basement           | Regalo de un PNJ              | &nbsp;
+![][parcel]        | Paquete                | Pueblo Hojaverde                     | Regalo de un PNJ              | &nbsp;
+![][poffin-case]   | Pokochera           | Ciudad Corazón                    | Regalo de un PNJ              | &nbsp;
+![][poke-radar]    | Pokéradar            | Pueblo Arena                      | Regalo de Serbal       [^1] | &nbsp;
+![][rainbow-wing]  | Ala Arcoíris          | Ciudad Vetusta                       | Regalo de Oak         [^2] | &nbsp;
+![][red-orb]       | Prisma Rojo               | Ciudad Pirita                     | Regalo de Máximo      [^2] | &nbsp;
+![][seal-case]     | Caja Sellos             | Pueblo Sosiego                     | Regalo de un PNJ              | &nbsp;
+![][secret-key]    | Llave Secreta            | Edificio Galaxia de Ciudad Vetusta          | Objeto en el suelo             | &nbsp;
+![][secret-potion] | Poción Secreta         | Orilla Valor                   | Regalo de Cintia          | &nbsp;
+![][silver-wing]   | Ala Plateada           | Ciudad Vetusta                       | Regalo de Oak         [^2] | &nbsp;
+![][sprayduck]     | Psydugadera             | Pueblo Aromaflor                     | Regalo de un PNJ              | &nbsp;
+![][suite-key]     | Llave Suite             | Ruta 213                         | Objeto en el suelo (oculto)    | &nbsp;
+![][super-rod]     | Supercaña             | Ciudad Puntaneva                    | Regalo de un PNJ         [^1] | &nbsp;
+![][tea]           | Té                   | Parque Compi                          | Regalo de Darach      [^2] | &nbsp;
+![][town-map]      | Mapa              | Ciudad Jubileo                     | Regalo del rival            | &nbsp;
 ![][vs-seeker]     | VS Seeker             | Ruta 207                         | Regalo de Dawn/Lucas       | &nbsp;
-![][works-key]     | Works Key             | Floaroma Meadow                   | Regalo de un PNJ              | &nbsp;
+![][works-key]     | Llave Central             | Prado Aromaflor                   | Regalo de un PNJ              | &nbsp;
 
 ## Objetos sustituidos {: #replaced-items }
 
@@ -350,27 +350,27 @@ Los objetos de la columna "Objeto antiguo" ya no están disponibles.
 
 Objeto antiguo     | Objeto nuevo
 ---------    | ---------
-Contest Pass | Ice Stone
-Coupon 1     | Red Orb
-Coupon 2     | Blue Orb
-Coupon 3     | Jade Orb
-Loot Sack    | Prism Scale
-Point Card   | Silver Wing
-Rule Book    | Rainbow Wing
-S.S. Ticket  | Tea
-Seal Bag     | GS Ball               [^1]
-Storage Key  | Mysterious Invitation [^2]
+Pase Concurso | Piedra Hielo
+Cupón 1     | Prisma Rojo
+Cupón 2     | Prisma Azul
+Cupón 3     | Esfera Verde
+Saca Botín    | Escama Bella
+Tarjeta Puntos   | Ala Plateada
+Reglamento    | Ala Arcoíris
+Ticket del Barco  | Té
+Bolsa Sellos     | GS Ball               [^1]
+Llave Almacén  | Mysterious Invitation [^2]
 
-[Cut]: ../move_changes/#cut
-[Fly]: ../move_changes/#fly
-[Hurricane]: ../move_changes/#hurricane
-[Rock Climb]: ../move_changes/#rock-climb
-[Rock Smash]: ../move_changes/#rock-smash
-[Scald]: ../move_changes/#scald
-[Shadow Claw]: ../move_changes/#shadow-claw
-[Strength]: ../move_changes/#strength
-[Wild Charge]: ../move_changes/#wild-charge
-[^1]: The location has changed from the original Platinum
+[Corte]: ../move_changes/#cut
+[Vuelo]: ../move_changes/#fly
+[Vendaval]: ../move_changes/#hurricane
+[Treparrocas]: ../move_changes/#rock-climb
+[Golpe Roca]: ../move_changes/#rock-smash
+[Escaldar]: ../move_changes/#scald
+[Garra Umbría]: ../move_changes/#shadow-claw
+[Fuerza]: ../move_changes/#strength
+[Voltio Cruel]: ../move_changes/#wild-charge
+[^1]: La ubicación ha cambiado respecto al Platino original
 [^2]: This item is new to Renegade Platinum
 [adamant-orb]: ./img/items/adamant-orb.png
 [amulet-coin]: ./img/items/amulet-coin.png

@@ -1,16 +1,16 @@
-# Ruta 211 ~ East {: #route-211-east }
+# Ruta 211 ~ este {: #route-211-east }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_211__east/).
 
 
-Area                                         | Pokémon                       | &nbsp;                       | &nbsp;                       | &nbsp;                         | &nbsp;                        | &nbsp;
+Zona                                         | Pokémon                       | &nbsp;                       | &nbsp;                       | &nbsp;                         | &nbsp;                        | &nbsp;
 ---                                          | ---                           | ---                          | ---                          | ---                            | ---                           | ---
-🌅<br>Mañana<br>Lv. 18 - 19                  | ![][307]<br>[Meditite]<br>30% | ![][066]<br>[Machop]<br>20%  | ![][333]<br>[Swablu]<br>20%  | ![][216]<br>[Teddiursa]<br>10% | ![][177]<br>[Natu]<br>10%     | ![][371]<br>[Bagon]<br>10%
-🌞<br>Día<br>Lv. 18 - 19                      | ![][307]<br>[Meditite]<br>30% | ![][066]<br>[Machop]<br>20%  | ![][333]<br>[Swablu]<br>20%  | ![][216]<br>[Teddiursa]<br>10% | ![][177]<br>[Natu]<br>10%     | ![][371]<br>[Bagon]<br>10%
-🌙<br>Noche<br>Lv. 18 - 19                    | ![][307]<br>[Meditite]<br>30% | ![][066]<br>[Machop]<br>20%  | ![][333]<br>[Swablu]<br>20%  | ![][216]<br>[Teddiursa]<br>10% | ![][177]<br>[Natu]<br>10%     | ![][371]<br>[Bagon]<br>10%
-![][poke-radar]<br>Poké Radar<br>Lv. 18 - 19 | ![][236]<br>[Tyrogue]<br>22%  | &nbsp;                       | &nbsp;                       | &nbsp;                         | &nbsp;                        | &nbsp;
-![][honey]<br>Árbol de miel<br>Lv. 18           | ![][190]<br>[Aipom]<br>30%    | ![][287]<br>[Slakoth]<br>20% | ![][011]<br>[Metapod]<br>20% | ![][014]<br>[Kakuna]<br>20%    | ![][446]<br>[Munchlax]<br>10% | &nbsp;
+🌅<br>Mañana<br>Nv. 18 - 19                  | ![][307]<br>[Meditite]<br>30% | ![][066]<br>[Machop]<br>20%  | ![][333]<br>[Swablu]<br>20%  | ![][216]<br>[Teddiursa]<br>10% | ![][177]<br>[Natu]<br>10%     | ![][371]<br>[Bagon]<br>10%
+🌞<br>Día<br>Nv. 18 - 19                      | ![][307]<br>[Meditite]<br>30% | ![][066]<br>[Machop]<br>20%  | ![][333]<br>[Swablu]<br>20%  | ![][216]<br>[Teddiursa]<br>10% | ![][177]<br>[Natu]<br>10%     | ![][371]<br>[Bagon]<br>10%
+🌙<br>Noche<br>Nv. 18 - 19                    | ![][307]<br>[Meditite]<br>30% | ![][066]<br>[Machop]<br>20%  | ![][333]<br>[Swablu]<br>20%  | ![][216]<br>[Teddiursa]<br>10% | ![][177]<br>[Natu]<br>10%     | ![][371]<br>[Bagon]<br>10%
+![][poke-radar]<br>Pokéradar<br>Nv. 18 - 19 | ![][236]<br>[Tyrogue]<br>22%  | &nbsp;                       | &nbsp;                       | &nbsp;                         | &nbsp;                        | &nbsp;
+![][honey]<br>Árbol de miel<br>Nv. 18           | ![][190]<br>[Aipom]<br>30%    | ![][287]<br>[Slakoth]<br>20% | ![][011]<br>[Metapod]<br>20% | ![][014]<br>[Kakuna]<br>20%    | ![][446]<br>[Munchlax]<br>10% | &nbsp;
 
 [Metapod]: ../../pokemons/011/
 [Kakuna]: ../../pokemons/014/

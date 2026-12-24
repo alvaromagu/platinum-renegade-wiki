@@ -1,25 +1,25 @@
-# Lake Valor
+# Lago Valor {: #lake-valor }
 
-!!! note
+!!! note "Nota"
     En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/lake_valor/).
 
 
 Entrenador                           | 1                                | 2                                 | 3                                | 4                              | 5
 ---                               | ---                              | ---                               | ---                              | ---                            | ---
-Galactic Grunt                    | ![][432]<br>[Purugly]<br>Lv. 50  | &nbsp;                            | &nbsp;                           | &nbsp;                         | &nbsp;
-Galactic Grunt                    | ![][229]<br>[Houndoom]<br>Lv. 50 | &nbsp;                            | &nbsp;                           | &nbsp;                         | &nbsp;
-Galactic Grunt                    | ![][435]<br>[Skuntank]<br>Lv. 50 | &nbsp;                            | &nbsp;                           | &nbsp;                         | &nbsp;
-[Commander Saturn]<br>![][saturn] | ![][065]<br>[Alakazam]<br>Lv. 52 | ![][224]<br>[Octillery]<br>Lv. 52 | ![][437]<br>[Bronzong]<br>Lv. 52 | ![][112]<br>[Rhydon]<br>Lv. 52 | ![][454]<br>[Toxicroak]<br>Lv. 53
+Recluta Galaxia                    | ![][432]<br>[Purugly]<br>Nv. 50  | &nbsp;                            | &nbsp;                           | &nbsp;                         | &nbsp;
+Recluta Galaxia                    | ![][229]<br>[Houndoom]<br>Nv. 50 | &nbsp;                            | &nbsp;                           | &nbsp;                         | &nbsp;
+Recluta Galaxia                    | ![][435]<br>[Skuntank]<br>Nv. 50 | &nbsp;                            | &nbsp;                           | &nbsp;                         | &nbsp;
+[Comandante Saturno]<br>![][saturn] | ![][065]<br>[Alakazam]<br>Nv. 52 | ![][224]<br>[Octillery]<br>Nv. 52 | ![][437]<br>[Bronzong]<br>Nv. 52 | ![][112]<br>[Rhydon]<br>Nv. 52 | ![][454]<br>[Toxicroak]<br>Nv. 53
 
-## Comandante Saturn {: #commander-saturn }
+## Comandante Saturno {: #commander-saturn }
 
 ![][saturn]                       | Objeto                                | Naturaleza | Habilidad      | Movimientos
 ---                               | ---                                 | ---    | ---          | ---
-![][065]<br>[Alakazam]<br>Lv. 52  | ![][wise-glasses]<br>Wise Glasses   | ?      | Magic Guard  | <ul><li>Psychic</li><li>Calm Mind</li><li>Recover</li><li>Focus Blast</li></ul>
-![][224]<br>[Octillery]<br>Lv. 52 | ![][expert-belt]<br>Expert Belt     | ?      | Suction Cups | <ul><li>Hydro Pump</li><li>Seed Bomb</li><li>Flamethrower</li><li>Flash Cannon</li></ul>
-![][437]<br>[Bronzong]<br>Lv. 52  | ![][bright-powder]<br>Bright Powder | ?      | Levitate     | <ul><li>Iron Head</li><li>Zen Headbutt</li><li>Shadow Ball</li><li>Explosion</li></ul>
-![][112]<br>[Rhydon]<br>Lv. 52    | ![][muscle-band]<br>Muscle Band     | ?      | Rock Head    | <ul><li>Stone Edge</li><li>Earthquake</li><li>Hammer Arm</li><li>Megahorn</li></ul>
-![][454]<br>[Toxicroak]<br>Lv. 53 | ![][life-orb]<br>Life Orb           | ?      | Dry Skin     | <ul><li>Gunk Shot</li><li>Cross Chop</li><li>Fake Out</li><li>Sucker Punch</li></ul>
+![][065]<br>[Alakazam]<br>Nv. 52  | ![][wise-glasses]<br>Gafas Especiales   | ?      | Muro Mágico  | <ul><li>Psíquico</li><li>Paz Mental</li><li>Recuperación</li><li>Onda Certera</li></ul>
+![][224]<br>[Octillery]<br>Nv. 52 | ![][expert-belt]<br>Cinta Experto     | ?      | Ventosas | <ul><li>Hidrobomba</li><li>Bomba Germen</li><li>Lanzallamas</li><li>Cañón Resplandor</li></ul>
+![][437]<br>[Bronzong]<br>Nv. 52  | ![][bright-powder]<br>Polvo Brillo | ?      | Levitación     | <ul><li>Cabeza de Hierro</li><li>Cabezazo Zen</li><li>Bola Sombra</li><li>Explosión</li></ul>
+![][112]<br>[Rhydon]<br>Nv. 52    | ![][muscle-band]<br>Cinta Fuerte     | ?      | Cabeza Roca    | <ul><li>Roca Afilada</li><li>Terremoto</li><li>Machada</li><li>Megacuerno</li></ul>
+![][454]<br>[Toxicroak]<br>Nv. 53 | ![][life-orb]<br>Vidasfera           | ?      | Piel Seca     | <ul><li>Lanzamugre</li><li>Tajo Cruzado</li><li>Sorpresa</li><li>Golpe Bajo</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -27,7 +27,7 @@ Galactic Grunt                    | ![][435]<br>[Skuntank]<br>Lv. 50 | &nbsp;   
 
 --8<-- "includes/natures.md"
 
-[Commander Saturn]: #commander-saturn
+[Comandante Saturno]: #commander-saturn
 [Alakazam]: ../../pokemons/065/
 [Rhydon]: ../../pokemons/112/
 [Octillery]: ../../pokemons/224/

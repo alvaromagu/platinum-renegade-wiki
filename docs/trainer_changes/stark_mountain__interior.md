@@ -1,23 +1,23 @@
-# Stark Mountain ~ Interior
+# Montaña Dura ~ interior {: #stark-mountain-interior }
 
 Entrenador               | 1                                  | 2                                 | 3
 ---                   | ---                                | ---                               | ---
-Ace Trainer Keenan    | ![][057]<br>[Primeape]<br>Lv. 78   | ![][354]<br>[Banette]<br>Lv. 78   | ![][466]<br>[Electivire]<br>Lv. 78
-Ace Trainer Kassandra | ![][189]<br>[Jumpluff]<br>Lv. 78   | ![][181]<br>[Ampharos]<br>Lv. 78  | ![][208]<br>[Steelix]<br>Lv. 78
-Ace Trainer Stefan    | ![][248]<br>[Tyranitar]<br>Lv. 78  | ![][389]<br>[Torterra]<br>Lv. 78  | ![][306]<br>[Aggron]<br>Lv. 78
-Ace Trainer Jasmin    | ![][452]<br>[Drapion]<br>Lv. 78    | ![][450]<br>[Hippowdon]<br>Lv. 78 | ![][467]<br>[Magmortar]<br>Lv. 78
-Bird Keeper Krystal   | ![][398]<br>[Staraptor]<br>Lv. 78  | ![][022]<br>[Fearow]<br>Lv. 78    | ![][164]<br>[Noctowl]<br>Lv. 78
-Black Belt Ray        | ![][286]<br>[Breloom]<br>Lv. 78    | ![][454]<br>[Toxicroak]<br>Lv. 78 | ![][297]<br>[Hariyama]<br>Lv. 78
-Ace Trainer Abel      | ![][362]<br>[Glalie]<br>Lv. 78     | ![][169]<br>[Crobat]<br>Lv. 78    | ![][038]<br>[Ninetales]<br>Lv. 78
-Ace Trainer Monique   | ![][405]<br>[Luxray]<br>Lv. 78     | ![][217]<br>[Ursaring]<br>Lv. 78  | ![][472]<br>[Gliscor]<br>Lv. 78
-Psychic Chelsey       | ![][337]<br>[Lunatone]<br>Lv. 78   | ![][282]<br>[Gardevoir]<br>Lv. 78 | ![][178]<br>[Xatu]<br>Lv. 78
-Psychic Sterling      | ![][338]<br>[Solrock]<br>Lv. 78    | ![][475]<br>[Gallade]<br>Lv. 78   | ![][344]<br>[Claydol]<br>Lv. 78
-Veteran Harlan        | ![][020]<br>[Raticate]<br>Lv. 78   | ![][426]<br>[Drifblim]<br>Lv. 78  | ![][275]<br>[Shiftry]<br>Lv. 78
-Dragon Tamer Kenny    | ![][373]<br>[Salamence]<br>Lv. 78  | ![][330]<br>[Flygon]<br>Lv. 78    | ![][334]<br>[Altaria]<br>Lv. 78
-Ace Trainer Skylar    | ![][295]<br>[Exploud]<br>Lv. 78    | ![][409]<br>[Rampardos]<br>Lv. 78 | ![][279]<br>[Pelipper]<br>Lv. 78
-Ace Trainer Natasha   | ![][040]<br>[Wigglytuff]<br>Lv. 78 | ![][065]<br>[Alakazam]<br>Lv. 78  | ![][308]<br>[Medicham]<br>Lv. 78
-Dragon Tamer Drake    | ![][445]<br>[Garchomp]<br>Lv. 78   | ![][149]<br>[Dragonite]<br>Lv. 78 | ![][230]<br>[Kingdra]<br>Lv. 78
-Black Belt Jarrett    | ![][068]<br>[Machamp]<br>Lv. 78    | ![][257]<br>[Blaziken]<br>Lv. 78  | ![][062]<br>[Poliwrath]<br>Lv. 78
+Entrenador guay Keenan    | ![][057]<br>[Primeape]<br>Nv. 78   | ![][354]<br>[Banette]<br>Nv. 78   | ![][466]<br>[Electivire]<br>Nv. 78
+Entrenador guay Kassandra | ![][189]<br>[Jumpluff]<br>Nv. 78   | ![][181]<br>[Ampharos]<br>Nv. 78  | ![][208]<br>[Steelix]<br>Nv. 78
+Entrenador guay Stefan    | ![][248]<br>[Tyranitar]<br>Nv. 78  | ![][389]<br>[Torterra]<br>Nv. 78  | ![][306]<br>[Aggron]<br>Nv. 78
+Entrenador guay Jasmin    | ![][452]<br>[Drapion]<br>Nv. 78    | ![][450]<br>[Hippowdon]<br>Nv. 78 | ![][467]<br>[Magmortar]<br>Nv. 78
+Ornitólogo Krystal   | ![][398]<br>[Staraptor]<br>Nv. 78  | ![][022]<br>[Fearow]<br>Nv. 78    | ![][164]<br>[Noctowl]<br>Nv. 78
+Karateka Ray        | ![][286]<br>[Breloom]<br>Nv. 78    | ![][454]<br>[Toxicroak]<br>Nv. 78 | ![][297]<br>[Hariyama]<br>Nv. 78
+Entrenador guay Abel      | ![][362]<br>[Glalie]<br>Nv. 78     | ![][169]<br>[Crobat]<br>Nv. 78    | ![][038]<br>[Ninetales]<br>Nv. 78
+Entrenador guay Monique   | ![][405]<br>[Luxray]<br>Nv. 78     | ![][217]<br>[Ursaring]<br>Nv. 78  | ![][472]<br>[Gliscor]<br>Nv. 78
+Psíquico Chelsey       | ![][337]<br>[Lunatone]<br>Nv. 78   | ![][282]<br>[Gardevoir]<br>Nv. 78 | ![][178]<br>[Xatu]<br>Nv. 78
+Psíquico Sterling      | ![][338]<br>[Solrock]<br>Nv. 78    | ![][475]<br>[Gallade]<br>Nv. 78   | ![][344]<br>[Claydol]<br>Nv. 78
+Veterano Harlan        | ![][020]<br>[Raticate]<br>Nv. 78   | ![][426]<br>[Drifblim]<br>Nv. 78  | ![][275]<br>[Shiftry]<br>Nv. 78
+Domadragón Kenny    | ![][373]<br>[Salamence]<br>Nv. 78  | ![][330]<br>[Flygon]<br>Nv. 78    | ![][334]<br>[Altaria]<br>Nv. 78
+Entrenador guay Skylar    | ![][295]<br>[Exploud]<br>Nv. 78    | ![][409]<br>[Rampardos]<br>Nv. 78 | ![][279]<br>[Pelipper]<br>Nv. 78
+Entrenador guay Natasha   | ![][040]<br>[Wigglytuff]<br>Nv. 78 | ![][065]<br>[Alakazam]<br>Nv. 78  | ![][308]<br>[Medicham]<br>Nv. 78
+Domadragón Drake    | ![][445]<br>[Garchomp]<br>Nv. 78   | ![][149]<br>[Dragonite]<br>Nv. 78 | ![][230]<br>[Kingdra]<br>Nv. 78
+Karateka Jarrett    | ![][068]<br>[Machamp]<br>Nv. 78    | ![][257]<br>[Blaziken]<br>Nv. 78  | ![][062]<br>[Poliwrath]<br>Nv. 78
 
 [Raticate]: ../../pokemons/020/
 [Fearow]: ../../pokemons/022/

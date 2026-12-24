@@ -1,17 +1,17 @@
-# Ruta 204 ~ North {: #route-204-north }
+# Ruta 204 ~ norte {: #route-204-north }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_204__north/).
 
-Area                                         | Pokémon                      | &nbsp;                        | &nbsp;                          | &nbsp;                     | &nbsp;                        | &nbsp;
+Zona                                         | Pokémon                      | &nbsp;                        | &nbsp;                          | &nbsp;                     | &nbsp;                        | &nbsp;
 ---                                          | ---                          | ---                           | ---                             | ---                        | ---                           | ---
-🌅<br>Mañana<br>Lv. 11 - 12                  | ![][396]<br>[Starly]<br>20%  | ![][406]<br>[Budew]<br>20%    | ![][069]<br>[Bellsprout]<br>10% | ![][280]<br>[Ralts]<br>10% | ![][010]<br>[Caterpie]<br>10% | ![][013]<br>[Weedle]<br>10%
+🌅<br>Mañana<br>Nv. 11 - 12                  | ![][396]<br>[Starly]<br>20%  | ![][406]<br>[Budew]<br>20%    | ![][069]<br>[Bellsprout]<br>10% | ![][280]<br>[Ralts]<br>10% | ![][010]<br>[Caterpie]<br>10% | ![][013]<br>[Weedle]<br>10%
 &nbsp;                                       | ![][265]<br>[Wurmple]<br>10% | ![][165]<br>[Ledyba]<br>10%   | &nbsp;                          | &nbsp;                     | &nbsp;                        | &nbsp;
-🌞<br>Día<br>Lv. 11 - 12                      | ![][396]<br>[Starly]<br>20%  | ![][406]<br>[Budew]<br>20%    | ![][069]<br>[Bellsprout]<br>10% | ![][280]<br>[Ralts]<br>10% | ![][010]<br>[Caterpie]<br>10% | ![][013]<br>[Weedle]<br>10%
+🌞<br>Día<br>Nv. 11 - 12                      | ![][396]<br>[Starly]<br>20%  | ![][406]<br>[Budew]<br>20%    | ![][069]<br>[Bellsprout]<br>10% | ![][280]<br>[Ralts]<br>10% | ![][010]<br>[Caterpie]<br>10% | ![][013]<br>[Weedle]<br>10%
 &nbsp;                                       | ![][265]<br>[Wurmple]<br>10% | ![][191]<br>[Sunkern]<br>10%  | &nbsp;                          | &nbsp;                     | &nbsp;                        | &nbsp;
-🌙<br>Noche<br>Lv. 11 - 12                    | ![][396]<br>[Starly]<br>20%  | ![][406]<br>[Budew]<br>20%    | ![][069]<br>[Bellsprout]<br>10% | ![][280]<br>[Ralts]<br>10% | ![][010]<br>[Caterpie]<br>10% | ![][013]<br>[Weedle]<br>10%
+🌙<br>Noche<br>Nv. 11 - 12                    | ![][396]<br>[Starly]<br>20%  | ![][406]<br>[Budew]<br>20%    | ![][069]<br>[Bellsprout]<br>10% | ![][280]<br>[Ralts]<br>10% | ![][010]<br>[Caterpie]<br>10% | ![][013]<br>[Weedle]<br>10%
 &nbsp;                                       | ![][043]<br>[Oddish]<br>10%  | ![][167]<br>[Spinarak]<br>10% | &nbsp;                          | &nbsp;                     | &nbsp;                        | &nbsp;
-![][poke-radar]<br>Poké Radar<br>Lv. 11 - 12 | ![][315]<br>[Roselia]<br>22% | &nbsp;                        | &nbsp;                          | &nbsp;                     | &nbsp;                        | &nbsp;
+![][poke-radar]<br>Pokéradar<br>Nv. 11 - 12 | ![][315]<br>[Roselia]<br>22% | &nbsp;                        | &nbsp;                          | &nbsp;                     | &nbsp;                        | &nbsp;
 
 [Caterpie]: ../../pokemons/010/
 [Weedle]: ../../pokemons/013/

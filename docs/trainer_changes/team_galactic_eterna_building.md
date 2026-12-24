@@ -1,24 +1,24 @@
-# Edificio Galaxia de Eterna {: #team-galactic-eterna-building }
+# Edificio Galaxia de Vetusta {: #team-galactic-eterna-building }
 
 Entrenador                             | 1                                | 2                               | 3                                 | 4
 ---                                 | ---                              | ---                             | ---                               | ---
-Galactic Grunt                      | ![][166]<br>[Ledian]<br>Lv. 24   | ![][168]<br>[Ariados]<br>Lv. 24 | &nbsp;                            | &nbsp;
-Galactic Grunt                      | ![][023]<br>[Ekans]<br>Lv. 23    | ![][431]<br>[Glameow]<br>Lv. 23 | ![][029]<br>[Nidoran♀]<br>Lv. 23  | &nbsp;
-Galactic Grunt                      | ![][109]<br>[Koffing]<br>Lv. 23  | ![][434]<br>[Stunky]<br>Lv. 23  | ![][032]<br>[Nidoran♂]<br>Lv. 23  | &nbsp;
-Galactic Grunt                      | ![][453]<br>[Croagunk]<br>Lv. 24 | ![][042]<br>[Golbat]<br>Lv. 24  | &nbsp;                            | &nbsp;
-Galactic Grunt                      | ![][173]<br>[Cleffa]<br>Lv. 23   | &nbsp;                          | &nbsp;                            | &nbsp;
-Galactic Grunt                      | ![][228]<br>[Houndour]<br>Lv. 23 | ![][451]<br>[Skorupi]<br>Lv. 23 | ![][267]<br>[Beautifly]<br>Lv. 23 | &nbsp;
-Scientist Travon                    | ![][096]<br>[Drowzee]<br>Lv. 24  | ![][375]<br>[Metang]<br>Lv. 24  | ![][064]<br>[Kadabra]<br>Lv. 24   | &nbsp;
-[Commander Jupiter]<br>![][jupiter] | ![][042]<br>[Golbat]<br>Lv. 26   | ![][302]<br>[Sableye]<br>Lv. 26 | ![][114]<br>[Tangela]<br>Lv. 26   | ![][435]<br>[Skuntank]<br>Lv. 27
+Recluta Galaxia                      | ![][166]<br>[Ledian]<br>Nv. 24   | ![][168]<br>[Ariados]<br>Nv. 24 | &nbsp;                            | &nbsp;
+Recluta Galaxia                      | ![][023]<br>[Ekans]<br>Nv. 23    | ![][431]<br>[Glameow]<br>Nv. 23 | ![][029]<br>[Nidoran♀]<br>Nv. 23  | &nbsp;
+Recluta Galaxia                      | ![][109]<br>[Koffing]<br>Nv. 23  | ![][434]<br>[Stunky]<br>Nv. 23  | ![][032]<br>[Nidoran♂]<br>Nv. 23  | &nbsp;
+Recluta Galaxia                      | ![][453]<br>[Croagunk]<br>Nv. 24 | ![][042]<br>[Golbat]<br>Nv. 24  | &nbsp;                            | &nbsp;
+Recluta Galaxia                      | ![][173]<br>[Cleffa]<br>Nv. 23   | &nbsp;                          | &nbsp;                            | &nbsp;
+Recluta Galaxia                      | ![][228]<br>[Houndour]<br>Nv. 23 | ![][451]<br>[Skorupi]<br>Nv. 23 | ![][267]<br>[Beautifly]<br>Nv. 23 | &nbsp;
+Científico Travon                    | ![][096]<br>[Drowzee]<br>Nv. 24  | ![][375]<br>[Metang]<br>Nv. 24  | ![][064]<br>[Kadabra]<br>Nv. 24   | &nbsp;
+[Comandante Ceres]<br>![][jupiter] | ![][042]<br>[Golbat]<br>Nv. 26   | ![][302]<br>[Sableye]<br>Nv. 26 | ![][114]<br>[Tangela]<br>Nv. 26   | ![][435]<br>[Skuntank]<br>Nv. 27
 
-## Comandante Jupiter {: #commander-jupiter }
+## Comandante Ceres {: #commander-jupiter }
 
 ![][jupiter]                     | Objeto                              | Naturaleza  | Habilidad          | Movimientos
 ---                              | ---                               | ---     | ---              | ---
-![][042]<br>[Golbat]<br>Lv. 26   | Ninguno                              | Jolly   | Inner Focus      | <ul><li>Wing Attack</li><li>Giga Drain</li><li>Leech Life</li><li>Confuse Ray</li></ul>
-![][302]<br>[Sableye]<br>Lv. 26  | ![][sitrus-berry]<br>Sitrus Berry | Adamant | Magic Guard [^1] | <ul><li>Fake Out</li><li>Shadow Claw</li><li>Knock Off</li><li>Shadow Sneak</li></ul>
-![][114]<br>[Tangela]<br>Lv. 26  | Ninguno                              | Modest  | Chlorophyll      | <ul><li>Giga Drain</li><li>Shock Wave</li><li>Leech Seed</li><li>Sleep Powder</li></ul>
-![][435]<br>[Skuntank]<br>Lv. 27 | ![][sitrus-berry]<br>Sitrus Berry | Adamant | Aftermath        | <ul><li>Poison Jab</li><li>Night Slash</li><li>Focus Energy</li><li>Torment</li></ul>
+![][042]<br>[Golbat]<br>Nv. 26   | Ninguno                              | Alegre   | Fuerza Mental      | <ul><li>Ataque Ala</li><li>Gigadrenado</li><li>Chupavidas</li><li>Rayo Confuso</li></ul>
+![][302]<br>[Sableye]<br>Nv. 26  | ![][sitrus-berry]<br>Baya Zidra | Firme | Muro Mágico [^1] | <ul><li>Sorpresa</li><li>Garra Umbría</li><li>Desarme</li><li>Sombra Vil</li></ul>
+![][114]<br>[Tangela]<br>Nv. 26  | Ninguno                              | Modesta  | Clorofila      | <ul><li>Gigadrenado</li><li>Onda Voltio</li><li>Drenadoras</li><li>Somnífero</li></ul>
+![][435]<br>[Skuntank]<br>Nv. 27 | ![][sitrus-berry]<br>Baya Zidra | Firme | Detonación        | <ul><li>Puya Nociva</li><li>Tajo Umbrío</li><li>Foco Energía</li><li>Tormento</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -26,8 +26,8 @@ Scientist Travon                    | ![][096]<br>[Drowzee]<br>Lv. 24  | ![][375
 
 --8<-- "includes/natures.md"
 
-[^1]: Only in Complete version
-[Commander Jupiter]: #commander-jupiter
+[^1]: Solo en la versión Complete
+[Comandante Ceres]: #commander-jupiter
 [Ekans]: ../../pokemons/023/
 [Nidoran♀]: ../../pokemons/029/
 [Nidoran♂]: ../../pokemons/032/

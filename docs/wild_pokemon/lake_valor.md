@@ -1,18 +1,18 @@
-# Lake Valor
+# Lago Valor {: #lake-valor }
 
-!!! note
+!!! note "Nota"
     En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/lake_valor/).
 
-Area                                         | Pokémon                        | &nbsp;                          | &nbsp;                          | &nbsp;                         | &nbsp;
+Zona                                         | Pokémon                        | &nbsp;                          | &nbsp;                          | &nbsp;                         | &nbsp;
 ---                                          | ---                            | ---                             | ---                             | ---                            | ---
-🌅<br>Mañana<br>Lv. 53 - 54                  | ![][397]<br>[Staravia]<br>30%  | ![][400]<br>[Bibarel]<br>30%    | ![][284]<br>[Masquerain]<br>20% | ![][108]<br>[Lickitung]<br>10% | ![][055]<br>[Golduck]<br>10%
-🌞<br>Día<br>Lv. 53 - 54                      | ![][397]<br>[Staravia]<br>30%  | ![][400]<br>[Bibarel]<br>30%    | ![][284]<br>[Masquerain]<br>20% | ![][108]<br>[Lickitung]<br>10% | ![][055]<br>[Golduck]<br>10%
-🌙<br>Noche<br>Lv. 53 - 54                    | ![][397]<br>[Staravia]<br>30%  | ![][400]<br>[Bibarel]<br>30%    | ![][284]<br>[Masquerain]<br>20% | ![][108]<br>[Lickitung]<br>10% | ![][055]<br>[Golduck]<br>10%
-![][poke-radar]<br>Poké Radar<br>Lv. 53 - 54 | ![][202]<br>[Wobbuffet]<br>22% | &nbsp;                          | &nbsp;                          | &nbsp;                         | &nbsp;
-🌊<br>Surf<br>Lv. 35 - 55                     | ![][283]<br>[Surskit]<br>90%   | ![][284]<br>[Masquerain]<br>10% | &nbsp;                          | &nbsp;                         | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Lv. 10            | ![][129]<br>[Magikarp]<br>100% | &nbsp;                          | &nbsp;                          | &nbsp;                         | &nbsp;
-![][good-rod]<br>Caña Buena<br>Lv. 25          | ![][129]<br>[Magikarp]<br>100% | &nbsp;                          | &nbsp;                          | &nbsp;                         | &nbsp;
-![][super-rod]<br>Supercaña<br>Lv. 50        | ![][130]<br>[Gyarados]<br>100% | &nbsp;                          | &nbsp;                          | &nbsp;                         | &nbsp;
+🌅<br>Mañana<br>Nv. 53 - 54                  | ![][397]<br>[Staravia]<br>30%  | ![][400]<br>[Bibarel]<br>30%    | ![][284]<br>[Masquerain]<br>20% | ![][108]<br>[Lickitung]<br>10% | ![][055]<br>[Golduck]<br>10%
+🌞<br>Día<br>Nv. 53 - 54                      | ![][397]<br>[Staravia]<br>30%  | ![][400]<br>[Bibarel]<br>30%    | ![][284]<br>[Masquerain]<br>20% | ![][108]<br>[Lickitung]<br>10% | ![][055]<br>[Golduck]<br>10%
+🌙<br>Noche<br>Nv. 53 - 54                    | ![][397]<br>[Staravia]<br>30%  | ![][400]<br>[Bibarel]<br>30%    | ![][284]<br>[Masquerain]<br>20% | ![][108]<br>[Lickitung]<br>10% | ![][055]<br>[Golduck]<br>10%
+![][poke-radar]<br>Pokéradar<br>Nv. 53 - 54 | ![][202]<br>[Wobbuffet]<br>22% | &nbsp;                          | &nbsp;                          | &nbsp;                         | &nbsp;
+🌊<br>Surf<br>Nv. 35 - 55                     | ![][283]<br>[Surskit]<br>90%   | ![][284]<br>[Masquerain]<br>10% | &nbsp;                          | &nbsp;                         | &nbsp;
+![][old-rod]<br>Caña Vieja<br>Nv. 10            | ![][129]<br>[Magikarp]<br>100% | &nbsp;                          | &nbsp;                          | &nbsp;                         | &nbsp;
+![][good-rod]<br>Caña Buena<br>Nv. 25          | ![][129]<br>[Magikarp]<br>100% | &nbsp;                          | &nbsp;                          | &nbsp;                         | &nbsp;
+![][super-rod]<br>Supercaña<br>Nv. 50        | ![][130]<br>[Gyarados]<br>100% | &nbsp;                          | &nbsp;                          | &nbsp;                         | &nbsp;
 
 [Golduck]: ../../pokemons/055/
 [Lickitung]: ../../pokemons/108/

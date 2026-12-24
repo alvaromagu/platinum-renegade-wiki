@@ -1,14 +1,14 @@
-# Gran Pantano ~ Area 3/4 {: #great-marsh-area-34 }
+# Gran Pantano ~ Zona 3/4 {: #great-marsh-area-34 }
 
-Area                                  | Pokémon                       | &nbsp;                         | &nbsp;                        | &nbsp;                         | &nbsp;                          | &nbsp;
+Zona                                  | Pokémon                       | &nbsp;                         | &nbsp;                        | &nbsp;                         | &nbsp;                          | &nbsp;
 ---                                   | ---                           | ---                            | ---                           | ---                            | ---                             | ---
-🌅<br>Mañana<br>Lv. 33 - 36           | ![][047]<br>[Parasect]<br>30% | ![][102]<br>[Exeggcute]<br>20% | ![][453]<br>[Croagunk]<br>20% | ![][454]<br>[Toxicroak]<br>10% | ![][115]<br>[Kangaskhan]<br>10% | ![][193]<br>[Yanma]<br>10%
-🌞<br>Día<br>Lv. 33 - 36               | ![][047]<br>[Parasect]<br>30% | ![][102]<br>[Exeggcute]<br>20% | ![][453]<br>[Croagunk]<br>20% | ![][454]<br>[Toxicroak]<br>10% | ![][115]<br>[Kangaskhan]<br>10% | ![][193]<br>[Yanma]<br>10%
-🌙<br>Noche<br>Lv. 33 - 36             | ![][047]<br>[Parasect]<br>30% | ![][102]<br>[Exeggcute]<br>20% | ![][453]<br>[Croagunk]<br>20% | ![][454]<br>[Toxicroak]<br>10% | ![][115]<br>[Kangaskhan]<br>10% | ![][193]<br>[Yanma]<br>10%
-🌊<br>Surf<br>Lv. 20 - 40              | ![][194]<br>[Wooper]<br>90%   | ![][195]<br>[Quagsire]<br>10%  | &nbsp;                        | &nbsp;                         | &nbsp;                          | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Lv. 10     | ![][129]<br>[Magikarp]<br>60% | ![][339]<br>[Barboach]<br>30%  | ![][318]<br>[Carvanha]<br>10% | &nbsp;                         | &nbsp;                          | &nbsp;
-![][good-rod]<br>Caña Buena<br>Lv. 25   | ![][129]<br>[Magikarp]<br>60% | ![][339]<br>[Barboach]<br>30%  | ![][318]<br>[Carvanha]<br>10% | &nbsp;                         | &nbsp;                          | &nbsp;
-![][super-rod]<br>Supercaña<br>Lv. 50 | ![][130]<br>[Gyarados]<br>60% | ![][340]<br>[Whiscash]<br>30%  | ![][319]<br>[Sharpedo]<br>10% | &nbsp;                         | &nbsp;                          | &nbsp;
+🌅<br>Mañana<br>Nv. 33 - 36           | ![][047]<br>[Parasect]<br>30% | ![][102]<br>[Exeggcute]<br>20% | ![][453]<br>[Croagunk]<br>20% | ![][454]<br>[Toxicroak]<br>10% | ![][115]<br>[Kangaskhan]<br>10% | ![][193]<br>[Yanma]<br>10%
+🌞<br>Día<br>Nv. 33 - 36               | ![][047]<br>[Parasect]<br>30% | ![][102]<br>[Exeggcute]<br>20% | ![][453]<br>[Croagunk]<br>20% | ![][454]<br>[Toxicroak]<br>10% | ![][115]<br>[Kangaskhan]<br>10% | ![][193]<br>[Yanma]<br>10%
+🌙<br>Noche<br>Nv. 33 - 36             | ![][047]<br>[Parasect]<br>30% | ![][102]<br>[Exeggcute]<br>20% | ![][453]<br>[Croagunk]<br>20% | ![][454]<br>[Toxicroak]<br>10% | ![][115]<br>[Kangaskhan]<br>10% | ![][193]<br>[Yanma]<br>10%
+🌊<br>Surf<br>Nv. 20 - 40              | ![][194]<br>[Wooper]<br>90%   | ![][195]<br>[Quagsire]<br>10%  | &nbsp;                        | &nbsp;                         | &nbsp;                          | &nbsp;
+![][old-rod]<br>Caña Vieja<br>Nv. 10     | ![][129]<br>[Magikarp]<br>60% | ![][339]<br>[Barboach]<br>30%  | ![][318]<br>[Carvanha]<br>10% | &nbsp;                         | &nbsp;                          | &nbsp;
+![][good-rod]<br>Caña Buena<br>Nv. 25   | ![][129]<br>[Magikarp]<br>60% | ![][339]<br>[Barboach]<br>30%  | ![][318]<br>[Carvanha]<br>10% | &nbsp;                         | &nbsp;                          | &nbsp;
+![][super-rod]<br>Supercaña<br>Nv. 50 | ![][130]<br>[Gyarados]<br>60% | ![][340]<br>[Whiscash]<br>30%  | ![][319]<br>[Sharpedo]<br>10% | &nbsp;                         | &nbsp;                          | &nbsp;
 
 [Parasect]: ../../pokemons/047/
 [Exeggcute]: ../../pokemons/102/

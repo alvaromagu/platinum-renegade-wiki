@@ -12,10 +12,10 @@ Título    | Huevo de Pokémon bebé        | &nbsp;                 | &nbsp;   
 Pokémon  | ![][172]<br>[Pichu]          | ![][173]<br>[Cleffa]   | ![][174]<br>[Igglybuff] | ![][175]<br>[Togepi]   | ![][236]<br>[Tyrogue] | ![][238]<br>[Smoochum]
 &nbsp;   | ![][239]<br>[Elekid]         | ![][240]<br>[Magby]    | ![][298]<br>[Azurill]   | ![][360]<br>[Wynaut]   | ![][406]<br>[Budew]   | ![][433]<br>[Chingling]
 &nbsp;   | ![][438]<br>[Bonsly]         | ![][439]<br>[Mime Jr.] | ![][440]<br>[Happiny]   | ![][446]<br>[Munchlax] | ![][447]<br>[Riolu]   | ![][458]<br>[Mantyke]
-Lugar | Jubilife City Trainer School | &nbsp;                 | &nbsp;                  | &nbsp;                 | &nbsp;                | &nbsp;
+Lugar | Ciudad Jubileo Escuela de Entrenadores | &nbsp;                 | &nbsp;                  | &nbsp;                 | &nbsp;                | &nbsp;
 Nivel    | 1                            | &nbsp;                 | &nbsp;                  | &nbsp;                 | &nbsp;                | &nbsp;
 
-- Habla con la vaquera de la Escuela de Entrenadores de Jubilife para recibir un Huevo.
+- Habla con la vaquera de la Escuela de Entrenadores de Jubileo para recibir un Huevo.
 - Del Huevo saldrá al azar uno de estos Pokémon: [Pichu], [Cleffa], [Igglybuff], [Togepi], [Tyrogue], [Smoochum], [Elekid], [Magby], [Azurill], [Wynaut], [Budew], [Chingling], [Bonsly], [Mime Jr.], [Happiny], [Munchlax], [Riolu], [Mantyke].
 - Puedes guardar antes de recoger el Huevo y reiniciar si no te gusta el resultado.
 
@@ -24,7 +24,7 @@ Nivel    | 1                            | &nbsp;                 | &nbsp;       
 Título    | Inicial de Kanto                | &nbsp;                   | &nbsp;
 ---      | ---                          | ---                      | ---
 Pokémon  | ![][001]<br>[Bulbasaur]      | ![][004]<br>[Charmander] | ![][007]<br>[Squirtle]
-Lugar | Jubilife City Pokémon Center | &nbsp;                   | &nbsp;
+Lugar | Ciudad Jubileo Pokémon Center | &nbsp;                   | &nbsp;
 Nivel    | 5                            | &nbsp;                   | &nbsp;
 
 - Habla con la entrevistadora, arriba a la izquierda.
@@ -39,7 +39,7 @@ Nivel    | 5                            | &nbsp;                   | &nbsp;
 Título    | Lapras
 ---      | ---
 Pokémon  | ![][131]<br>[Lapras]
-Lugar | Pastoria City
+Lugar | Ciudad Pradera
 Nivel    | 35
 
 - En una de las casas hay una anciana. Acepta escuchar su historia.
@@ -50,7 +50,7 @@ Nivel    | 35
 Título    | Eevee
 ---      | ---
 Pokémon  | ![][133]<br>[Eevee]
-Lugar | Twinleaf Town
+Lugar | Pueblo Hojaverde
 Nivel    | 5
 
 - Completa los eventos hasta que Lucas/Dawn te diga que hables con tu madre.
@@ -62,10 +62,10 @@ Nivel    | 5
 Título    | Porygon
 ---      | ---
 Pokémon  | ![][137]<br>[Porygon]
-Lugar | Eterna Galactic Building
+Lugar | Edificio Galaxia de Ciudad Vetusta
 Nivel    | 22
 
-- Derrota a Jupiter en el Edificio Galaxia de Eterna.
+- Derrota a Ceres en el Edificio Galaxia de Vetusta.
 - Interactúa con la Poké Ball que tiene detrás para conseguir a [Porygon].
 
 ### Pokémon fósiles {: #fossil-pokemon }
@@ -74,20 +74,20 @@ Título    | Pokémon fósiles         | &nbsp;               | &nbsp;          
 ---      | ---                    | ---                  | ---                      | ---                  | ---                   | ---
 Pokémon  | ![][138]<br>[Omanyte]  | ![][140]<br>[Kabuto] | ![][142]<br>[Aerodactyl] | ![][345]<br>[Lileep] | ![][347]<br>[Anorith] | ![][408]<br>[Cranidos]
 &nbsp;   | ![][410]<br>[Shieldon] | &nbsp;               | &nbsp;                   | &nbsp;               | &nbsp;                | &nbsp;
-Lugar | Eterna City            | &nbsp;               | &nbsp;                   | &nbsp;               | &nbsp;                | &nbsp;
+Lugar | Ciudad Vetusta            | &nbsp;               | &nbsp;                   | &nbsp;               | &nbsp;                | &nbsp;
 Nivel    | 20                     | &nbsp;               | &nbsp;                   | &nbsp;               | &nbsp;                | &nbsp;
 
-- Ve a la casa del Señor del Subsuelo, cerca del Centro Pokémon de Eterna City.
+- Ve a la casa del Señor del Subsuelo, cerca del Centro Pokémon de Ciudad Vetusta.
 - Habla con la científica para recibir los fósiles de [Omanyte], [Kabuto], [Aerodactyl], [Lileep], [Anorith], [Cranidos] y [Shieldon].
 - Cada fósil, salvo el de [Aerodactyl], se entrega 3 veces.
-- Lleva los fósiles al museo de Oreburgh City para revivirlos.
+- Lleva los fósiles al museo de Ciudad Pirita para revivirlos.
 
 ### Inicial de Johto {: #johto-starter }
 
 Título    | Inicial de Johto                | &nbsp;                  | &nbsp;
 ---      | ---                          | ---                     | ---
 Pokémon  | ![][152]<br>[Chikorita]      | ![][155]<br>[Cyndaquil] | ![][158]<br>[Totodile]
-Lugar | Floaroma Town Pokémon Center | &nbsp;                  | &nbsp;
+Lugar | Pueblo Aromaflor Pokémon Center | &nbsp;                  | &nbsp;
 Nivel    | 15                           | &nbsp;                  | &nbsp;
 
 - Habla con la entrevistadora, arriba a la izquierda.
@@ -102,7 +102,7 @@ Nivel    | 15                           | &nbsp;                  | &nbsp;
 Título    | Inicial de Hoenn                | &nbsp;                | &nbsp;
 ---      | ---                          | ---                   | ---
 Pokémon  | ![][252]<br>[Treecko]        | ![][255]<br>[Torchic] | ![][258]<br>[Mudkip]
-Lugar | Oreburgh City Pokémon Center | &nbsp;                | &nbsp;
+Lugar | Ciudad Pirita Pokémon Center | &nbsp;                | &nbsp;
 Nivel    | 10                           | &nbsp;                | &nbsp;
 
 
@@ -118,22 +118,22 @@ Nivel    | 10                           | &nbsp;                | &nbsp;
 Título    | Beldum
 ---      | ---
 Pokémon  | ![][374]<br>[Beldum]
-Lugar | Oreburgh City
+Lugar | Ciudad Pirita
 Nivel    | 10
 
-- Entra en la casa cercana a la Mina Oreburgh.
-- Habla con Steven y te ofrecerá un [Beldum].
+- Entra en la casa cercana a la Mina Pirita.
+- Habla con Máximo y te ofrecerá un [Beldum].
 
 ### Inicial de Sinnoh {: #sinnoh-starter }
 
 Título    | Inicial de Sinnoh        | &nbsp;                 | &nbsp;
 ---      | ---                   | ---                    | ---
 Pokémon  | ![][387]<br>[Turtwig] | ![][390]<br>[Chimchar] | ![][393]<br>[Piplup]
-Lugar | Sandgem Town          | &nbsp;                 | &nbsp;
+Lugar | Pueblo Arena          | &nbsp;                 | &nbsp;
 Nivel    | 5                     | &nbsp;                 | &nbsp;
 
-- Interactúa con el maletín, arriba a la derecha del laboratorio de Rowan.
-- Rowan dirá unas palabras y te dejará sacar las Poké Balls.
+- Interactúa con el maletín, arriba a la derecha del laboratorio de Serbal.
+- Serbal dirá unas palabras y te dejará sacar las Poké Balls.
 - Vuelve a interactuar con el maletín para recibir los dos iniciales de Sinnoh que no elegiste.
 - [Turtwig], [Chimchar] y [Piplup] se entregan en ese orden, sin contar el que elegiste.
 
@@ -145,10 +145,10 @@ Nivel    | 5                     | &nbsp;                 | &nbsp;
 Título    | Gengar
 ---      | ---
 Pokémon  | ![][094]<br>[Gengar]
-Lugar | Old Chateau
+Lugar | Vieja Mansión
 Nivel    | 20
 
-- Habla con el cuadro de los ojos rojos brillantes, en una de las salas del fondo del Viejo Chateau.
+- Habla con el cuadro de los ojos rojos brillantes, en una de las salas del fondo del Vieja Mansión.
 - Intenta salir de la sala y aparecerá [Gengar].
 - Este evento solo se puede hacer una vez.
 
@@ -160,7 +160,7 @@ Pokémon  | ![][442]<br>[Spiritomb]
 Lugar | Ruta 209
 Nivel    | 30
 
-- Consigue la Piedra Espíritu de un hombre en la Ruta 208, escondida en Twinleaf Town o en el Subsuelo.
+- Consigue la Piedra Espíritu de un hombre en la Ruta 208, escondida en Pueblo Hojaverde o en el Subsuelo.
 - Habla con la torre de piedra rota para encontrar a [Spiritomb].
 
 ### Gabite
@@ -168,7 +168,7 @@ Nivel    | 30
 Título    | Gabite
 ---      | ---
 Pokémon  | ![][444]<br>[Gabite]
-Lugar | Wayward Cave
+Lugar | Cueva Extravío
 Nivel    | 25
 
 - Cruza el sótano y sube las escaleras hasta la sala pequeña.
@@ -180,10 +180,10 @@ Nivel    | 25
 Título    | Rotom
 ---      | ---
 Pokémon  | ![][479]<br>[Rotom]
-Lugar | Old Chateau
+Lugar | Vieja Mansión
 Nivel    | 20
 
-- Habla con la tele de una de las salas del fondo del Viejo Chateau.
+- Habla con la tele de una de las salas del fondo del Vieja Mansión.
 - Ahora el evento se puede repetir y hacer a cualquier hora.
 
 ---
@@ -194,28 +194,28 @@ Nivel    | 20
 Título    | Articuno
 ---      | ---
 Pokémon  | ![][144]<br>[Articuno]
-Lugar | Mt. Coronet (cima)
+Lugar | Monte Corona (cima)
 Nivel    | 60
 
-- Habla con Rowan después de los eventos del Mundo Distorsión.
-- Ve a la zona nevada del Mt. Coronet. Lleva a alguien con Rock Climb.
+- Habla con Serbal después de los eventos del Mundo Distorsión.
+- Ve a la zona nevada del Monte Corona. Lleva a alguien con Treparrocas.
 - Justo encima de la entrada de los caminos en espiral hay un portal.
 - Habla con el portal para encontrar a [Articuno].
 - Puedes seguir combatiendo contra [Articuno] hasta capturarlo.
 
 ### Zapdos
 
-Lugar: Valley Windworks
+Lugar: Valle Eólico
 Nivel: 60
 
 Título    | Zapdos
 ---      | ---
 Pokémon  | ![][145]<br>[Zapdos]
-Lugar | Valley Windworks
+Lugar | Valle Eólico
 Nivel    | 60
 
-- Habla con Rowan después de los eventos del Mundo Distorsión.
-- Ve a Valley Windworks. Lleva a alguien con Surf.
+- Habla con Serbal después de los eventos del Mundo Distorsión.
+- Ve a Valle Eólico. Lleva a alguien con Surf.
 - En una isla detrás del edificio hay un portal.
 - Habla con el portal para encontrar a [Zapdos].
 - Puedes seguir combatiendo contra [Zapdos] hasta capturarlo.
@@ -225,11 +225,11 @@ Nivel    | 60
 Título    | Moltres
 ---      | ---
 Pokémon  | ![][146]<br>[Moltres]
-Lugar | Victory Road
+Lugar | Calle Victoria
 Nivel    | 60
 
-- Habla con Rowan después de los eventos del Mundo Distorsión.
-- Ve a Victory Road. Lleva a alguien con Rock Climb.
+- Habla con Serbal después de los eventos del Mundo Distorsión.
+- Ve a Calle Victoria. Lleva a alguien con Treparrocas.
 - En una sala pequeña, accesible desde la última zona grande, hay un portal.
 - Habla con el portal para encontrar a [Moltres].
 - Puedes seguir combatiendo contra [Moltres] hasta capturarlo.
@@ -239,12 +239,12 @@ Nivel    | 60
 Título    | Mewtwo
 ---      | ---
 Pokémon  | ![][150]<br>[Mewtwo]
-Lugar | Oreburgh Gate
+Lugar | Puerta Pirita
 Nivel    | 70
 
-- Tras los créditos aparecerá un portal en la planta baja de Oreburgh Gate.
+- Tras los créditos aparecerá un portal en la planta baja de Puerta Pirita.
 - Cuando puedas acceder, habla con la enfermera del Campo de Batalla para recibir la Invitación Extraña.
-- Ve a Oreburgh Gate. Lleva a alguien con Surf.
+- Ve a Puerta Pirita. Lleva a alguien con Surf.
 - En el sótano, lo más lejos que se pueda llegar con Surf, hay un portal.
 - Habla con el portal llevando la Invitación Extraña para encontrar a [Mewtwo].
 - Puedes seguir combatiendo contra [Mewtwo] hasta capturarlo.
@@ -258,11 +258,11 @@ Lugar | Ruta 201
 Nivel    | 40
 
 - Arriba a la izquierda de la Ruta 203, cerca de unos árboles, hay un Shroomish.
-- Háblale llevando una Oran Berry. La cogerá, se transformará en [Mew] y desaparecerá.
+- Háblale llevando una Baya Aranja. La cogerá, se transformará en [Mew] y desaparecerá.
 - Tras lo del Shroomish, encontrarás un Buneary en la Ruta 209, encima de una pendiente de barro.
-- Háblale llevando una Sitrus Berry. La cogerá, se transformará en [Mew] y desaparecerá.
-- Tras lo del Buneary, encontrarás un Torchic en Pastoria City, en el saliente sobre el lago.
-- Háblale llevando una Barrita Plus. La cogerá, se transformará en [Mew] y desaparecerá.
+- Háblale llevando una Baya Zidra. La cogerá, se transformará en [Mew] y desaparecerá.
+- Tras lo del Buneary, encontrarás un Torchic en Ciudad Pradera, en el saliente sobre el lago.
+- Háblale llevando una Barrita Más. La cogerá, se transformará en [Mew] y desaparecerá.
 - Tras lo del Torchic, encontrarás un Pachirisu en la Ruta 201.
 - Háblale y se transformará en [Mew], pero se quedará donde está.
 - Habla con [Mew] para enfrentarte a él.
@@ -276,9 +276,9 @@ Pokémon  | ![][243]<br>[Raikou]
 Lugar | Ruta 208
 Nivel    | 60
 
-- Habla con Rowan después de los eventos del Mundo Distorsión.
-- Ve a la Ruta 208. Lleva a alguien con Rock Climb.
-- En la plataforma de la izquierda de la ruta, accesible con Rock Climb, hay un portal.
+- Habla con Serbal después de los eventos del Mundo Distorsión.
+- Ve a la Ruta 208. Lleva a alguien con Treparrocas.
+- En la plataforma de la izquierda de la ruta, accesible con Treparrocas, hay un portal.
 - Habla con el portal para encontrar a [Raikou].
 - Puedes seguir combatiendo contra [Raikou] hasta capturarlo.
 
@@ -290,9 +290,9 @@ Pokémon  | ![][244]<br>[Entei]
 Lugar | Ruta 211 (este)
 Nivel    | 60
 
-- Habla con Rowan después de los eventos del Mundo Distorsión.
-- Ve a la Ruta 211 (este). Lleva a alguien con Rock Climb.
-- En la plataforma de la parte alta de la ruta, accesible con Rock Climb, hay un portal.
+- Habla con Serbal después de los eventos del Mundo Distorsión.
+- Ve a la Ruta 211 (este). Lleva a alguien con Treparrocas.
+- En la plataforma de la parte alta de la ruta, accesible con Treparrocas, hay un portal.
 - Habla con el portal para encontrar a [Entei].
 - Puedes seguir combatiendo contra [Entei] hasta capturarlo.
 
@@ -304,9 +304,9 @@ Pokémon  | ![][245]<br>[Suicune]
 Lugar | Ruta 213
 Nivel    | 60
 
-- Habla con Rowan después de los eventos del Mundo Distorsión.
-- Ve a la Ruta 213. Lleva a alguien con Rock Climb.
-- Al pie de la plataforma del centro de la ruta, accesible con Rock Climb, hay un portal.
+- Habla con Serbal después de los eventos del Mundo Distorsión.
+- Ve a la Ruta 213. Lleva a alguien con Treparrocas.
+- Al pie de la plataforma del centro de la ruta, accesible con Treparrocas, hay un portal.
 - Habla con el portal para encontrar a [Suicune].
 - Puedes seguir combatiendo contra [Suicune] hasta capturarlo.
 
@@ -320,7 +320,7 @@ Nivel    | 70
 
 - Tras los créditos aparecerá un portal en la Ruta 220.
 - Lleva a Articuno, Zapdos y Moltres en tu equipo.
-- Pregunta al Profesor Oak en Eterna City por las 'Quests' para conseguir el Ala Plateada.
+- Pregunta al Profesor Oak en Ciudad Vetusta por las 'Quests' para conseguir el Ala Plateada.
 - Ve a la Ruta 220. Lleva a alguien con Surf.
 - Al final de la ruta hay un portal en una isla pequeña.
 - Habla con el portal llevando el Ala Plateada para encontrar a [Lugia].
@@ -331,14 +331,14 @@ Nivel    | 70
 Título    | Ho-oh
 ---      | ---
 Pokémon  | ![][250]<br>[Ho-oh]
-Lugar | Lost Tower
+Lugar | Torre Perdida
 Nivel    | 70
 
 
 - Tras los créditos aparecerá un portal en lo alto de la Torre Perdida.
 - Haz la misión de Lugia hasta recibir del Profesor Oak el Ala Plateada.
 - Lleva a Raikou, Entei y Suicune en tu equipo.
-- Pregunta al Profesor Oak en Eterna City por las 'Quests' para conseguir el Ala Arcoíris.
+- Pregunta al Profesor Oak en Ciudad Vetusta por las 'Quests' para conseguir el Ala Arcoíris.
 - Ve a la Torre Perdida.
 - En el último piso, junto a una tumba, hay un portal.
 - Habla con el portal llevando el Ala Arcoíris para encontrar a [Ho-oh].
@@ -349,12 +349,12 @@ Nivel    | 70
 Título    | Celebi
 ---      | ---
 Pokémon  | ![][251]<br>[Celebi]
-Lugar | Eterna Forest
+Lugar | Bosque Vetusto
 Nivel    | 40
 
-- Mira el santuario de Celestic Town para conseguir la GS Ball.
-- Con la GS Ball, vuelve a Eterna Forest por la entrada del lado de Eterna City.
-- Avanza y verás un mensaje de que la GS Ball tiembla; después aparecerán varios portales rojos por Eterna Forest.
+- Mira el santuario de Pueblo Caelestis para conseguir la GS Ball.
+- Con la GS Ball, vuelve a Bosque Vetusto por la entrada del lado de Ciudad Vetusta.
+- Avanza y verás un mensaje de que la GS Ball tiembla; después aparecerán varios portales rojos por Bosque Vetusto.
 - [Celebi] saldrá del portal que tienes a la vista, te verá y volverá a meterse.
 - Ve a cada portal y háblale para librar un pequeño combate. Hay ocho en total.
 - Cuando despejes los ocho, aparecerá otro portal rojo cerca del centro del bosque.
@@ -380,11 +380,11 @@ Nivel    | 60
 Título    | Regice
 ---      | ---
 Pokémon  | ![][378]<br>[Regice]
-Lugar | Mt. Coronet (entrada de la Ruta 216)
+Lugar | Monte Corona (entrada de la Ruta 216)
 Nivel    | 60
 
 - Completa los eventos del Mundo Distorsión.
-- Entra en la sala del Mt. Coronet que lleva a la Ruta 216 con [Relicanth] y [Wailord] en el equipo.
+- Entra en la sala del Monte Corona que lleva a la Ruta 216 con [Relicanth] y [Wailord] en el equipo.
 - Entra en la cueva de arriba a la derecha de esa sala.
 - Pisa todas las baldosas brillantes y habla con la estatua para encontrar a [Regice].
 - Puedes salir y volver a entrar en la sala para encontrar de nuevo a [Regice] hasta capturarlo.
@@ -394,11 +394,11 @@ Nivel    | 60
 Título    | Registeel
 ---      | ---
 Pokémon  | ![][379]<br>[Registeel]
-Lugar | Iron Island (B3F)
+Lugar | Isla Hierro (B3F)
 Nivel    | 60
 
 - Completa los eventos del Mundo Distorsión.
-- Entra en la sala de Iron Island que lleva a la salida sobre el saliente con [Relicanth] y [Wailord] en el equipo.
+- Entra en la sala de Isla Hierro que lleva a la salida sobre el saliente con [Relicanth] y [Wailord] en el equipo.
 - Entra en la cueva de arriba a la derecha de esa sala.
 - Pisa todas las baldosas brillantes y habla con la estatua para encontrar a [Registeel].
 - Puedes salir y volver a entrar en la sala para encontrar de nuevo a [Registeel] hasta capturarlo.
@@ -408,11 +408,11 @@ Nivel    | 60
 Título    | Latias
 ---      | ---
 Pokémon  | ![][380]<br>[Latias]
-Lugar | Fullmoon Island
+Lugar | Isla Plenilunio
 Nivel    | 68
 
-- Habla con Steven en Oreburgh City, opción Quests, llevando la Piedra Magma para recibir el Rocío Bondad.
-- Captura a Cresselia en Fullmoon Island para que aparezca una roca en el claro.
+- Habla con Máximo en Ciudad Pirita, opción Quests, llevando la Piedra Magma para recibir el Rocío Bondad.
+- Captura a Cresselia en Isla Plenilunio para que aparezca una roca en el claro.
 - Habla con el claro desde abajo llevando el Rocío Bondad para poder elegir.
 - Elige "Red" para encontrar a [Latias].
 - Puedes elegir "Red" y combatir contra [Latias] hasta capturarla.
@@ -422,11 +422,11 @@ Nivel    | 68
 Título    | Latios
 ---      | ---
 Pokémon  | ![][381]<br>[Latios]
-Lugar | Fullmoon Island
+Lugar | Isla Plenilunio
 Nivel    | 68
 
-- Habla con Steven en Oreburgh City, opción Quests, llevando la Piedra Magma para recibir el Rocío Bondad.
-- Captura a Cresselia en Fullmoon Island para que aparezca una roca en el claro.
+- Habla con Máximo en Ciudad Pirita, opción Quests, llevando la Piedra Magma para recibir el Rocío Bondad.
+- Captura a Cresselia en Isla Plenilunio para que aparezca una roca en el claro.
 - Habla con el claro desde abajo llevando el Rocío Bondad para poder elegir.
 - Elige "Blue" para encontrar a [Latios].
 - Puedes elegir "Blue" y combatir contra [Latios] hasta capturarlo.
@@ -436,13 +436,13 @@ Nivel    | 68
 Título    | Kyogre
 ---      | ---
 Pokémon  | ![][382]<br>[Kyogre]
-Lugar | Mt. Coronet (B1F)
+Lugar | Monte Corona (B1F)
 Nivel    | 70
 
-- Tras los créditos aparecerá un portal en el sótano del Mt. Coronet.
-- Steven debe haber recibido la Piedra Magma y haber visto a [Latias] y [Latios].
-- Habla con Steven en Oreburgh City, opción Quests, llevando a Regirock, Regice y Registeel para recibir la Esfera Azul.
-- Ve al sótano del Mt. Coronet. Lleva a alguien con Surf.
+- Tras los créditos aparecerá un portal en el sótano del Monte Corona.
+- Máximo debe haber recibido la Piedra Magma y haber visto a [Latias] y [Latios].
+- Habla con Máximo en Ciudad Pirita, opción Quests, llevando a Regirock, Regice y Registeel para recibir la Esfera Azul.
+- Ve al sótano del Monte Corona. Lleva a alguien con Surf.
 - En la isla del centro del agua hay un portal.
 - Habla con el portal llevando la Esfera Azul para encontrar a [Kyogre].
 - Puedes seguir combatiendo contra [Kyogre] hasta capturarlo.
@@ -452,13 +452,13 @@ Nivel    | 70
 Título    | Groudon
 ---      | ---
 Pokémon  | ![][383]<br>[Groudon]
-Lugar | Stark Mountain (interior)
+Lugar | Montaña Dura (interior)
 Nivel    | 70
 
-- Tras los créditos aparecerá un portal en la primera sala del interior de Stark Mountain.
-- Steven debe haber recibido la Piedra Magma y haber visto a [Latias] y [Latios].
-- Habla con Steven en Oreburgh City, opción Quests, llevando a Regirock, Regice y Registeel para recibir la Esfera Roja.
-- Ve a la primera sala de Stark Mountain.
+- Tras los créditos aparecerá un portal en la primera sala del interior de Montaña Dura.
+- Máximo debe haber recibido la Piedra Magma y haber visto a [Latias] y [Latios].
+- Habla con Máximo en Ciudad Pirita, opción Quests, llevando a Regirock, Regice y Registeel para recibir la Esfera Roja.
+- Ve a la primera sala de Montaña Dura.
 - A la izquierda de los escalones que llevan a la siguiente sala hay un portal.
 - Habla con el portal llevando la Esfera Roja para encontrar a [Groudon].
 - Puedes seguir combatiendo contra [Groudon] hasta capturarlo.
@@ -472,9 +472,9 @@ Lugar | Liga Pokémon
 Nivel    | 70
 
 - Tras los créditos aparecerá un portal en la Liga Pokémon, bajo la cascada.
-- Steven debe haber recibido la Piedra Magma y haber visto a [Latias] y [Latios].
-- Habla con Steven en Oreburgh City, opción Quests, llevando a [Regirock], [Regice] y [Registeel] para recibir la Esfera Verde.
-- Ve a la zona de la Liga Pokémon que está sobre Victory Road.
+- Máximo debe haber recibido la Piedra Magma y haber visto a [Latias] y [Latios].
+- Habla con Máximo en Ciudad Pirita, opción Quests, llevando a [Regirock], [Regice] y [Registeel] para recibir la Esfera Verde.
+- Ve a la zona de la Liga Pokémon que está sobre Calle Victoria.
 - Bajo la cascada, en un pequeño saliente de tierra, hay un portal.
 - Habla con el portal llevando la Esfera Verde para encontrar a [Rayquaza].
 - Puedes seguir combatiendo contra [Rayquaza] hasta capturarlo.
@@ -484,13 +484,13 @@ Nivel    | 70
 Título    | Jirachi
 ---      | ---
 Pokémon  | ![][385]<br>[Jirachi]
-Lugar | Solaceon Ruins
+Lugar | Ruinas Sosiego
 Nivel    | 40
 
-- Habla con la chica del Centro Pokémon de Eterna City llevando la MT de Dazzling Gleam.
-- Habla con la anciana de una casa de Solaceon Town, bajo los salientes, con un [Ponyta], [Rapidash], [Moltres], [Quilava] o [Infernape] en el equipo.
-- Habla con el niño que está fuera de la casa de abajo en Pastoria con un [Gyarados], [Carvanha] o [Sharpedo] en el equipo.
-- Habla con el cartel de la planta baja de Solaceon Ruins.
+- Habla con la chica del Centro Pokémon de Ciudad Vetusta llevando la MT de Brillo Mágico.
+- Habla con la anciana de una casa de Pueblo Sosiego, bajo los salientes, con un [Ponyta], [Rapidash], [Moltres], [Quilava] o [Infernape] en el equipo.
+- Habla con el niño que está fuera de la casa de abajo en Pradera con un [Gyarados], [Carvanha] o [Sharpedo] en el equipo.
+- Habla con el cartel de la planta baja de Ruinas Sosiego.
 - Habla con [Jirachi] con un [Jigglypuff] en el equipo y elige 'Yes' para cantarle y enfrentarte a [Jirachi].
 - Puedes seguir combatiendo contra [Jirachi] hasta capturarlo.
 
@@ -499,10 +499,10 @@ Nivel    | 40
 Título    | Deoxys
 ---      | ---
 Pokémon  | ![][386]<br>[Deoxys]
-Lugar | Veilstone City
+Lugar | Ciudad Rocavelo
 Nivel    | 70
 
-- Tras los créditos, habla con cualquiera de los meteoritos de Veilstone City.
+- Tras los créditos, habla con cualquiera de los meteoritos de Ciudad Rocavelo.
 - Verás un mensaje de que algo se está enfadando.
 - Entra en el hoyo de más abajo que tiene dos meteoritos, pasados los escalones.
 - Sube los escalones y sal del hoyo. Aparecerá un portal a tu espalda y [Deoxys] saldrá a combatir.
@@ -513,11 +513,11 @@ Nivel    | 70
 Título    | Uxie
 ---      | ---
 Pokémon  | ![][480]<br>[Uxie]
-Lugar | Acuity Cavern
+Lugar | Caverna Agudeza
 Nivel    | 60
 
-- Habla con Rowan después de los eventos del Mundo Distorsión.
-- Ve a Lake Acuity. Lleva a alguien con Surf y Rock Climb.
+- Habla con Serbal después de los eventos del Mundo Distorsión.
+- Ve a Lago Agudeza. Lleva a alguien con Surf y Treparrocas.
 - Ve a la isla del centro y entra en la cueva.
 - Habla con [Uxie] para enfrentarte a él.
 - Puedes seguir combatiendo contra [Uxie] hasta capturarlo.
@@ -527,11 +527,11 @@ Nivel    | 60
 Título    | Mesprit
 ---      | ---
 Pokémon  | ![][481]<br>[Mesprit]
-Lugar | Verity Cavern
+Lugar | Caverna Veraz
 Nivel    | 60
 
-- Habla con Rowan después de los eventos del Mundo Distorsión.
-- Ve a Lake Verity. Lleva a alguien con Surf.
+- Habla con Serbal después de los eventos del Mundo Distorsión.
+- Ve a Lago Veraz. Lleva a alguien con Surf.
 - Ve a la isla del centro y entra en la cueva.
 - Habla con [Mesprit] para enfrentarte a él.
 - Puedes seguir combatiendo contra [Mesprit] hasta capturarlo.
@@ -541,11 +541,11 @@ Nivel    | 60
 Título    | Azelf
 ---      | ---
 Pokémon  | ![][482]<br>[Azelf]
-Lugar | Valor Cavern
+Lugar | Caverna Valor
 Nivel    | 60
 
-- Habla con Rowan después de los eventos del Mundo Distorsión.
-- Ve a Lake Valor. Lleva a alguien con Surf.
+- Habla con Serbal después de los eventos del Mundo Distorsión.
+- Ve a Lago Valor. Lleva a alguien con Surf.
 - Ve a la isla del centro y entra en la cueva.
 - Habla con [Azelf] para enfrentarte a él.
 - Puedes seguir combatiendo contra [Azelf] hasta capturarlo.
@@ -555,13 +555,13 @@ Nivel    | 60
 Título    | Dialga
 ---      | ---
 Pokémon  | ![][483]<br>[Dialga]
-Lugar | Spear Pillar
+Lugar | Columna Lanza
 Nivel    | 70
 
-- Tras los créditos, habla con la anciana de Celestic en la casa grande de Celestic Town.
-- Ve al Mt. Coronet. Necesitas Surf, Waterfall y Rock Climb.
+- Tras los créditos, habla con la anciana de Caelestis en la casa grande de Pueblo Caelestis.
+- Ve al Monte Corona. Necesitas Surf, Cascada y Treparrocas.
 - Recoge la Diamansfera en la cueva sobre la cascada, en la sala accesible desde la cima.
-- Ve a Spear Pillar llevando la Diamansfera y habla con el portal azul para encontrar a [Dialga].
+- Ve a Columna Lanza llevando la Diamansfera y habla con el portal azul para encontrar a [Dialga].
 - Si derrotas a [Dialga] o huyes, tendrás que vencer al Alto Mando para que vuelva a aparecer.
 
 ### Palkia
@@ -569,14 +569,14 @@ Nivel    | 70
 Título    | Palkia
 ---      | ---
 Pokémon  | ![][484]<br>[Palkia]
-Lugar | Spear Pillar
+Lugar | Columna Lanza
 Nivel    | 70
 
-- Tras los créditos, habla con la anciana de Celestic en la casa grande de Celestic Town.
-- Ve al Mt. Coronet. Necesitas Surf, Waterfall y Rock Climb.
+- Tras los créditos, habla con la anciana de Caelestis en la casa grande de Pueblo Caelestis.
+- Ve al Monte Corona. Necesitas Surf, Cascada y Treparrocas.
 - Recoge la Lustresfera en la cueva sobre la cascada, en la sala accesible desde la cima.
 - Debes haberte enfrentado a Dialga (capturarlo, huir o derrotarlo) antes de poder encontrar a [Palkia].
-- Ve a Spear Pillar llevando la Lustresfera y habla con el portal rosa para encontrar a [Palkia].
+- Ve a Columna Lanza llevando la Lustresfera y habla con el portal rosa para encontrar a [Palkia].
 - Si derrotas a [Palkia] o huyes, tendrás que vencer al Alto Mando para que vuelva a aparecer.
 
 ### Heatran
@@ -584,12 +584,12 @@ Nivel    | 70
 Título    | Heatran
 ---      | ---
 Pokémon  | ![][485]<br>[Heatran]
-Lugar | Stark Mountain (sala del fondo, interior)
+Lugar | Montaña Dura (sala del fondo, interior)
 Nivel    | 68
 
-- Tras completar los eventos de Stark Mountain, ve a la Zona Supervivencia.
-- Entra en el Campo de Batalla y el abuelo de Buck hablará contigo.
-- Vuelve a la sala del fondo de Stark Mountain y aparecerá [Heatran].
+- Tras completar los eventos de Montaña Dura, ve a la Zona Supervivencia.
+- Entra en el Campo de Batalla y el abuelo de Bulgur hablará contigo.
+- Vuelve a la sala del fondo de Montaña Dura y aparecerá [Heatran].
 - Habla con [Heatran] para combatir.
 - Si derrotas a [Heatran] o huyes, tendrás que vencer al Alto Mando para que vuelva a aparecer.
 - Al capturar a [Heatran] recibirás la Piedra Magma.
@@ -599,12 +599,12 @@ Nivel    | 68
 Título    | Regigigas
 ---      | ---
 Pokémon  | ![][486]<br>[Regigigas]
-Lugar | Snowpoint Temple (B6F)
+Lugar | Templo Puntaneva (B6F)
 Nivel    | 70
 
-- Completa los eventos de la historia con Regigigas en el Templo de Snowpoint.
+- Completa los eventos de la historia con Regigigas en el Templo de Puntaneva.
 - Hazte Campeón (es decir, ve los créditos).
-- Ve al sótano del Templo de Snowpoint con [Regirock], [Regice] y [Registeel] en el equipo.
+- Ve al sótano del Templo de Puntaneva con [Regirock], [Regice] y [Registeel] en el equipo.
 - Habla con [Regigigas] con [Regirock], [Regice] y [Registeel] en el equipo para enfrentarte a él.
 - Si derrotas a [Regigigas] o huyes, tendrás que vencer al Alto Mando para que vuelva a aparecer.
 
@@ -613,24 +613,24 @@ Nivel    | 70
 Título    | Giratina
 ---      | ---
 Pokémon  | ![][487]<br>[Giratina]
-Lugar | Mundo Distorsión / Turnback Cave
+Lugar | Mundo Distorsión / Cueva Retorno
 Nivel    | 70
 
 - Te enfrentas a Giratina en el Mundo Distorsión como parte de la historia.
-- Si derrotas a [Giratina] o huyes en el Mundo Distorsión, tras los créditos puedes encontrarlo en la última sala de Turnback Cave al nivel 70.
-- Si derrotas a [Giratina] o huyes en Turnback Cave, tendrás que vencer al Alto Mando para que vuelva a aparecer.
+- Si derrotas a [Giratina] o huyes en el Mundo Distorsión, tras los créditos puedes encontrarlo en la última sala de Cueva Retorno al nivel 70.
+- Si derrotas a [Giratina] o huyes en Cueva Retorno, tendrás que vencer al Alto Mando para que vuelva a aparecer.
 
 ### Cresselia
 
 Título    | Cresselia
 ---      | ---
 Pokémon  | ![][488]<br>[Cresselia]
-Lugar | Fullmoon Island
+Lugar | Isla Plenilunio
 Nivel    | 68
 
-- Tras los créditos, ve a Canalave y entra en la casa junto al puerto.
+- Tras los créditos, ve a Ciudad Canal y entra en la casa junto al puerto.
 - Habla con el niño que está en la cama.
-- Habla con el marinero de fuera para ir a Fullmoon Island.
+- Habla con el marinero de fuera para ir a Isla Plenilunio.
 - Habla con [Cresselia] en la arboleda del interior de la isla para enfrentarte a ella.
 
 ### Phione
@@ -642,7 +642,7 @@ Lugar | N/A
 Nivel    | N/A
 
 
-- Deja a [Manaphy] en la Guardería de Solaceon Town con un Ditto como pareja.
+- Deja a [Manaphy] en la Guardería de Pueblo Sosiego con un Ditto como pareja.
 - Cuando haya un Huevo, recógelo y eclosiónalo para conseguir a [Phione].
 
 ###  Manaphy
@@ -650,7 +650,7 @@ Nivel    | N/A
 Título    | Manaphy
 ---      | ---
 Pokémon  | ![][490]<br>[Manaphy]
-Lugar | Pokémon Mansion
+Lugar | Mansión Pokémon
 Nivel    | 1
 
 - Tras los eventos de la historia en la Mansión Pokémon te ofrecerán un Huevo.
@@ -661,13 +661,13 @@ Nivel    | 1
 Título    | Darkrai
 ---      | ---
 Pokémon  | ![][491]<br>[Darkrai]
-Lugar | Newmoon Island
+Lugar | Isla Lunanueva
 Nivel    | 68
 
-- Consigue el Ala Lunar capturando a Cresselia en Fullmoon Island.
+- Consigue el Ala Lunar capturando a Cresselia en Isla Plenilunio.
 - Habla con el niño de la casa junto al puerto para curarlo.
 - Habla con la mujer de la casa oscura de la Ruta 217 para conseguir el Carné Socio.
-- Entra en la casa de arriba de Canalave City para viajar a Newmoon Island.
+- Entra en la casa de arriba de Ciudad Canal para viajar a Isla Lunanueva.
 - Habla con [Darkrai] en la arboleda del interior de la isla para enfrentarte a él.
 - Puedes volver a combatir contra [Darkrai] entrando de nuevo en la casa hasta capturarlo.
 
@@ -676,12 +676,12 @@ Nivel    | 68
 Título    | Shaymin
 ---      | ---
 Pokémon  | ![][492]<br>[Shaymin]
-Lugar | Flower Paradise
+Lugar | Paraíso Floral
 Nivel    | 30
 
-- Derrota a Dawn o Lucas en la Ruta 224 como parte de la historia.
-- Habla con el Profesor Oak en Eterna City para recibir la Carta de Oak.
-- Ve a la Ruta 224 y avanza hacia la parte alta. Marley hablará contigo.
+- Derrota a Maya o León en la Ruta 224 como parte de la historia.
+- Habla con el Profesor Oak en Ciudad Vetusta para recibir la Carta de Oak.
+- Ve a la Ruta 224 y avanza hacia la parte alta. Sémola hablará contigo.
 - Habla con el Profesor Oak y escribe lo que quieras en la tabla de piedra.
 - El mapa cambiará, [Shaymin] aparecerá y huirá.
 - Sube por la senda marina hacia el Paraíso Floral.
@@ -693,51 +693,51 @@ Nivel    | 30
 Título    | Arceus
 ---      | ---
 Pokémon  | ![][493]<br>[Arceus]
-Lugar | Hall of Origin
+Lugar | Sala Origen
 Nivel    | 80
 
-- Tras los créditos, habla con la anciana del 'Foreign Building' de Hearthome City para que aparezcan los Maestros de tipo.
+- Tras los créditos, habla con la anciana del 'Edificio Extranjero' de Ciudad Corazón para que aparezcan los Maestros de tipo.
 - Tienes que reunir las dieciséis tablas (no se ha añadido la Tabla Duende).
 - Las tablas se consiguen en el Subsuelo o derrotando a los Maestros de tipo. Las que había en el mapa se han quitado.
 - A los Maestros de tipo hay que retarlos con un solo Pokémon en el equipo que comparta su especialidad.
-- Tabla Llama: el [Fire-type Master] está en la Ruta 226, justo a la derecha de la Zona Supervivencia.
-- Tabla Linfa: el [Water-type Master] está en la Ruta 219, justo al sur de Sandgem Town.
-- Tabla Trueno: el [Electric-type Master] está en Sunyshore City, dentro del faro.
-- Tabla Pradal: el [Grass-type Master] está en Floaroma Meadow, justo a la derecha de la casa.
-- Tabla Helada: el [Ice-type Master] está en Snowpoint City, a la derecha del gimnasio.
-- Tabla Fuerte: el [Fighting-type Master] está en Veilstone City, en la casa al sur del gimnasio.
-- Tabla Tóxica: el [Poison-type Master] está en Pastoria City, en la planta alta del vestíbulo del Gran Pantano.
-- Tabla Terrax: el [Ground-type Master] está en Oreburgh Gate, en la planta alta, al norte de las entradas.
-- Tabla Cielo: el [Flying-type Master] está en la Liga Pokémon, mirando a la derecha fuera del edificio.
-- Tabla Mental: el [Psychic-type Master] está en Solaceon Ruins, nada más entrar.
-- Tabla Bicho: el [Bug-type Master] está en la Ruta 202, justo encima de la entrada a Sandgem Town.
-- Tabla Pétrea: el [Rock-type Master] está en la Ruta 207, a la derecha de la pendiente de barro.
-- Tabla Terrorífica: el [Ghost-type Master] está en la Torre Perdida, en la planta baja.
-- Tabla Draco: el [Dragon-type Master] está en Celestic Town, dentro de las ruinas.
-- Tabla Oscura: el [Dark-type Master] está en Sendoff Spring, justo tras la entrada desde la Ruta 214.
-- Tabla Acero: el [Steel-type Master] está en Iron Island, al sur de la entrada de la cueva.
-- Con las dieciséis tablas, habla con la anciana del 'Foreign Building' para recibir la segunda tarea: completar la Pokédex.
-- Cuando tu Pokédex Nacional permita ver el diploma en Valor Lakefront (es decir, tengas todos salvo [Mew], [Ho-Oh], [Lugia], [Celebi], [Jirachi], [Deoxys], [Phione], [Manaphy], [Darkrai], [Shaymin] y [Arceus]), vuelve a hablar con la anciana para recibir la Flauta Azur.
-- Ve a Spear Pillar y ponte sobre el símbolo de la flauta nada más salir de la cueva. Se te pedirá que toques la Flauta Azur.
+- Tabla Llama: el [Maestro de tipo Fuego] está en la Ruta 226, justo a la derecha de la Zona Supervivencia.
+- Tabla Linfa: el [Maestro de tipo Agua] está en la Ruta 219, justo al sur de Pueblo Arena.
+- Tabla Trueno: el [Maestro de tipo Eléctrico] está en Ciudad Marina, dentro del faro.
+- Tabla Pradal: el [Maestro de tipo Planta] está en Prado Aromaflor, justo a la derecha de la casa.
+- Tabla Helada: el [Maestro de tipo Hielo] está en Ciudad Puntaneva, a la derecha del gimnasio.
+- Tabla Fuerte: el [Maestro de tipo Lucha] está en Ciudad Rocavelo, en la casa al sur del gimnasio.
+- Tabla Tóxica: el [Maestro de tipo Veneno] está en Ciudad Pradera, en la planta alta del vestíbulo del Gran Pantano.
+- Tabla Terrax: el [Maestro de tipo Tierra] está en Puerta Pirita, en la planta alta, al norte de las entradas.
+- Tabla Cielo: el [Maestro de tipo Volador] está en la Liga Pokémon, mirando a la derecha fuera del edificio.
+- Tabla Mental: el [Maestro de tipo Psíquico] está en Ruinas Sosiego, nada más entrar.
+- Tabla Bicho: el [Maestro de tipo Bicho] está en la Ruta 202, justo encima de la entrada a Pueblo Arena.
+- Tabla Pétrea: el [Maestro de tipo Roca] está en la Ruta 207, a la derecha de la pendiente de barro.
+- Tabla Terrorífica: el [Maestro de tipo Fantasma] está en la Torre Perdida, en la planta baja.
+- Tabla Draco: el [Maestro de tipo Dragón] está en Pueblo Caelestis, dentro de las ruinas.
+- Tabla Oscura: el [Maestro de tipo Siniestro] está en Fuente Despedida, justo tras la entrada desde la Ruta 214.
+- Tabla Acero: el [Maestro de tipo Acero] está en Isla Hierro, al sur de la entrada de la cueva.
+- Con las dieciséis tablas, habla con la anciana del 'Edificio Extranjero' para recibir la segunda tarea: completar la Pokédex.
+- Cuando tu Pokédex Nacional permita ver el diploma en Orilla Valor (es decir, tengas todos salvo [Mew], [Ho-Oh], [Lugia], [Celebi], [Jirachi], [Deoxys], [Phione], [Manaphy], [Darkrai], [Shaymin] y [Arceus]), vuelve a hablar con la anciana para recibir la Flauta Azur.
+- Ve a Columna Lanza y ponte sobre el símbolo de la flauta nada más salir de la cueva. Se te pedirá que toques la Flauta Azur.
 - Sube las escaleras para combatir contra [Arceus].
 - Puedes volver a combatir contra [Arceus] tocando la Flauta Azur en el símbolo hasta capturarlo.
 
-[Fire-type Master]: ../trainer_changes/route_226/#master-trainer
-[Water-type Master]: ../trainer_changes/route_219/#master-trainer
-[Electric-type Master]: ../trainer_changes/sunyshore_city/#master-trainer
-[Grass-type Master]: ../trainer_changes/floaroma_town/#master-trainer
-[Ice-type Master]: ../trainer_changes/snowpoint_city/#master-trainer
-[Fighting-type Master]: ../trainer_changes/veilstone_city/#master-trainer
-[Poison-type Master]: ../trainer_changes/pastoria_city/#master-trainer
-[Ground-type Master]: ../trainer_changes/oreburgh_gate/#master-trainer
-[Flying-type Master]: ../trainer_changes/pokemon_league/#master-trainer
-[Psychic-type Master]: ../trainer_changes/solaceon_ruins/#master-trainer
-[Bug-type Master]: ../trainer_changes/route_202/#master-trainer
-[Rock-type Master]: ../trainer_changes/route_207/#master-trainer
-[Ghost-type Master]: ../trainer_changes/lost_tower/#master-trainer
-[Dragon-type Master]: ../trainer_changes/celestic_town/#master-trainer
-[Dark-type Master]: ../trainer_changes/sendoff_spring/#master-trainer
-[Steel-type Master]: ../trainer_changes/iron_island/#master-trainer
+[Maestro de tipo Fuego]: ../trainer_changes/route_226/#master-trainer
+[Maestro de tipo Agua]: ../trainer_changes/route_219/#master-trainer
+[Maestro de tipo Eléctrico]: ../trainer_changes/sunyshore_city/#master-trainer
+[Maestro de tipo Planta]: ../trainer_changes/floaroma_town/#master-trainer
+[Maestro de tipo Hielo]: ../trainer_changes/snowpoint_city/#master-trainer
+[Maestro de tipo Lucha]: ../trainer_changes/veilstone_city/#master-trainer
+[Maestro de tipo Veneno]: ../trainer_changes/pastoria_city/#master-trainer
+[Maestro de tipo Tierra]: ../trainer_changes/oreburgh_gate/#master-trainer
+[Maestro de tipo Volador]: ../trainer_changes/pokemon_league/#master-trainer
+[Maestro de tipo Psíquico]: ../trainer_changes/solaceon_ruins/#master-trainer
+[Maestro de tipo Bicho]: ../trainer_changes/route_202/#master-trainer
+[Maestro de tipo Roca]: ../trainer_changes/route_207/#master-trainer
+[Maestro de tipo Fantasma]: ../trainer_changes/lost_tower/#master-trainer
+[Maestro de tipo Dragón]: ../trainer_changes/celestic_town/#master-trainer
+[Maestro de tipo Siniestro]: ../trainer_changes/sendoff_spring/#master-trainer
+[Maestro de tipo Acero]: ../trainer_changes/iron_island/#master-trainer
 [Bulbasaur]: ../pokemons/001/
 [Charmander]: ../pokemons/004/
 [Squirtle]: ../pokemons/007/

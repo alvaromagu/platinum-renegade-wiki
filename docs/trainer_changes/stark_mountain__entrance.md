@@ -1,31 +1,31 @@
-# Stark Mountain ~ Entrance
+# Montaña Dura ~ entrada {: #stark-mountain-entrance }
 
 Entrenador                             | 1                                | 2                               | 3                                | 4                                  | 5                                  | 6
 ---                                 | ---                              | ---                             | ---                              | ---                                | ---                                | ---
-[Commander Mars]<br>![][mars]       | ![][169]<br>[Crobat]<br>Lv. 77   | ![][469]<br>[Yanmega]<br>Lv. 77 | ![][437]<br>[Bronzong]<br>Lv. 77 | ![][466]<br>[Electivire]<br>Lv. 77 | ![][115]<br>[Kangaskhan]<br>Lv. 77 | ![][432]<br>[Purugly]<br>Lv. 78
-[Commander Jupiter]<br>![][jupiter] | ![][437]<br>[Bronzong]<br>Lv. 77 | ![][302]<br>[Sableye]<br>Lv. 77 | ![][169]<br>[Crobat]<br>Lv. 77   | ![][465]<br>[Tangrowth]<br>Lv. 77  | ![][423]<br>[Gastrodon]<br>Lv. 77  | ![][435]<br>[Skuntank]<br>Lv. 78
+[Comandante Venus]<br>![][mars]       | ![][169]<br>[Crobat]<br>Nv. 77   | ![][469]<br>[Yanmega]<br>Nv. 77 | ![][437]<br>[Bronzong]<br>Nv. 77 | ![][466]<br>[Electivire]<br>Nv. 77 | ![][115]<br>[Kangaskhan]<br>Nv. 77 | ![][432]<br>[Purugly]<br>Nv. 78
+[Comandante Ceres]<br>![][jupiter] | ![][437]<br>[Bronzong]<br>Nv. 77 | ![][302]<br>[Sableye]<br>Nv. 77 | ![][169]<br>[Crobat]<br>Nv. 77   | ![][465]<br>[Tangrowth]<br>Nv. 77  | ![][423]<br>[Gastrodon]<br>Nv. 77  | ![][435]<br>[Skuntank]<br>Nv. 78
 
-## Comandante Mars {: #commander-mars }
+## Comandante Venus {: #commander-mars }
 
 ![][mars]                          | Objeto                              | Naturaleza | Habilidad     | Movimientos
 ---                                | ---                               | ---    | ---         | ---
-![][169]<br>[Crobat]<br>Lv. 77     | ![][life-orb]<br>Life Orb         | ?      | Inner Focus | <ul><li>Brave Bird</li><li>Sludge Bomb</li><li>Giga Drain</li><li>Hypnosis</li></ul>
-![][469]<br>[Yanmega]<br>Lv. 77    | ![][wise-glasses]<br>Wise Glasses | ?      | Speed Boost | <ul><li>Bug Buzz</li><li>Air Slash</li><li>Psychic</li><li>Detect</li></ul>
-![][437]<br>[Bronzong]<br>Lv. 77   | ![][leftovers]<br>Leftovers       | ?      | Levitate    | <ul><li>Gyro Ball</li><li>Zen Headbutt</li><li>Earthquake</li><li>Rock Slide</li></ul>
-![][466]<br>[Electivire]<br>Lv. 77 | ![][expert-belt]<br>Expert Belt   | ?      | Motor Drive | <ul><li>Wild Charge</li><li>Ice Punch</li><li>Cross Chop</li><li>Fire Punch</li></ul>
-![][115]<br>[Kangaskhan]<br>Lv. 77 | ![][muscle-band]<br>Muscle Band   | ?      | Scrappy     | <ul><li>Body Slam</li><li>Crunch</li><li>Hammer Arm</li><li>Fake Out</li></ul>
-![][432]<br>[Purugly]<br>Lv. 78    | ![][sitrus-berry]<br>Sitrus Berry | ?      | Thick Fat   | <ul><li>Body Slam</li><li>Play Rough</li><li>Fake Out</li><li>Hypnosis</li></ul>
+![][169]<br>[Crobat]<br>Nv. 77     | ![][life-orb]<br>Vidasfera         | ?      | Fuerza Mental | <ul><li>Pájaro Osado</li><li>Bomba Lodo</li><li>Gigadrenado</li><li>Hipnosis</li></ul>
+![][469]<br>[Yanmega]<br>Nv. 77    | ![][wise-glasses]<br>Gafas Especiales | ?      | Impulso | <ul><li>Zumbido</li><li>Tajo Aéreo</li><li>Psíquico</li><li>Detección</li></ul>
+![][437]<br>[Bronzong]<br>Nv. 77   | ![][leftovers]<br>Restos       | ?      | Levitación    | <ul><li>Giro Bola</li><li>Cabezazo Zen</li><li>Terremoto</li><li>Avalancha</li></ul>
+![][466]<br>[Electivire]<br>Nv. 77 | ![][expert-belt]<br>Cinta Experto   | ?      | Electromotor | <ul><li>Voltio Cruel</li><li>Puño Hielo</li><li>Tajo Cruzado</li><li>Puño Fuego</li></ul>
+![][115]<br>[Kangaskhan]<br>Nv. 77 | ![][muscle-band]<br>Cinta Fuerte   | ?      | Intrépido     | <ul><li>Golpe Cuerpo</li><li>Triturar</li><li>Machada</li><li>Sorpresa</li></ul>
+![][432]<br>[Purugly]<br>Nv. 78    | ![][sitrus-berry]<br>Baya Zidra | ?      | Sebo   | <ul><li>Golpe Cuerpo</li><li>Carantoña</li><li>Sorpresa</li><li>Hipnosis</li></ul>
 
-## Comandante Jupiter {: #commander-jupiter }
+## Comandante Ceres {: #commander-jupiter }
 
 ![][jupiter]                      | Objeto                                | Naturaleza | Habilidad          | Movimientos
 ---                               | ---                                 | ---    | ---              | ---
-![][437]<br>[Bronzong]<br>Lv. 77  | ![][leftovers]<br>Leftovers         | ?      | Levitate         | <ul><li>Swagger</li><li>Psychic</li><li>Flash Cannon</li><li>Grass Knot</li></ul>
-![][302]<br>[Sableye]<br>Lv. 77   | ![][muscle-band]<br>Muscle Band     | ?      | Magic Guard [^1] | <ul><li>Shadow Claw</li><li>Sucker Punch</li><li>Zen Headbutt</li><li>Fake Out</li></ul>
-![][169]<br>[Crobat]<br>Lv. 77    | ![][bright-powder]<br>Bright Powder | ?      | Inner Focus      | <ul><li>Hurricane</li><li>Sludge Bomb</li><li>Double Team</li><li>Hypnosis</li></ul>
-![][465]<br>[Tangrowth]<br>Lv. 77 | ![][white-herb]<br>White Herb       | ?      | Chlorophyll      | <ul><li>Leaf Storm</li><li>Earthquake</li><li>Focus Blast</li><li>Sludge Bomb</li></ul>
-![][423]<br>[Gastrodon]<br>Lv. 77 | ![][wise-glasses]<br>Wise Glasses   | ?      | Sticky Hold      | <ul><li>Muddy Water</li><li>Earth Power</li><li>Ice Beam</li><li>Recover</li></ul>
-![][435]<br>[Skuntank]<br>Lv. 78  | ![][sitrus-berry]<br>Sitrus Berry   | ?      | Aftermath        | <ul><li>Gunk Shot</li><li>Crunch</li><li>Play Rough</li><li>Toxic</li></ul>
+![][437]<br>[Bronzong]<br>Nv. 77  | ![][leftovers]<br>Restos         | ?      | Levitación         | <ul><li>Fanfarronear</li><li>Psíquico</li><li>Cañón Resplandor</li><li>Hierba Lazo</li></ul>
+![][302]<br>[Sableye]<br>Nv. 77   | ![][muscle-band]<br>Cinta Fuerte     | ?      | Muro Mágico [^1] | <ul><li>Garra Umbría</li><li>Golpe Bajo</li><li>Cabezazo Zen</li><li>Sorpresa</li></ul>
+![][169]<br>[Crobat]<br>Nv. 77    | ![][bright-powder]<br>Polvo Brillo | ?      | Fuerza Mental      | <ul><li>Vendaval</li><li>Bomba Lodo</li><li>Doble Equipo</li><li>Hipnosis</li></ul>
+![][465]<br>[Tangrowth]<br>Nv. 77 | ![][white-herb]<br>Hierba Blanca       | ?      | Clorofila      | <ul><li>Lluevehojas</li><li>Terremoto</li><li>Onda Certera</li><li>Bomba Lodo</li></ul>
+![][423]<br>[Gastrodon]<br>Nv. 77 | ![][wise-glasses]<br>Gafas Especiales   | ?      | Viscosidad      | <ul><li>Agua Lodosa</li><li>Tierra Viva</li><li>Rayo Hielo</li><li>Recuperación</li></ul>
+![][435]<br>[Skuntank]<br>Nv. 78  | ![][sitrus-berry]<br>Baya Zidra   | ?      | Detonación        | <ul><li>Lanzamugre</li><li>Triturar</li><li>Carantoña</li><li>Tóxico</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -33,9 +33,9 @@ Entrenador                             | 1                                | 2   
 
 --8<-- "includes/natures.md"
 
-[^1]: Only in Complete version
-[Commander Mars]: #commander-mars
-[Commander Jupiter]: #commander-jupiter
+[^1]: Solo en la versión Complete
+[Comandante Venus]: #commander-mars
+[Comandante Ceres]: #commander-jupiter
 [Kangaskhan]: ../../pokemons/115/
 [Crobat]: ../../pokemons/169/
 [Sableye]: ../../pokemons/302/
