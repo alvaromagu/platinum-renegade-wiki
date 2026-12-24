@@ -1,267 +1,266 @@
-# Changelog
+# Historial de cambios
 
 ## v1.3.0 - 16/04/2019
 
-#### Breaking Changes:
-* The patching system for the hack has changed.
-- There's now a base patch to change your Platinum into Renegade Platinum, one each for the 3541 numbered ROM and the 4997 numbered ROM.
-- You can then apply smaller patches on top of Renegade Platinum, including the classic mode, more normal shiny rates and a speed up patch to make the game faster.
+#### Cambios incompatibles:
+* El sistema de parcheo del hack ha cambiado.
+- Ahora hay un parche base que convierte tu Platino en Renegade Platinum, uno para la ROM número 3541 y otro para la 4997.
+- Después puedes aplicar parches más pequeños sobre Renegade Platinum: modo clásico, probabilidad de variocolor más normal y un parche para acelerar el juego.
 
-For details on applying these smaller patches, please see the README included in the folder with them.
-The base Renegade Platinum that you get after the initial patch uses what was previously the Complete and Shiny Boosted version (i.e. all Pokémon changes are present and the shiny rate is 1/512).
+Para aplicarlos, consulta el README de la carpeta que los contiene.
+El Renegade Platinum base que obtienes con el primer parche equivale a la antigua versión Complete con más variocolor (todos los cambios de Pokémon y probabilidad de 1/512).
 
-#### New Features:
-- You can now battle Steven when talking to him in Oreburgh City if you've defeated the Pokémon League.
-- A Hidden Power teller NPC has been placed in the Jubilife Trainers' School. He can tell you the type of your Pokémon's Hidden Power (but not the power, sadly).
-- The obedience check for traded Pokémon in battles has been disabled. This means all Pokémon - including those from the trades in the game - should listen to you at all times. Relevant dialogue has been modified to reflect this.
-- Pokémon now have their encounter locations listed accurately inside the Pokédex. (Big thanks to Mikelan98 for this!)
+#### Novedades:
+- Si has superado la Liga Pokémon, ahora puedes combatir contra Steven al hablar con él en Oreburgh City.
+- Hay un adivino de Hidden Power en la Escuela de Entrenadores de Jubilife. Te dice el tipo (pero, por desgracia, no la potencia).
+- Se ha desactivado la comprobación de obediencia de los Pokémon intercambiados: todos, incluidos los de los intercambios del juego, deberían hacerte caso siempre. Los diálogos se han adaptado.
+- La Pokédex muestra ahora correctamente dónde encontrar cada Pokémon. (¡Muchas gracias a Mikelan98!)
 
-#### Pokémon changes (both versions):
-- Spheal now evolves into Sealeo at Level 24.
-- Sealeo now evolves into Walrein at Level 40.
-- Aron now evolves into Lairon at Level 24.
-- Lairon now evolves into Aggron at Level 40.
-- Sealeo's level up move levels have been adjusted.
-- Walrein's level up move levels have been adjusted.
-- Lairon's level up move levels have been adjusted.
-- Aggron's level up move levels have been adjusted.
-- Glalie can now learn Rock Tomb by TM.
-- Zigzagoon, Linoone, Gligar and Gliscor can now learn Rock Climb by HM (they have access to the move in Gen V onwards).
-- Oddish, Gloom and Vileplume have had their level up moves reshuffled and Oddish and Gloom now learn Sludge by level.
+#### Cambios de Pokémon (ambas versiones):
+- Spheal evoluciona a Sealeo al nivel 24.
+- Sealeo evoluciona a Walrein al nivel 40.
+- Aron evoluciona a Lairon al nivel 24.
+- Lairon evoluciona a Aggron al nivel 40.
+- Se han ajustado los niveles de los movimientos de Sealeo.
+- Se han ajustado los niveles de los movimientos de Walrein.
+- Se han ajustado los niveles de los movimientos de Lairon.
+- Se han ajustado los niveles de los movimientos de Aggron.
+- Glalie puede aprender Rock Tomb por MT.
+- Zigzagoon, Linoone, Gligar y Gliscor pueden aprender Rock Climb por MO (lo tienen desde la 5.ª generación).
+- Se han reorganizado los movimientos por nivel de Oddish, Gloom y Vileplume; Oddish y Gloom aprenden ahora Sludge por nivel.
 
-#### Changes:
-- The man in Celestic Town that gives you various "glasses" items now gives you all items when spoken to instead of an item depending on the time.
-- The boy who talks to you as you enter Oreburgh City now gives you an Oval Stone (helpful if you get Happiny from the Egg you receive in the school).
-- The item changes document now lists the location of key items.
+#### Cambios:
+- El hombre de Celestic Town que regala varios tipos de "gafas" ahora te da todos al hablar con él, sin depender de la hora.
+- El chico que te habla al entrar en Oreburgh City te da ahora una Oval Stone (útil si consigues a Happiny del Huevo de la escuela).
+- El documento de cambios de objetos incluye la ubicación de los Objetos Clave.
 
-#### Bug Fixes:
-- Modified Maylene's dialogue when entering Route 217 to avoid the text getting cut off if the player's name was long.
-- The rock that appears on Fullmoon Island now uses the Moss Rock overworld, preventing the player from destroying it by using Rock Smash from the menu.
-- Fixed an error where the encounters for fishing in the wild document didn't match what was in game.
-- Fixed an error in the wild document listing Floatzel as a 30% encounter at night on Route 213.
-- Fixed a couple Trainers that had "nd" in their name instead of an ampersand (&).
-- Fixed a couple Trainers who didn't have their rematch teams properly edited.
-- Fixed a bug where one of Lucian's Pokémon was the incorrect level.
-- Fixed a bug where some Trainers in Victory Road had a Dusknoir and Banette incorrectly knowing Shadow Force.
+#### Errores corregidos:
+- Se ha modificado el diálogo de Maylene al entrar en la Ruta 217 para que no se corte con nombres de jugador largos.
+- La roca de Fullmoon Island usa ahora el modelo de la Roca Musgo, para que no se pueda destruir usando Rock Smash desde el menú.
+- Corregidos los encuentros de pesca del documento de Pokémon salvajes, que no coincidían con el juego.
+- Corregido el documento, que daba a Floatzel un 30 % por la noche en la Ruta 213.
+- Corregidos un par de entrenadores que tenían "nd" en el nombre en vez de "&".
+- Corregidos un par de entrenadores cuyos equipos de revancha no estaban bien editados.
+- Corregido un Pokémon de Lucian con un nivel incorrecto.
+- Corregidos unos entrenadores de Victory Road cuyos Dusknoir y Banette sabían Shadow Force por error.
 
 ## v1.2.1 - 18/01/2019
 
-#### Pokémon changes (both versions):
-- Glalie can now learn Rock Polish by TM.
+#### Cambios de Pokémon (ambas versiones):
+- Glalie puede aprender Rock Polish por MT.
 
-#### Changes:
-- The NPC who fixes saves from the earlier versions now doesn't affect the Celebi event. Instead, you should now be able to interact with the shrine in Celestic Town again after updating to v1.2.1 and then subsequently get the Celebi event working. This does mean that people who already caught Celebi can get a second Celebi!
+#### Cambios:
+- El PNJ que arregla partidas de versiones anteriores ya no afecta al evento de Celebi. Tras actualizar a la v1.2.1 puedes volver a interactuar con el santuario de Celestic Town y activar el evento. ¡Quien ya tuviera a Celebi puede conseguir un segundo!
 
-#### Bug Fixes:
-- Fixed a bug where the Celebi event failed to activate. If you previously collected the GS Ball from the shrine, the event should work now.
+#### Errores corregidos:
+- Corregido el evento de Celebi, que no se activaba. Si ya habías recogido la GS Ball del santuario, ahora debería funcionar.
 
 ## v1.2.0 - 14/01/2019
 
-#### New Features:
-- A scientist in the Berry Master's house on Route 208 now sells you Berries normally unobtainable in Platinum (e.g. Liechi, Salac).
-- The Moss Rock and the Ice Rock have returned. While they no longer have an effect on Eevee, they will give you a Leaf Stone and an Ice Stone respectively.
-- Added a "Type Changes" document that lists a justification for each type change as well as the types that are changed for any Pokémon.
-- Added a "Frequently Asked Questions" document that has answers to some of the more common questions received.
+#### Novedades:
+- Una científica de la casa del Maestro de las Bayas (Ruta 208) vende bayas que normalmente no se consiguen en Platino (p. ej., Liechi y Salac).
+- Vuelven la Roca Musgo y la Roca Helada. Ya no afectan a Eevee, pero te dan una Leaf Stone y una Ice Stone respectivamente.
+- Se ha añadido un documento de cambios de tipos, con la justificación de cada uno.
+- Se ha añadido un documento de preguntas frecuentes.
 
-#### Pokémon changes (both versions):
-- Chikorita, Bayleef and Meganium now learn Draining Kiss and Moonblast by level.
-- Totodile, Croconaw and Feraligatr now learn Night Slash by level.
-- Milotic now learns Moonblast by level.
-- Glalie is now able to learn Rock Slide by level and TM, and Stone Edge, Rock Smash and Rock Climb by TM/HM.
+#### Cambios de Pokémon (ambas versiones):
+- Chikorita, Bayleef y Meganium aprenden Draining Kiss y Moonblast por nivel.
+- Totodile, Croconaw y Feraligatr aprenden Night Slash por nivel.
+- Milotic aprende Moonblast por nivel.
+- Glalie puede aprender Rock Slide por nivel y MT, y Stone Edge, Rock Smash y Rock Climb por MT/MO.
 
-#### Pokémon changes (Complete version only):
-- Meganium is now Grass/Fairy type.
-- Feraligatr is now Water/Dark type.
-- Milotic is now Water/Fairy type.
-- Glalie is now Ice/Rock type.
+#### Cambios de Pokémon (solo versión Complete):
+- Meganium es ahora de tipo Planta/Hada.
+- Feraligatr es ahora de tipo Agua/Siniestro.
+- Milotic es ahora de tipo Agua/Hada.
+- Glalie es ahora de tipo Hielo/Roca.
 
-#### Bug Fixes:
-- Fixed a bug where Ghost-type attacks were neutral effectiveness against Dark-type Pokémon.
-- Fixed a bug where Ghost-type attacks were not very effective against Dragon-type Pokémon.
-- Fixed a bug where the NPC that upgrades your save was sometimes making the Celebi event not work.
-- Fixed a bug where the Deoxys event wouldn't work by modifying the event slightly. This should now work on save files where it didn't before (if the League has been beaten).
-- Fixed a bug where a pair of Trainers in Wayward Cave didn't see far enough to force a double battle.
-- Fixed a bug where Volkner incorrectly used two normal Rotom in his Battleground rematch instead of the Heat and Wash forms.
-- Fixed a bug where you could battle the Snowpoint Temple guards with only one Pokémon, causing you to send out a glitch.
-- Fixed a bug where an NPC in the Veilstone Department Store made a reference to giving you the Counter Pokétch app, which never happened in Renegade Platinum.
-- Fixed a bug where Combusken and Blaziken learn Fire Blast instead of Flare Blitz.
+#### Errores corregidos:
+- Los ataques Fantasma tenían eficacia neutra contra Pokémon Siniestro.
+- Los ataques Fantasma eran poco eficaces contra Pokémon Dragón.
+- El PNJ que actualiza la partida a veces impedía el evento de Celebi.
+- El evento de Deoxys no funcionaba; se ha modificado un poco y debería ir en partidas donde fallaba (si se ha superado la Liga).
+- Una pareja de entrenadores de Wayward Cave no veía lo bastante lejos para forzar el combate doble.
+- Volkner usaba dos Rotom normales en la revancha del Campo de Batalla en vez de las formas Heat y Wash.
+- Se podía combatir contra los guardias del Templo de Snowpoint con un solo Pokémon, lo que hacía salir un glitch.
+- Un PNJ del Centro Comercial de Veilstone mencionaba que te daba la aplicación Counter del Pokétch, algo que no ocurre en Renegade Platinum.
+- Combusken y Blaziken aprendían Fire Blast en vez de Flare Blitz.
 
 ## v1.1.2 - 02/01/2019
 
-#### Bug Fixes:
-- Fixed a bug where Stealth Rock was doing seemingly random amounts of damage.
-- Fixed a bug where talking to the new NPCs in the Old Chateau would crash the game.
-- Fixed a bug where the Eevee in the intro of the game reverted back into a Buneary.
-- Fixed an error in the Pokémon Changes document listing Charizard with the wrong ability.
+#### Errores corregidos:
+- Stealth Rock hacía un daño aparentemente aleatorio.
+- Hablar con los PNJ nuevos del Viejo Chateau colgaba el juego.
+- El Eevee de la introducción volvía a ser un Buneary.
+- El documento de cambios de Pokémon daba a Charizard una habilidad equivocada.
 
 # v1.1.1 - 01/01/2019
 
-#### Bug Fixes:
-- Fixed a bug where the game would crash when interacting with the Galactic grunts that were harassing the Honey seller in Floaroma Meadow.
+#### Errores corregidos:
+- El juego se colgaba al interactuar con los reclutas Galaxia que molestaban al vendedor de miel en Floaroma Meadow.
 
 ## v1.1.0 - 01/01/2019
 
-#### Breaking Changes:
-- The base ROM for the hack has changed from the 3541 numbered dump to the 4997 (4998 on some sites) numbered dump. This should match a dump from a genuine American Platinum cartridge (unless the cart was bought near initial release).
+#### Cambios incompatibles:
+- La ROM base ha cambiado del volcado 3541 al 4997 (4998 en algunas webs), que debería coincidir con el de un cartucho americano auténtico de Platino (salvo que se comprara cerca del lanzamiento).
 
-#### Breaking Bug Fixes:
-- Trigger scripts (scripts that activate when you step in a certain place) have had their internal indexes changed to prevent potential bugs.
-- The GS Ball now replaces the Loot Sack instead of the Shoal Shell. The Shell Bell item sprite is fixed as a result.
+#### Correcciones incompatibles:
+- Se han cambiado los índices internos de los scripts que se activan al pisar ciertos sitios, para evitar posibles errores.
+- La GS Ball sustituye ahora al Saco Botín en vez de a la Concha Marina. Así se arregla el sprite del Cascabel Concha.
 
-** IMPORTANT NOTE - TRIGGER FIXES **
-If you're carrying a save file over from an older version, please *immediately* go to the Pokémon Center in Eterna, Hearthome, Veilstone or Jubilife. Talk to the NPC in the center of the room to synchronize the state of the trigger scripts between the old and new versions. Failure to do so means you may see certain roadblocks start blocking you again, or certain events repeating that had already been completed. There may be some small hiccups if you're in odd situations with some events (e.g. the Mira stuff is only half done) but it should work okay.
+** AVISO IMPORTANTE - SCRIPTS **
+Si traes una partida de una versión anterior, ve *inmediatamente* al Centro Pokémon de Eterna, Hearthome, Veilstone o Jubilife y habla con el PNJ del centro de la sala para sincronizar los scripts. Si no, pueden volver a bloquearte algunos pasos o repetirse eventos ya completados. Puede haber pequeños problemas si estás a medias de algún evento (p. ej., lo de Mira), pero debería funcionar.
 
-** NOTE - GS BALL **
-Due to the GS Ball now replacing a different item, you may find that a GS Ball that was in your inventory from a previous save will now be a Shoal Shell. This does not affect the Celebi event as that doesn't actually check for the item itself and just that you've picked it up, but you will need to do the step described above.
+** AVISO - GS BALL **
+Como la GS Ball sustituye ahora a otro objeto, puede que la GS Ball de una partida anterior aparezca como Concha Marina. No afecta al evento de Celebi, que solo comprueba que la recogiste, pero tendrás que hacer el paso anterior.
 
-#### New Features:
-- Pokémon natures now also show the stat boost after the nature's name. (Thanks to @Bobtree1998 for the suggestion!)
-- Remoraid is now able to be found in Route 208 (allowing an earlier Mantyke evolution if you get it from the Jubilife Egg).
-- Rock Climb is now a Rock-type move, but has had its power reduced to 80.
-- Rowan now gives you 10 Repels straight after giving you the Poké Radar.
-- Sand Tomb has been replaced with the move Bulldoze from later generations and has been distributed accordingly.
-- The big room in Iron Island now has a nurse who will heal your Pokémon.
-- The in-game menu is now decapitalised.
-- The Move Deleter is now found in a house in Oreburgh City.
-- The National Pokédex now needs to be completed enough that you can view the diploma before you can obtain the Azure Flute to get Arceus.
-- The Pokémon Center nurse's dialogue has been reduced.
-- You no longer need to show Gardenia a Snover to enter Eterna's Gym. Instead, you will need to find Gardenia herself on Route 216 before you can enter Eterna's Gym.
+#### Novedades:
+- Las naturalezas muestran qué característica sube tras el nombre. (¡Gracias a @Bobtree1998 por la sugerencia!)
+- Remoraid aparece en la Ruta 208 (permite evolucionar antes al Mantyke del Huevo de Jubilife).
+- Rock Climb es ahora de tipo Roca, con la potencia reducida a 80.
+- Rowan te da 10 Repelentes justo después del Poké Radar.
+- Sand Tomb se ha sustituido por Bulldoze, repartido en consecuencia.
+- La sala grande de Iron Island tiene una enfermera que cura a tus Pokémon.
+- El menú del juego ya no va en mayúsculas.
+- El quitamovimientos está en una casa de Oreburgh City.
+- Hay que completar la Pokédex Nacional lo suficiente para ver el diploma antes de obtener la Flauta Azur y conseguir a Arceus.
+- Se ha acortado el diálogo de la enfermera del Centro Pokémon.
+- Ya no hay que enseñar un Snover a Gardenia para entrar en su gimnasio: primero tienes que encontrarla en la Ruta 216.
 
-#### Changes:
-- Dawn and Lucas now use Seals on their starter in the later battles.
-- Roark, Gardenia and Fantina have had their teams adjusted slightly.
-- The dialogue concerning the new section after Celestic Town where you visit Pal Park has been updated to make your destination a lot more obvious.
-- The maid in the Old Chateau now only gives you an Old Gateau if you don't already have one in your inventory. Additionally, her dialogue has been changed.
-- Traynee now lists her stat training options in High, Medium and Low order instead of Low, Medium and High.
-- Traynee's stat training teams now use Pokémon that will only use harmless moves and do not have status causing abilities.
+#### Cambios:
+- Dawn y Lucas usan sellos en su inicial en los combates posteriores.
+- Se han ajustado un poco los equipos de Roark, Gardenia y Fantina.
+- El diálogo sobre la visita al Parque Compi después de Celestic Town deja mucho más claro adónde ir.
+- La criada del Viejo Chateau solo te da una Barrita Plus si no tienes ya una. Su diálogo también ha cambiado.
+- Traynee ordena las opciones de entrenamiento como High, Medium y Low en vez de al revés.
+- Sus equipos de entrenamiento usan Pokémon con movimientos inofensivos y sin habilidades que causen problemas de estado.
 
-#### Pokémon changes (both versions):
-- Illumise now learns Draining Kiss and Moonblast by level, but no longer learns Charge Beam or Thunderbolt. (It still can learn Thunderbolt by TM!)
-- Leafeon is now compatible with the Cut HM.
-- Monferno, Infernape, Azumarill, Electivire and Dusknoir are now compatible with the Drain Punch TM.
-- Mudkip, Marshtomp and Swampert now learn Aqua Tail slightly earlier.
-- Ninetales is now compatible with the Psychic and Shadow Ball TMs.
-- Roselia now learns Sludge and Sludge Bomb by level, but no longer learns Leaf Storm. (Roserade still does!)
-- Shedinja is now compatible with the Swords Dance TM.
-- Swablu and Altaria now learn Moonblast slightly earlier.
-- Unown's catch rate has been boosted from 225 to 255.
-- Venusaur now learns Earth Power by level.
-- Wailmer and Wailord now learn Body Slam by level, but no longer learn Thrash.
+#### Cambios de Pokémon (ambas versiones):
+- Illumise aprende Draining Kiss y Moonblast por nivel, pero ya no Charge Beam ni Thunderbolt. (¡Aún puede por MT!)
+- Leafeon es compatible con la MO Cut.
+- Monferno, Infernape, Azumarill, Electivire y Dusknoir son compatibles con la MT Drain Punch.
+- Mudkip, Marshtomp y Swampert aprenden Aqua Tail un poco antes.
+- Ninetales es compatible con las MT Psychic y Shadow Ball.
+- Roselia aprende Sludge y Sludge Bomb por nivel, pero ya no Leaf Storm. (¡Roserade sí!)
+- Shedinja es compatible con la MT Swords Dance.
+- Swablu y Altaria aprenden Moonblast un poco antes.
+- El ratio de captura de Unown sube de 225 a 255.
+- Venusaur aprende Earth Power por nivel.
+- Wailmer y Wailord aprenden Body Slam por nivel, pero ya no Thrash.
 
-#### Pokémon changes (Complete version only):
-- Altaria is now Dragon/Fairy and has had its stats buffed slightly (again).
-- Arbok has had a slight buff to its stats.
-- Dusknoir now gets the Iron Fist ability instead of Frisk when evolved from a Dusclops with the Frisk ability. (This does not apply to Frisk Dusclops caught before the patch).
-- Illumise is now Bug/Fairy and has had a buff to its stats (again).
-- Sceptile is now Grass/Dragon and has had its stats adjusted slightly.
-- Seviper is now Poison/Dark and has had its stats modified (again).
-- Swablu is now Fairy/Flying and has had its stats buffed slightly (again).
-- Typhlosion now gets the Adaptability ability and has had its stats modified (again).
-- Vibrava and Flygon now get Compoundeyes when evolved from a Trapinch that has the Hyper Cutter ability.
-- Volbeat has had a buff to its stats (again).
+#### Cambios de Pokémon (solo versión Complete):
+- Altaria es Dragón/Hada y sus características han mejorado un poco (otra vez).
+- Arbok ha mejorado un poco sus características.
+- Dusknoir obtiene Iron Fist en vez de Frisk si evoluciona de un Dusclops con Frisk. (No afecta a los Dusclops capturados antes del parche).
+- Illumise es Bicho/Hada y ha mejorado sus características (otra vez).
+- Sceptile es Planta/Dragón, con las características algo ajustadas.
+- Seviper es Veneno/Siniestro, con las características modificadas (otra vez).
+- Swablu es Hada/Volador y ha mejorado un poco sus características (otra vez).
+- Typhlosion obtiene Adaptability y cambia sus características (otra vez).
+- Vibrava y Flygon obtienen Compoundeyes si evolucionan de un Trapinch con Hyper Cutter.
+- Volbeat ha mejorado sus características (otra vez).
 
-** NOTE - ABILITIES **
-The new abilities will not retroactively apply to these Pokémon if you carry over a save file. They only get applied to either new Pokémon or when an existing one evolves.
+** AVISO - HABILIDADES **
+Las nuevas habilidades no se aplican con carácter retroactivo si conservas la partida: solo a Pokémon nuevos o cuando uno evoluciona.
 
-#### Bugs fixed:
-- All Trainers now correctly have dialogue shown after being defeated.
-- Barry now has a Seal on his starter again in the battles from Pastoria City onwards.
-- Charmander, Charmeleon and Blastoise now correctly learn Dragon Pulse by TM.
-- Fairy-type now displays correctly in the Pokédex. (Massive thanks to Mikelan98 for this one!)
-- Fixed a bug where Crasher Wake and the Gym guide that sat outside his gym would reappear.
-- Fixed a bug where the game would sometimes crash in Wayward Cave if you tried to leave after Mira joins you.
-- Fixed a bug where the Surf wild data was incorrect on Route 208.
-- Fixed a bug where the temporary guard on Route 209 would allow you past after blocking you once.
-- Fixed a bug where you could use Rock Climb to get up to the summit of Mt. Coronet earlier than intended.
-- Fixed a bug where you sat on top of the Eevee Poké Ball if you got KOed early (the Poké Ball has been moved).
-- The Dark and Normal type Trainers on the postgame island should now always be challengeable.
-- The Eterna Forest trainer no longer says "My MEDITITE!".
-- The hidden Heart Scale on Route 213 has been moved and is now accessible.
-- The two new forced double battles in the game will now not allow you to progress if you only have one Pokémon in the party.
+#### Errores corregidos:
+- Todos los entrenadores muestran diálogo al ser derrotados.
+- Barry vuelve a llevar un sello en su inicial a partir de Pastoria City.
+- Charmander, Charmeleon y Blastoise aprenden Dragon Pulse por MT.
+- El tipo Hada se muestra bien en la Pokédex. (¡Enorme gracias a Mikelan98!)
+- Crasher Wake y el guía de su gimnasio ya no reaparecen.
+- El juego se colgaba a veces en Wayward Cave al intentar salir con Mira en el equipo.
+- Los datos de Surf de la Ruta 208 eran incorrectos.
+- El guardia temporal de la Ruta 209 te dejaba pasar tras bloquearte una vez.
+- Se podía usar Rock Climb para subir a la cima del Mt. Coronet antes de tiempo.
+- Si te debilitaban pronto, aparecías encima de la Poké Ball de Eevee (se ha movido).
+- Ya se puede retar siempre a los entrenadores Siniestro y Normal de la isla del postjuego.
+- El entrenador de Eterna Forest ya no dice "My MEDITITE!".
+- La Escama Corazón oculta de la Ruta 213 ahora es accesible.
+- Los dos nuevos combates dobles forzosos no te dejan avanzar con un solo Pokémon.
 
-#### Bugs still remaining:
-- Evolving a Wailmer into Wailord while in an area connecting to a Regi room will disable the warp into the Regi room until the map reloads.
-- Gengar's mini sprite looks a bit strange on the Pokétch.
-- Some Trainer names may appear a little odd (double battles or the actual Frontier Brain battles in the Battle Frontier).
-- Some trainers in the game (notably Dawn/Lucas) give you $0 upon victory.
-- The event with Rowan's briefcase in his lab might act a bit strangely if you do it just after the Distortion World is completed.
+#### Errores pendientes:
+- Si un Wailmer evoluciona a Wailord en una zona conectada con una sala de los Regi, la entrada se desactiva hasta recargar el mapa.
+- El minisprite de Gengar se ve algo raro en el Pokétch.
+- Algunos nombres de entrenadores pueden verse raros (combates dobles o los Ases del Frente Batalla).
+- Algunos entrenadores (sobre todo Dawn/Lucas) dan 0 $ al vencerlos.
+- El evento del maletín de Rowan puede fallar un poco si lo haces justo después del Mundo Distorsión.
 
 ## v1.0.3 - 27/12/2018
 
-#### Features:
-- Bidoof and Bibarel now learn TM75, Swords Dance.
-- Tropius now learns TM59, Dragon Pulse.
-- Trapinch now appears in Oreburgh Mine at a 10% rate.
-- Ampharos now learns Dragon Pulse at Level 30 and Thunder Punch at Level 1 instead.
-- Traynee now heals you after any battle you have with her.
-- Item Changes and Move Changes documents now outline exactly what was replaced.
-- Wild Giratina now hold the Griseous Orb.
-- Pichu, Cleffa, Igglybuff, Togepi, Azurill, Budew, Chingling and Happiny now have a base happiness of 180.
-- Slowpoke, Slowbro and Slowking are now able to learn HM07, Waterfall.
-- The Item Changes and Move Changes documents now explicitly state what each replaced item/move was turned into.
+#### Novedades:
+- Bidoof y Bibarel aprenden la MT75, Swords Dance.
+- Tropius aprende la MT59, Dragon Pulse.
+- Trapinch aparece en Oreburgh Mine con un 10 %.
+- Ampharos aprende Dragon Pulse al nivel 30 y Thunder Punch al nivel 1.
+- Traynee te cura después de cada combate con ella.
+- Los documentos de cambios de objetos y movimientos detallan qué se ha sustituido.
+- Los Giratina salvajes llevan la Griseous Orb.
+- Pichu, Cleffa, Igglybuff, Togepi, Azurill, Budew, Chingling y Happiny tienen 180 de felicidad base.
+- Slowpoke, Slowbro y Slowking pueden aprender la MO07, Waterfall.
+- Esos documentos indican en qué se ha convertido cada objeto o movimiento.
 
-#### Bugfixes:
-- Fixed Dunsparce and Purugly not appearing in Route 208 and Route 209 with the Poké Radar respectively.
-- Slowbro now correctly learns TM55, Scald.
-- Nidoking's level up moves now match the document.
-- Fixed some typos in the documents.
+#### Errores corregidos:
+- Dunsparce y Purugly no aparecían con el Poké Radar en las rutas 208 y 209 respectivamente.
+- Slowbro aprende la MT55, Scald.
+- Los movimientos por nivel de Nidoking coinciden con el documento.
+- Corregidas algunas erratas en los documentos.
 
 ## v1.0.2 - 23/12/2018
 
-#### Documentation Fixes
-- Fixed Maylene's Lucario having the wrong item listed.
+#### Correcciones de documentación
+- El Lucario de Maylene tenía el objeto equivocado.
 
-#### Game Fixes
-- Actually fixed some incorrect level up moves, including Wood Hammer Glaceon.
-- Fixed Blastoise not being able to learn Dark Pulse via TM.
-- Fixed Breloom not being able to learn False Swipe by TM.
-- Fixed Wormadam's Sandy and Trash forms not having Battle Armor as an ability in the Complete version.
+#### Correcciones del juego
+- Corregidos de verdad algunos movimientos por nivel, incluido Glaceon con Wood Hammer.
+- Blastoise no podía aprender Dark Pulse por MT.
+- Breloom no podía aprender False Swipe por MT.
+- Las formas Arena y Basura de Wormadam no tenían Battle Armor en la versión Complete.
 
 ## v1.0.1 - 22/12/2018
 
-Thank you to the community for reporting bugs with the game and documents.
-Saves from v1.0.0 are fully compatible with this version.
+Gracias a la comunidad por informar de errores en el juego y los documentos.
+Las partidas de la v1.0.0 son totalmente compatibles.
 
-#### Changes:
-- Dratini, Dragonair and Dragonite now learn Aqua Jet by level.
-- Heracross can now learn Bullet Seed by TM.
-- Beldum, Metang and Metagross now have a catch rate of 45, up from 3.
-- Added an Evolution Changes document.
+#### Cambios:
+- Dratini, Dragonair y Dragonite aprenden Aqua Jet por nivel.
+- Heracross puede aprender Bullet Seed por MT.
+- Beldum, Metang y Metagross tienen un ratio de captura de 45 (antes 3).
+- Se ha añadido un documento de cambios de evolución.
 
-#### Documentation Fixes:
-- Fixed a bad description of Scald's new effect in the Move Changes document.
-- Added unlisted gift Pokémon to the Special Events guide.
-- Added unlisted NPCs to the NPC Changes guide.
-- Fixed Mars' Purugly incorrectly listing Covet in its moveset in the Trainer Pokémon document.
-- Added a note about minimal Egg Cycles in the Pokémon Changes document.
-- Fixed Munchlax incorrectly being listed as a wild Pokémon in Route 203.
-- Fixed Lasses Sarah and Samantha having each other's Pokémon listed in the Trainer
+#### Correcciones de documentación:
+- Corregida la descripción del nuevo efecto de Scald.
+- Añadidos Pokémon de regalo que faltaban en la guía de eventos especiales.
+- Añadidos PNJ que faltaban en la guía de cambios de PNJ.
+- El Purugly de Mars aparecía con Covet.
+- Añadida una nota sobre los ciclos de huevo mínimos.
+- Munchlax figuraba como salvaje en la Ruta 203.
+- Las chicas Sarah y Samantha tenían los Pokémon intercambiados.
 
-#### Game Fixes:
-- Fixed Cubone not showing up in the wild on Route 203 outside of the morning.
-- Fixed incorrect encounters on Route 228 in the day and night.
-- Fixed Pachirisu's new stats not adding up to the expected total (+5 to Sp. Atk base).
-- Fixed Scald being incorrectly coded as a contact move.
-- Fixed an NPC stating there were Rock Smash rocks in Ravaged Path on Route 204.
-- Fixed an overlap of NPC and item on Route 209.
-- Fixed an issue where you could jump over a ledge on top of a youngster on Route 203.
-- Fixed a bunch of incorrect level up moves, including Wood Hammer Glaceon. Big thanks to @BurnSombreroBrn for helping track those down.
-- Fixed a bug where Dawn would incorrectly use Lucas' dialogue on Route 202.
-- Fixed a bug where you were able to dismount your bike on Route 206 and potentially get stuck.
-- Fixed a bug where you could walk through the Galactic grunt blockade on Route 205.
-- Fixed a bug where Traynee, the trainer NPC, would only let you fight Lv. 35 Chansey after beating Crasher Wake instead of Maylene.
-- Fixed dialogue referring to the Pokétch being available via coupons.
-- Fixed dialogue referring to Secret Potion and Black Glasses as one word.
-- Fixed dialogue where there was a typo in Cheryl's text in Eterna Forest.
+#### Correcciones del juego:
+- Cubone no aparecía en la Ruta 203 fuera de la mañana.
+- Corregidos encuentros de día y noche en la Ruta 228.
+- Las nuevas características de Pachirisu no sumaban lo esperado (+5 a At. Esp. base).
+- Scald contaba como movimiento de contacto.
+- Un PNJ decía que había rocas de Rock Smash en Ravaged Path (Ruta 204).
+- Un PNJ y un objeto se solapaban en la Ruta 209.
+- Se podía saltar un desnivel encima de un joven en la Ruta 203.
+- Corregidos varios movimientos por nivel, incluido Glaceon con Wood Hammer. Gracias a @BurnSombreroBrn por localizarlos.
+- Dawn usaba el diálogo de Lucas en la Ruta 202.
+- Se podía bajar de la bici en la Ruta 206 y quedar atascado.
+- Se podía atravesar el bloqueo del recluta Galaxia en la Ruta 205.
+- Traynee solo dejaba combatir contra Chansey de Lv. 35 tras vencer a Crasher Wake en vez de a Maylene.
+- Corregido un diálogo que decía que el Pokétch se conseguía con cupones.
+- Corregidos diálogos con Secret Potion y Black Glasses escritos en una palabra.
+- Corregida una errata en el texto de Cheryl en Eterna Forest.
 
-#### Known Issues:
-- Fairy-types are incorrectly listed as Ghost-types in the Pokédex.
-- If you faint early in the game and reappear in your house, you stand on top of the Poké Ball on the cushion.
-- A Psychic in Eterna Forest talks about their Meditite when they don't have one.
-- The game will send out a glitch as your second Pokémon when entering scripted double battles with only one Pokémon in your party.
-- Some trainers in the game (notably Dawn/Lucas) give you $0 upon victory.
-- Some trainers in the game have no dialogue after being defeated.
+#### Problemas conocidos:
+- El tipo Hada aparece como Fantasma en la Pokédex.
+- Si te debilitan al principio y reapareces en casa, quedas encima de la Poké Ball del cojín.
+- Un Médium de Eterna Forest habla de su Meditite sin tener ninguno.
+- El juego saca un glitch como segundo Pokémon en combates dobles programados con un solo Pokémon.
+- Algunos entrenadores (sobre todo Dawn/Lucas) dan 0 $ al vencerlos.
+- Algunos entrenadores no tienen diálogo al ser derrotados.
 
 ## v1.0.0 - 21/12/2018
-Initial release.
-
+Primera versión.
