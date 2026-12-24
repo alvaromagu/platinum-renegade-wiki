@@ -1,143 +1,143 @@
 # Pokémon Renegade Platinum v1.3.0
 
-!!! note
-    This site is fanmade, all credit goes to @Drayano60 (the creator of Platinum Renegade), all errors on the site are probably my fault. The original post can be found [here](https://projectpokemon.org/home/forums/topic/52294-pok%C3%A9mon-renegade-platinum/).
+!!! note "Nota"
+    Este sitio está hecho por fans. Todo el mérito es de @Drayano60 (creador de Platinum Renegade) y los errores del sitio probablemente sean míos. La publicación original está [aquí](https://projectpokemon.org/home/forums/topic/52294-pok%C3%A9mon-renegade-platinum/).
 
 ![](https://i.imgur.com/viQMKJY.png)
 
-## Summary
+## Resumen
 
-Pokémon Renegade Platinum is an enhancement hack of Pokémon Platinum Version, similar to my other hacks such as [Sacred Gold & Storm Silver](https://gbatemp.net/threads/pokemon-sacred-gold-storm-silver.327567/) and [Blaze Black & Volt White](https://projectpokemon.org/home/forums/topic/13244-pok%C3%A9mon-blaze-black-pok%C3%A9mon-volt-white/). In a nutshell, this hack generally keeps the same story flow as the original Pokémon Platinum but adds in a significant number of gameplay differences, including but not limited to access to all 493 Pokémon in the game, revamped Trainers including tougher boss fights, lots of (optional) changes to weaker Pokémon to make them easier to use, the removal of trade only evolutions and a number of other quality of life changes. The specifics of what parts have been changed are explained in the paragraphs below.
+Pokémon Renegade Platinum es un hack de mejora de Pokémon Edición Platino, en la línea de mis otros hacks como [Sacred Gold & Storm Silver](https://gbatemp.net/threads/pokemon-sacred-gold-storm-silver.327567/) y [Blaze Black & Volt White](https://projectpokemon.org/home/forums/topic/13244-pok%C3%A9mon-blaze-black-pok%C3%A9mon-volt-white/). En pocas palabras, mantiene en general el hilo de la historia original, pero añade muchas diferencias jugables: acceso a los 493 Pokémon, entrenadores renovados con jefes más difíciles, muchos cambios (opcionales) a los Pokémon más débiles para que sean más fáciles de usar, la eliminación de las evoluciones por intercambio y otras mejoras de comodidad. Cada parte se explica a continuación.
 
-## Features
+## Características
 
-### All 493 Pokémon Available
+### Los 493 Pokémon disponibles
 
-All Pokémon that were originally in Platinum, from Bulbasaur to Arceus, are available to obtain within the game. The wild Pokémon for every single area have been modified extensively, now including species not ordinarily found in the Sinnoh region. It's possible to catch or obtain the majority of Pokémon before facing the Elite Four for the first time, meaning you can construct almost any team you want. In the cases where a Pokémon being in the wild would not be thematically appropriate - for example, starter Pokémon or legendaries - new events have been added to the game to make obtaining these Pokémon feel as unique as they normally would.
+Todos los Pokémon que ya estaban en Platino, de Bulbasaur a Arceus, se pueden conseguir en el juego. Los Pokémon salvajes de todas las zonas se han modificado a fondo e incluyen especies que no suelen aparecer en Sinnoh. La mayoría se pueden capturar u obtener antes de enfrentarte al Alto Mando por primera vez, así que puedes montar casi el equipo que quieras. Cuando no tenía sentido que un Pokémon apareciera salvaje (por ejemplo, los iniciales o los legendarios), se han añadido eventos nuevos para que conseguirlo sea tan especial como siempre.
 
-The details for where to get each Pokémon can be found between the wild Pokémon and special events documents. Additionally, the correct locations for wild Pokémon are also shown in the Pokédex. (Big thanks to Mikelan98 for that feature!)
+Dónde conseguir cada Pokémon se explica en las páginas de Pokémon salvajes y de eventos especiales. Además, la Pokédex muestra las ubicaciones correctas de los Pokémon salvajes. (¡Muchas gracias a Mikelan98 por esa función!)
 
-### Revamped Trainer Battles
+### Combates de entrenadores renovados
 
-The Pokémon rosters of every Trainer in the game has been edited, now including Pokémon from the National Dex. Trainer levels have also been modified to fit the new level curve, which is now higher than before due to bigger Pokémon rosters and greater use of evolved Pokémon awarding larger amounts of EXP. Trainers can now expect their Pokémon to reach the 70s by the Elite Four, instead of the 50s that was the case in the original Platinum. Additionally, all Trainers use the AI that is normally only used by boss Trainers such as the Elite Four.
+Se han editado los equipos de todos los entrenadores, que ahora incluyen Pokémon de la Pokédex Nacional. También se han ajustado sus niveles a la nueva curva, más alta que antes porque los equipos son más grandes y hay más Pokémon evolucionados, que dan más experiencia. Cuenta con llegar a niveles de 70 en el Alto Mando, en lugar de los 50 del Platino original. Además, todos los entrenadores usan la IA que normalmente solo tienen jefes como el Alto Mando.
 
-The details for what each Trainer has can be seen in the Trainer Pokemon document. Please note that this feature is purely for the normal Trainer battles in the game; the Battle Frontier has not been changed.
+El equipo de cada entrenador se puede consultar en las páginas de entrenadores. Esto solo afecta a los combates normales del juego; el Frente Batalla no ha cambiado.
 
-### Harder Boss Battles
+### Jefes más difíciles
 
-Important battles such as the rival, Gym Leaders, Galactic Admins or the Elite Four have had their difficulty increased further than normal Trainers. Gym Leaders and Elite Four members now always use 6 Pokémon instead of the 3-5 from before, and all of these battles have them using high IV Pokémon with custom movesets, held items, and sometimes ideal natures. The first round Elite Four and the Champion also have the unique property of randomly picking from four teams to battle you with, making it impossible to know in advance what their lead Pokémon will be.
+Los combates importantes, como el rival, los líderes de gimnasio, los comandantes Galaxia o el Alto Mando, son aún más difíciles que los normales. Los líderes y el Alto Mando usan siempre 6 Pokémon en vez de 3 a 5, con IV altos, movimientos personalizados, objetos equipados y a veces la naturaleza ideal. En la primera ronda, el Alto Mando y el Campeón eligen al azar entre cuatro equipos, así que no puedes saber de antemano con qué Pokémon abrirán.
 
-They shouldn't be literally impossible to beat, but are definitely a much greater challenge than the original version. You can expect some of your Pokémon to faint in battle unless you bring some strategies of your own to the table.
+No son imposibles, pero sí mucho más exigentes que en la versión original. Es normal que se te debiliten algunos Pokémon si no llevas tus propias estrategias.
 
-However, they do retain their aesthetics from the original, including their type focuses and signature Pokémon. Their signature Pokémon are also now equipped with a Poké Ball seal for some extra flair!
+Aun así, conservan su estética original, incluidos sus tipos preferidos y sus Pokémon insignia. ¡Además, esos Pokémon llevan ahora un sello en la Poké Ball!
 
-The details for all of these battles can be seen in the Trainer Pokémon file in the documentation.
+Los detalles de todos estos combates están en las páginas de entrenadores.
 
-### Pokémon Modifications
+### Modificaciones de Pokémon
 
-The Fairy-type from the Gen 6 games and later has been added in Renegade Platinum, replacing what was previously the ??? type. All Pokémon have had their typing, base stats and wild held items updated to match what they are as of Ultra Sun and Ultra Moon, meaning you can now use Pokémon such as Clefairy and Ralts with their Fairy-type as in the later games. Pelipper and Torkoal also gain their new Drizzle and Drought abilities from Gen 7, and a lot of Pokémon gain their Hidden Ability from Gen 5 and later as a secondary standard ability in this hack.
+Se ha añadido el tipo Hada de la 6.ª generación, que sustituye al antiguo tipo ???. Los tipos, las características base y los objetos de los Pokémon salvajes se han actualizado a Ultra Sun y Ultra Moon, así que puedes usar, por ejemplo, a Clefairy y Ralts con su tipo Hada. Pelipper y Torkoal ganan las habilidades Drizzle y Drought de la 7.ª generación, y muchos Pokémon reciben como segunda habilidad normal su habilidad oculta de la 5.ª generación o posteriores.
 
-All Pokémon have also had their level up move sets completely revamped. Pokémon will now learn their normal level up moves but now also learn other moves that enable them to be the best they can be, including TM moves, Egg moves and moves they only have access to in previous or later generations, up to and including Let's Go, Pikachu! and Let's Go, Eevee! Some Pokémon also get the chance to learn entirely new moves that they never could before, such as Megahorn for Pinsir and Earth Power for Typhlosion. The levels at which they learn the moves have been structured so that you can reliably access them just by naturally playing the game (i.e. you won't get moves at extremely high levels).
+También se han renovado por completo los movimientos por nivel de todos los Pokémon. Aprenden los habituales y además otros que les permiten rendir al máximo, como movimientos de MT, movimientos huevo y movimientos que solo tienen en generaciones anteriores o posteriores, hasta Let's Go, Pikachu! y Let's Go, Eevee! Algunos aprenden incluso movimientos que nunca habían podido, como Megahorn para Pinsir o Earth Power para Typhlosion. Los niveles están pensados para que los consigas jugando con normalidad (no hay movimientos a niveles altísimos).
 
-Some Pokémon have also had their TM/HM compatibility modified, in some cases adding in moves that they could ordinarily only learn in later generations (such as Drain Punch for Toxicroak), and other cases granting them access to entirely moves by TM (e.g. Drain Punch for Dusknoir). Additionally, several TMs have been replaced with new moves, including Scald, Wild Charge, Bug Buzz, Hyper Voice, Dazzling Gleam and Hurricane. Pokémon TM compatibility has been adjusted to match their compatibility in later generations, or in the case of the newcomers Bug Buzz and Hurricane, my best generous guess has been made as to what might be able to learn them. There's also been much greater compatibility added for Fly, meaning you don't necessarily almost always need a Flying-type Pokémon to get anywhere conveniently.
+Algunos Pokémon han cambiado su compatibilidad con MT y MO: a veces incorporan movimientos que solo aprendían en generaciones posteriores (como Drain Punch para Toxicroak) y otras acceden por MT a movimientos totalmente nuevos para ellos (como Drain Punch para Dusknoir). Además, varias MT tienen movimientos nuevos, como Scald, Wild Charge, Bug Buzz, Hyper Voice, Dazzling Gleam y Hurricane. La compatibilidad se ha ajustado a la de generaciones posteriores y, en el caso de Bug Buzz y Hurricane, he estimado con generosidad quién podría aprenderlos. También hay muchos más Pokémon que pueden aprender Fly, así que casi no necesitas uno de tipo Volador para moverte con comodidad.
 
-In addition to this, there are also a number of custom changes to make certain Pokémon unique and/or easier to use. Many Pokémon who are a bit weaker have received buffs to their base stats, meaning previously weak Pokémon like Butterfree and Ledian can now actually put up a fighting chance. Some Pokémon with decent stats in bad areas have had their stats reshuffled, such as Glaceon who is now faster but less defensive. Some Pokémon have also been given new types to play with, such as the now Bug and Dragon-type Flygon, or the Ghost and Fairy-type Mismagius. Some Pokémon also gain new abilities that they can't ordinarily get, such as Weavile gaining the Technician ability.
+Además, hay cambios propios para que ciertos Pokémon sean únicos o más fáciles de usar. Muchos de los más flojos han mejorado sus características base, así que Butterfree o Ledian ahora pueden plantar cara. A otros con buenas cifras mal repartidas se les han redistribuido, como Glaceon, que ahora es más rápido y menos defensivo. Algunos tienen tipos nuevos, como Flygon (Bicho y Dragón) o Mismagius (Fantasma y Hada). Otros ganan habilidades que normalmente no tienen, como Weavile con Technician.
 
-If you don't like the sort of changes that are listed in that last paragraph, there is an additional patch you can use called "ClassicVersion.xdelta" which will erase these changes from the game, leaving them the same as they would be as of Ultra Sun and Ultra Moon.
+Si no te gustan los cambios del último párrafo, hay un parche adicional, "ClassicVersion.xdelta", que los elimina y deja a los Pokémon como en Ultra Sun y Ultra Moon.
 
-The details for these modifications can be found in the Pokemon Changes and Type Changes files in the documentation.
+Los detalles están en las páginas de cambios de Pokémon y de cambios de tipos.
 
-### Quality of Life Changes
+### Mejoras de comodidad
 
-A number of quality of life changes have been made to the game.
+Se han hecho varias mejoras de comodidad.
 
-All Pokémon names are now decapitalised everywhere outside of standard NPC dialogue. This means in battle, the Pokémon status screen etcetera, all names show up as they would in Gen V and later.
+Los nombres de los Pokémon ya no van en mayúsculas, salvo en los diálogos normales de los PNJ. En combate, en la pantalla de estado, etc., se ven como a partir de la 5.ª generación.
 
-Pokémon natures are now displayed in the stat screen with their stat boost and reduction shown next to them (as stat highlights were not a thing in Platinum). For example, where it previously said "Brave nature.", you should now see "Brave (+Atk, -Spe)".
+La pantalla de características muestra junto a la naturaleza qué sube y qué baja (Platino no resaltaba las características). Por ejemplo, donde antes ponía "Brave nature.", ahora verás "Brave (+Atk, -Spe)".
 
-All Pokémon have their egg cycles reduced to 0, meaning they hatch very quickly.
+Todos los Pokémon tienen 0 ciclos de huevo, así que eclosionan muy rápido.
 
-The Poké Radar is now given to you near the beginning of the game. The Bicycle is actually given to you at the start of the game. The Pokétch, still given to you near the start, now includes all 25 Pokétch apps right off the bat. Additionally, the three coupon miniquest has been removed.
+El Poké Radar se entrega cerca del principio. La bicicleta se recibe al empezar. El Pokétch, que se sigue recibiendo pronto, incluye las 25 aplicaciones desde el primer momento. Se ha quitado la minimisión de los tres cupones.
 
-The Move Relearner and the Move Tutors that previously required Heart Scales and Shards respectively no longer require payment for their services; you can just talk to them and they'll do their job for free. Additionally, all three Move Tutors now sit in the same house on the southern part of Route 212. The Move Deleter is now available as early as Oreburgh City, meaning you no longer need to wait until Canalave City to delete any HMs.
+El recordador de movimientos y los tutores, que antes pedían Escamas Corazón y partes, ya no cobran: habla con ellos y lo harán gratis. Los tres tutores están en la misma casa, al sur de la Ruta 212. El quitamovimientos está disponible desde Oreburgh City, así que no hay que esperar a Canalave City para borrar una MO.
 
-When fishing with a rod, an encounter is now guaranteed, as opposed to previously where it was possible to 'not get a bite'. Honey trees have also been given a total overhaul and now give you a Pokémon instantly instead of you having to wait for several hours. The encounters for honey trees are different from before as they are now script driven - you can view what is on each tree in the Wild Pokémon document.
+Al pescar siempre pica algo, a diferencia de antes. Los árboles de miel se han rehecho: dan un Pokémon al instante, sin esperar horas. Sus encuentros son distintos porque ahora van por script; puedes ver qué hay en cada árbol en las páginas de Pokémon salvajes.
 
-TMs are now effectively infinite; picking up or obtaining a TM will reward you with 99 copies of that TM, and these can also be refreshed by talking to a new NPC at the Pokémon League. These TMs cannot be bought at any stores and also cannot be sold. Most TM locations have been reshuffled and can be seen in the Item Locations document. You will only find TMs from either picking them up off the ground or receiving them from NPCs. (It unfortunately proved impossible to make the TMs actually infinite, hence this method instead).
+Las MT son prácticamente infinitas: al conseguir una recibes 99 copias, que puedes reponer hablando con un PNJ nuevo en la Liga Pokémon. No se compran en tiendas ni se pueden vender. La mayoría han cambiado de sitio (mira los cambios de objetos) y solo se consiguen recogiéndolas del suelo o de manos de PNJ. (Hacerlas infinitas de verdad resultó imposible).
 
-The need to use HMs has been removed where possible. Surf, Waterfall and Rock Climb are still necessary, but Cut trees, Strength rocks (with one exception in the Distortion World), Rock Smash rocks and foggy weather have been completely removed from the game, meaning your Pokémon no longer need to learn these moves to progress. Where roadblocks are necessary, NPCs have replaced them and will disappear when necessary. This does mean there are now some cases where you can access areas much earlier than you were previously able to do. Additionally, any darkness on the map has also been removed, meaning Flash is also no longer ever necessary.
+Se ha eliminado la necesidad de usar MO siempre que ha sido posible. Surf, Waterfall y Rock Climb siguen siendo necesarios, pero los árboles de Cut, las rocas de Strength (salvo una en el Mundo Distorsión), las rocas de Rock Smash y la niebla han desaparecido. Donde hacía falta bloquear el paso hay PNJ que se quitan en su momento, así que a algunas zonas se puede llegar mucho antes. También se ha quitado la oscuridad, por lo que Flash ya no se necesita.
 
-The Pokémon sprites are those normally used in Heart Gold and Soul Silver, which for the most part look better than the Platinum equivalents. There are a couple exceptions to this where I've left the front sprite as the Platinum one for Pokémon such as Blastoise, Vaporeon, Jolteon, Tyranitar and Togekiss. Additionally, the mini sprites used in the Pokémon menu and the Boxes are now the Gen 6 icons (albeit some with some slightly off colours), with thanks to MeroMero for distributing a premade file containing them.
+Los sprites de los Pokémon son los de Heart Gold y Soul Silver, que en general se ven mejor que los de Platino. Hay excepciones en las que he dejado el sprite frontal de Platino, como Blastoise, Vaporeon, Jolteon, Tyranitar y Togekiss. Los minisprites del menú y las cajas son los iconos de la 6.ª generación (algunos con colores algo raros), gracias a MeroMero por distribuir un archivo ya preparado.
 
-Most of these changes are not documented anywhere, but you may notice them as you play through the game.
+La mayoría de estos cambios no están documentados en ningún sitio, pero los irás notando al jugar.
 
-### Increased Shiny Rate
+### Más Pokémon variocolor
 
-By default, Renegade Platinum features a new shiny rate of 1/512, meaning while shiny Pokémon are still reasonably rare, it's significantly more likely that you'll come across one while playing the game. This shiny rate does not affect the Poké Radar's ability to generate shiny patches of grass, but does otherwise affect every other method of Pokémon encounter (eggs, gifts, wild etc).
+Por defecto, la probabilidad de un Pokémon variocolor es de 1/512: siguen siendo bastante raros, pero es mucho más probable que veas alguno. No afecta a la hierba brillante del Poké Radar, pero sí a todos los demás encuentros (huevos, regalos, salvajes, etc.).
 
-If this feature is undesirable, there are additional patches included in the download that can make the shiny rate 1/4096 (equal to Gen 6 and above) or 1/8192 (equal to Platinum's normal rate) instead.
+Si no te interesa, la descarga incluye parches que la dejan en 1/4096 (como la 6.ª generación en adelante) o 1/8192 (la normal de Platino).
 
-### Increased Gameplay Speed
+### Juego más rápido
 
-The download includes a "SpeedUpPatch" which can be applied to Renegade Platinum which adds a few things to speed up the normally sluggish gameplay in Platinum. It does three things: all text will appear instantly, HP and EXP bars will no longer animate between positions and the 30 FPS cap of the game has been removed, allowing it to run up to a maximum of 60 FPS depending on the hardware capability. These changes together mean battles can go significantly faster.
+La descarga incluye un "SpeedUpPatch" para acelerar la lentitud habitual de Platino. Hace tres cosas: el texto aparece al instante, las barras de PS y experiencia no se animan y se quita el límite de 30 FPS, hasta un máximo de 60 según el hardware. En conjunto, los combates van bastante más rápido.
 
-Please note that these speed up features are not included in the base Renegade Platinum and need to be applied via one of the additional patches supplied in the download.
+Estas funciones no vienen en el Renegade Platinum base: hay que aplicar uno de los parches adicionales.
 
-### New Events and NPCs
+### Eventos y PNJ nuevos
 
-A number of small events have been added to the game, including an additional event with Team Galactic, small events to obtain starters and legendaries, more in-depth events to get mythical Pokémon such as Mew, Celebi and Arceus and more.
+Se han añadido pequeños eventos, como uno más con el Equipo Galaxia, otros para conseguir iniciales y legendarios, y otros más elaborados para singulares como Mew, Celebi y Arceus.
 
-Some new events have also been added that change the story flow slightly. For example, upon arriving at Eterna City, you will find that Gardenia isn't present at her gym. The player is instead required to make a short detour to Route 216 - which was previously inaccessible until gaining six badges - giving them the chance to pick up some Ice-type Pokémon much earlier than before. Another example is that the player now visits Pal Park between going to Celestic Town and Canalave City.
+Algunos cambian un poco el hilo de la historia. Por ejemplo, al llegar a Eterna City, Gardenia no está en su gimnasio y tienes que desviarte a la Ruta 216 (antes inaccesible hasta tener seis medallas), lo que permite conseguir Pokémon de tipo Hielo mucho antes. Otro ejemplo: ahora se visita el Parque Compi entre Celestic Town y Canalave City.
 
-You also now battle Lucas or Dawn a few times as you go about your adventure! In addition, there are also some battles with each of the stat trainers (Cheryl, Mira etc), related to their individual events.
+También combates algunas veces contra Lucas o Dawn durante la aventura, y contra cada entrenador compañero (Cheryl, Mira, etc.) en sus propios eventos.
 
-There are lots of small events that allow you to obtain Pokémon. For example, you can get an Eevee early in the game that is being taken care of by the player's mother. You can get a Lapras from an old lady in Pastoria City who has a small story to tell, and you can get a Beldum by talking to Steven, who is now taking up residence in Oreburgh City. And much more!
+Hay muchos eventos pequeños para conseguir Pokémon. Por ejemplo, al principio puedes obtener un Eevee que cuida tu madre, una anciana de Pastoria City te da un Lapras tras contarte su historia y Steven, que ahora vive en Oreburgh City, te ofrece un Beldum. ¡Y mucho más!
 
-There are also a number of additional NPCs that will do things such as sell you evolution items, give you items unique to certain Pokémon such as the Stick, and a whole new training NPC in Solaceon Town's Pokémon Daycare who will help you train your Pokémon in levels or EVs, making any necessary grinding a lot faster.
+Además, hay PNJ nuevos que venden objetos evolutivos, regalan objetos propios de ciertos Pokémon como el Palo, y un entrenador en la Guardería de Solaceon Town que sube niveles o EV a tus Pokémon y acelera mucho el entrenamiento.
 
-The details for some of these modifications can be found in the NPC Changes and Special Events files in the documentation.
+Los detalles están en las páginas de cambios de PNJ y de eventos especiales.
 
-### Evolution Modifications
+### Cambios de evolución
 
-Pokémon that previously had to be traded to evolve can now evolve within the game itself. Those that evolve by trade and did not require an item now simply evolve at Level 36. Those that did require an item can now evolve by having the item used on them, similar to an evolution stone.
+Los Pokémon que necesitaban intercambio para evolucionar ahora lo hacen dentro del juego. Los que no requerían objeto evolucionan al nivel 36, y los que sí lo requerían evolucionan usando el objeto sobre ellos, como una piedra evolutiva.
 
-Additionally, a number of Pokémon have had their evolution levels lowered to make them easier to use. For example, Omanyte and Kabuto, who previously wouldn't evolve until a high level 40, now evolve at a much easier Level 30, allowing them to keep up with the other Pokémon in your teams.
+Además, se ha bajado el nivel de evolución de varios. Omanyte y Kabuto, que no evolucionaban hasta el nivel 40, lo hacen al 30 y pueden seguir el ritmo del resto del equipo.
 
-Finally, some evolution methods were changed to be less restrictive. Pokémon who could evolve from happiness at specific times of the day now just need to be happy, and Eevee, who previously required happiness and location evolutions, now uses standard evolutionary stones for all of its evolutions.
+Por último, algunos métodos son menos restrictivos. Los que evolucionaban por felicidad a ciertas horas solo necesitan ser felices, y Eevee usa piedras evolutivas para todas sus evoluciones.
 
-The details for these modifications can be found in the Evolution Changes file in the documentation.
+Los detalles están en la página de cambios de evolución.
 
-### Move Modifications
+### Cambios de movimientos
 
-A number of useless or rarely seen moves have been replaced with moves from later generations. Examples include Draining Kiss, Scald, Icicle Crash, Drill Run, Moonblast, Dazzling Gleam, Disarming Voice, Bulldoze, Play Rough, Hurricane and Wild Charge. New moves borrow animations from other moves that are similar (e.g. Drill Run uses Horn Drill's animation), or have animations that are slightly modified from a different move (e.g. Moonblast uses Mist Ball with a moon background). These new moves can be learnt by level up or in some cases, TM.
+Varios movimientos inútiles o poco vistos se han sustituido por otros de generaciones posteriores, como Draining Kiss, Scald, Icicle Crash, Drill Run, Moonblast, Dazzling Gleam, Disarming Voice, Bulldoze, Play Rough, Hurricane y Wild Charge. Reutilizan animaciones de movimientos parecidos (Drill Run usa la de Horn Drill) o ligeramente modificadas (Moonblast usa Mist Ball con fondo de luna). Se aprenden por nivel o, en algunos casos, por MT.
 
-In addition to this, a number of moves have had their stats adjusted slightly. For example, Shadow Punch and Shadow Claw are now a much stronger 80 base power. HMs in particular have been boosted to make them more attractive as battling moves, such as Fly now having 100% accuracy and Rock Climb being a Rock-type move.
+Además, se han retocado las cifras de varios. Shadow Punch y Shadow Claw tienen ahora 80 de potencia base. Las MO se han mejorado para que merezca la pena usarlas en combate: Fly tiene un 100 % de precisión y Rock Climb es de tipo Roca.
 
-The details for these modifications can be found in the Move Changes file in the documentation.
+Los detalles están en la página de cambios de movimientos.
 
-### Item Modifications
+### Cambios de objetos
 
-The locations of many items in the game have been shuffled around, allowing the player better access to them throughout the game. For example, the various evolution items are now found much earlier in the game, and can also be purchased from either the Veilstone Department Store, the Veilstone Game Corner or from an NPC in Snowpoint City. Locations for most items are shown in the Item Changes document. You'll be able to find items such as the EXP Share and the Soothe Bell much earlier than previously.
+Muchos objetos han cambiado de sitio para que los consigas mejor a lo largo del juego. Los objetos evolutivos aparecen mucho antes y también se compran en el Centro Comercial de Veilstone, en su Casino o a un PNJ de Snowpoint City. La mayoría de ubicaciones están en los cambios de objetos. El Repartir Experiencia y el Cascabel Alivio se consiguen mucho antes.
 
-TMs are now effectively infinite, as explained in the quality of life changes.
+Las MT son prácticamente infinitas, como se explica en las mejoras de comodidad.
 
-Poké Balls, Great Balls and Ultra Balls have also been made cheaper to assist the player in what will likely end up being a greater amount of Pokémon caught than normal.
+Las Poké Balls, Super Balls y Ultra Balls son más baratas, porque seguramente capturarás más Pokémon de lo normal.
 
-A few previously unused items are now used or replaced with new Key Items as well, relevant to new events within the game. Additionally, the previously event only Key Items such as the Secret Key, Member's Card, Gracidea and Azure Flute can now be obtained and their relevant events unlocked within the normal gameplay.
+Algunos objetos sin uso se aprovechan ahora o se sustituyen por Objetos Clave nuevos para los eventos. Los que antes eran de evento, como la Llave Secreta, el Carné Socio, la Gracídea y la Flauta Azur, se pueden obtener y activar durante la partida normal.
 
-The details for these modifications can be found in the Item Changes file in the documentation.
+Los detalles están en la página de cambios de objetos.
 
-### Trade Modifications
+### Cambios de intercambios
 
-The in-game trades found in Platinum have been adjusted to give you new Pokémon that are otherwise hard to find at the stage of the game the trade is at. For example, you can now trade for a Spheal in Oreburgh City. In addition to this, the obedience check that makes traded Pokémon not listen to you has been disabled, meaning you can use these traded Pokémon with no worries.
+Los intercambios del juego te dan ahora Pokémon difíciles de encontrar en ese punto de la aventura. Por ejemplo, en Oreburgh City puedes conseguir un Spheal. Además, se ha desactivado la comprobación de obediencia, así que los Pokémon intercambiados te harán caso.
 
-The details for these modifications can be found in the Trade Changes file in the documentation.
+Los detalles están en la página de cambios de intercambios.
 
-### Documentation
+### Documentación
 
-As you may have seen at the end of each section, there is documentation available in the form of text files for mostly every change that has been made in the game. The files are included in the download for the hack, but can also be viewed online at this link: https://pastebin.com/u/RenegadePlatinum.
+Casi todos los cambios del juego están documentados en archivos de texto, incluidos en la descarga y disponibles en: https://pastebin.com/u/RenegadePlatinum.
 
-### Screenshots
+### Capturas de pantalla
 
 ![](https://i.imgur.com/g2XFcBH.png)
 ![](https://i.imgur.com/VaB8Mfg.png)
@@ -164,75 +164,74 @@ As you may have seen at the end of each section, there is documentation availabl
 ![](https://i.imgur.com/fNvXVzA.png)
 ![](https://i.imgur.com/v7GIT0f.png)
 
-## Tools Used
+## Herramientas utilizadas
 
-**BTX Editor:** Made by KazoWAR, this tool was helpful for getting some new overworlds into the game, such as Steven, a few of the legendaries and more.
+**BTX Editor:** de KazoWAR, útil para meter nuevos personajes en el mapa, como Steven o algunos legendarios.
 
-**crystaltile2:** An invaluable tool for importing/exporting/locating particular files from NARCs, as well as being very helpful when implementing the Fairy-type.
+**crystaltile2:** imprescindible para importar, exportar y localizar archivos de los NARC, y muy útil para implementar el tipo Hada.
 
-**Hex Workshop:** Helpful for those times where I needed to do things via hex editing.
+**Hex Workshop:** para cuando había que editar en hexadecimal.
 
-**JackHack Tools:** A number of tools from his site were used, including a Pokémon Editor, Attack Editor and Trade Editor.
+**JackHack Tools:** varias herramientas de su web, como los editores de Pokémon, ataques e intercambios.
 
-**kiwiDS:** Helpful for some cases where I needed to get the individual files for a NARC.
+**kiwiDS:** para obtener archivos sueltos de un NARC.
 
-**Lua Scripts:** A Lua script by Kaphotics that displayed the X/Y coordinate of the player on the map, allowing me to position overworlds correctly.
+**Scripts Lua:** un script de Kaphotics que muestra las coordenadas X/Y del jugador, para colocar bien los personajes.
 
-**PKHeX:** While not used for actual development, it came in useful a few times to figure out how things worked.
+**PKHeX:** no se usó para desarrollar, pero ayudó a entender cómo funcionaban algunas cosas.
 
-**PokeDSPic Platinum:** Used in a few cases where sprites had to be modified from their standard HG/SS versions.
+**PokeDSPic Platinum:** para modificar algunos sprites respecto a los de HG/SS.
 
-**PPRE:** Used primarily for scripting and placing overworlds on the map, as well as some text editing. Both 0.14b and 0.12 were used to get around the issues related to freezes caused when saving the script in 0.14b.
+**PPRE:** sobre todo para los scripts y colocar personajes, y algo de edición de texto. Usé las versiones 0.14b y 0.12 para evitar cuelgues al guardar scripts en la 0.14b.
 
-**SDSME:** Used for editing text that wasn't tied to a map, as well as configuring the "weather" for places like Twinleaf Town and Wayward Cave.
+**SDSME:** para editar texto no ligado a un mapa y configurar el "clima" de sitios como Twinleaf Town y Wayward Cave.
 
-**Tinke:** Extremely helpful for some graphical changes, including the Steven trainer sprite and adding the Renegade Platinum logo to the title screen.
+**Tinke:** muy útil para cambios gráficos, como el sprite de entrenador de Steven y el logo en la pantalla de título.
 
-I also used some tools that I made on my own to deal with the wild encounters and level up moves, as the existing tools had usability issues or bugs preventing me from doing what I wanted. These two tools aren't currently publicly available but I can hand them over on request, they're just a bit shoddy!
+También usé dos herramientas propias para los encuentros salvajes y los movimientos por nivel, porque las existentes tenían problemas. No son públicas, pero puedo pasarlas si me las piden, ¡aunque son un poco chapuceras!
 
-## Credits
+## Créditos
 
-**Alpha, SCV:** The creators of PPRE, which was incredibly useful.
+**Alpha, SCV:** creadores de PPRE, utilísimo.
 
-**JackHack96:** I used a number of his tools when building the hack.
+**JackHack96:** usé varias de sus herramientas.
 
-**JimB16:** For his Platinum disassembly on GitHub. While it wasn't used to actually develop with, it came in useful quite a few times to locate certain bits of data (including the solution for dealing with the traded Pokémon obedience issue).
+**JimB16:** por su desensamblado de Platino en GitHub, que ayudó a localizar datos (incluida la solución a la obediencia de los intercambiados).
 
-**Kaphotics:** A very talented hacker in the data mining sense, Kaphotics' wealth of NDS knowledge helped me to avoid one or two potential issues as I was building the game; his advice was incredibly helpful. The Lua scripts for the player's position and the Instant Text code that is implemented into the "SpeedUpPatch" were both made by him, too.
+**Kaphotics:** un hacker con mucho talento para el datamining, cuyos conocimientos de NDS y consejos me ayudaron a evitar problemas. Suyos son el script Lua de la posición y el código de texto instantáneo del "SpeedUpPatch".
 
-**KazoWAR:** For his BTX editor tool as well as his YouTube tutorial on adding Trainer sprites to Pt/HG/SS via Tinke.
+**KazoWAR:** por su editor BTX y su tutorial de YouTube sobre sprites de entrenadores.
 
-**Markitus95:** The creator of SDSME, which was also useful.
+**Markitus95:** creador de SDSME.
 
-**MeroMero:** Another extremely talented NDS hacker, MeroMero posted a lot of tutorials on Project Pokémon that were directly relevant to things I wanted to do, such as changing the shiny rate or finding out how to adjust the position of Pokémon sprites in battle. His tutorial for adding Fairy-type to HG/SS was also what I adapted to get it working in Platinum. Finally, the Gen 6 mini Pokémon icons were also completely thanks to him (as seen here: https://projectpokemon.org/home/forums/topic/36081-gen-6-pokémon-icons-for-gen-4-and-5/).
+**MeroMero:** otro gran hacker de NDS, con muchos tutoriales en Project Pokémon sobre cosas como la probabilidad de variocolor, la posición de los sprites o añadir el tipo Hada a HG/SS, que adapté a Platino. También le debo los minisprites de la 6.ª generación (ver: https://projectpokemon.org/home/forums/topic/36081-gen-6-pokémon-icons-for-gen-4-and-5/).
 
-**mikelan98:** An extremely talented NDS hacker, he produced lots of helpful tutorials for NDS hacking, and it was also him who provided files allowing me to show Pokémon locations in the Pokédex and for the Fairy-type icon to display correctly in the Pokédex. Both of these would have been impossible without him!
+**mikelan98:** un hacker de NDS de mucho talento, autor de tutoriales muy útiles y de los archivos para mostrar ubicaciones en la Pokédex y el icono Hada. ¡Sin él habría sido imposible!
 
-**sylphate:** A talented graphics artist who made the logo for Renegade Platinum. He's also the artist for the logo for my Rising Ruby and Sinking Sapphire hacks!
+**sylphate:** artista gráfico que hizo el logo de Renegade Platinum y los de mis hacks Rising Ruby y Sinking Sapphire.
 
-I'd also like to thank my fanbase in general, who are always very encouraging and excitable. It wouldn't be half as fun to make these without you guys around!
+Gracias también a mis seguidores, siempre animando. ¡Hacer esto no sería ni la mitad de divertido sin vosotros!
 
-## Known Bugs
+## Errores conocidos
 
-- The Union Room lady in the top floor of the Pokémon Center has no text.
-- Moonblast will not be usable if the user gets hit by Heal Block.
-- Evolving a Wailmer into Wailord while in an area connecting to a Regi room will disable the warp into the Regi room until the map reloads.
-- Gengar's mini sprite looks a bit strange on the Pokétch.
-- Some Trainer names may appear a little odd (double battles or the actual Frontier Brain battles in the Battle Frontier).
-- Some trainers in the game (notably Dawn/Lucas) give you $0 upon victory.
-- The event with Rowan's briefcase in his lab might act a bit strangely if you do it just after the Distortion World is completed.
+- La chica de la Sala Unión, en la planta alta del Centro Pokémon, no tiene texto.
+- Moonblast no se puede usar si el usuario recibe Heal Block.
+- Si un Wailmer evoluciona a Wailord en una zona conectada con una sala de los Regi, la entrada a la sala se desactiva hasta recargar el mapa.
+- El minisprite de Gengar se ve algo raro en el Pokétch.
+- Algunos nombres de entrenadores pueden verse raros (combates dobles o los Ases del Frente Batalla).
+- Algunos entrenadores (sobre todo Dawn/Lucas) dan 0 $ al vencerlos.
+- El evento del maletín de Rowan en su laboratorio puede fallar un poco si lo haces justo después del Mundo Distorsión.
 
-## Download
+## Descarga
 
-The download for Renegade Platinum's patches can be found at my Google Drive at this link: https://t.co/pljSVD0yyG.
+Los parches de Renegade Platinum están en mi Google Drive: https://t.co/pljSVD0yyG.
 
-The RenegadePlatinumV130.zip contains a few things. There's documentation text files, a patch to change a Platinum ROM into a Renegade Platinum ROM, and then some additional patches which can be applied to a Renegade Platinum ROM which can give you the classic version (less Pokémon changes), increase speed and/or change the shiny rate. It also includes a recommended patcher called Delta Patcher Lite (which may only be usable on Windows - Mac users can try MultiPatch), a changelog for the game and some instructions on how to patch. There's also Readme files in each patch folder to further explain what each of the different files do and what you need to do to get it working correctly. If you get into any problems, make sure you've read the Readme files first.
+RenegadePlatinumV130.zip contiene la documentación en texto, el parche que convierte una ROM de Platino en Renegade Platinum y parches adicionales para la versión clásica (menos cambios de Pokémon), más velocidad o distinta probabilidad de variocolor. Incluye el parcheador recomendado, Delta Patcher Lite (puede que solo funcione en Windows; en Mac puedes probar MultiPatch), un registro de cambios e instrucciones. Cada carpeta de parche tiene un Readme que explica qué hace cada archivo y cómo usarlo. Si tienes problemas, léelos primero.
 
-Generally, you will need to get a Platinum ROM (which you'll have to obtain by yourself), then use the correct patch for that as there's a v1 and a v1.1 of Platinum. After that, you can then apply additional patches to it with Delta Patcher Lite, but you may need to uncheck the "checksum validation" when using additional patches to be able to apply more than two of them to your game.
+En general necesitas una ROM de Platino (que tendrás que conseguir por tu cuenta) y aplicar el parche correspondiente, ya que hay una v1 y una v1.1. Después puedes aplicar parches adicionales con Delta Patcher Lite; para aplicar más de dos puede que tengas que desmarcar "checksum validation".
 
-The changelog and the documents are also available at that link if you wish to see them online.
+El registro de cambios y los documentos también están en ese enlace.
 
-## Contact
+## Contacto
 
-If you wish to contact me for any reason, the fastest way is to shoot me a message on my Twitter: @Drayano60.
-
+Si quieres contactar conmigo, lo más rápido es un mensaje en Twitter: @Drayano60.

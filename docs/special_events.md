@@ -1,726 +1,726 @@
-# Special Events
+# Eventos especiales {: #special-events }
 
-## General Notes
-- All Pokémon here have the normal chance to be shiny. There are no shiny locks.
+## Notas generales {: #general-notes }
+- Todos los Pokémon de esta página tienen la probabilidad normal de ser variocolor. Ninguno está bloqueado.
 
-## Gift Pokémon
+## Pokémon de regalo {: #gift-pokemon }
 
-### Baby Pokémon Egg Gift
+### Huevo de Pokémon bebé {: #baby-pokemon-egg-gift }
 
-Title    | Baby Pokémon Egg Gift        | &nbsp;                 | &nbsp;                  | &nbsp;                 | &nbsp;                | &nbsp;
+Título    | Huevo de Pokémon bebé        | &nbsp;                 | &nbsp;                  | &nbsp;                 | &nbsp;                | &nbsp;
 ---      | ---                          | ---                    | ---                     | ---                    | ---                   | ---
 Pokémon  | ![][172]<br>[Pichu]          | ![][173]<br>[Cleffa]   | ![][174]<br>[Igglybuff] | ![][175]<br>[Togepi]   | ![][236]<br>[Tyrogue] | ![][238]<br>[Smoochum]
 &nbsp;   | ![][239]<br>[Elekid]         | ![][240]<br>[Magby]    | ![][298]<br>[Azurill]   | ![][360]<br>[Wynaut]   | ![][406]<br>[Budew]   | ![][433]<br>[Chingling]
 &nbsp;   | ![][438]<br>[Bonsly]         | ![][439]<br>[Mime Jr.] | ![][440]<br>[Happiny]   | ![][446]<br>[Munchlax] | ![][447]<br>[Riolu]   | ![][458]<br>[Mantyke]
-Location | Jubilife City Trainer School | &nbsp;                 | &nbsp;                  | &nbsp;                 | &nbsp;                | &nbsp;
-Level    | 1                            | &nbsp;                 | &nbsp;                  | &nbsp;                 | &nbsp;                | &nbsp;
+Lugar | Jubilife City Trainer School | &nbsp;                 | &nbsp;                  | &nbsp;                 | &nbsp;                | &nbsp;
+Nivel    | 1                            | &nbsp;                 | &nbsp;                  | &nbsp;                 | &nbsp;                | &nbsp;
 
-- Talk to the Cowgirl in the Jubilife School to receive an Egg.
-- The Egg will hatch into one of the following Pokémon at random: [Pichu], [Cleffa], [Igglybuff], [Togepi], [Tyrogue], [Smoochum], [Elekid], [Magby], [Azurill], [Wynaut], [Budew], [Chingling], [Bonsly], [Mime Jr.], [Happiny], [Munchlax], [Riolu], [Mantyke].
-- You can save before collecting the Egg and soft reset if you don't like the result.
+- Habla con la vaquera de la Escuela de Entrenadores de Jubilife para recibir un Huevo.
+- Del Huevo saldrá al azar uno de estos Pokémon: [Pichu], [Cleffa], [Igglybuff], [Togepi], [Tyrogue], [Smoochum], [Elekid], [Magby], [Azurill], [Wynaut], [Budew], [Chingling], [Bonsly], [Mime Jr.], [Happiny], [Munchlax], [Riolu], [Mantyke].
+- Puedes guardar antes de recoger el Huevo y reiniciar si no te gusta el resultado.
 
-### Kanto-Starter
+### Inicial de Kanto {: #kanto-starter }
 
-Title    | Kanto-Starter                | &nbsp;                   | &nbsp;
+Título    | Inicial de Kanto                | &nbsp;                   | &nbsp;
 ---      | ---                          | ---                      | ---
 Pokémon  | ![][001]<br>[Bulbasaur]      | ![][004]<br>[Charmander] | ![][007]<br>[Squirtle]
-Location | Jubilife City Pokémon Center | &nbsp;                   | &nbsp;
-Level    | 5                            | &nbsp;                   | &nbsp;
+Lugar | Jubilife City Pokémon Center | &nbsp;                   | &nbsp;
+Nivel    | 5                            | &nbsp;                   | &nbsp;
 
-- Talk to the Interviewer at the top left.
-- Answer her questions correctly and win the battle.
-- [Bulbasaur] will be the first Pokémon she gives you.
-- [Charmander] will be the second Pokémon she gives you.
-- [Squirtle] will be the third Pokémon she gives you.
-- If your party gets full before all three are given, she'll stop and you can talk again to receive the rest.
+- Habla con la entrevistadora, arriba a la izquierda.
+- Responde bien a sus preguntas y gana el combate.
+- [Bulbasaur] será el primer Pokémon que te dé.
+- [Charmander] será el segundo Pokémon que te dé.
+- [Squirtle] será el tercer Pokémon que te dé.
+- Si tu equipo se llena antes de recibir los tres, se detendrá; vuelve a hablar con ella para recibir el resto.
 
 ### Lapras
 
-Title    | Lapras
+Título    | Lapras
 ---      | ---
 Pokémon  | ![][131]<br>[Lapras]
-Location | Pastoria City
-Level    | 35
+Lugar | Pastoria City
+Nivel    | 35
 
-- In one of the houses is an old lady. Agree to listen to her story.
-- She'll give you a [Lapras] after she finishes.
+- En una de las casas hay una anciana. Acepta escuchar su historia.
+- Cuando termine, te dará un [Lapras].
 
 ### Eevee
 
-Title    | Eevee
+Título    | Eevee
 ---      | ---
 Pokémon  | ![][133]<br>[Eevee]
-Location | Twinleaf Town
-Level    | 5
+Lugar | Twinleaf Town
+Nivel    | 5
 
-- Complete the events as far as Lucas/Dawn telling you to speak to your mother.
-- Speak to your mother and she'll suggest taking [Eevee].
-- Interact with the Poké Ball to get [Eevee].
+- Completa los eventos hasta que Lucas/Dawn te diga que hables con tu madre.
+- Habla con tu madre y te propondrá llevarte a [Eevee].
+- Interactúa con la Poké Ball para conseguir a [Eevee].
 
 ### Porygon
 
-Title    | Porygon
+Título    | Porygon
 ---      | ---
 Pokémon  | ![][137]<br>[Porygon]
-Location | Eterna Galactic Building
-Level    | 22
+Lugar | Eterna Galactic Building
+Nivel    | 22
 
-- Defeat Jupiter at the Eterna Galactic Building.
-- Interact with the Poké Ball behind her to get [Porygon].
+- Derrota a Jupiter en el Edificio Galaxia de Eterna.
+- Interactúa con la Poké Ball que tiene detrás para conseguir a [Porygon].
 
-### Fossil-Pokémon
+### Pokémon fósiles {: #fossil-pokemon }
 
-Title    | Fossil-Pokémon         | &nbsp;               | &nbsp;                   | &nbsp;               | &nbsp;                | &nbsp;
+Título    | Pokémon fósiles         | &nbsp;               | &nbsp;                   | &nbsp;               | &nbsp;                | &nbsp;
 ---      | ---                    | ---                  | ---                      | ---                  | ---                   | ---
 Pokémon  | ![][138]<br>[Omanyte]  | ![][140]<br>[Kabuto] | ![][142]<br>[Aerodactyl] | ![][345]<br>[Lileep] | ![][347]<br>[Anorith] | ![][408]<br>[Cranidos]
 &nbsp;   | ![][410]<br>[Shieldon] | &nbsp;               | &nbsp;                   | &nbsp;               | &nbsp;                | &nbsp;
-Location | Eterna City            | &nbsp;               | &nbsp;                   | &nbsp;               | &nbsp;                | &nbsp;
-Level    | 20                     | &nbsp;               | &nbsp;                   | &nbsp;               | &nbsp;                | &nbsp;
+Lugar | Eterna City            | &nbsp;               | &nbsp;                   | &nbsp;               | &nbsp;                | &nbsp;
+Nivel    | 20                     | &nbsp;               | &nbsp;                   | &nbsp;               | &nbsp;                | &nbsp;
 
-- Go to the Underground Man's house, near the Pokémon Center in Eterna City.
-- Talk to the female scientist to receive fossils for [Omanyte], [Kabuto], [Aerodactyl], [Lileep], [Anorith], [Cranidos] and [Shieldon].
-- Each fossil exept [Aerodactyl] will be given 3 times.
-- Take the fossils to the museum in Oreburgh City to revive them.
+- Ve a la casa del Señor del Subsuelo, cerca del Centro Pokémon de Eterna City.
+- Habla con la científica para recibir los fósiles de [Omanyte], [Kabuto], [Aerodactyl], [Lileep], [Anorith], [Cranidos] y [Shieldon].
+- Cada fósil, salvo el de [Aerodactyl], se entrega 3 veces.
+- Lleva los fósiles al museo de Oreburgh City para revivirlos.
 
-### Johto-Starter
+### Inicial de Johto {: #johto-starter }
 
-Title    | Johto-Starter                | &nbsp;                  | &nbsp;
+Título    | Inicial de Johto                | &nbsp;                  | &nbsp;
 ---      | ---                          | ---                     | ---
 Pokémon  | ![][152]<br>[Chikorita]      | ![][155]<br>[Cyndaquil] | ![][158]<br>[Totodile]
-Location | Floaroma Town Pokémon Center | &nbsp;                  | &nbsp;
-Level    | 15                           | &nbsp;                  | &nbsp;
+Lugar | Floaroma Town Pokémon Center | &nbsp;                  | &nbsp;
+Nivel    | 15                           | &nbsp;                  | &nbsp;
 
-- Talk to the Interviewer at the top left.
-- Answer her questions correctly and win the battle.
-- [Chikorita] will be the first Pokémon she gives you.
-- [Cyndaquil] will be the second Pokémon she gives you.
-- [Totodile] will be the third Pokémon she gives you.
-- If your party gets full before all three are given, she'll stop and you can talk again to receive the rest.
+- Habla con la entrevistadora, arriba a la izquierda.
+- Responde bien a sus preguntas y gana el combate.
+- [Chikorita] será el primer Pokémon que te dé.
+- [Cyndaquil] será el segundo Pokémon que te dé.
+- [Totodile] será el tercer Pokémon que te dé.
+- Si tu equipo se llena antes de recibir los tres, se detendrá; vuelve a hablar con ella para recibir el resto.
 
-### Hoenn-Starter
+### Inicial de Hoenn {: #hoenn-starter }
 
-Title    | Hoenn-Starter                | &nbsp;                | &nbsp;
+Título    | Inicial de Hoenn                | &nbsp;                | &nbsp;
 ---      | ---                          | ---                   | ---
 Pokémon  | ![][252]<br>[Treecko]        | ![][255]<br>[Torchic] | ![][258]<br>[Mudkip]
-Location | Oreburgh City Pokémon Center | &nbsp;                | &nbsp;
-Level    | 10                           | &nbsp;                | &nbsp;
+Lugar | Oreburgh City Pokémon Center | &nbsp;                | &nbsp;
+Nivel    | 10                           | &nbsp;                | &nbsp;
 
 
-- Talk to the Interviewer at the top left.
-- Answer her questions correctly and win the battle.
-- [Treecko] will be the first Pokémon she gives you.
-- [Torchic] will be the second Pokémon she gives you.
-- [Mudkip] will be the third Pokémon she gives you.
-- If your party gets full before all three are given, she'll stop and you can talk again to receive the rest.
+- Habla con la entrevistadora, arriba a la izquierda.
+- Responde bien a sus preguntas y gana el combate.
+- [Treecko] será el primer Pokémon que te dé.
+- [Torchic] será el segundo Pokémon que te dé.
+- [Mudkip] será el tercer Pokémon que te dé.
+- Si tu equipo se llena antes de recibir los tres, se detendrá; vuelve a hablar con ella para recibir el resto.
 
 ### Beldum
 
-Title    | Beldum
+Título    | Beldum
 ---      | ---
 Pokémon  | ![][374]<br>[Beldum]
-Location | Oreburgh City
-Level    | 10
+Lugar | Oreburgh City
+Nivel    | 10
 
-- Go inside the house near Oreburgh Mine.
-- Talk to Steven and he'll offer you a [Beldum].
+- Entra en la casa cercana a la Mina Oreburgh.
+- Habla con Steven y te ofrecerá un [Beldum].
 
-### Sinnoh-Starter
+### Inicial de Sinnoh {: #sinnoh-starter }
 
-Title    | Sinnoh-Starter        | &nbsp;                 | &nbsp;
+Título    | Inicial de Sinnoh        | &nbsp;                 | &nbsp;
 ---      | ---                   | ---                    | ---
 Pokémon  | ![][387]<br>[Turtwig] | ![][390]<br>[Chimchar] | ![][393]<br>[Piplup]
-Location | Sandgem Town          | &nbsp;                 | &nbsp;
-Level    | 5                     | &nbsp;                 | &nbsp;
+Lugar | Sandgem Town          | &nbsp;                 | &nbsp;
+Nivel    | 5                     | &nbsp;                 | &nbsp;
 
-- Interact with the briefcase at the top right of Rowan's lab.
-- Rowan will say a few words and then allow you to take out the Poké Balls inside.
-- Interact with the briefcase again to receive the two Sinnoh starters that you didn't choose.
-- [Turtwig], [Chimchar] and [Piplup] will be given in that order, with the one you did select not appearing.
+- Interactúa con el maletín, arriba a la derecha del laboratorio de Rowan.
+- Rowan dirá unas palabras y te dejará sacar las Poké Balls.
+- Vuelve a interactuar con el maletín para recibir los dos iniciales de Sinnoh que no elegiste.
+- [Turtwig], [Chimchar] y [Piplup] se entregan en ese orden, sin contar el que elegiste.
 
 ---
-## Special Encounters
+## Encuentros especiales {: #special-encounters }
 
 ###  Gengar
 
-Title    | Gengar
+Título    | Gengar
 ---      | ---
 Pokémon  | ![][094]<br>[Gengar]
-Location | Old Chateau
-Level    | 20
+Lugar | Old Chateau
+Nivel    | 20
 
-- Talk to the painting with the glowing red ones in one of the rooms at the back of the Old Chateau.
-- Attempt to leave the room and you'll encounter [Gengar].
-- This event can only be performed once.
+- Habla con el cuadro de los ojos rojos brillantes, en una de las salas del fondo del Viejo Chateau.
+- Intenta salir de la sala y aparecerá [Gengar].
+- Este evento solo se puede hacer una vez.
 
 ### Spiritomb
 
-Title    | Spiritomb
+Título    | Spiritomb
 ---      | ---
 Pokémon  | ![][442]<br>[Spiritomb]
-Location | Route 209
-Level    | 30
+Lugar | Ruta 209
+Nivel    | 30
 
-- Get the Odd Keystone from a man on Route 208, hidden in Twinleaf Town or from the Underground.
-- Talk to the broken stone tower to encounter [Spiritomb].
+- Consigue la Piedra Espíritu de un hombre en la Ruta 208, escondida en Twinleaf Town o en el Subsuelo.
+- Habla con la torre de piedra rota para encontrar a [Spiritomb].
 
 ### Gabite
 
-Title    | Gabite
+Título    | Gabite
 ---      | ---
 Pokémon  | ![][444]<br>[Gabite]
-Location | Wayward Cave
-Level    | 25
+Lugar | Wayward Cave
+Nivel    | 25
 
-- Go through the basement and up the stairs to the small room.
-- Walk forward and you'll encounter [Gabite].
-- This event can only be performed once.
+- Cruza el sótano y sube las escaleras hasta la sala pequeña.
+- Avanza y te encontrarás con [Gabite].
+- Este evento solo se puede hacer una vez.
 
 ### Rotom
 
-Title    | Rotom
+Título    | Rotom
 ---      | ---
 Pokémon  | ![][479]<br>[Rotom]
-Location | Old Chateau
-Level    | 20
+Lugar | Old Chateau
+Nivel    | 20
 
-- Talk to the TV in one of the rooms at the back of the Old Chateau.
-- The event is now repeatable and can be done at any time of day.
+- Habla con la tele de una de las salas del fondo del Viejo Chateau.
+- Ahora el evento se puede repetir y hacer a cualquier hora.
 
 ---
-## Legendary Encounters
+## Encuentros legendarios {: #legendary-encounters }
 
 ### Articuno
 
-Title    | Articuno
+Título    | Articuno
 ---      | ---
 Pokémon  | ![][144]<br>[Articuno]
-Location | Mt. Coronet (Summit)
-Level    | 60
+Lugar | Mt. Coronet (cima)
+Nivel    | 60
 
-- Speak to Rowan after the Distortion World events.
-- Head to the snowy parts of Mt. Coronet. Bring something with Rock Climb.
-- Just above the spiralling paths entrance is a portal.
-- Talk to the portal to encounter [Articuno].
-- You can keep battling [Articuno] until you catch it.
+- Habla con Rowan después de los eventos del Mundo Distorsión.
+- Ve a la zona nevada del Mt. Coronet. Lleva a alguien con Rock Climb.
+- Justo encima de la entrada de los caminos en espiral hay un portal.
+- Habla con el portal para encontrar a [Articuno].
+- Puedes seguir combatiendo contra [Articuno] hasta capturarlo.
 
 ### Zapdos
 
-Location: Valley Windworks
-Level: 60
+Lugar: Valley Windworks
+Nivel: 60
 
-Title    | Zapdos
+Título    | Zapdos
 ---      | ---
 Pokémon  | ![][145]<br>[Zapdos]
-Location | Valley Windworks
-Level    | 60
+Lugar | Valley Windworks
+Nivel    | 60
 
-- Speak to Rowan after the Distortion World events.
-- Head to Valley Windworks. Bring something with Surf.
-- On an island behind the building is a portal.
-- Talk to the portal to encounter [Zapdos].
-- You can keep battling [Zapdos] until you catch it.
+- Habla con Rowan después de los eventos del Mundo Distorsión.
+- Ve a Valley Windworks. Lleva a alguien con Surf.
+- En una isla detrás del edificio hay un portal.
+- Habla con el portal para encontrar a [Zapdos].
+- Puedes seguir combatiendo contra [Zapdos] hasta capturarlo.
 
 ### Moltres
 
-Title    | Moltres
+Título    | Moltres
 ---      | ---
 Pokémon  | ![][146]<br>[Moltres]
-Location | Victory Road
-Level    | 60
+Lugar | Victory Road
+Nivel    | 60
 
-- Speak to Rowan after the Distortion World events.
-- Head to Victory Road. Bring something with Rock Climb.
-- In a small room accessible from the last big area is a portal.
-- Talk to the portal to encounter [Moltres].
-- You can keep battling [Moltres] until you catch it.
+- Habla con Rowan después de los eventos del Mundo Distorsión.
+- Ve a Victory Road. Lleva a alguien con Rock Climb.
+- En una sala pequeña, accesible desde la última zona grande, hay un portal.
+- Habla con el portal para encontrar a [Moltres].
+- Puedes seguir combatiendo contra [Moltres] hasta capturarlo.
 
 ### Mewtwo
 
-Title    | Mewtwo
+Título    | Mewtwo
 ---      | ---
 Pokémon  | ![][150]<br>[Mewtwo]
-Location | Oreburgh Gate
-Level    | 70
+Lugar | Oreburgh Gate
+Nivel    | 70
 
-- After the credits, a portal will appear in the bottom floor of Oreburgh Gate.
-- Once you gain access, talk to the nurse in the Battleground to receive the Odd Invitation.
-- Go to Oreburgh Gate. Bring something with Surf.
-- In the basement as far as in as you can go with Surf is a portal.
-- Talk to the portal with the Odd Invitation in your inventory to encounter [Mewtwo].
-- You can keep battling [Mewtwo] until you catch it.
+- Tras los créditos aparecerá un portal en la planta baja de Oreburgh Gate.
+- Cuando puedas acceder, habla con la enfermera del Campo de Batalla para recibir la Invitación Extraña.
+- Ve a Oreburgh Gate. Lleva a alguien con Surf.
+- En el sótano, lo más lejos que se pueda llegar con Surf, hay un portal.
+- Habla con el portal llevando la Invitación Extraña para encontrar a [Mewtwo].
+- Puedes seguir combatiendo contra [Mewtwo] hasta capturarlo.
 
 ### Mew
 
-Title    | Mew
+Título    | Mew
 ---      | ---
 Pokémon  | ![][151]<br>[Mew]
-Location | Route 201
-Level    | 40
+Lugar | Ruta 201
+Nivel    | 40
 
-- A Shroomish is in the top-left of Route 203 near some trees.
-- Talk to it with an Oran Berry in your inventory. It'll take it, transform into [Mew] and disappear.
-- After seeing the Shroomish part, you'll find a Buneary on Route 209 above a muddy slope.
-- Talk to it with a Sitrus Berry in your inventory. It'll take it, transform into [Mew] and disappear.
-- After seeing the Buneary part, you'll find a Torchic in Pastoria City on the alcove above the lake.
-- Talk to it with an Old Gateau in your inventory. It'll take it, transform into [Mew] and disappear.
-- After seeing the Torchic part, you'll find a Pachirisu on Route 201.
-- Talk to it and it'll transform into [Mew], but stay in place.
-- Talk to [Mew] to encounter it.
-- You can keep battling [Mew] until you catch it.
+- Arriba a la izquierda de la Ruta 203, cerca de unos árboles, hay un Shroomish.
+- Háblale llevando una Oran Berry. La cogerá, se transformará en [Mew] y desaparecerá.
+- Tras lo del Shroomish, encontrarás un Buneary en la Ruta 209, encima de una pendiente de barro.
+- Háblale llevando una Sitrus Berry. La cogerá, se transformará en [Mew] y desaparecerá.
+- Tras lo del Buneary, encontrarás un Torchic en Pastoria City, en el saliente sobre el lago.
+- Háblale llevando una Barrita Plus. La cogerá, se transformará en [Mew] y desaparecerá.
+- Tras lo del Torchic, encontrarás un Pachirisu en la Ruta 201.
+- Háblale y se transformará en [Mew], pero se quedará donde está.
+- Habla con [Mew] para enfrentarte a él.
+- Puedes seguir combatiendo contra [Mew] hasta capturarlo.
 
 ### Raikou
 
-Title    | Raikou
+Título    | Raikou
 ---      | ---
 Pokémon  | ![][243]<br>[Raikou]
-Location | Route 208
-Level    | 60
+Lugar | Ruta 208
+Nivel    | 60
 
-- Speak to Rowan after the Distortion World events.
-- Head to Route 208. Bring something with Rock Climb.
-- On the platform on the left of the route accessible by Rock Climb is a portal.
-- Talk to the portal to encounter [Raikou].
-- You can keep battling [Raikou] until you catch it.
+- Habla con Rowan después de los eventos del Mundo Distorsión.
+- Ve a la Ruta 208. Lleva a alguien con Rock Climb.
+- En la plataforma de la izquierda de la ruta, accesible con Rock Climb, hay un portal.
+- Habla con el portal para encontrar a [Raikou].
+- Puedes seguir combatiendo contra [Raikou] hasta capturarlo.
 
 ### Entei
 
-Title    | Entei
+Título    | Entei
 ---      | ---
 Pokémon  | ![][244]<br>[Entei]
-Location | Route 211 (East)
-Level    | 60
+Lugar | Ruta 211 (este)
+Nivel    | 60
 
-- Speak to Rowan after the Distortion World events.
-- Head to Route 211 (East). Bring something with Rock Climb.
-- On the platform on the top of the route accessible by Rock Climb is a portal.
-- Talk to the portal to encounter [Entei].
-- You can keep battling [Entei] until you catch it.
+- Habla con Rowan después de los eventos del Mundo Distorsión.
+- Ve a la Ruta 211 (este). Lleva a alguien con Rock Climb.
+- En la plataforma de la parte alta de la ruta, accesible con Rock Climb, hay un portal.
+- Habla con el portal para encontrar a [Entei].
+- Puedes seguir combatiendo contra [Entei] hasta capturarlo.
 
 ### Suicune
 
-Title    | Suicune
+Título    | Suicune
 ---      | ---
 Pokémon  | ![][245]<br>[Suicune]
-Location | Route 213
-Level    | 60
+Lugar | Ruta 213
+Nivel    | 60
 
-- Speak to Rowan after the Distortion World events.
-- Head to Route 213. Bring something with Rock Climb.
-- At the bottom of the platform in the middle of the route accessible by Rock Climb is a portal.
-- Talk to the portal to encounter [Suicune].
-- You can keep battling [Suicune] until you catch it.
+- Habla con Rowan después de los eventos del Mundo Distorsión.
+- Ve a la Ruta 213. Lleva a alguien con Rock Climb.
+- Al pie de la plataforma del centro de la ruta, accesible con Rock Climb, hay un portal.
+- Habla con el portal para encontrar a [Suicune].
+- Puedes seguir combatiendo contra [Suicune] hasta capturarlo.
 
 ### Lugia
 
-Title    | Lugia
+Título    | Lugia
 ---      | ---
 Pokémon  | ![][249]<br>[Lugia]
-Location | Route 220
-Level    | 70
+Lugar | Ruta 220
+Nivel    | 70
 
-- After the credits, a portal will appear on Route 220.
-- Place Articuno, Zapdos and Moltres in your active party.
-- Ask Professor Oak in Eterna City about 'Quests' to get the Silver Wing.
-- Go to Route 220. Bring something with Surf.
-- At the bottom of the route is a portal on a small island.
-- Talk to the portal with the Silver Wing in your inventory to encounter [Lugia].
-- You can keep battling [Lugia] until you catch it.
+- Tras los créditos aparecerá un portal en la Ruta 220.
+- Lleva a Articuno, Zapdos y Moltres en tu equipo.
+- Pregunta al Profesor Oak en Eterna City por las 'Quests' para conseguir el Ala Plateada.
+- Ve a la Ruta 220. Lleva a alguien con Surf.
+- Al final de la ruta hay un portal en una isla pequeña.
+- Habla con el portal llevando el Ala Plateada para encontrar a [Lugia].
+- Puedes seguir combatiendo contra [Lugia] hasta capturarlo.
 
 ### Ho-oh
 
-Title    | Ho-oh
+Título    | Ho-oh
 ---      | ---
 Pokémon  | ![][250]<br>[Ho-oh]
-Location | Lost Tower
-Level    | 70
+Lugar | Lost Tower
+Nivel    | 70
 
 
-- After the credits, a portal will appear at the top of the Lost Tower.
-- Do the Lugia quest as far as receiving the Silver Wing from Professor Oak.
-- Place Raikou, Entei and Suicune in your active party.
-- Ask Professor Oak in Eterna City about 'Quests' to get the Rainbow Wing.
-- Go to the Lost Tower.
-- On the top floor by a grave is a portal.
-- Talk to the portal with the Rainbow Wing in your inventory to encounter [Ho-oh].
-- You can keep battling [Ho-oh] until you catch it.
+- Tras los créditos aparecerá un portal en lo alto de la Torre Perdida.
+- Haz la misión de Lugia hasta recibir del Profesor Oak el Ala Plateada.
+- Lleva a Raikou, Entei y Suicune en tu equipo.
+- Pregunta al Profesor Oak en Eterna City por las 'Quests' para conseguir el Ala Arcoíris.
+- Ve a la Torre Perdida.
+- En el último piso, junto a una tumba, hay un portal.
+- Habla con el portal llevando el Ala Arcoíris para encontrar a [Ho-oh].
+- Puedes seguir combatiendo contra [Ho-oh] hasta capturarlo.
 
 ### Celebi
 
-Title    | Celebi
+Título    | Celebi
 ---      | ---
 Pokémon  | ![][251]<br>[Celebi]
-Location | Eterna Forest
-Level    | 40
+Lugar | Eterna Forest
+Nivel    | 40
 
-- Check the shrine in Celestic Town to get the GS Ball.
-- After getting the GS Ball, return to Eterna Forest from the entrance on the Eterna City side.
-- Walk forward and you should see a message saying the GS Ball is shaking, followed by several red portals appearing around Eterna Forest.
-- [Celebi] will come out of the portal in sight, see you, then dive back in.
-- Go to each of the portals and talk to them to do a small Trainer fight. There are eight in all.
-- After all eight portals have been cleared, another red portal will appear close to the center of the forest.
-- Talk to this red portal to encounter [Celebi].
-- You can keep battling [Celebi] until you catch it.
+- Mira el santuario de Celestic Town para conseguir la GS Ball.
+- Con la GS Ball, vuelve a Eterna Forest por la entrada del lado de Eterna City.
+- Avanza y verás un mensaje de que la GS Ball tiembla; después aparecerán varios portales rojos por Eterna Forest.
+- [Celebi] saldrá del portal que tienes a la vista, te verá y volverá a meterse.
+- Ve a cada portal y háblale para librar un pequeño combate. Hay ocho en total.
+- Cuando despejes los ocho, aparecerá otro portal rojo cerca del centro del bosque.
+- Habla con ese portal rojo para encontrar a [Celebi].
+- Puedes seguir combatiendo contra [Celebi] hasta capturarlo.
 
 ### Regirock
 
-Title    | Regirock
+Título    | Regirock
 ---      | ---
 Pokémon  | ![][377]<br>[Regirock]
-Location | Route 228
-Level    | 60
+Lugar | Ruta 228
+Nivel    | 60
 
-- Complete the Distortion World events.
-- Enter Route 228 with a [Relicanth] and [Wailord] in your party.
-- Enter the cave entrance near the top of the route below the muddy slopes.
-- Walk over each glowing tile and talk to the statue to encounter [Regirock].
-- You can exit and enter the room to encounter [Regirock] again until you catch it.
+- Completa los eventos del Mundo Distorsión.
+- Entra en la Ruta 228 con [Relicanth] y [Wailord] en el equipo.
+- Entra en la cueva de la parte alta de la ruta, bajo las pendientes de barro.
+- Pisa todas las baldosas brillantes y habla con la estatua para encontrar a [Regirock].
+- Puedes salir y volver a entrar en la sala para encontrar de nuevo a [Regirock] hasta capturarlo.
 
 ### Regice
 
-Title    | Regice
+Título    | Regice
 ---      | ---
 Pokémon  | ![][378]<br>[Regice]
-Location | Mt. Coronet (Route 216 Entrance)
-Level    | 60
+Lugar | Mt. Coronet (entrada de la Ruta 216)
+Nivel    | 60
 
-- Complete the Distortion World events.
-- Enter the Mt. Coronet room leading to Route 216 with a [Relicanth] and [Wailord] in your party.
-- Enter the cave entrance at the top right of this room.
-- Walk over each glowing tile and talk to the statue to encounter [Regice].
-- You can exit and enter the room to encounter [Regice] again until you catch it.
+- Completa los eventos del Mundo Distorsión.
+- Entra en la sala del Mt. Coronet que lleva a la Ruta 216 con [Relicanth] y [Wailord] en el equipo.
+- Entra en la cueva de arriba a la derecha de esa sala.
+- Pisa todas las baldosas brillantes y habla con la estatua para encontrar a [Regice].
+- Puedes salir y volver a entrar en la sala para encontrar de nuevo a [Regice] hasta capturarlo.
 
 ### Registeel
 
-Title    | Registeel
+Título    | Registeel
 ---      | ---
 Pokémon  | ![][379]<br>[Registeel]
-Location | Iron Island (B3F)
-Level    | 60
+Lugar | Iron Island (B3F)
+Nivel    | 60
 
-- Complete the Distortion World events.
-- Enter the Iron Island room leading to the exit above the ledge with a [Relicanth] and [Wailord] in your party.
-- Enter the cave entrance at the top right of this room.
-- Walk over each glowing tile and talk to the statue to encounter [Registeel].
-- You can exit and enter the room to encounter [Registeel] again until you catch it.
+- Completa los eventos del Mundo Distorsión.
+- Entra en la sala de Iron Island que lleva a la salida sobre el saliente con [Relicanth] y [Wailord] en el equipo.
+- Entra en la cueva de arriba a la derecha de esa sala.
+- Pisa todas las baldosas brillantes y habla con la estatua para encontrar a [Registeel].
+- Puedes salir y volver a entrar en la sala para encontrar de nuevo a [Registeel] hasta capturarlo.
 
 ### Latias
 
-Title    | Latias
+Título    | Latias
 ---      | ---
 Pokémon  | ![][380]<br>[Latias]
-Location | Fullmoon Island
-Level    | 68
+Lugar | Fullmoon Island
+Nivel    | 68
 
-- Speak to Steven in Oreburgh City via the Quests option with the Magma Stone in your inventory to receive the Soul Dew.
-- Catch Cresselia on Fullmoon Island to get a rock to appear in the clearing.
-- Talk to the clearing from its bottom with the Soul Dew in your inventory to get a choice.
-- Choose "Red" to encounter [Latias].
-- You can pick "Red" to battle [Latias] repeatedly until you catch it.
+- Habla con Steven en Oreburgh City, opción Quests, llevando la Piedra Magma para recibir el Rocío Bondad.
+- Captura a Cresselia en Fullmoon Island para que aparezca una roca en el claro.
+- Habla con el claro desde abajo llevando el Rocío Bondad para poder elegir.
+- Elige "Red" para encontrar a [Latias].
+- Puedes elegir "Red" y combatir contra [Latias] hasta capturarla.
 
 ### Latios
 
-Title    | Latios
+Título    | Latios
 ---      | ---
 Pokémon  | ![][381]<br>[Latios]
-Location | Fullmoon Island
-Level    | 68
+Lugar | Fullmoon Island
+Nivel    | 68
 
-- Speak to Steven in Oreburgh City via the Quests option with the Magma Stone in your inventory to receive the Soul Dew.
-- Catch Cresselia on Fullmoon Island to get a rock to appear in the clearing.
-- Talk to the clearing from its bottom with the Soul Dew in your inventory to get a choice.
-- Choose "Blue" to encounter [Latios].
-- You can pick "Blue" to battle [Latios] repeatedly until you catch it.
+- Habla con Steven en Oreburgh City, opción Quests, llevando la Piedra Magma para recibir el Rocío Bondad.
+- Captura a Cresselia en Fullmoon Island para que aparezca una roca en el claro.
+- Habla con el claro desde abajo llevando el Rocío Bondad para poder elegir.
+- Elige "Blue" para encontrar a [Latios].
+- Puedes elegir "Blue" y combatir contra [Latios] hasta capturarlo.
 
 ### Kyogre
 
-Title    | Kyogre
+Título    | Kyogre
 ---      | ---
 Pokémon  | ![][382]<br>[Kyogre]
-Location | Mt. Coronet (B1F)
-Level    | 70
+Lugar | Mt. Coronet (B1F)
+Nivel    | 70
 
-- After the credits, a portal will appear in the basement of Mt. Coronet.
-- Steven must have received the Magma Stone and been shown [Latias] and [Latios].
-- Talk to Steven in Oreburgh City via the Quests option with Regirock, Regice and Registeel in your inventory to receive the Blue Orb.
-- Go to the basement of Mt. Coronet. Bring something with Surf.
-- In the island in the center of the water is a portal.
-- Talk to the portal with the Blue Orb in your inventory to encounter [Kyogre].
-- You can keep battling [Kyogre] until you catch it.
+- Tras los créditos aparecerá un portal en el sótano del Mt. Coronet.
+- Steven debe haber recibido la Piedra Magma y haber visto a [Latias] y [Latios].
+- Habla con Steven en Oreburgh City, opción Quests, llevando a Regirock, Regice y Registeel para recibir la Esfera Azul.
+- Ve al sótano del Mt. Coronet. Lleva a alguien con Surf.
+- En la isla del centro del agua hay un portal.
+- Habla con el portal llevando la Esfera Azul para encontrar a [Kyogre].
+- Puedes seguir combatiendo contra [Kyogre] hasta capturarlo.
 
 ### Groudon
 
-Title    | Groudon
+Título    | Groudon
 ---      | ---
 Pokémon  | ![][383]<br>[Groudon]
-Location | Stark Mountain (Interior)
-Level    | 70
+Lugar | Stark Mountain (interior)
+Nivel    | 70
 
-- After the credits, a portal will appear in the first room of Stark Mountain's interior.
-- Steven must have received the Magma Stone and been shown [Latias] and [Latios].
-- Talk to Steven in Oreburgh City via the Quests option with Regirock, Regice and Registeel in your inventory to receive the Red Orb.
-- Go to the first room of Stark Mountain.
-- To the left of the steps leading to the next room is a portal.
-- Talk to the portal with the Red Orb in your inventory to encounter [Groudon].
-- You can keep battling [Groudon] until you catch it.
+- Tras los créditos aparecerá un portal en la primera sala del interior de Stark Mountain.
+- Steven debe haber recibido la Piedra Magma y haber visto a [Latias] y [Latios].
+- Habla con Steven en Oreburgh City, opción Quests, llevando a Regirock, Regice y Registeel para recibir la Esfera Roja.
+- Ve a la primera sala de Stark Mountain.
+- A la izquierda de los escalones que llevan a la siguiente sala hay un portal.
+- Habla con el portal llevando la Esfera Roja para encontrar a [Groudon].
+- Puedes seguir combatiendo contra [Groudon] hasta capturarlo.
 
 ### Rayquaza
 
-Title    | Rayquaza
+Título    | Rayquaza
 ---      | ---
 Pokémon  | ![][384]<br>[Rayquaza]
-Location | Pokémon League
-Level    | 70
+Lugar | Liga Pokémon
+Nivel    | 70
 
-- After the credits, a portal will appear at the Pokémon League below the waterfall.
-- Steven must have received the Magma Stone and been shown [Latias] and [Latios].
-- Talk to Steven in Oreburgh City via the Quests option with [Regirock], [Regice] and [Registeel] in your inventory to receive the Jade Orb.
-- Go to the Pokémon League part above Victory Road.
-- Below the waterfall on a small bit of land jutting out is a portal.
-- Talk to the portal with the Jade Orb in your inventory to encounter [Rayquaza].
-- You can keep battling [Rayquaza] until you catch it.
+- Tras los créditos aparecerá un portal en la Liga Pokémon, bajo la cascada.
+- Steven debe haber recibido la Piedra Magma y haber visto a [Latias] y [Latios].
+- Habla con Steven en Oreburgh City, opción Quests, llevando a [Regirock], [Regice] y [Registeel] para recibir la Esfera Verde.
+- Ve a la zona de la Liga Pokémon que está sobre Victory Road.
+- Bajo la cascada, en un pequeño saliente de tierra, hay un portal.
+- Habla con el portal llevando la Esfera Verde para encontrar a [Rayquaza].
+- Puedes seguir combatiendo contra [Rayquaza] hasta capturarlo.
 
 ### Jirachi
 
-Title    | Jirachi
+Título    | Jirachi
 ---      | ---
 Pokémon  | ![][385]<br>[Jirachi]
-Location | Solaceon Ruins
-Level    | 40
+Lugar | Solaceon Ruins
+Nivel    | 40
 
-- Talk to the girl in the Pokemon Center in Eterna City with a Dazzling Gleam TM in your inventory.
-- Talk to the old woman in a house in Solaceon Town below the ledges with a [Ponyta], [Rapidash], [Moltres], [Quilava] or [Infernape] in your party.
-- Talk to the little boy outside the bottom house in Pastoria with a [Gyarados], [Carvanha] or [Sharpedo] in your party.
-- Talk to the sign on the bottom floor of Solaceon Ruins.
-- Talk to [Jirachi] with a [Jigglypuff] in your party and select 'Yes' to singing to it to encounter [Jirachi].
-- You can keep battling [Jirachi] until you catch it.
+- Habla con la chica del Centro Pokémon de Eterna City llevando la MT de Dazzling Gleam.
+- Habla con la anciana de una casa de Solaceon Town, bajo los salientes, con un [Ponyta], [Rapidash], [Moltres], [Quilava] o [Infernape] en el equipo.
+- Habla con el niño que está fuera de la casa de abajo en Pastoria con un [Gyarados], [Carvanha] o [Sharpedo] en el equipo.
+- Habla con el cartel de la planta baja de Solaceon Ruins.
+- Habla con [Jirachi] con un [Jigglypuff] en el equipo y elige 'Yes' para cantarle y enfrentarte a [Jirachi].
+- Puedes seguir combatiendo contra [Jirachi] hasta capturarlo.
 
 ### Deoxys
 
-Title    | Deoxys
+Título    | Deoxys
 ---      | ---
 Pokémon  | ![][386]<br>[Deoxys]
-Location | Veilstone City
-Level    | 70
+Lugar | Veilstone City
+Nivel    | 70
 
-- After the credits, talk to any of the meteories in Veilstone City.
-- You should receive a message about something getting angry.
-- Enter the bottommost meteor pit that has two meteorites in it, past the steps.
-- Go up the steps and exit the pit. A portal will appear behind you and [Deoxys] will rush out and battle you.
-- You can exit from the meteor pit to encounter [Deoxy]s repeatedly until you catch it.
+- Tras los créditos, habla con cualquiera de los meteoritos de Veilstone City.
+- Verás un mensaje de que algo se está enfadando.
+- Entra en el hoyo de más abajo que tiene dos meteoritos, pasados los escalones.
+- Sube los escalones y sal del hoyo. Aparecerá un portal a tu espalda y [Deoxys] saldrá a combatir.
+- Puedes salir del hoyo y volver a encontrar a [Deoxys] hasta capturarlo.
 
 ### Uxie
 
-Title    | Uxie
+Título    | Uxie
 ---      | ---
 Pokémon  | ![][480]<br>[Uxie]
-Location | Acuity Cavern
-Level    | 60
+Lugar | Acuity Cavern
+Nivel    | 60
 
-- Speak to Rowan after the Distortion World events.
-- Go to Lake Acuity. Bring something with Surf and Rock Climb.
-- Go to the island in the center and enter the cave.
-- Talk to [Uxie] to encounter it.
-- You can keep battling [Uxie] until you catch it.
+- Habla con Rowan después de los eventos del Mundo Distorsión.
+- Ve a Lake Acuity. Lleva a alguien con Surf y Rock Climb.
+- Ve a la isla del centro y entra en la cueva.
+- Habla con [Uxie] para enfrentarte a él.
+- Puedes seguir combatiendo contra [Uxie] hasta capturarlo.
 
 ### Mesprit
 
-Title    | Mesprit
+Título    | Mesprit
 ---      | ---
 Pokémon  | ![][481]<br>[Mesprit]
-Location | Verity Cavern
-Level    | 60
+Lugar | Verity Cavern
+Nivel    | 60
 
-- Speak to Rowan after the Distortion World events.
-- Go to Lake Verity. Bring something with Surf.
-- Go to the island in the center and enter the cave.
-- Talk to [Mesprit] to encounter it.
-- You can keep battling [Mesprit] until you catch it.
+- Habla con Rowan después de los eventos del Mundo Distorsión.
+- Ve a Lake Verity. Lleva a alguien con Surf.
+- Ve a la isla del centro y entra en la cueva.
+- Habla con [Mesprit] para enfrentarte a él.
+- Puedes seguir combatiendo contra [Mesprit] hasta capturarlo.
 
 ### Azelf
 
-Title    | Azelf
+Título    | Azelf
 ---      | ---
 Pokémon  | ![][482]<br>[Azelf]
-Location | Valor Cavern
-Level    | 60
+Lugar | Valor Cavern
+Nivel    | 60
 
-- Speak to Rowan after the Distortion World events.
-- Go to Lake Valor. Bring something with Surf.
-- Go to the island in the center and enter the cave.
-- Talk to [Azelf] to encounter it.
-- You can keep battling [Azelf] until you catch it.
+- Habla con Rowan después de los eventos del Mundo Distorsión.
+- Ve a Lake Valor. Lleva a alguien con Surf.
+- Ve a la isla del centro y entra en la cueva.
+- Habla con [Azelf] para enfrentarte a él.
+- Puedes seguir combatiendo contra [Azelf] hasta capturarlo.
 
 ### Dialga
 
-Title    | Dialga
+Título    | Dialga
 ---      | ---
 Pokémon  | ![][483]<br>[Dialga]
-Location | Spear Pillar
-Level    | 70
+Lugar | Spear Pillar
+Nivel    | 70
 
-- After the credits, talk to the Celestic elder in the big house in Celestic Town.
-- Go to Mt. Coronet. Surf, Waterfall and Rock Climb are required.
-- Collect the Adamant Orb in the cave above the waterfall in the room accessible from the summit.
-- Go to Spear Pillar with the Adamant Orb in your inventory and talk to the blue portal to encounter [Dialga].
-- If you defeat or run from [Dialga], you will need to defeat the Elite Four to get it to appear again.
+- Tras los créditos, habla con la anciana de Celestic en la casa grande de Celestic Town.
+- Ve al Mt. Coronet. Necesitas Surf, Waterfall y Rock Climb.
+- Recoge la Diamansfera en la cueva sobre la cascada, en la sala accesible desde la cima.
+- Ve a Spear Pillar llevando la Diamansfera y habla con el portal azul para encontrar a [Dialga].
+- Si derrotas a [Dialga] o huyes, tendrás que vencer al Alto Mando para que vuelva a aparecer.
 
 ### Palkia
 
-Title    | Palkia
+Título    | Palkia
 ---      | ---
 Pokémon  | ![][484]<br>[Palkia]
-Location | Spear Pillar
-Level    | 70
+Lugar | Spear Pillar
+Nivel    | 70
 
-- After the credits, talk to the Celestic elder in the big house in Celestic Town.
-- Go to Mt. Coronet. Surf, Waterfall and Rock Climb are required.
-- Collect the Lustrous Orb in the cave above the waterfall in the room accessible from the summit.
-- You must have encountered Dialga and caught, ran or defeated it before you can encounter [Palkia].
-- Go to Spear Pillar with the Lustrous Orb in your inventory and talk to the pink portal to encounter [Palkia].
-- If you defeat or run from [Palkia], you will need to defeat the Elite Four to get it to appear again.
+- Tras los créditos, habla con la anciana de Celestic en la casa grande de Celestic Town.
+- Ve al Mt. Coronet. Necesitas Surf, Waterfall y Rock Climb.
+- Recoge la Lustresfera en la cueva sobre la cascada, en la sala accesible desde la cima.
+- Debes haberte enfrentado a Dialga (capturarlo, huir o derrotarlo) antes de poder encontrar a [Palkia].
+- Ve a Spear Pillar llevando la Lustresfera y habla con el portal rosa para encontrar a [Palkia].
+- Si derrotas a [Palkia] o huyes, tendrás que vencer al Alto Mando para que vuelva a aparecer.
 
 ### Heatran
 
-Title    | Heatran
+Título    | Heatran
 ---      | ---
 Pokémon  | ![][485]<br>[Heatran]
-Location | Stark Mountain (Furthest Room - Interior)
-Level    | 68
+Lugar | Stark Mountain (sala del fondo, interior)
+Nivel    | 68
 
-- After completing the Stark Mountain events, go to the Survival Area.
-- Enter the Battleground and Buck's grandfather will talk to you.
-- Return to the room furthest in Stark Mountain and [Heatran] will appear.
-- Talk to [Heatran] to battle it.
-- If you defeat or run from [Heatran], you will need to defeat the Elite Four to get it to appear again.
-- After you catch [Heatran], you will receive the Magma Stone.
+- Tras completar los eventos de Stark Mountain, ve a la Zona Supervivencia.
+- Entra en el Campo de Batalla y el abuelo de Buck hablará contigo.
+- Vuelve a la sala del fondo de Stark Mountain y aparecerá [Heatran].
+- Habla con [Heatran] para combatir.
+- Si derrotas a [Heatran] o huyes, tendrás que vencer al Alto Mando para que vuelva a aparecer.
+- Al capturar a [Heatran] recibirás la Piedra Magma.
 
 ### Regigigas
 
-Title    | Regigigas
+Título    | Regigigas
 ---      | ---
 Pokémon  | ![][486]<br>[Regigigas]
-Location | Snowpoint Temple (B6F)
-Level    | 70
+Lugar | Snowpoint Temple (B6F)
+Nivel    | 70
 
-- Complete the events in the story with Regigigas in the Snowpoint Temple.
-- Become the Champion (ie see the credits).
-- Go to the basement of the Snowpoint Temple with [Regirock], [Regice] and [Registeel] in your party.
-- Talk to [Regigigas] with [Regirock], [Regice] and [Registeel] in your party to encounter it.
-- If you defeat or run from [Regigigas], you will need to defeat the Elite Four to get it to appear again.
+- Completa los eventos de la historia con Regigigas en el Templo de Snowpoint.
+- Hazte Campeón (es decir, ve los créditos).
+- Ve al sótano del Templo de Snowpoint con [Regirock], [Regice] y [Registeel] en el equipo.
+- Habla con [Regigigas] con [Regirock], [Regice] y [Registeel] en el equipo para enfrentarte a él.
+- Si derrotas a [Regigigas] o huyes, tendrás que vencer al Alto Mando para que vuelva a aparecer.
 
 ### Giratina
 
-Title    | Giratina
+Título    | Giratina
 ---      | ---
 Pokémon  | ![][487]<br>[Giratina]
-Location | Distortion World / Turnback Cave
-Level    | 70
+Lugar | Mundo Distorsión / Turnback Cave
+Nivel    | 70
 
-- Giratina is encountered in the Distortion World as part of the story.
-- If you defeat or run from [Giratina] in the Distortion World, you can find it in the final room of Turnback Cave after the credits at Level 70.
-- If you defeat or run from [Giratina] in Turnback Cave, you will need to defeat the Elite Four to get it to appear again.
+- Te enfrentas a Giratina en el Mundo Distorsión como parte de la historia.
+- Si derrotas a [Giratina] o huyes en el Mundo Distorsión, tras los créditos puedes encontrarlo en la última sala de Turnback Cave al nivel 70.
+- Si derrotas a [Giratina] o huyes en Turnback Cave, tendrás que vencer al Alto Mando para que vuelva a aparecer.
 
 ### Cresselia
 
-Title    | Cresselia
+Título    | Cresselia
 ---      | ---
 Pokémon  | ![][488]<br>[Cresselia]
-Location | Fullmoon Island
-Level    | 68
+Lugar | Fullmoon Island
+Nivel    | 68
 
-- After the credits, go to Canalave and into the house next to the port.
-- Talk to the young boy in the bed.
-- Talk to the sailor outside to go to Fullmoon Island.
-- Talk to [Cresselia] in the grove further in the island to encounter it.
+- Tras los créditos, ve a Canalave y entra en la casa junto al puerto.
+- Habla con el niño que está en la cama.
+- Habla con el marinero de fuera para ir a Fullmoon Island.
+- Habla con [Cresselia] en la arboleda del interior de la isla para enfrentarte a ella.
 
 ### Phione
 
-Title    | Phione
+Título    | Phione
 ---      | ---
 Pokémon  | ![][489]<br>[Phione]
-Location | N/A
-Level    | N/A
+Lugar | N/A
+Nivel    | N/A
 
 
-- Place [Manaphy] in the Daycare in Solaceon Town with a Ditto as a partner.
-- Once an Egg is found, take it and hatch it to get [Phione].
+- Deja a [Manaphy] en la Guardería de Solaceon Town con un Ditto como pareja.
+- Cuando haya un Huevo, recógelo y eclosiónalo para conseguir a [Phione].
 
 ###  Manaphy
 
-Title    | Manaphy
+Título    | Manaphy
 ---      | ---
 Pokémon  | ![][490]<br>[Manaphy]
-Location | Pokémon Mansion
-Level    | 1
+Lugar | Pokémon Mansion
+Nivel    | 1
 
-- After the story events at the Pokémon Mansion, you will be offered an Egg.
-- Accept the Egg, then hatch it to get [Manaphy].
+- Tras los eventos de la historia en la Mansión Pokémon te ofrecerán un Huevo.
+- Acepta el Huevo y eclosiónalo para conseguir a [Manaphy].
 
 ### Darkrai
 
-Title    | Darkrai
+Título    | Darkrai
 ---      | ---
 Pokémon  | ![][491]<br>[Darkrai]
-Location | Newmoon Island
-Level    | 68
+Lugar | Newmoon Island
+Nivel    | 68
 
-- Obtain the Lunar Wing by capturing Cresselia on Fullmoon Island.
-- Talk to the young boy in the house next to the port to heal him.
-- Talk to the woman in the dark house on Route 217 to get the Member Card.
-- Enter the top house in Canalave City to get warped to Newmoon Island.
-- Talk to [Darkrai] in the grove further in the island to encounter it.
-- You can fight [Darkrai] repeatedly by re-entering the house until you catch it.
+- Consigue el Ala Lunar capturando a Cresselia en Fullmoon Island.
+- Habla con el niño de la casa junto al puerto para curarlo.
+- Habla con la mujer de la casa oscura de la Ruta 217 para conseguir el Carné Socio.
+- Entra en la casa de arriba de Canalave City para viajar a Newmoon Island.
+- Habla con [Darkrai] en la arboleda del interior de la isla para enfrentarte a él.
+- Puedes volver a combatir contra [Darkrai] entrando de nuevo en la casa hasta capturarlo.
 
 ### Shaymin
 
-Title    | Shaymin
+Título    | Shaymin
 ---      | ---
 Pokémon  | ![][492]<br>[Shaymin]
-Location | Flower Paradise
-Level    | 30
+Lugar | Flower Paradise
+Nivel    | 30
 
-- Defeat Dawn or Lucas at Route 224 as part of the storyline.
-- Talk to Professor Oak in Eterna City to receive Oak's Letter.
-- Head to Route 224 and go towards the top of the route. Marley will speak to you.
-- Speak to Professor Oak, and enter in whatever you want on the stone tablet.
-- The map will change and [Shaymin] will appear, then flee.
-- Head up the Seabreak Path towards the Flower Paradise.
-- Talk to [Shaymin] in the center of the Flower Paradise to encounter it.
-- You can fight [Shaymin] repeatedly by exiting and entering Flower Paradise until you catch it.
+- Derrota a Dawn o Lucas en la Ruta 224 como parte de la historia.
+- Habla con el Profesor Oak en Eterna City para recibir la Carta de Oak.
+- Ve a la Ruta 224 y avanza hacia la parte alta. Marley hablará contigo.
+- Habla con el Profesor Oak y escribe lo que quieras en la tabla de piedra.
+- El mapa cambiará, [Shaymin] aparecerá y huirá.
+- Sube por la senda marina hacia el Paraíso Floral.
+- Habla con [Shaymin] en el centro del Paraíso Floral para enfrentarte a él.
+- Puedes volver a combatir contra [Shaymin] saliendo y entrando del Paraíso Floral hasta capturarlo.
 
 ### Arceus
 
-Title    | Arceus
+Título    | Arceus
 ---      | ---
 Pokémon  | ![][493]<br>[Arceus]
-Location | Hall of Origin
-Level    | 80
+Lugar | Hall of Origin
+Nivel    | 80
 
-- After the credits, talk to the old woman in the 'Foreign Building' in Hearthome City to make the Type Master trainers appear.
-- You need to collect all sixteen Plate items (the Pixie Plate has not been added).
-- You can get the Plates via the Underground or by defeating the Type Master trainers. The Plates previously in the field have been removed.
-- Type Master trainers must be challenged with only a single Pokémon on your team that shares the type they specialise in.
-- Flame Plate: The [Fire-type Master] is found on Route 226, just right of the Survival Area.
-- Splash Plate: The [Water-type Master] is found on Route 219, just below Sandgem Town.
-- Zap Plate: The [Electric-type Master] is found in Sunyshore City, inside the lighthouse.
-- Meadow Plate: The [Grass-type Master] is found in Floaroma Meadow, just right of the house.
-- Icicle Plate: The [Ice-type Master] is found in Snowpoint City, to the right of the Gym.
-- Fist Plate: The [Fighting-type Master] is found in Veilstone City, in the house just south of the Gym.
-- Toxic Plate: The [Poison-type Master] is found in Pastoria City, on the top floor of the Great Marsh lobby.
-- Earth Plate: The [Ground-type Master] is found in Oreburgh Gate, on the top floor north of the entrances.
-- Sky Plate: The [Flying-type Master] is found at the Pokémon League, looking out on the right outside the building.
-- Mind Plate: The [Psychic-type Master] is found in Solaceon Ruins, just inside the entrance.
-- Insect Plate: The [Bug-type Master] is found on Route 202, just above the Sandgem Town entrance.
-- Stone Plate: The [Rock-type Master] is found on Route 207, just to the right of the muddy slope.
-- Spooky Plate: The [Ghost-type Master] is found in the Lost Tower, on the ground floor.
-- Draco Plate: The [Dragon-type Master] is found in Celestic Town, inside the ruins.
-- Dread Plate: The [Dark-type Master] is found in the Sendoff Spring, just after the entrance from Route 214.
-- Iron Plate: The [Steel-type Master] is found on Iron Island, just south of the entrance to the cave.
-- With all sixteen Plates in your inventory, talk to the old woman in the 'Foreign Building' to get your second task: Complete the Pokédex.
-- Once your National Pokédex is completed to an extent that you're able to view the diploma in Valor Lakefront (i.e. you have obtained all Pokémon except for [Mew], [Ho-Oh], [Lugia], [Celebi], [Jirachi], [Deoxys], [Phione], [Manaphy], [Darkrai], [Shaymin], and [Arceus]), talk to the old woman again to receive the Azure Flute.
-- Go to Spear Pillar and stand on the flute symbol just as you leave the cave. You'll be prompted to play the Azure Flute.
-- Head up the stairs to battle [Arceus].
-- You can fight [Arceus] repeatedly by playing the Azure Flute on the symbol until you catch it.
+- Tras los créditos, habla con la anciana del 'Foreign Building' de Hearthome City para que aparezcan los Maestros de tipo.
+- Tienes que reunir las dieciséis tablas (no se ha añadido la Tabla Duende).
+- Las tablas se consiguen en el Subsuelo o derrotando a los Maestros de tipo. Las que había en el mapa se han quitado.
+- A los Maestros de tipo hay que retarlos con un solo Pokémon en el equipo que comparta su especialidad.
+- Tabla Llama: el [Fire-type Master] está en la Ruta 226, justo a la derecha de la Zona Supervivencia.
+- Tabla Linfa: el [Water-type Master] está en la Ruta 219, justo al sur de Sandgem Town.
+- Tabla Trueno: el [Electric-type Master] está en Sunyshore City, dentro del faro.
+- Tabla Pradal: el [Grass-type Master] está en Floaroma Meadow, justo a la derecha de la casa.
+- Tabla Helada: el [Ice-type Master] está en Snowpoint City, a la derecha del gimnasio.
+- Tabla Fuerte: el [Fighting-type Master] está en Veilstone City, en la casa al sur del gimnasio.
+- Tabla Tóxica: el [Poison-type Master] está en Pastoria City, en la planta alta del vestíbulo del Gran Pantano.
+- Tabla Terrax: el [Ground-type Master] está en Oreburgh Gate, en la planta alta, al norte de las entradas.
+- Tabla Cielo: el [Flying-type Master] está en la Liga Pokémon, mirando a la derecha fuera del edificio.
+- Tabla Mental: el [Psychic-type Master] está en Solaceon Ruins, nada más entrar.
+- Tabla Bicho: el [Bug-type Master] está en la Ruta 202, justo encima de la entrada a Sandgem Town.
+- Tabla Pétrea: el [Rock-type Master] está en la Ruta 207, a la derecha de la pendiente de barro.
+- Tabla Terrorífica: el [Ghost-type Master] está en la Torre Perdida, en la planta baja.
+- Tabla Draco: el [Dragon-type Master] está en Celestic Town, dentro de las ruinas.
+- Tabla Oscura: el [Dark-type Master] está en Sendoff Spring, justo tras la entrada desde la Ruta 214.
+- Tabla Acero: el [Steel-type Master] está en Iron Island, al sur de la entrada de la cueva.
+- Con las dieciséis tablas, habla con la anciana del 'Foreign Building' para recibir la segunda tarea: completar la Pokédex.
+- Cuando tu Pokédex Nacional permita ver el diploma en Valor Lakefront (es decir, tengas todos salvo [Mew], [Ho-Oh], [Lugia], [Celebi], [Jirachi], [Deoxys], [Phione], [Manaphy], [Darkrai], [Shaymin] y [Arceus]), vuelve a hablar con la anciana para recibir la Flauta Azur.
+- Ve a Spear Pillar y ponte sobre el símbolo de la flauta nada más salir de la cueva. Se te pedirá que toques la Flauta Azur.
+- Sube las escaleras para combatir contra [Arceus].
+- Puedes volver a combatir contra [Arceus] tocando la Flauta Azur en el símbolo hasta capturarlo.
 
 [Fire-type Master]: ../trainer_changes/route_226/#master-trainer
 [Water-type Master]: ../trainer_changes/route_219/#master-trainer
