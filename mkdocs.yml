@@ -1,9 +1,9 @@
 site_name: Platinum Renegade Wiki
-site_url: https://fredericdlugi.github.io/platinum-renegade-wiki
+site_url: https://alvaromagu.github.io/platinum-renegade-wiki
 site_description: A fanmade wiki for Platinum Renegade.
 site_author: Frederic Dlugi
 
-repo_url: https://github.com/FredericDlugi/platinum-renegade-wiki/
+repo_url: https://github.com/alvaromagu/platinum-renegade-wiki/
 
 theme:
     palette:
@@ -12,26 +12,27 @@ theme:
         scheme: default
         toggle:
           icon: material/eye-outline
-          name: Switch to dark mode
+          name: Cambiar a modo oscuro
       - media: "(prefers-color-scheme: dark)"
         scheme: slate
         primary: green
         toggle:
           icon: material/eye
-          name: Switch to light mode
+          name: Cambiar a modo claro
     name: material
+    language: es
     favicon: img/items/poke-ball.png
     features:
       - content.tabs.link
 
 nav:
-    - Home: index.md
-    - Pokémons:
-        - General Changes: pokemons/general_changes.md
-        - Move Changes: move_changes.md
-        - Type Changes: type_changes.md
-        - Evolution Changes: evolution_changes.md
-        - Specific Changes:
+    - Inicio: index.md
+    - Pokémon:
+        - Cambios generales: pokemons/general_changes.md
+        - Cambios de movimientos: move_changes.md
+        - Cambios de tipos: type_changes.md
+        - Cambios de evolución: evolution_changes.md
+        - Por Pokémon:
             - 001 - Bulbasaur: pokemons/001.md
             - 002 - Ivysaur: pokemons/002.md
             - 003 - Venusaur: pokemons/003.md
@@ -525,9 +526,9 @@ nav:
             - 491 - Darkrai: pokemons/491.md
             - 492 - Shaymin: pokemons/492.md
             - 493 - Arceus: pokemons/493.md
-    - Trainer Changes:
-        - General Changes: trainer_changes/general_changes.md
-        - Area Changes:
+    - Entrenadores:
+        - Cambios generales: trainer_changes/general_changes.md
+        - Por zonas:
             - Route 201: trainer_changes/route_201.md
             - Route 202: trainer_changes/route_202.md
             - Jubilife City Trainer School: trainer_changes/jubilife_city_trainer_school.md
@@ -615,9 +616,9 @@ nav:
             - Battleground: trainer_changes/battleground.md
             - Battle Marathon Only: trainer_changes/battle_marathon_only.md
             - Pokémon Center: trainer_changes/pokemon_center.md
-    - Wild Pokémon:
-        - General Changes: wild_pokemon/general_changes.md
-        - Area Changes:
+    - Pokémon salvajes:
+        - Cambios generales: wild_pokemon/general_changes.md
+        - Por zonas:
             - Twinleaf Town: wild_pokemon/twinleaf_town.md
             - Route 201: wild_pokemon/route_201.md
             - Lake Verity: wild_pokemon/lake_verity.md
@@ -713,16 +714,16 @@ nav:
             - Stark Mountain (Outside): wild_pokemon/stark_mountain_(outside).md
             - Stark Mountain (Entrance): wild_pokemon/stark_mountain_(entrance).md
             - Stark Mountain (Interior): wild_pokemon/stark_mountain_(interior).md
-    - Item Changes: item_changes.md
-    - Special Events: special_events.md
-    - NPC Changes: npc_changes.md
-    - Trade Changes: trade_changes.md
-    - Action Replay Codes: action_replay_codes.md
-    - How to randomize: how_to_randomize.md
-    - Changelog: changelog.md
-    - Known Issues: known_issues.md
-    - FAQ: faq.md
-    - Download ⬇: https://t.co/pljSVD0yyG
+    - Cambios de objetos: item_changes.md
+    - Eventos especiales: special_events.md
+    - Cambios de PNJ: npc_changes.md
+    - Cambios de intercambios: trade_changes.md
+    - Códigos Action Replay: action_replay_codes.md
+    - Cómo randomizar: how_to_randomize.md
+    - Historial de cambios: changelog.md
+    - Problemas conocidos: known_issues.md
+    - Preguntas frecuentes: faq.md
+    - Descargar ⬇: https://t.co/pljSVD0yyG
 
 
 markdown_extensions:
@@ -749,4 +750,4 @@ copyright: Maintained by Frederic Dlugi.
 
 plugins:
     - search:
-        lang: en
+        lang: es

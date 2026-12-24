@@ -1,18 +1,18 @@
-# General Changes
+# Cambios generales
 
-- The fairy-type has been added to the game, replacing the almost unused ???-type.
-- All Pokémon have had their base stats updated to match Ultra Sun and Ultra Moon.
-- All Pokémon have had their types updated to match Ultra Sun and Ultra Moon.
-- All Pokémon have had their wild held item updated to match Ultra Sun and Ultra Moon (with some exceptions).
-- All Pokémon now have an egg cycle of 0, i.e. they will hatch extremely quickly.
-- [Wingull], [Pelipper] and [Torkoal] have gained their new abilities from Gen VII.
+- Se ha añadido el tipo Hada, que sustituye al tipo ???, casi sin uso.
+- Las características base de todos los Pokémon se han actualizado a las de Ultra Sun y Ultra Moon.
+- Los tipos de todos los Pokémon se han actualizado a los de Ultra Sun y Ultra Moon.
+- Los objetos que llevan los Pokémon salvajes se han actualizado a los de Ultra Sun y Ultra Moon (con algunas excepciones).
+- Todos los Pokémon tienen ahora un ciclo de huevo de 0, es decir, eclosionan rapidísimo.
+- [Wingull], [Pelipper] y [Torkoal] han recibido sus nuevas habilidades de la 7.ª generación.
 
 
-## Held Item Exceptions
+## Excepciones de objetos equipados
 
-Pokémon who may hold an item in Ultra Sun and Ultra Moon that doesn't exist in Platinum will not hold anything.
+Los Pokémon que en Ultra Sun y Ultra Moon pueden llevar un objeto que no existe en Platinum no llevarán nada.
 
-Wild Pokémon            | holding chance              | Item
+Pokémon salvaje            | prob. de llevarlo              | Objeto
 ---                     | ---                         | ---
 ![][222]<br>[Corsola]   | has a 5% chance to hold a   | ![][hard-stone]<br>Hard Stone
 ![][279]<br>[Pelipper]  | has a 5% chance to hold a   | ![][lucky-egg]<br>Lucky Egg
@@ -20,26 +20,26 @@ Wild Pokémon            | holding chance              | Item
 ![][442]<br>[Spiritomb] | has a 100% chance to hold a | ![][smoke-ball]<br>Smoke Ball
 
 
-## Other Changes
+## Otros cambios
 
-- Some Pokémon have ability slots flipped (e.g. [Scyther]). This is because enemy Trainers always use the first ability.
+- Algunos Pokémon tienen las habilidades en orden inverso (p. ej., [Scyther]), porque los entrenadores rivales siempre usan la primera.
 
 
-## Custom Changes
+## Cambios propios
 
-- From the bases as listed above, further changes to any Pokémon are listed below. These can include changes to base stats, abilities, types etcetera.
+- Sobre las bases anteriores, abajo se indican otros cambios a Pokémon concretos: características base, habilidades, tipos, etc.
 
-- Any changes marked with (Complete) are only found in the Complete version. This includes all base stat and non-canon type changes (i.e. types that aren't accurate as of Gen 7), and any ability changes that give an ability to a Pokémon it has never had before (e.g. [Weavile]). Likewise, any changes marked with (Classic) are only in found in the Classic version. All other changes are in both versions.
+- Los cambios marcados con (Complete) solo están en la versión Complete. Incluyen todos los cambios de características base y de tipos no oficiales (es decir, que no coinciden con la 7.ª generación), y los que dan a un Pokémon una habilidad que nunca había tenido (p. ej., [Weavile]). Los marcados con (Classic) solo están en la versión Classic. El resto está en ambas.
 
-- Some Pokémon have had a Hidden Ability from a later generation added as a regular ability (e.g. Ninetales). These changes are in both the Complete and Classic versions.
+- A algunos Pokémon se les ha añadido como habilidad normal una habilidad oculta de una generación posterior (p. ej., Ninetales). Estos cambios están en las versiones Complete y Classic.
 
-- Changes to movepools e.g. learning moves by level up or TM that were not possible before are also present in both the Complete and Classic versions.
+- Los cambios de repertorio, como aprender por nivel o MT movimientos que antes no podían, también están en ambas versiones.
 
-- TM compatibilty with any of the new TMs (Bug Buzz, Hurricane) is also listed here.
+- Aquí también se indica la compatibilidad con las nuevas MT (Bug Buzz, Hurricane).
 
-- Any move previously unavailable to a Pokémon is listed with a[^1] besides it.
+- Los movimientos que un Pokémon no podía aprender antes llevan[^1] al lado.
 
-- Level up moves have also been changed for every single Pokémon. These should include all moves they learn in Ultra Sun and Ultra Moon that are available in Renegade Platinum, as well as additional moves from move tutors, egg moves or entirely new techniques.
+- También se han cambiado los movimientos por nivel de todos los Pokémon. Incluyen todos los que aprenden en Ultra Sun y Ultra Moon y están disponibles en Renegade Platinum, además de otros de tutores, movimientos huevo o técnicas totalmente nuevas.
 
 [^1]: This move was previously unavailable to this Pokémon
 [Scyther]: ../../pokemons/123/
