@@ -1,30 +1,30 @@
-# Ruta 215 {: #route-215 }
+# Route 215
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_215/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_215/).
 
 
-Entrenador                                   | 1                                 | 2                                  | 3
+Trainer                                   | 1                                 | 2                                  | 3
 ---                                       | ---                               | ---                                | ---
-Karateka Derek                          | ![][256]<br>[Combusken]<br>Nv. 34 | ![][106]<br>[Hitmonlee]<br>Nv. 34  | &nbsp;
-Karateka Gregory                        | ![][057]<br>[Primeape]<br>Nv. 34  | ![][107]<br>[Hitmonchan]<br>Nv. 34 | &nbsp;
-Karateka Nathaniel                      | ![][067]<br>[Machoke]<br>Nv. 34   | ![][237]<br>[Hitmontop]<br>Nv. 34  | &nbsp;
-Corredor Scott                              | ![][398]<br>[Staraptor]<br>Nv. 34 | &nbsp;                             | &nbsp;
-Ruinamaníaco Calvin                        | ![][105]<br>[Marowak]<br>Nv. 33   | ![][409]<br>[Rampardos]<br>Nv. 33  | &nbsp;
-:repeat: [Corredor Craig](#rematches)       | ![][405]<br>[Luxray]<br>Nv. 34    | &nbsp;                             | &nbsp;
-:repeat: [Entrenador guay Dennis](#rematches) | ![][207]<br>[Gligar]<br>Nv. 35    | ![][130]<br>[Gyarados]<br>Nv. 35   | ![][426]<br>[Drifblim]<br>Nv. 35
-:repeat: [Entrenador guay Maya](#rematches)   | ![][108]<br>[Lickitung]<br>Nv. 35 | ![][282]<br>[Gardevoir]<br>Nv. 35  | ![][407]<br>[Roserade]<br>Nv. 35
+Black Belt Derek                          | ![][256]<br>[Combusken]<br>Lv. 34 | ![][106]<br>[Hitmonlee]<br>Lv. 34  | &nbsp;
+Black Belt Gregory                        | ![][057]<br>[Primeape]<br>Lv. 34  | ![][107]<br>[Hitmonchan]<br>Lv. 34 | &nbsp;
+Black Belt Nathaniel                      | ![][067]<br>[Machoke]<br>Lv. 34   | ![][237]<br>[Hitmontop]<br>Lv. 34  | &nbsp;
+Jogger Scott                              | ![][398]<br>[Staraptor]<br>Lv. 34 | &nbsp;                             | &nbsp;
+Ruin Maniac Calvin                        | ![][105]<br>[Marowak]<br>Lv. 33   | ![][409]<br>[Rampardos]<br>Lv. 33  | &nbsp;
+:repeat: [Jogger Craig](#rematches)       | ![][405]<br>[Luxray]<br>Lv. 34    | &nbsp;                             | &nbsp;
+:repeat: [Ace Trainer Dennis](#rematches) | ![][207]<br>[Gligar]<br>Lv. 35    | ![][130]<br>[Gyarados]<br>Lv. 35   | ![][426]<br>[Drifblim]<br>Lv. 35
+:repeat: [Ace Trainer Maya](#rematches)   | ![][108]<br>[Lickitung]<br>Lv. 35 | ![][282]<br>[Gardevoir]<br>Lv. 35  | ![][407]<br>[Roserade]<br>Lv. 35
 
-## Revanchas {: #rematches }
+## Rematches
 
-Entrenador                                                | 1                                  | 2                                 | 3
+Trainer                                                | 1                                  | 2                                 | 3
 ---                                                    | ---                                | ---                               | ---
-Corredor Craig :material-numeric-8-circle-outline:       | ![][405]<br>[Luxray]<br>Nv. 60     | ![][405]<br>[Luxray]<br>Nv. 60    | &nbsp;
-Corredor Craig :material-alpha-c-circle-outline:         | ![][405]<br>[Luxray]<br>Nv. 72     | ![][405]<br>[Luxray]<br>Nv. 72    | &nbsp;
-Entrenador guay Dennis :material-numeric-7-circle-outline: | ![][472]<br>[Gliscor]<br>Nv. 62    | ![][130]<br>[Gyarados]<br>Nv. 62  | ![][426]<br>[Drifblim]<br>Nv. 62
-Entrenador guay Dennis :material-alpha-s-circle-outline:   | ![][472]<br>[Gliscor]<br>Nv. 77    | ![][130]<br>[Gyarados]<br>Nv. 77  | ![][426]<br>[Drifblim]<br>Nv. 77
-Entrenador guay Maya :material-numeric-7-circle-outline:   | ![][463]<br>[Lickilicky]<br>Nv. 62 | ![][282]<br>[Gardevoir]<br>Nv. 62 | ![][407]<br>[Roserade]<br>Nv. 62
-Entrenador guay Maya :material-alpha-s-circle-outline:     | ![][463]<br>[Lickilicky]<br>Nv. 77 | ![][282]<br>[Gardevoir]<br>Nv. 77 | ![][407]<br>[Roserade]<br>Nv. 77
+Jogger Craig :material-numeric-8-circle-outline:       | ![][405]<br>[Luxray]<br>Lv. 60     | ![][405]<br>[Luxray]<br>Lv. 60    | &nbsp;
+Jogger Craig :material-alpha-c-circle-outline:         | ![][405]<br>[Luxray]<br>Lv. 72     | ![][405]<br>[Luxray]<br>Lv. 72    | &nbsp;
+Ace Trainer Dennis :material-numeric-7-circle-outline: | ![][472]<br>[Gliscor]<br>Lv. 62    | ![][130]<br>[Gyarados]<br>Lv. 62  | ![][426]<br>[Drifblim]<br>Lv. 62
+Ace Trainer Dennis :material-alpha-s-circle-outline:   | ![][472]<br>[Gliscor]<br>Lv. 77    | ![][130]<br>[Gyarados]<br>Lv. 77  | ![][426]<br>[Drifblim]<br>Lv. 77
+Ace Trainer Maya :material-numeric-7-circle-outline:   | ![][463]<br>[Lickilicky]<br>Lv. 62 | ![][282]<br>[Gardevoir]<br>Lv. 62 | ![][407]<br>[Roserade]<br>Lv. 62
+Ace Trainer Maya :material-alpha-s-circle-outline:     | ![][463]<br>[Lickilicky]<br>Lv. 77 | ![][282]<br>[Gardevoir]<br>Lv. 77 | ![][407]<br>[Roserade]<br>Lv. 77
 
 [Primeape]: ../../pokemons/057/
 [Machoke]: ../../pokemons/067/

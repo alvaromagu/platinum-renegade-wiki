@@ -1,22 +1,22 @@
-# Ruta 204 ~ sur {: #route-204-south }
+# Route 204 ~ South
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_204__south/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_204__south/).
 
 
-Entrenador                              | 1                                | 2                               | 3
+Trainer                              | 1                                | 2                               | 3
 ---                                  | ---                              | ---                             | ---
-Chica Sarah                           | ![][403]<br>[Shinx]<br>Nv. 8     | ![][029]<br>[Nidoran♀]<br>Nv. 8 | ![][016]<br>[Pidgey]<br>Nv. 8
-:repeat: [Chica Samantha](#rematches) | ![][043]<br>[Oddish]<br>Nv. 8    | ![][406]<br>[Budew]<br>Nv. 8    | ![][069]<br>[Bellsprout]<br>Nv. 8
-Joven Tyler                      | ![][129]<br>[Magikarp]<br>Nv. 11 | &nbsp;                          | &nbsp;
+Lass Sarah                           | ![][403]<br>[Shinx]<br>Lv. 8     | ![][029]<br>[Nidoran♀]<br>Lv. 8 | ![][016]<br>[Pidgey]<br>Lv. 8
+:repeat: [Lass Samantha](#rematches) | ![][043]<br>[Oddish]<br>Lv. 8    | ![][406]<br>[Budew]<br>Lv. 8    | ![][069]<br>[Bellsprout]<br>Lv. 8
+Youngster Tyler                      | ![][129]<br>[Magikarp]<br>Lv. 11 | &nbsp;                          | &nbsp;
 
-## Revanchas {: #rematches }
+## Rematches
 
-Entrenador                                           | 1                              | 2                                | 3
+Trainer                                           | 1                              | 2                                | 3
 ---                                               | ---                            | ---                              | ---
-Chica Samantha :material-numeric-3-circle-outline: | ![][404]<br>[Luxio]<br>Nv. 26  | ![][315]<br>[Roselia]<br>Nv. 26  | ![][070]<br>[Weepinbell]<br>Nv. 26
-Chica Samantha :material-numeric-5-circle-outline: | ![][404]<br>[Luxio]<br>Nv. 38  | ![][315]<br>[Roselia]<br>Nv. 38  | ![][070]<br>[Weepinbell]<br>Nv. 38
-Chica Samantha :material-alpha-c-circle-outline:   | ![][405]<br>[Luxray]<br>Nv. 70 | ![][407]<br>[Roserade]<br>Nv. 70 | ![][071]<br>[Victreebel]<br>Nv. 70
+Lass Samantha :material-numeric-3-circle-outline: | ![][404]<br>[Luxio]<br>Lv. 26  | ![][315]<br>[Roselia]<br>Lv. 26  | ![][070]<br>[Weepinbell]<br>Lv. 26
+Lass Samantha :material-numeric-5-circle-outline: | ![][404]<br>[Luxio]<br>Lv. 38  | ![][315]<br>[Roselia]<br>Lv. 38  | ![][070]<br>[Weepinbell]<br>Lv. 38
+Lass Samantha :material-alpha-c-circle-outline:   | ![][405]<br>[Luxray]<br>Lv. 70 | ![][407]<br>[Roserade]<br>Lv. 70 | ![][071]<br>[Victreebel]<br>Lv. 70
 
 [Pidgey]: ../../pokemons/016/
 [Nidoran♀]: ../../pokemons/029/

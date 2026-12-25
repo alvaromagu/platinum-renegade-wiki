@@ -1,21 +1,21 @@
-# Calle Victoria {: #victory-road }
+# Victory Road
 
-Entrenador              | 1                                  | 2                                 | 3                                  | 4                                  | 5
+Trainer              | 1                                  | 2                                 | 3                                  | 4                                  | 5
 ---                  | ---                                | ---                               | ---                                | ---                                | ---
-Psíquico Bryce        | ![][094]<br>[Gengar]<br>Nv. 63     | ![][282]<br>[Gardevoir]<br>Nv. 63 | ![][103]<br>[Exeggutor]<br>Nv. 63  | ![][196]<br>[Espeon]<br>Nv. 63     | &nbsp;
-Ornitólogo Hana     | ![][164]<br>[Noctowl]<br>Nv. 63    | ![][085]<br>[Dodrio]<br>Nv. 63    | ![][083]<br>[Farfetch'd]<br>Nv. 63 | ![][018]<br>[Pidgeot]<br>Nv. 63    | &nbsp;
-Entrenador guay Mariah   | ![][242]<br>[Blissey]<br>Nv. 63    | ![][365]<br>[Walrein]<br>Nv. 63   | ![][306]<br>[Aggron]<br>Nv. 63     | ![][189]<br>[Jumpluff]<br>Nv. 63   | ![][429]<br>[Mismagius]<br>Nv. 63
-Entrenador guay Omar     | ![][078]<br>[Rapidash]<br>Nv. 63   | ![][357]<br>[Tropius]<br>Nv. 63   | ![][409]<br>[Rampardos]<br>Nv. 63  | ![][214]<br>[Heracross]<br>Nv. 63  | ![][473]<br>[Mamoswine]<br>Nv. 63
-Entrenador guay Sydney   | ![][036]<br>[Clefable]<br>Nv. 63   | ![][389]<br>[Torterra]<br>Nv. 63  | ![][121]<br>[Starmie]<br>Nv. 63    | ![][219]<br>[Magcargo]<br>Nv. 63   | ![][128]<br>[Tauros]<br>Nv. 63
-Veterano Clayton      | ![][463]<br>[Lickilicky]<br>Nv. 64 | ![][450]<br>[Hippowdon]<br>Nv. 64 | ![][398]<br>[Staraptor]<br>Nv. 64  | ![][127]<br>[Pinsir]<br>Nv. 64     | ![][466]<br>[Electivire]<br>Nv. 64
-Doble Equipo Al & Kay | ![][340]<br>[Whiscash]<br>Nv. 64   | ![][424]<br>[Ambipom]<br>Nv. 64   | ![][197]<br>[Umbreon]<br>Nv. 64    | ![][003]<br>[Venusaur]<br>Nv. 64   | &nbsp;
-Karateka Miles     | ![][068]<br>[Machamp]<br>Nv. 63    | ![][062]<br>[Poliwrath]<br>Nv. 63 | ![][107]<br>[Hitmonchan]<br>Nv. 63 | ![][106]<br>[Hitmonlee]<br>Nv. 63  | &nbsp;
-Psíquico Valencia     | ![][358]<br>[Chimecho]<br>Nv. 63   | ![][477]<br>[Dusknoir]<br>Nv. 63  | ![][359]<br>[Absol]<br>Nv. 63      | ![][326]<br>[Grumpig]<br>Nv. 63    | &nbsp;
-Doble Equipo Jo & Pat | ![][308]<br>[Medicham]<br>Nv. 64   | ![][350]<br>[Milotic]<br>Nv. 64   | ![][038]<br>[Ninetales]<br>Nv. 64  | ![][071]<br>[Victreebel]<br>Nv. 64 | &nbsp;
-Entrenador guay Henry    | ![][430]<br>[Honchkrow]<br>Nv. 63  | ![][105]<br>[Marowak]<br>Nv. 63   | ![][455]<br>[Carnivine]<br>Nv. 63  | ![][310]<br>[Manectric]<br>Nv. 63  | ![][199]<br>[Slowking]<br>Nv. 63
-Domadragón Ondrej  | ![][230]<br>[Kingdra]<br>Nv. 64    | ![][334]<br>[Altaria]<br>Nv. 64   | ![][373]<br>[Salamence]<br>Nv. 64  | ![][006]<br>[Charizard]<br>Nv. 64  | &nbsp;
-Veterano Edgar        | ![][474]<br>[Porygon-Z]<br>Nv. 64  | ![][465]<br>[Tangrowth]<br>Nv. 64 | ![][395]<br>[Empoleon]<br>Nv. 64   | ![][076]<br>[Golem]<br>Nv. 64      | ![][157]<br>[Typhlosion]<br>Nv. 64
-Domadragón Clinton | ![][330]<br>[Flygon]<br>Nv. 64     | ![][130]<br>[Gyarados]<br>Nv. 64  | ![][149]<br>[Dragonite]<br>Nv. 64  | ![][142]<br>[Aerodactyl]<br>Nv. 64 | &nbsp;
+Psychic Bryce        | ![][094]<br>[Gengar]<br>Lv. 63     | ![][282]<br>[Gardevoir]<br>Lv. 63 | ![][103]<br>[Exeggutor]<br>Lv. 63  | ![][196]<br>[Espeon]<br>Lv. 63     | &nbsp;
+Bird Keeper Hana     | ![][164]<br>[Noctowl]<br>Lv. 63    | ![][085]<br>[Dodrio]<br>Lv. 63    | ![][083]<br>[Farfetch'd]<br>Lv. 63 | ![][018]<br>[Pidgeot]<br>Lv. 63    | &nbsp;
+Ace Trainer Mariah   | ![][242]<br>[Blissey]<br>Lv. 63    | ![][365]<br>[Walrein]<br>Lv. 63   | ![][306]<br>[Aggron]<br>Lv. 63     | ![][189]<br>[Jumpluff]<br>Lv. 63   | ![][429]<br>[Mismagius]<br>Lv. 63
+Ace Trainer Omar     | ![][078]<br>[Rapidash]<br>Lv. 63   | ![][357]<br>[Tropius]<br>Lv. 63   | ![][409]<br>[Rampardos]<br>Lv. 63  | ![][214]<br>[Heracross]<br>Lv. 63  | ![][473]<br>[Mamoswine]<br>Lv. 63
+Ace Trainer Sydney   | ![][036]<br>[Clefable]<br>Lv. 63   | ![][389]<br>[Torterra]<br>Lv. 63  | ![][121]<br>[Starmie]<br>Lv. 63    | ![][219]<br>[Magcargo]<br>Lv. 63   | ![][128]<br>[Tauros]<br>Lv. 63
+Veteran Clayton      | ![][463]<br>[Lickilicky]<br>Lv. 64 | ![][450]<br>[Hippowdon]<br>Lv. 64 | ![][398]<br>[Staraptor]<br>Lv. 64  | ![][127]<br>[Pinsir]<br>Lv. 64     | ![][466]<br>[Electivire]<br>Lv. 64
+Double Team Al & Kay | ![][340]<br>[Whiscash]<br>Lv. 64   | ![][424]<br>[Ambipom]<br>Lv. 64   | ![][197]<br>[Umbreon]<br>Lv. 64    | ![][003]<br>[Venusaur]<br>Lv. 64   | &nbsp;
+Black Belt Miles     | ![][068]<br>[Machamp]<br>Lv. 63    | ![][062]<br>[Poliwrath]<br>Lv. 63 | ![][107]<br>[Hitmonchan]<br>Lv. 63 | ![][106]<br>[Hitmonlee]<br>Lv. 63  | &nbsp;
+Psychic Valencia     | ![][358]<br>[Chimecho]<br>Lv. 63   | ![][477]<br>[Dusknoir]<br>Lv. 63  | ![][359]<br>[Absol]<br>Lv. 63      | ![][326]<br>[Grumpig]<br>Lv. 63    | &nbsp;
+Double Team Jo & Pat | ![][308]<br>[Medicham]<br>Lv. 64   | ![][350]<br>[Milotic]<br>Lv. 64   | ![][038]<br>[Ninetales]<br>Lv. 64  | ![][071]<br>[Victreebel]<br>Lv. 64 | &nbsp;
+Ace Trainer Henry    | ![][430]<br>[Honchkrow]<br>Lv. 63  | ![][105]<br>[Marowak]<br>Lv. 63   | ![][455]<br>[Carnivine]<br>Lv. 63  | ![][310]<br>[Manectric]<br>Lv. 63  | ![][199]<br>[Slowking]<br>Lv. 63
+Dragon Tamer Ondrej  | ![][230]<br>[Kingdra]<br>Lv. 64    | ![][334]<br>[Altaria]<br>Lv. 64   | ![][373]<br>[Salamence]<br>Lv. 64  | ![][006]<br>[Charizard]<br>Lv. 64  | &nbsp;
+Veteran Edgar        | ![][474]<br>[Porygon-Z]<br>Lv. 64  | ![][465]<br>[Tangrowth]<br>Lv. 64 | ![][395]<br>[Empoleon]<br>Lv. 64   | ![][076]<br>[Golem]<br>Lv. 64      | ![][157]<br>[Typhlosion]<br>Lv. 64
+Dragon Tamer Clinton | ![][330]<br>[Flygon]<br>Lv. 64     | ![][130]<br>[Gyarados]<br>Lv. 64  | ![][149]<br>[Dragonite]<br>Lv. 64  | ![][142]<br>[Aerodactyl]<br>Lv. 64 | &nbsp;
 
 [Venusaur]: ../../pokemons/003/
 [Charizard]: ../../pokemons/006/

@@ -1,14 +1,14 @@
-# Pueblo Aromaflor {: #floaroma-town }
+# Floaroma Town
 
-Entrenador        | 1                                 | 2                                 | 3
+Trainer        | 1                                 | 2                                 | 3
 ---            | ---                               | ---                               | ---
-Reportera Jenny | ![][152]<br>[Chikorita]<br>Nv. 15 | ![][155]<br>[Cyndaquil]<br>Nv. 15 | ![][158]<br>[Totodile]<br>Nv. 15
+Reporter Jenny | ![][152]<br>[Chikorita]<br>Lv. 15 | ![][155]<br>[Cyndaquil]<br>Lv. 15 | ![][158]<br>[Totodile]<br>Lv. 15
 
-## Maestro de tipo {: #master-trainer }
+## Master Trainer
 
-Chica Sal<br>![][lass]           | Objeto | Naturaleza | Habilidad | Movimientos
+Lass Sal<br>![][lass]           | Item | Nature | Ability | Moves
 ---                             | ---  | ---    | ---     | ---
-![][357]<br>[Tropius]<br>Nv. 85 | Ninguno | ?      | ?       | <ul><li>Vendaval</li><li>Sustituto</li><li>Respiro</li><li>Tajo Aéreo</li></ul>
+![][357]<br>[Tropius]<br>Lv. 85 | None | ?      | ?       | <ul><li>Hurricane</li><li>Substitute</li><li>Roost</li><li>Air Slash</li></ul>
 
 [Chikorita]: ../../pokemons/152/
 [Cyndaquil]: ../../pokemons/155/

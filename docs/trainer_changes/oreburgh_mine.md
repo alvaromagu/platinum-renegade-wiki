@@ -1,9 +1,9 @@
-# Mina Pirita {: #oreburgh-mine }
+# Oreburgh Mine
 
-Entrenador      | 1                               | 2                               | 3
+Trainer      | 1                               | 2                               | 3
 ---          | ---                             | ---                             | ---
-Obrero Mason | ![][304]<br>[Aron]<br>Nv. 12    | ![][231]<br>[Phanpy]<br>Nv. 12  | ![][447]<br>[Riolu]<br>Nv. 12
-Obrero Colin | ![][074]<br>[Geodude]<br>Nv. 12 | ![][293]<br>[Whismur]<br>Nv. 12 | ![][066]<br>[Machop]<br>Nv. 12
+Worker Mason | ![][304]<br>[Aron]<br>Lv. 12    | ![][231]<br>[Phanpy]<br>Lv. 12  | ![][447]<br>[Riolu]<br>Lv. 12
+Worker Colin | ![][074]<br>[Geodude]<br>Lv. 12 | ![][293]<br>[Whismur]<br>Lv. 12 | ![][066]<br>[Machop]<br>Lv. 12
 
 [Machop]: ../../pokemons/066/
 [Geodude]: ../../pokemons/074/

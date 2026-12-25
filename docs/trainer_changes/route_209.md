@@ -1,33 +1,33 @@
-# Ruta 209 {: #route-209 }
+# Route 209
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_209/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_209/).
 
 
-Entrenador                                      | 1                                | 2                                 | 3                              | 4                                 | 5                                | 6
+Trainer                                      | 1                                | 2                                 | 3                              | 4                                 | 5                                | 6
 ---                                          | ---                              | ---                               | ---                            | ---                               | ---                              | ---
-:repeat: [Criapokémon Albert](#rematches)   | ![][236]<br>[Tyrogue]<br>Nv. 26  | ![][433]<br>[Chingling]<br>Nv. 26 | ![][438]<br>[Bonsly]<br>Nv. 26 | ![][240]<br>[Magby]<br>Nv. 26     | ![][239]<br>[Elekid]<br>Nv. 26   | ![][439]<br>[Mime Jr.]<br>Nv. 26
-Gemelas Emma & Lil                             | ![][134]<br>[Vaporeon]<br>Nv. 30 | ![][136]<br>[Flareon]<br>Nv. 30   | &nbsp;                         | &nbsp;                            | &nbsp;                           | &nbsp;
-:repeat: [Niña Pokémon Danielle](#rematches)     | ![][172]<br>[Pichu]<br>Nv. 28    | ![][025]<br>[Pikachu]<br>Nv. 29   | ![][026]<br>[Raichu]<br>Nv. 30 | &nbsp;                            | &nbsp;                           | &nbsp;
-:repeat: [Criapokémon Jennifer](#rematches) | ![][298]<br>[Azurill]<br>Nv. 26  | ![][175]<br>[Togepi]<br>Nv. 26    | ![][173]<br>[Cleffa]<br>Nv. 26 | ![][174]<br>[Igglybuff]<br>Nv. 26 | ![][238]<br>[Smoochum]<br>Nv. 26 | ![][406]<br>[Budew]<br>Nv. 26
-Vaquera Shelley                              | ![][077]<br>[Ponyta]<br>Nv. 30   | ![][400]<br>[Bibarel]<br>Nv. 30   | &nbsp;                         | &nbsp;                            | &nbsp;                           | &nbsp;
-Corredor Richard                               | ![][085]<br>[Dodrio]<br>Nv. 31   | &nbsp;                            | &nbsp;                         | &nbsp;                            | &nbsp;                           | &nbsp;
-Corredor Raul                                  | ![][022]<br>[Fearow]<br>Nv. 31   | &nbsp;                            | &nbsp;                         | &nbsp;                            | &nbsp;                           | &nbsp;
-Pareja joven Ty & Sue                        | ![][314]<br>[Illumise]<br>Nv. 31 | ![][313]<br>[Volbeat]<br>Nv. 31   | &nbsp;                         | &nbsp;                            | &nbsp;                           | &nbsp;
+:repeat: [PKMN Breeder Albert](#rematches)   | ![][236]<br>[Tyrogue]<br>Lv. 26  | ![][433]<br>[Chingling]<br>Lv. 26 | ![][438]<br>[Bonsly]<br>Lv. 26 | ![][240]<br>[Magby]<br>Lv. 26     | ![][239]<br>[Elekid]<br>Lv. 26   | ![][439]<br>[Mime Jr.]<br>Lv. 26
+Twins Emma & Lil                             | ![][134]<br>[Vaporeon]<br>Lv. 30 | ![][136]<br>[Flareon]<br>Lv. 30   | &nbsp;                         | &nbsp;                            | &nbsp;                           | &nbsp;
+:repeat: [Poké Kid Danielle](#rematches)     | ![][172]<br>[Pichu]<br>Lv. 28    | ![][025]<br>[Pikachu]<br>Lv. 29   | ![][026]<br>[Raichu]<br>Lv. 30 | &nbsp;                            | &nbsp;                           | &nbsp;
+:repeat: [PKMN Breeder Jennifer](#rematches) | ![][298]<br>[Azurill]<br>Lv. 26  | ![][175]<br>[Togepi]<br>Lv. 26    | ![][173]<br>[Cleffa]<br>Lv. 26 | ![][174]<br>[Igglybuff]<br>Lv. 26 | ![][238]<br>[Smoochum]<br>Lv. 26 | ![][406]<br>[Budew]<br>Lv. 26
+Cowgirl Shelley                              | ![][077]<br>[Ponyta]<br>Lv. 30   | ![][400]<br>[Bibarel]<br>Lv. 30   | &nbsp;                         | &nbsp;                            | &nbsp;                           | &nbsp;
+Jogger Richard                               | ![][085]<br>[Dodrio]<br>Lv. 31   | &nbsp;                            | &nbsp;                         | &nbsp;                            | &nbsp;                           | &nbsp;
+Jogger Raul                                  | ![][022]<br>[Fearow]<br>Lv. 31   | &nbsp;                            | &nbsp;                         | &nbsp;                            | &nbsp;                           | &nbsp;
+Young Couple Ty & Sue                        | ![][314]<br>[Illumise]<br>Lv. 31 | ![][313]<br>[Volbeat]<br>Lv. 31   | &nbsp;                         | &nbsp;                            | &nbsp;                           | &nbsp;
 
-## Revanchas {: #rematches }
+## Rematches
 
-Entrenador                                                   | 1                                 | 2                                | 3                                 | 4                                  | 5                                  | 6
+Trainer                                                   | 1                                 | 2                                | 3                                 | 4                                  | 5                                  | 6
 ---                                                       | ---                               | ---                              | ---                               | ---                                | ---                                | ---
-Criapokémon Albert :material-numeric-5-circle-outline:   | ![][237]<br>[Hitmontop]<br>Nv. 37 | ![][358]<br>[Chimecho]<br>Nv. 37 | ![][185]<br>[Sudowoodo]<br>Nv. 37 | ![][126]<br>[Magmar]<br>Nv. 37     | ![][125]<br>[Electabuzz]<br>Nv. 37 | ![][122]<br>[Mr. Mime]<br>Nv. 37
-Criapokémon Albert :material-numeric-8-circle-outline:   | ![][237]<br>[Hitmontop]<br>Nv. 57 | ![][358]<br>[Chimecho]<br>Nv. 57 | ![][185]<br>[Sudowoodo]<br>Nv. 57 | ![][126]<br>[Magmar]<br>Nv. 57     | ![][125]<br>[Electabuzz]<br>Nv. 57 | ![][122]<br>[Mr. Mime]<br>Nv. 57
-Criapokémon Albert :material-alpha-c-circle-outline:     | ![][237]<br>[Hitmontop]<br>Nv. 68 | ![][358]<br>[Chimecho]<br>Nv. 68 | ![][185]<br>[Sudowoodo]<br>Nv. 68 | ![][126]<br>[Magmar]<br>Nv. 68     | ![][125]<br>[Electabuzz]<br>Nv. 68 | ![][122]<br>[Mr. Mime]<br>Nv. 68
-Niña Pokémon Danielle :material-numeric-5-circle-outline:     | ![][025]<br>[Pikachu]<br>Nv. 37   | ![][025]<br>[Pikachu]<br>Nv. 37  | ![][026]<br>[Raichu]<br>Nv. 38    | &nbsp;                             | &nbsp;                             | &nbsp;
-Niña Pokémon Danielle :material-numeric-8-circle-outline:     | ![][025]<br>[Pikachu]<br>Nv. 57   | ![][026]<br>[Raichu]<br>Nv. 58   | ![][026]<br>[Raichu]<br>Nv. 58    | &nbsp;                             | &nbsp;                             | &nbsp;
-Niña Pokémon Danielle :material-alpha-c-circle-outline:       | ![][026]<br>[Raichu]<br>Nv. 69    | ![][026]<br>[Raichu]<br>Nv. 69   | ![][026]<br>[Raichu]<br>Nv. 69    | &nbsp;                             | &nbsp;                             | &nbsp;
-Criapokémon Jennifer :material-numeric-5-circle-outline: | ![][183]<br>[Marill]<br>Nv. 37    | ![][176]<br>[Togetic]<br>Nv. 37  | ![][035]<br>[Clefairy]<br>Nv. 37  | ![][039]<br>[Jigglypuff]<br>Nv. 37 | ![][124]<br>[Jynx]<br>Nv. 37       | ![][315]<br>[Roselia]<br>Nv. 37
-Criapokémon Jennifer :material-numeric-8-circle-outline: | ![][184]<br>[Azumarill]<br>Nv. 57 | ![][468]<br>[Togekiss]<br>Nv. 57 | ![][036]<br>[Clefable]<br>Nv. 57  | ![][040]<br>[Wigglytuff]<br>Nv. 57 | ![][124]<br>[Jynx]<br>Nv. 57       | ![][407]<br>[Roserade]<br>Nv. 57
-Criapokémon Jennifer :material-alpha-c-circle-outline:   | ![][184]<br>[Azumarill]<br>Nv. 68 | ![][468]<br>[Togekiss]<br>Nv. 68 | ![][036]<br>[Clefable]<br>Nv. 68  | ![][040]<br>[Wigglytuff]<br>Nv. 68 | ![][124]<br>[Jynx]<br>Nv. 68       | ![][407]<br>[Roserade]<br>Nv. 68
+PKMN Breeder Albert :material-numeric-5-circle-outline:   | ![][237]<br>[Hitmontop]<br>Lv. 37 | ![][358]<br>[Chimecho]<br>Lv. 37 | ![][185]<br>[Sudowoodo]<br>Lv. 37 | ![][126]<br>[Magmar]<br>Lv. 37     | ![][125]<br>[Electabuzz]<br>Lv. 37 | ![][122]<br>[Mr. Mime]<br>Lv. 37
+PKMN Breeder Albert :material-numeric-8-circle-outline:   | ![][237]<br>[Hitmontop]<br>Lv. 57 | ![][358]<br>[Chimecho]<br>Lv. 57 | ![][185]<br>[Sudowoodo]<br>Lv. 57 | ![][126]<br>[Magmar]<br>Lv. 57     | ![][125]<br>[Electabuzz]<br>Lv. 57 | ![][122]<br>[Mr. Mime]<br>Lv. 57
+PKMN Breeder Albert :material-alpha-c-circle-outline:     | ![][237]<br>[Hitmontop]<br>Lv. 68 | ![][358]<br>[Chimecho]<br>Lv. 68 | ![][185]<br>[Sudowoodo]<br>Lv. 68 | ![][126]<br>[Magmar]<br>Lv. 68     | ![][125]<br>[Electabuzz]<br>Lv. 68 | ![][122]<br>[Mr. Mime]<br>Lv. 68
+Poké Kid Danielle :material-numeric-5-circle-outline:     | ![][025]<br>[Pikachu]<br>Lv. 37   | ![][025]<br>[Pikachu]<br>Lv. 37  | ![][026]<br>[Raichu]<br>Lv. 38    | &nbsp;                             | &nbsp;                             | &nbsp;
+Poké Kid Danielle :material-numeric-8-circle-outline:     | ![][025]<br>[Pikachu]<br>Lv. 57   | ![][026]<br>[Raichu]<br>Lv. 58   | ![][026]<br>[Raichu]<br>Lv. 58    | &nbsp;                             | &nbsp;                             | &nbsp;
+Poké Kid Danielle :material-alpha-c-circle-outline:       | ![][026]<br>[Raichu]<br>Lv. 69    | ![][026]<br>[Raichu]<br>Lv. 69   | ![][026]<br>[Raichu]<br>Lv. 69    | &nbsp;                             | &nbsp;                             | &nbsp;
+PKMN Breeder Jennifer :material-numeric-5-circle-outline: | ![][183]<br>[Marill]<br>Lv. 37    | ![][176]<br>[Togetic]<br>Lv. 37  | ![][035]<br>[Clefairy]<br>Lv. 37  | ![][039]<br>[Jigglypuff]<br>Lv. 37 | ![][124]<br>[Jynx]<br>Lv. 37       | ![][315]<br>[Roselia]<br>Lv. 37
+PKMN Breeder Jennifer :material-numeric-8-circle-outline: | ![][184]<br>[Azumarill]<br>Lv. 57 | ![][468]<br>[Togekiss]<br>Lv. 57 | ![][036]<br>[Clefable]<br>Lv. 57  | ![][040]<br>[Wigglytuff]<br>Lv. 57 | ![][124]<br>[Jynx]<br>Lv. 57       | ![][407]<br>[Roserade]<br>Lv. 57
+PKMN Breeder Jennifer :material-alpha-c-circle-outline:   | ![][184]<br>[Azumarill]<br>Lv. 68 | ![][468]<br>[Togekiss]<br>Lv. 68 | ![][036]<br>[Clefable]<br>Lv. 68  | ![][040]<br>[Wigglytuff]<br>Lv. 68 | ![][124]<br>[Jynx]<br>Lv. 68       | ![][407]<br>[Roserade]<br>Lv. 68
 
 [Fearow]: ../../pokemons/022/
 [Pikachu]: ../../pokemons/025/

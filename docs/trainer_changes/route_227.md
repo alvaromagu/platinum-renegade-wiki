@@ -1,48 +1,48 @@
-# Ruta 227 {: #route-227 }
+# Route 227
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_227/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_227/).
 
 
-Entrenador                                 | 1                                | 2                                  | 3                                 | 4                                | 5                                 | 6
+Trainer                                 | 1                                | 2                                  | 3                                 | 4                                | 5                                 | 6
 ---                                     | ---                              | ---                                | ---                               | ---                              | ---                               | ---
-:repeat: [Entrenador guay Saul](#rematches) | ![][128]<br>[Tauros]<br>Nv. 78   | &nbsp;                             | &nbsp;                            | &nbsp;                           | &nbsp;                            | &nbsp;
-Pokémon Ranger Felicia                     | ![][189]<br>[Jumpluff]<br>Nv. 76 | ![][428]<br>[Lopunny]<br>Nv. 76    | &nbsp;                            | &nbsp;                           | &nbsp;                            | &nbsp;
-Karateka Griffin                      | ![][286]<br>[Breloom]<br>Nv. 75  | ![][308]<br>[Medicham]<br>Nv. 75   | ![][448]<br>[Lucario]<br>Nv. 75   | &nbsp;                           | &nbsp;                            | &nbsp;
-Entrenador guay Mikayla                     | ![][336]<br>[Seviper]<br>Nv. 76  | ![][053]<br>[Persian]<br>Nv. 76    | ![][359]<br>[Absol]<br>Nv. 76     | &nbsp;                           | &nbsp;                            | &nbsp;
-[Entrenador guay Slythe]<br>![][ace_f_2]    | ![][094]<br>[Gengar]<br>Nv. 76   | ![][073]<br>[Tentacruel]<br>Nv. 76 | ![][031]<br>[Nidoqueen]<br>Nv. 76 | ![][169]<br>[Crobat]<br>Nv. 76   | ![][454]<br>[Toxicroak]<br>Nv. 76 | ![][045]<br>[Vileplume]<br>Nv. 77
-[Entrenador Pokémon Bulgur]<br>![][buck]        | ![][324]<br>[Torkoal]<br>Nv. 77  | ![][213]<br>[Shuckle]<br>Nv. 77    | ![][197]<br>[Umbreon]<br>Nv. 77   | ![][477]<br>[Dusknoir]<br>Nv. 77 | ![][091]<br>[Cloyster]<br>Nv. 77  | ![][344]<br>[Claydol]<br>Nv. 78
+:repeat: [Ace Trainer Saul](#rematches) | ![][128]<br>[Tauros]<br>Lv. 78   | &nbsp;                             | &nbsp;                            | &nbsp;                           | &nbsp;                            | &nbsp;
+PKMN Ranger Felicia                     | ![][189]<br>[Jumpluff]<br>Lv. 76 | ![][428]<br>[Lopunny]<br>Lv. 76    | &nbsp;                            | &nbsp;                           | &nbsp;                            | &nbsp;
+Black Belt Griffin                      | ![][286]<br>[Breloom]<br>Lv. 75  | ![][308]<br>[Medicham]<br>Lv. 75   | ![][448]<br>[Lucario]<br>Lv. 75   | &nbsp;                           | &nbsp;                            | &nbsp;
+Ace Trainer Mikayla                     | ![][336]<br>[Seviper]<br>Lv. 76  | ![][053]<br>[Persian]<br>Lv. 76    | ![][359]<br>[Absol]<br>Lv. 76     | &nbsp;                           | &nbsp;                            | &nbsp;
+[Ace Trainer Slythe]<br>![][ace_f_2]    | ![][094]<br>[Gengar]<br>Lv. 76   | ![][073]<br>[Tentacruel]<br>Lv. 76 | ![][031]<br>[Nidoqueen]<br>Lv. 76 | ![][169]<br>[Crobat]<br>Lv. 76   | ![][454]<br>[Toxicroak]<br>Lv. 76 | ![][045]<br>[Vileplume]<br>Lv. 77
+[PKMN Trainer Buck]<br>![][buck]        | ![][324]<br>[Torkoal]<br>Lv. 77  | ![][213]<br>[Shuckle]<br>Lv. 77    | ![][197]<br>[Umbreon]<br>Lv. 77   | ![][477]<br>[Dusknoir]<br>Lv. 77 | ![][091]<br>[Cloyster]<br>Lv. 77  | ![][344]<br>[Claydol]<br>Lv. 78
 
-## Entrenador guay Slythe {: #ace-trainer-slythe }
+## Ace Trainer Slythe
 
-!!! note "Nota"
-    Hay que vencer a este entrenador para avanzar en Montaña Dura
+!!! note
+    This trainer needs to be beaten to advance into Stark Mountain
 
-![][ace_f_2]                       | Objeto                              | Naturaleza | Habilidad      | Movimientos
+![][ace_f_2]                       | Item                              | Nature | Ability      | Moves
 ---                                | ---                               | ---    | ---          | ---
-![][094]<br>[Gengar]<br>Nv. 76     | ![][wide-lens]<br>Lupa       | ?      | Levitación     | <ul><li>Bomba Lodo</li><li>Bola Sombra</li><li>Onda Certera</li><li>Trueno</li></ul>
-![][073]<br>[Tentacruel]<br>Nv. 76 | ![][black-sludge]<br>Lodo Negro | ?      | Cuerpo Puro   | <ul><li>Bomba Lodo</li><li>Agua Lodosa</li><li>Rayo Hielo</li><li>Púas Tóxicas</li></ul>
-![][031]<br>[Nidoqueen]<br>Nv. 76  | ![][life-orb]<br>Vidasfera         | ?      | Punto Tóxico | <ul><li>Puya Nociva</li><li>Terremoto</li><li>Llamarada</li><li>Roca Afilada</li></ul>
-![][169]<br>[Crobat]<br>Nv. 76     | ![][shell-bell]<br>Cascabel Concha     | ?      | Fuerza Mental  | <ul><li>Veneno X</li><li>Pájaro Osado</li><li>Hipnosis</li><li>Chupavidas</li></ul>
-![][454]<br>[Toxicroak]<br>Nv. 76  | ![][expert-belt]<br>Cinta Experto   | ?      | Piel Seca     | <ul><li>Lanzamugre</li><li>Puño Drenaje</li><li>Golpe Bajo</li><li>Sorpresa</li></ul>
-![][045]<br>[Vileplume]<br>Nv. 77  | ![][sitrus-berry]<br>Baya Zidra | ?      | Clorofila  | <ul><li>Bomba Lodo</li><li>Danza Pétalo</li><li>Fuerza Lunar</li><li>Somnífero</li></ul>
+![][094]<br>[Gengar]<br>Lv. 76     | ![][wide-lens]<br>Wide Lens       | ?      | Levitate     | <ul><li>Sludge Bomb</li><li> Shadow Ball</li><li>Focus Blast</li><li> Thunder</li></ul>
+![][073]<br>[Tentacruel]<br>Lv. 76 | ![][black-sludge]<br>Black Sludge | ?      | Clear Body   | <ul><li>Sludge Bomb</li><li> Muddy Water</li><li>Ice Beam</li><li>Toxic Spikes</li></ul>
+![][031]<br>[Nidoqueen]<br>Lv. 76  | ![][life-orb]<br>Life Orb         | ?      | Poison Point | <ul><li>Poison Jab</li><li>  Earthquake</li><li> Fire Blast</li><li>Stone Edge</li></ul>
+![][169]<br>[Crobat]<br>Lv. 76     | ![][shell-bell]<br>Shell Bell     | ?      | Inner Focus  | <ul><li>Cross Poison</li><li>Brave Bird</li><li> Hypnosis</li><li>Leech Life</li></ul>
+![][454]<br>[Toxicroak]<br>Lv. 76  | ![][expert-belt]<br>Expert Belt   | ?      | Dry Skin     | <ul><li>Gunk Shot</li><li>   Drain Punch</li><li>Sucker Punch</li><li>Fake Out</li></ul>
+![][045]<br>[Vileplume]<br>Lv. 77  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Chlorophyll  | <ul><li>Sludge Bomb</li><li> Petal Dance</li><li>Moonblast</li><li>Sleep Powder</li></ul>
 
-## Entrenador Pokémon Bulgur {: #pkmn-trainer-buck }
+## PKMN Trainer Buck
 
-![][buck]                        | Objeto                              | Naturaleza | Habilidad        | Movimientos
+![][buck]                        | Item                              | Nature | Ability        | Moves
 ---                              | ---                               | ---    | ---            | ---
-![][324]<br>[Torkoal]<br>Nv. 77  | ![][shuca-berry]<br>Baya Acardo   | ?      | Sequía        | <ul><li>Llamarada</li><li>Tierra Viva</li><li>Rayo Solar</li><li>Trampa Rocas</li></ul>
-![][213]<br>[Shuckle]<br>Nv. 77  | ![][lum-berry]<br>Baya Ziuela       | ?      | Robustez         | <ul><li>Tóxico</li><li>Otra Vez</li><li>Descanso</li><li>Protección</li></ul>
-![][197]<br>[Umbreon]<br>Nv. 77  | ![][chople-berry]<br>Baya Pomaro | ?      | Sincronía    | <ul><li>Vendetta</li><li>Rayo Confuso</li><li>Tóxico</li><li>Luz Lunar</li></ul>
-![][477]<br>[Dusknoir]<br>Nv. 77 | ![][sitrus-berry]<br>Baya Zidra | ?      | Puño Férreo [^1] | <ul><li>Puño Sombra</li><li>Rayo Confuso</li><li>Protección</li><li>Puño Drenaje</li></ul>
-![][091]<br>[Cloyster]<br>Nv. 77 | ![][expert-belt]<br>Cinta Experto   | ?      | Encadenado     | <ul><li>Carámbano</li><li>Hidrobomba</li><li>Púas</li><li>Púas Tóxicas</li></ul>
-![][344]<br>[Claydol]<br>Nv. 78  | ![][leftovers]<br>Restos       | ?      | Levitación       | <ul><li>Tierra Viva</li><li>Psíquico</li><li>Rayo Hielo</li><li>Paz Mental</li></ul>
+![][324]<br>[Torkoal]<br>Lv. 77  | ![][shuca-berry]<br>Shuca Berry   | ?      | Drought        | <ul><li>Fire Blast</li><li>Earth Power</li><li>Solar Beam</li><li>Stealth Rock</li></ul>
+![][213]<br>[Shuckle]<br>Lv. 77  | ![][lum-berry]<br>Lum Berry       | ?      | Sturdy         | <ul><li>Toxic</li><li>Encore</li><li>Rest</li><li>Protect</li></ul>
+![][197]<br>[Umbreon]<br>Lv. 77  | ![][chople-berry]<br>Chople Berry | ?      | Synchronize    | <ul><li>Payback</li><li>Confuse Ray</li><li>Toxic</li><li>Moonlight</li></ul>
+![][477]<br>[Dusknoir]<br>Lv. 77 | ![][sitrus-berry]<br>Sitrus Berry | ?      | Iron Fist [^1] | <ul><li>Shadow Punch</li><li>Confuse Ray</li><li>Protect</li><li>Drain Punch</li></ul>
+![][091]<br>[Cloyster]<br>Lv. 77 | ![][expert-belt]<br>Expert Belt   | ?      | Skill Link     | <ul><li>Icicle Spear</li><li>Hydro Pump</li><li>Spikes</li><li>Toxic Spikes</li></ul>
+![][344]<br>[Claydol]<br>Lv. 78  | ![][leftovers]<br>Leftovers       | ?      | Levitate       | <ul><li>Earth Power</li><li>Psychic</li><li>Ice Beam</li><li>Calm Mind</li></ul>
 
-## Revanchas {: #rematches }
+## Rematches
 
-Entrenador                                            | 1
+Trainer                                            | 1
 ---                                                | ---
-Entrenador guay Saul :material-alpha-s-circle-outline: | ![][128]<br>[Tauros]<br>Nv. 80
+Ace Trainer Saul :material-alpha-s-circle-outline: | ![][128]<br>[Tauros]<br>Lv. 80
 
 --8<-- "includes/abilities.md"
 
@@ -50,9 +50,9 @@ Entrenador guay Saul :material-alpha-s-circle-outline: | ![][128]<br>[Tauros]<br
 
 --8<-- "includes/natures.md"
 
-[^1]: Solo en la versión Complete
-[Entrenador guay Slythe]: #ace-trainer-slythe
-[Entrenador Pokémon Bulgur]: #pkmn-trainer-buck
+[^1]: Only in Complete version
+[Ace Trainer Slythe]: #ace-trainer-slythe
+[PKMN Trainer Buck]: #pkmn-trainer-buck
 [Nidoqueen]: ../../pokemons/031/
 [Vileplume]: ../../pokemons/045/
 [Persian]: ../../pokemons/053/

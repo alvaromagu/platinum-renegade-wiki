@@ -1,57 +1,57 @@
-# Ciudad Canal {: #canalave-city }
+# Canalave City
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/canalave_city/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/canalave_city/).
 
 
-=== "Planta"
-    Entrenador                            | 1                                 | 2                                 | 3                               | 4                                 | 5                               | 6
+=== "Grass"
+    Trainer                            | 1                                 | 2                                 | 3                               | 4                                 | 5                               | 6
     ---                                | ---                               | ---                               | ---                             | ---                               | ---                             | ---
-    [Entrenador Pokémon Israel]<br>![][barry] | ![][398]<br>[Staraptor]<br>Nv. 48 | ![][214]<br>[Heracross]<br>Nv. 48 | ![][143]<br>[Snorlax]<br>Nv. 48 | ![][184]<br>[Azumarill]<br>Nv. 48 | ![][286]<br>[Breloom]<br>Nv. 48 | ![][392]<br>[Infernape]<br>Nv. 49
+    [PKMN Trainer Barry]<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 48 | ![][214]<br>[Heracross]<br>Lv. 48 | ![][143]<br>[Snorlax]<br>Lv. 48 | ![][184]<br>[Azumarill]<br>Lv. 48 | ![][286]<br>[Breloom]<br>Lv. 48 | ![][392]<br>[Infernape]<br>Lv. 49
 
-=== "Fuego"
-    Entrenador                            | 1                                 | 2                                 | 3                               | 4                               | 5                                | 6
+=== "Fire"
+    Trainer                            | 1                                 | 2                                 | 3                               | 4                               | 5                                | 6
     ---                                | ---                               | ---                               | ---                             | ---                             | ---                              | ---
-    [Entrenador Pokémon Israel]<br>![][barry] | ![][398]<br>[Staraptor]<br>Nv. 48 | ![][214]<br>[Heracross]<br>Nv. 48 | ![][143]<br>[Snorlax]<br>Nv. 48 | ![][286]<br>[Breloom]<br>Nv. 48 | ![][059]<br>[Arcanine]<br>Nv. 48 | ![][395]<br>[Empoleon]<br>Nv. 49
+    [PKMN Trainer Barry]<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 48 | ![][214]<br>[Heracross]<br>Lv. 48 | ![][143]<br>[Snorlax]<br>Lv. 48 | ![][286]<br>[Breloom]<br>Lv. 48 | ![][059]<br>[Arcanine]<br>Lv. 48 | ![][395]<br>[Empoleon]<br>Lv. 49
 
-=== "Agua"
-    Entrenador                            | 1                                 | 2                                 | 3                               | 4                                 | 5                                | 6
+=== "Water"
+    Trainer                            | 1                                 | 2                                 | 3                               | 4                                 | 5                                | 6
     ---                                | ---                               | ---                               | ---                             | ---                               | ---                              | ---
-    [Entrenador Pokémon Israel]<br>![][barry] | ![][398]<br>[Staraptor]<br>Nv. 48 | ![][214]<br>[Heracross]<br>Nv. 48 | ![][143]<br>[Snorlax]<br>Nv. 48 | ![][184]<br>[Azumarill]<br>Nv. 48 | ![][059]<br>[Arcanine]<br>Nv. 48 | ![][389]<br>[Torterra]<br>Nv. 49
+    [PKMN Trainer Barry]<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 48 | ![][214]<br>[Heracross]<br>Lv. 48 | ![][143]<br>[Snorlax]<br>Lv. 48 | ![][184]<br>[Azumarill]<br>Lv. 48 | ![][059]<br>[Arcanine]<br>Lv. 48 | ![][389]<br>[Torterra]<br>Lv. 49
 
 
 
-## Entrenador Pokémon Israel {: #pkmn-trainer-barry }
+## PKMN Trainer Barry
 
-=== "Planta"
-    ![][barry]                        | Objeto                              | Naturaleza | Habilidad    | Movimientos
+=== "Grass"
+    ![][barry]                        | Item                              | Nature | Ability    | Moves
     ---                               | ---                               | ---    | ---        | ---
-    ![][398]<br>[Staraptor]<br>Nv. 48 | ![][choice-band]<br>Cinta Elección   | ?      | Audaz   | <ul><li>Doble Filo</li><li>Pájaro Osado</li><li>A Bocajarro</li><li>Ida y Vuelta</li></ul>
-    ![][214]<br>[Heracross]<br>Nv. 48 | ![][muscle-band]<br>Cinta Fuerte   | ?      | Agallas       | <ul><li>Megacuerno</li><li>A Bocajarro</li><li>Avalancha</li><li>Tajo Umbrío</li></ul>
-    ![][143]<br>[Snorlax]<br>Nv. 48   | ![][leftovers]<br>Restos       | ?      | Sebo  | <ul><li>Maldición</li><li>Golpe Cuerpo</li><li>Triturar</li><li>Relajo</li></ul>
-    ![][184]<br>[Azumarill]<br>Nv. 48 | ![][life-orb]<br>Vidasfera         | ?      | Potencia | <ul><li>Acua Cola</li><li>Carantoña</li><li>Puño Hielo</li><li>Acua Jet</li></ul>
-    ![][286]<br>[Breloom]<br>Nv. 48   | ![][focus-sash]<br>Banda Aguante     | ?      | Experto | <ul><li>Semilladora</li><li>Palmeo</li><li>Espora</li><li>Roca Afilada</li></ul>
-    ![][392]<br>[Infernape]<br>Nv. 49 | ![][sitrus-berry]<br>Baya Zidra | ?      | Puño Férreo  | <ul><li>Llamarada</li><li>A Bocajarro</li><li>Sorpresa</li><li>Puño Trueno</li></ul>
+    ![][398]<br>[Staraptor]<br>Lv. 48 | ![][choice-band]<br>Choice Band   | ?      | Reckless   | <ul><li>Double-Edge</li><li>Brave Bird</li><li>Close Combat</li><li>U-turn</li></ul>
+    ![][214]<br>[Heracross]<br>Lv. 48 | ![][muscle-band]<br>Muscle Band   | ?      | Guts       | <ul><li>Megahorn</li><li>Close Combat</li><li>Rock Slide</li><li>Night Slash</li></ul>
+    ![][143]<br>[Snorlax]<br>Lv. 48   | ![][leftovers]<br>Leftovers       | ?      | Thick Fat  | <ul><li>Curse</li><li>Body Slam</li><li>Crunch</li><li>Slack Off</li></ul>
+    ![][184]<br>[Azumarill]<br>Lv. 48 | ![][life-orb]<br>Life Orb         | ?      | Huge Power | <ul><li>Aqua Tail</li><li>Play Rough</li><li>Ice Punch</li><li>Aqua Jet</li></ul>
+    ![][286]<br>[Breloom]<br>Lv. 48   | ![][focus-sash]<br>Focus Sash     | ?      | Technician | <ul><li>Bullet Seed</li><li>Force Palm</li><li>Spore</li><li>Stone Edge</li></ul>
+    ![][392]<br>[Infernape]<br>Lv. 49 | ![][sitrus-berry]<br>Sitrus Berry | ?      | Iron Fist  | <ul><li>Fire Blast</li><li>Close Combat</li><li>Fake Out</li><li>Thunder Punch</li></ul>
 
-=== "Fuego"
-    ![][barry]                        | Objeto                              | Naturaleza | Habilidad    | Movimientos
+=== "Fire"
+    ![][barry]                        | Item                              | Nature | Ability    | Moves
     ---                               | ---                               | ---    | ---        | ---
-    ![][398]<br>[Staraptor]<br>Nv. 48 | ![][choice-band]<br>Cinta Elección   | ?      | Audaz   | <ul><li>Doble Filo</li><li>Pájaro Osado</li><li>A Bocajarro</li><li>Ida y Vuelta</li></ul>
-    ![][214]<br>[Heracross]<br>Nv. 48 | ![][muscle-band]<br>Cinta Fuerte   | ?      | Agallas       | <ul><li>Megacuerno</li><li>A Bocajarro</li><li>Avalancha</li><li>Tajo Umbrío</li></ul>
-    ![][143]<br>[Snorlax]<br>Nv. 48   | ![][leftovers]<br>Restos       | ?      | Sebo  | <ul><li>Maldición</li><li>Golpe Cuerpo</li><li>Triturar</li><li>Relajo</li></ul>
-    ![][286]<br>[Breloom]<br>Nv. 48   | ![][focus-sash]<br>Banda Aguante     | ?      | Experto | <ul><li>Semilladora</li><li>Palmeo</li><li>Espora</li><li>Roca Afilada</li></ul>
-    ![][059]<br>[Arcanine]<br>Nv. 48  | ![][expert-belt]<br>Cinta Experto   | ?      | Intimidación | <ul><li>Envite Ígneo</li><li>Velocidad Extrema</li><li>Triturar</li><li>A Bocajarro</li></ul>
-    ![][395]<br>[Empoleon]<br>Nv. 49  | ![][sitrus-berry]<br>Baya Zidra | ?      | Torrente    | <ul><li>Surf</li><li>Cañón Resplandor</li><li>Hierba Lazo</li><li>Agilidad</li></ul>
+    ![][398]<br>[Staraptor]<br>Lv. 48 | ![][choice-band]<br>Choice Band   | ?      | Reckless   | <ul><li>Double-Edge</li><li>Brave Bird</li><li>Close Combat</li><li>U-turn</li></ul>
+    ![][214]<br>[Heracross]<br>Lv. 48 | ![][muscle-band]<br>Muscle Band   | ?      | Guts       | <ul><li>Megahorn</li><li>Close Combat</li><li>Rock Slide</li><li>Night Slash</li></ul>
+    ![][143]<br>[Snorlax]<br>Lv. 48   | ![][leftovers]<br>Leftovers       | ?      | Thick Fat  | <ul><li>Curse</li><li>Body Slam</li><li>Crunch</li><li>Slack Off</li></ul>
+    ![][286]<br>[Breloom]<br>Lv. 48   | ![][focus-sash]<br>Focus Sash     | ?      | Technician | <ul><li>Bullet Seed</li><li>Force Palm</li><li>Spore</li><li>Stone Edge</li></ul>
+    ![][059]<br>[Arcanine]<br>Lv. 48  | ![][expert-belt]<br>Expert Belt   | ?      | Intimidate | <ul><li>Flare Blitz</li><li>Extreme Speed</li><li>Crunch</li><li>Close Combat</li></ul>
+    ![][395]<br>[Empoleon]<br>Lv. 49  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Torrent    | <ul><li>Surf</li><li>Flash Cannon</li><li>Grass Knot</li><li>Agility</li></ul>
 
-=== "Agua"
-    ![][barry]                        | Objeto                              | Naturaleza | Habilidad    | Movimientos
+=== "Water"
+    ![][barry]                        | Item                              | Nature | Ability    | Moves
     ---                               | ---                               | ---    | ---        | ---
-    ![][398]<br>[Staraptor]<br>Nv. 48 | ![][choice-band]<br>Cinta Elección   | ?      | Audaz   | <ul><li>Doble Filo</li><li>Pájaro Osado</li><li>A Bocajarro</li><li>Ida y Vuelta</li></ul>
-    ![][214]<br>[Heracross]<br>Nv. 48 | ![][muscle-band]<br>Cinta Fuerte   | ?      | Agallas       | <ul><li>Megacuerno</li><li>A Bocajarro</li><li>Avalancha</li><li>Tajo Umbrío</li></ul>
-    ![][143]<br>[Snorlax]<br>Nv. 48   | ![][leftovers]<br>Restos       | ?      | Sebo  | <ul><li>Maldición</li><li>Golpe Cuerpo</li><li>Triturar</li><li>Relajo</li></ul>
-    ![][184]<br>[Azumarill]<br>Nv. 48 | ![][life-orb]<br>Vidasfera         | ?      | Potencia | <ul><li>Acua Cola</li><li>Carantoña</li><li>Puño Hielo</li><li>Acua Jet</li></ul>
-    ![][059]<br>[Arcanine]<br>Nv. 48  | ![][expert-belt]<br>Cinta Experto   | ?      | Intimidación | <ul><li>Envite Ígneo</li><li>Velocidad Extrema</li><li>Triturar</li><li>A Bocajarro</li></ul>
-    ![][389]<br>[Torterra]<br>Nv. 49  | ![][sitrus-berry]<br>Baya Zidra | ?      | Espesura   | <ul><li>Mazazo</li><li>Terremoto</li><li>Triturar</li><li>Cabeza de Hierro</li></ul>
+    ![][398]<br>[Staraptor]<br>Lv. 48 | ![][choice-band]<br>Choice Band   | ?      | Reckless   | <ul><li>Double-Edge</li><li>Brave Bird</li><li>Close Combat</li><li>U-turn</li></ul>
+    ![][214]<br>[Heracross]<br>Lv. 48 | ![][muscle-band]<br>Muscle Band   | ?      | Guts       | <ul><li>Megahorn</li><li>Close Combat</li><li>Rock Slide</li><li>Night Slash</li></ul>
+    ![][143]<br>[Snorlax]<br>Lv. 48   | ![][leftovers]<br>Leftovers       | ?      | Thick Fat  | <ul><li>Curse</li><li>Body Slam</li><li>Crunch</li><li>Slack Off</li></ul>
+    ![][184]<br>[Azumarill]<br>Lv. 48 | ![][life-orb]<br>Life Orb         | ?      | Huge Power | <ul><li>Aqua Tail</li><li>Play Rough</li><li>Ice Punch</li><li>Aqua Jet</li></ul>
+    ![][059]<br>[Arcanine]<br>Lv. 48  | ![][expert-belt]<br>Expert Belt   | ?      | Intimidate | <ul><li>Flare Blitz</li><li>Extreme Speed</li><li>Crunch</li><li>Close Combat</li></ul>
+    ![][389]<br>[Torterra]<br>Lv. 49  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Overgrow   | <ul><li>Wood Hammer</li><li>Earthquake</li><li>Crunch</li><li>Iron Head</li></ul>
 
 
 --8<-- "includes/abilities.md"
@@ -60,7 +60,7 @@
 
 --8<-- "includes/natures.md"
 
-[Entrenador Pokémon Israel]: #pkmn-trainer-barry
+[PKMN Trainer Barry]: #pkmn-trainer-barry
 [Arcanine]: ../../pokemons/059/
 [Snorlax]: ../../pokemons/143/
 [Azumarill]: ../../pokemons/184/

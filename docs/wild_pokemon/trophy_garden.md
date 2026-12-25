@@ -1,14 +1,14 @@
-# Jardín Trofeo {: #trophy-garden }
+# Trophy Garden
 
-Zona                                         | Pokémon                       | &nbsp;                       | &nbsp;                      | &nbsp;                         | &nbsp;                      | &nbsp;
+Area                                         | Pokémon                       | &nbsp;                       | &nbsp;                      | &nbsp;                         | &nbsp;                      | &nbsp;
 ---                                          | ---                           | ---                          | ---                         | ---                            | ---                         | ---
-🌅<br>Mañana<br>Nv. 24 - 26                  | ![][172]<br>[Pichu]<br>20%    | ![][025]<br>[Pikachu]<br>20% | ![][173]<br>[Cleffa]<br>10% | ![][174]<br>[Igglybuff]<br>10% | ![][175]<br>[Togepi]<br>10% | ![][137]<br>[Porygon]<br>10%
+🌅<br>Morning<br>Lv. 24 - 26                  | ![][172]<br>[Pichu]<br>20%    | ![][025]<br>[Pikachu]<br>20% | ![][173]<br>[Cleffa]<br>10% | ![][174]<br>[Igglybuff]<br>10% | ![][175]<br>[Togepi]<br>10% | ![][137]<br>[Porygon]<br>10%
 &nbsp;                                       | ![][440]<br>[Happiny]<br>10%  | ![][133]<br>[Eevee]<br>10%   | &nbsp;                      | &nbsp;                         | &nbsp;                      | &nbsp;
-🌞<br>Día<br>Nv. 24 - 26                      | ![][172]<br>[Pichu]<br>20%    | ![][025]<br>[Pikachu]<br>20% | ![][173]<br>[Cleffa]<br>10% | ![][174]<br>[Igglybuff]<br>10% | ![][175]<br>[Togepi]<br>10% | ![][137]<br>[Porygon]<br>10%
+🌞<br>Day<br>Lv. 24 - 26                      | ![][172]<br>[Pichu]<br>20%    | ![][025]<br>[Pikachu]<br>20% | ![][173]<br>[Cleffa]<br>10% | ![][174]<br>[Igglybuff]<br>10% | ![][175]<br>[Togepi]<br>10% | ![][137]<br>[Porygon]<br>10%
 &nbsp;                                       | ![][440]<br>[Happiny]<br>10%  | ![][133]<br>[Eevee]<br>10%   | &nbsp;                      | &nbsp;                         | &nbsp;                      | &nbsp;
-🌙<br>Noche<br>Nv. 24 - 26                    | ![][172]<br>[Pichu]<br>20%    | ![][025]<br>[Pikachu]<br>20% | ![][173]<br>[Cleffa]<br>10% | ![][174]<br>[Igglybuff]<br>10% | ![][175]<br>[Togepi]<br>10% | ![][137]<br>[Porygon]<br>10%
+🌙<br>Night<br>Lv. 24 - 26                    | ![][172]<br>[Pichu]<br>20%    | ![][025]<br>[Pikachu]<br>20% | ![][173]<br>[Cleffa]<br>10% | ![][174]<br>[Igglybuff]<br>10% | ![][175]<br>[Togepi]<br>10% | ![][137]<br>[Porygon]<br>10%
 &nbsp;                                       | ![][440]<br>[Happiny]<br>10%  | ![][133]<br>[Eevee]<br>10%   | &nbsp;                      | &nbsp;                         | &nbsp;                      | &nbsp;
-![][poke-radar]<br>Pokéradar<br>Nv. 24 - 26 | ![][351]<br>[Castform]<br>22% | &nbsp;                       | &nbsp;                      | &nbsp;                         | &nbsp;                      | &nbsp;
+![][poke-radar]<br>Poké Radar<br>Lv. 24 - 26 | ![][351]<br>[Castform]<br>22% | &nbsp;                       | &nbsp;                      | &nbsp;                         | &nbsp;                      | &nbsp;
 
 [Pikachu]: ../../pokemons/025/
 [Eevee]: ../../pokemons/133/

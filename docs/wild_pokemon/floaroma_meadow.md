@@ -1,12 +1,12 @@
-# Prado Aromaflor {: #floaroma-meadow }
+# Floaroma Meadow
 
-!!! note "Nota"
-    En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/floaroma_meadow/).
+!!! note
+    There are trainer on this route. You can find out more [here](../../trainer_changes/floaroma_meadow/).
 
 
-Zona                               | Pokémon                      | &nbsp;                         | &nbsp;                         | &nbsp;                      | &nbsp;
+Area                               | Pokémon                      | &nbsp;                         | &nbsp;                         | &nbsp;                      | &nbsp;
 ---                                | ---                          | ---                            | ---                            | ---                         | ---
-![][honey]<br>Árbol de miel<br>Nv. 12 | ![][420]<br>[Cherubi]<br>30% | ![][285]<br>[Shroomish]<br>20% | ![][102]<br>[Exeggcute]<br>20% | ![][273]<br>[Seedot]<br>20% | ![][114]<br>[Tangela]<br>10%
+![][honey]<br>Honey Tree<br>Lv. 12 | ![][420]<br>[Cherubi]<br>30% | ![][285]<br>[Shroomish]<br>20% | ![][102]<br>[Exeggcute]<br>20% | ![][273]<br>[Seedot]<br>20% | ![][114]<br>[Tangela]<br>10%
 
 [Exeggcute]: ../../pokemons/102/
 [Tangela]: ../../pokemons/114/

@@ -1,120 +1,120 @@
-# Ruta 224 {: #route-224 }
+# Route 224
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_224/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_224/).
 
 
-Entrenador                                    | 1                                  | 2                                 | 3                                  | 4
+Trainer                                    | 1                                  | 2                                 | 3                                  | 4
 ---                                        | ---                                | ---                               | ---                                | ---
-Entrenador guay Ruben                          | ![][275]<br>[Shiftry]<br>Nv. 67    | ![][130]<br>[Gyarados]<br>Nv. 67  | ![][186]<br>[Politoed]<br>Nv. 67   | ![][470]<br>[Leafeon]<br>Nv. 67
-Psíquico Brittney                           | ![][097]<br>[Hypno]<br>Nv. 66      | ![][065]<br>[Alakazam]<br>Nv. 66  | ![][308]<br>[Medicham]<br>Nv. 66   | ![][337]<br>[Lunatone]<br>Nv. 66
-Psíquico Maxwell                            | ![][429]<br>[Mismagius]<br>Nv. 66  | ![][094]<br>[Gengar]<br>Nv. 66    | ![][080]<br>[Slowbro]<br>Nv. 66    | ![][338]<br>[Solrock]<br>Nv. 66
-:repeat: [Veterano Armando](#rematches)     | ![][089]<br>[Muk]<br>Nv. 68        | ![][262]<br>[Mightyena]<br>Nv. 68 | ![][463]<br>[Lickilicky]<br>Nv. 68 | ![][279]<br>[Pelipper]<br>Nv. 68
-Karateka Carl                            | ![][297]<br>[Hariyama]<br>Nv. 66   | ![][106]<br>[Hitmonlee]<br>Nv. 66 | ![][107]<br>[Hitmonchan]<br>Nv. 66 | ![][237]<br>[Hitmontop]<br>Nv. 66
-Ruinamaníaco Larry                          | ![][142]<br>[Aerodactyl]<br>Nv. 66 | ![][348]<br>[Armaldo]<br>Nv. 66   | ![][346]<br>[Cradily]<br>Nv. 66    | ![][369]<br>[Relicanth]<br>Nv. 66
-Entrenador guay Jamie                          | ![][134]<br>[Vaporeon]<br>Nv. 67   | ![][376]<br>[Metagross]<br>Nv. 67 | ![][407]<br>[Roserade]<br>Nv. 67   | ![][051]<br>[Dugtrio]<br>Nv. 67
-:repeat: [Domadragón Hayden](#rematches) | ![][334]<br>[Altaria]<br>Nv. 67    | ![][373]<br>[Salamence]<br>Nv. 67 | ![][230]<br>[Kingdra]<br>Nv. 67    | ![][149]<br>[Dragonite]<br>Nv. 67
+Ace Trainer Ruben                          | ![][275]<br>[Shiftry]<br>Lv. 67    | ![][130]<br>[Gyarados]<br>Lv. 67  | ![][186]<br>[Politoed]<br>Lv. 67   | ![][470]<br>[Leafeon]<br>Lv. 67
+Psychic Brittney                           | ![][097]<br>[Hypno]<br>Lv. 66      | ![][065]<br>[Alakazam]<br>Lv. 66  | ![][308]<br>[Medicham]<br>Lv. 66   | ![][337]<br>[Lunatone]<br>Lv. 66
+Psychic Maxwell                            | ![][429]<br>[Mismagius]<br>Lv. 66  | ![][094]<br>[Gengar]<br>Lv. 66    | ![][080]<br>[Slowbro]<br>Lv. 66    | ![][338]<br>[Solrock]<br>Lv. 66
+:repeat: [Veteran Armando](#rematches)     | ![][089]<br>[Muk]<br>Lv. 68        | ![][262]<br>[Mightyena]<br>Lv. 68 | ![][463]<br>[Lickilicky]<br>Lv. 68 | ![][279]<br>[Pelipper]<br>Lv. 68
+Black Belt Carl                            | ![][297]<br>[Hariyama]<br>Lv. 66   | ![][106]<br>[Hitmonlee]<br>Lv. 66 | ![][107]<br>[Hitmonchan]<br>Lv. 66 | ![][237]<br>[Hitmontop]<br>Lv. 66
+Ruin Maniac Larry                          | ![][142]<br>[Aerodactyl]<br>Lv. 66 | ![][348]<br>[Armaldo]<br>Lv. 66   | ![][346]<br>[Cradily]<br>Lv. 66    | ![][369]<br>[Relicanth]<br>Lv. 66
+Ace Trainer Jamie                          | ![][134]<br>[Vaporeon]<br>Lv. 67   | ![][376]<br>[Metagross]<br>Lv. 67 | ![][407]<br>[Roserade]<br>Lv. 67   | ![][051]<br>[Dugtrio]<br>Lv. 67
+:repeat: [Dragon Tamer Hayden](#rematches) | ![][334]<br>[Altaria]<br>Lv. 67    | ![][373]<br>[Salamence]<br>Lv. 67 | ![][230]<br>[Kingdra]<br>Lv. 67    | ![][149]<br>[Dragonite]<br>Lv. 67
 
-=== "León"
-    === "Planta"
-        Entrenador                            | 1                                | 2                                 | 3                                | 4                                  | 5                               | 6
+=== "Lucas"
+    === "Grass"
+        Trainer                            | 1                                | 2                                 | 3                                | 4                                  | 5                               | 6
         ---                                | ---                              | ---                               | ---                              | ---                                | ---                             | ---
-        [Entrenador Pokémon León]<br>![][lucas] | ![][065]<br>[Alakazam]<br>Nv. 69 | ![][473]<br>[Mamoswine]<br>Nv. 69 | ![][210]<br>[Granbull]<br>Nv. 69 | ![][463]<br>[Lickilicky]<br>Nv. 69 | ![][136]<br>[Flareon]<br>Nv. 69 | ![][395]<br>[Empoleon]<br>Nv. 70
-    === "Fuego"
-        Entrenador                            | 1                                | 2                                 | 3                                | 4                                  | 5                                | 6
+        [PKMN Trainer Lucas]<br>![][lucas] | ![][065]<br>[Alakazam]<br>Lv. 69 | ![][473]<br>[Mamoswine]<br>Lv. 69 | ![][210]<br>[Granbull]<br>Lv. 69 | ![][463]<br>[Lickilicky]<br>Lv. 69 | ![][136]<br>[Flareon]<br>Lv. 69 | ![][395]<br>[Empoleon]<br>Lv. 70
+    === "Fire"
+        Trainer                            | 1                                | 2                                 | 3                                | 4                                  | 5                                | 6
         ---                                | ---                              | ---                               | ---                              | ---                                | ---                              | ---
-        [Entrenador Pokémon León]<br>![][lucas] | ![][065]<br>[Alakazam]<br>Nv. 69 | ![][473]<br>[Mamoswine]<br>Nv. 69 | ![][210]<br>[Granbull]<br>Nv. 69 | ![][463]<br>[Lickilicky]<br>Nv. 69 | ![][134]<br>[Vaporeon]<br>Nv. 69 | ![][389]<br>[Torterra]<br>Nv. 70
-    === "Agua"
-        Entrenador                            | 1                                | 2                                 | 3                                | 4                                  | 5                               | 6
+        [PKMN Trainer Lucas]<br>![][lucas] | ![][065]<br>[Alakazam]<br>Lv. 69 | ![][473]<br>[Mamoswine]<br>Lv. 69 | ![][210]<br>[Granbull]<br>Lv. 69 | ![][463]<br>[Lickilicky]<br>Lv. 69 | ![][134]<br>[Vaporeon]<br>Lv. 69 | ![][389]<br>[Torterra]<br>Lv. 70
+    === "Water"
+        Trainer                            | 1                                | 2                                 | 3                                | 4                                  | 5                               | 6
         ---                                | ---                              | ---                               | ---                              | ---                                | ---                             | ---
-        [Entrenador Pokémon León]<br>![][lucas] | ![][065]<br>[Alakazam]<br>Nv. 69 | ![][473]<br>[Mamoswine]<br>Nv. 69 | ![][210]<br>[Granbull]<br>Nv. 69 | ![][463]<br>[Lickilicky]<br>Nv. 69 | ![][135]<br>[Jolteon]<br>Nv. 69 | ![][392]<br>[Infernape]<br>Nv. 70
+        [PKMN Trainer Lucas]<br>![][lucas] | ![][065]<br>[Alakazam]<br>Lv. 69 | ![][473]<br>[Mamoswine]<br>Lv. 69 | ![][210]<br>[Granbull]<br>Lv. 69 | ![][463]<br>[Lickilicky]<br>Lv. 69 | ![][135]<br>[Jolteon]<br>Lv. 69 | ![][392]<br>[Infernape]<br>Lv. 70
 
-=== "Maya"
-    === "Planta"
-        Entrenador                          | 1                                | 2                                 | 3                                | 4                               | 5                               | 6
+=== "Dawn"
+    === "Grass"
+        Trainer                          | 1                                | 2                                 | 3                                | 4                               | 5                               | 6
         ---                              | ---                              | ---                               | ---                              | ---                             | ---                             | ---
-        [Entrenador Pokémon Maya]<br>![][dawn] | ![][065]<br>[Alakazam]<br>Nv. 69 | ![][473]<br>[Mamoswine]<br>Nv. 69 | ![][036]<br>[Clefable]<br>Nv. 69 | ![][428]<br>[Lopunny]<br>Nv. 69 | ![][136]<br>[Flareon]<br>Nv. 69 | ![][395]<br>[Empoleon]<br>Nv. 70
-    === "Fuego"
-        Entrenador                          | 1                                | 2                                 | 3                                | 4                               | 5                                | 6
+        [PKMN Trainer Dawn]<br>![][dawn] | ![][065]<br>[Alakazam]<br>Lv. 69 | ![][473]<br>[Mamoswine]<br>Lv. 69 | ![][036]<br>[Clefable]<br>Lv. 69 | ![][428]<br>[Lopunny]<br>Lv. 69 | ![][136]<br>[Flareon]<br>Lv. 69 | ![][395]<br>[Empoleon]<br>Lv. 70
+    === "Fire"
+        Trainer                          | 1                                | 2                                 | 3                                | 4                               | 5                                | 6
         ---                              | ---                              | ---                               | ---                              | ---                             | ---                              | ---
-        [Entrenador Pokémon Maya]<br>![][dawn] | ![][065]<br>[Alakazam]<br>Nv. 69 | ![][473]<br>[Mamoswine]<br>Nv. 69 | ![][036]<br>[Clefable]<br>Nv. 69 | ![][428]<br>[Lopunny]<br>Nv. 69 | ![][134]<br>[Vaporeon]<br>Nv. 69 | ![][389]<br>[Torterra]<br>Nv. 70
-    === "Agua"
-        Entrenador                          | 1                                | 2                                 | 3                                | 4                               | 5                               | 6
+        [PKMN Trainer Dawn]<br>![][dawn] | ![][065]<br>[Alakazam]<br>Lv. 69 | ![][473]<br>[Mamoswine]<br>Lv. 69 | ![][036]<br>[Clefable]<br>Lv. 69 | ![][428]<br>[Lopunny]<br>Lv. 69 | ![][134]<br>[Vaporeon]<br>Lv. 69 | ![][389]<br>[Torterra]<br>Lv. 70
+    === "Water"
+        Trainer                          | 1                                | 2                                 | 3                                | 4                               | 5                               | 6
         ---                              | ---                              | ---                               | ---                              | ---                             | ---                             | ---
-        [Entrenador Pokémon Maya]<br>![][dawn] | ![][065]<br>[Alakazam]<br>Nv. 69 | ![][473]<br>[Mamoswine]<br>Nv. 69 | ![][036]<br>[Clefable]<br>Nv. 69 | ![][428]<br>[Lopunny]<br>Nv. 69 | ![][135]<br>[Jolteon]<br>Nv. 69 | ![][392]<br>[Infernape]<br>Nv. 70
+        [PKMN Trainer Dawn]<br>![][dawn] | ![][065]<br>[Alakazam]<br>Lv. 69 | ![][473]<br>[Mamoswine]<br>Lv. 69 | ![][036]<br>[Clefable]<br>Lv. 69 | ![][428]<br>[Lopunny]<br>Lv. 69 | ![][135]<br>[Jolteon]<br>Lv. 69 | ![][392]<br>[Infernape]<br>Lv. 70
 
-## Entrenador Pokémon Maya {: #pkmn-trainer-dawn }
+## PKMN Trainer Dawn
 
 
-=== "Planta"
-    ![][dawn]                         | Objeto                              | Naturaleza | Habilidad     | Movimientos
+=== "Grass"
+    ![][dawn]                         | Item                              | Nature | Ability     | Moves
     ---                               | ---                               | ---    | ---         | ---
-    ![][065]<br>[Alakazam]<br>Nv. 69  | ![][life-orb]<br>Vidasfera         | ?      | Muro Mágico | <ul><li>Psíquico</li><li>Bola Sombra</li><li>Esfera Aural</li><li>Brillo Mágico</li></ul>
-    ![][473]<br>[Mamoswine]<br>Nv. 69 | ![][choice-band]<br>Cinta Elección   | ?      | Sebo   | <ul><li>Terremoto</li><li>Chuzos</li><li>Roca Afilada</li><li>Fuerza Bruta</li></ul>
-    ![][036]<br>[Clefable]<br>Nv. 69  | ![][leftovers]<br>Restos       | ?      | Gran Encanto  | <ul><li>Fuerza Lunar</li><li>Ovocuración</li><li>Paz Mental</li><li>Lanzallamas</li></ul>
-    ![][428]<br>[Lopunny]<br>Nv. 69   | ![][focus-sash]<br>Banda Aguante     | ?      | Intrépido     | <ul><li>Megapatada</li><li>Patada Salto Alta</li><li>Sorpresa</li><li>Agilidad</li></ul>
-    ![][136]<br>[Flareon]<br>Nv. 69   | ![][passho-berry]<br>Baya Pasio | ?      | Absorbe Fuego  | <ul><li>Envite Ígneo</li><li>Carantoña</li><li>A Bocajarro</li><li>Voltio Cruel</li></ul>
-    ![][395]<br>[Empoleon]<br>Nv. 70  | ![][sitrus-berry]<br>Baya Zidra | ?      | Torrente     | <ul><li>Hidrocañón</li><li>Cañón Resplandor</li><li>Hierba Lazo</li><li>Rayo Hielo</li></ul>
+    ![][065]<br>[Alakazam]<br>Lv. 69  | ![][life-orb]<br>Life Orb         | ?      | Magic Guard | <ul><li>Psychic</li><li>Shadow Ball</li><li>Aura Sphere</li><li>Dazzling Gleam</li></ul>
+    ![][473]<br>[Mamoswine]<br>Lv. 69 | ![][choice-band]<br>Choice Band   | ?      | Thick Fat   | <ul><li>Earthquake</li><li>Icicle Crash</li><li>Stone Edge</li><li>Superpower</li></ul>
+    ![][036]<br>[Clefable]<br>Lv. 69  | ![][leftovers]<br>Leftovers       | ?      | Cute Charm  | <ul><li>Moonblast</li><li>Soft-Boiled</li><li>Calm Mind</li><li>Flamethrower</li></ul>
+    ![][428]<br>[Lopunny]<br>Lv. 69   | ![][focus-sash]<br>Focus Sash     | ?      | Scrappy     | <ul><li>Mega Kick</li><li>High Jump Kick</li><li>Fake Out</li><li>Agility</li></ul>
+    ![][136]<br>[Flareon]<br>Lv. 69   | ![][passho-berry]<br>Passho Berry | ?      | Flash Fire  | <ul><li>Flare Blitz</li><li>Play Rough</li><li>Close Combat</li><li>Wild Charge</li></ul>
+    ![][395]<br>[Empoleon]<br>Lv. 70  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Torrent     | <ul><li>Hydro Cannon</li><li>Flash Cannon</li><li>Grass Knot</li><li>Ice Beam</li></ul>
 
-=== "Fuego"
-    ![][dawn]                         | Objeto                              | Naturaleza | Habilidad      | Movimientos
+=== "Fire"
+    ![][dawn]                         | Item                              | Nature | Ability      | Moves
     ---                               | ---                               | ---    | ---          | ---
-    ![][065]<br>[Alakazam]<br>Nv. 69  | ![][life-orb]<br>Vidasfera         | ?      | Muro Mágico  | <ul><li>Psíquico</li><li>Bola Sombra</li><li>Esfera Aural</li><li>Brillo Mágico</li></ul>
-    ![][473]<br>[Mamoswine]<br>Nv. 69 | ![][choice-band]<br>Cinta Elección   | ?      | Sebo    | <ul><li>Terremoto</li><li>Chuzos</li><li>Roca Afilada</li><li>Fuerza Bruta</li></ul>
-    ![][036]<br>[Clefable]<br>Nv. 69  | ![][leftovers]<br>Restos       | ?      | Gran Encanto   | <ul><li>Fuerza Lunar</li><li>Ovocuración</li><li>Paz Mental</li><li>Lanzallamas</li></ul>
-    ![][428]<br>[Lopunny]<br>Nv. 69   | ![][focus-sash]<br>Banda Aguante     | ?      | Intrépido      | <ul><li>Megapatada</li><li>Patada Salto Alta</li><li>Sorpresa</li><li>Agilidad</li></ul>
-    ![][134]<br>[Vaporeon]<br>Nv. 69  | ![][wacan-berry]<br>Baya Gualot   | ?      | Absorbe Agua | <ul><li>Agua Lodosa</li><li>Rayo Hielo</li><li>Descanso</li><li>Sonámbulo</li></ul>
-    ![][389]<br>[Torterra]<br>Nv. 70  | ![][sitrus-berry]<br>Baya Zidra | ?      | Espesura     | <ul><li>Planta Feroz</li><li>Terremoto</li><li>Roca Afilada</li><li>Cabeza de Hierro</li></ul>
+    ![][065]<br>[Alakazam]<br>Lv. 69  | ![][life-orb]<br>Life Orb         | ?      | Magic Guard  | <ul><li>Psychic</li><li>Shadow Ball</li><li>Aura Sphere</li><li>Dazzling Gleam</li></ul>
+    ![][473]<br>[Mamoswine]<br>Lv. 69 | ![][choice-band]<br>Choice Band   | ?      | Thick Fat    | <ul><li>Earthquake</li><li>Icicle Crash</li><li>Stone Edge</li><li>Superpower</li></ul>
+    ![][036]<br>[Clefable]<br>Lv. 69  | ![][leftovers]<br>Leftovers       | ?      | Cute Charm   | <ul><li>Moonblast</li><li>Soft-Boiled</li><li>Calm Mind</li><li>Flamethrower</li></ul>
+    ![][428]<br>[Lopunny]<br>Lv. 69   | ![][focus-sash]<br>Focus Sash     | ?      | Scrappy      | <ul><li>Mega Kick</li><li>High Jump Kick</li><li>Fake Out</li><li>Agility</li></ul>
+    ![][134]<br>[Vaporeon]<br>Lv. 69  | ![][wacan-berry]<br>Wacan Berry   | ?      | Water Absorb | <ul><li>Muddy Water</li><li>Ice Beam</li><li>Rest</li><li>Sleep Talk</li></ul>
+    ![][389]<br>[Torterra]<br>Lv. 70  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Overgrow     | <ul><li>Frenzy Plant</li><li>Earthquake</li><li>Stone Edge</li><li>Iron Head</li></ul>
 
-=== "Agua"
-    ![][dawn]                         | Objeto                              | Naturaleza | Habilidad     | Movimientos
+=== "Water"
+    ![][dawn]                         | Item                              | Nature | Ability     | Moves
     ---                               | ---                               | ---    | ---         | ---
-    ![][065]<br>[Alakazam]<br>Nv. 69  | ![][life-orb]<br>Vidasfera         | ?      | Muro Mágico | <ul><li>Psíquico</li><li>Bola Sombra</li><li>Esfera Aural</li><li>Brillo Mágico</li></ul>
-    ![][473]<br>[Mamoswine]<br>Nv. 69 | ![][choice-band]<br>Cinta Elección   | ?      | Sebo   | <ul><li>Terremoto</li><li>Chuzos</li><li>Roca Afilada</li><li>Fuerza Bruta</li></ul>
-    ![][036]<br>[Clefable]<br>Nv. 69  | ![][leftovers]<br>Restos       | ?      | Gran Encanto  | <ul><li>Fuerza Lunar</li><li>Ovocuración</li><li>Paz Mental</li><li>Lanzallamas</li></ul>
-    ![][428]<br>[Lopunny]<br>Nv. 69   | ![][focus-sash]<br>Banda Aguante     | ?      | Intrépido     | <ul><li>Megapatada</li><li>Patada Salto Alta</li><li>Sorpresa</li><li>Agilidad</li></ul>
-    ![][135]<br>[Jolteon]<br>Nv. 69   | ![][shuca-berry]<br>Baya Acardo   | ?      | Absorbe Electricidad | <ul><li>Rayo</li><li>Hierba Lazo</li><li>Bola Sombra</li><li>Onda Trueno</li></ul>
-    ![][392]<br>[Infernape]<br>Nv. 70 | ![][sitrus-berry]<br>Baya Zidra | ?      | Puño Férreo   | <ul><li>Anillo Ígneo</li><li>A Bocajarro</li><li>Roca Afilada</li><li>Puño Trueno</li></ul>
+    ![][065]<br>[Alakazam]<br>Lv. 69  | ![][life-orb]<br>Life Orb         | ?      | Magic Guard | <ul><li>Psychic</li><li>Shadow Ball</li><li>Aura Sphere</li><li>Dazzling Gleam</li></ul>
+    ![][473]<br>[Mamoswine]<br>Lv. 69 | ![][choice-band]<br>Choice Band   | ?      | Thick Fat   | <ul><li>Earthquake</li><li>Icicle Crash</li><li>Stone Edge</li><li>Superpower</li></ul>
+    ![][036]<br>[Clefable]<br>Lv. 69  | ![][leftovers]<br>Leftovers       | ?      | Cute Charm  | <ul><li>Moonblast</li><li>Soft-Boiled</li><li>Calm Mind</li><li>Flamethrower</li></ul>
+    ![][428]<br>[Lopunny]<br>Lv. 69   | ![][focus-sash]<br>Focus Sash     | ?      | Scrappy     | <ul><li>Mega Kick</li><li>High Jump Kick</li><li>Fake Out</li><li>Agility</li></ul>
+    ![][135]<br>[Jolteon]<br>Lv. 69   | ![][shuca-berry]<br>Shuca Berry   | ?      | Volt Absorb | <ul><li>Thunderbolt</li><li>Grass Knot</li><li>Shadow Ball</li><li>Thunder Wave</li></ul>
+    ![][392]<br>[Infernape]<br>Lv. 70 | ![][sitrus-berry]<br>Sitrus Berry | ?      | Iron Fist   | <ul><li>Blast Burn</li><li>Close Combat</li><li>Stone Edge</li><li>Thunder Punch</li></ul>
 
-## Entrenador Pokémon León {: #pkmn-trainer-lucas }
+## PKMN Trainer Lucas
 
 
-=== "Planta"
-    ![][lucas]                         | Objeto                              | Naturaleza | Habilidad     | Movimientos
+=== "Grass"
+    ![][lucas]                         | Item                              | Nature | Ability     | Moves
     ---                                | ---                               | ---    | ---         | ---
-    ![][065]<br>[Alakazam]<br>Nv. 69   | ![][life-orb]<br>Vidasfera         | ?      | Muro Mágico | <ul><li>Psíquico</li><li>Bola Sombra</li><li>Esfera Aural</li><li>Brillo Mágico</li></ul>
-    ![][473]<br>[Mamoswine]<br>Nv. 69  | ![][choice-band]<br>Cinta Elección   | ?      | Sebo   | <ul><li>Terremoto</li><li>Chuzos</li><li>Roca Afilada</li><li>Fuerza Bruta</li></ul>
-    ![][210]<br>[Granbull]<br>Nv. 69   | ![][muscle-band]<br>Cinta Fuerte   | ?      | Intimidación  | <ul><li>Carantoña</li><li>A Bocajarro</li><li>Triturar</li><li>Terremoto</li></ul>
-    ![][463]<br>[Lickilicky]<br>Nv. 69 | ![][leftovers]<br>Restos       | ?      | Ritmo Propio   | <ul><li>Doble Filo</li><li>Terremoto</li><li>Machada</li><li>Danza Espada</li></ul>
-    ![][136]<br>[Flareon]<br>Nv. 69    | ![][passho-berry]<br>Baya Pasio | ?      | Absorbe Fuego  | <ul><li>Envite Ígneo</li><li>Carantoña</li><li>A Bocajarro</li><li>Voltio Cruel</li></ul>
-    ![][395]<br>[Empoleon]<br>Nv. 70   | ![][sitrus-berry]<br>Baya Zidra | ?      | Torrente     | <ul><li>Hidrocañón</li><li>Cañón Resplandor</li><li>Hierba Lazo</li><li>Rayo Hielo</li></ul>
+    ![][065]<br>[Alakazam]<br>Lv. 69   | ![][life-orb]<br>Life Orb         | ?      | Magic Guard | <ul><li>Psychic</li><li>Shadow Ball</li><li>Aura Sphere</li><li>Dazzling Gleam</li></ul>
+    ![][473]<br>[Mamoswine]<br>Lv. 69  | ![][choice-band]<br>Choice Band   | ?      | Thick Fat   | <ul><li>Earthquake</li><li>Icicle Crash</li><li>Stone Edge</li><li>Superpower</li></ul>
+    ![][210]<br>[Granbull]<br>Lv. 69   | ![][muscle-band]<br>Muscle Band   | ?      | Intimidate  | <ul><li>Play Rough</li><li>Close Combat</li><li>Crunch</li><li>Earthquake</li></ul>
+    ![][463]<br>[Lickilicky]<br>Lv. 69 | ![][leftovers]<br>Leftovers       | ?      | Own Tempo   | <ul><li>Double-Edge</li><li>Earthquake</li><li>Hammer Arm</li><li>Swords Dance</li></ul>
+    ![][136]<br>[Flareon]<br>Lv. 69    | ![][passho-berry]<br>Passho Berry | ?      | Flash Fire  | <ul><li>Flare Blitz</li><li>Play Rough</li><li>Close Combat</li><li>Wild Charge</li></ul>
+    ![][395]<br>[Empoleon]<br>Lv. 70   | ![][sitrus-berry]<br>Sitrus Berry | ?      | Torrent     | <ul><li>Hydro Cannon</li><li>Flash Cannon</li><li>Grass Knot</li><li>Ice Beam</li></ul>
 
-=== "Fuego"
-    ![][lucas]                         | Objeto                              | Naturaleza | Habilidad      | Movimientos
+=== "Fire"
+    ![][lucas]                         | Item                              | Nature | Ability      | Moves
     ---                                | ---                               | ---    | ---          | ---
-    ![][065]<br>[Alakazam]<br>Nv. 69   | ![][life-orb]<br>Vidasfera         | ?      | Muro Mágico  | <ul><li>Psíquico</li><li>Bola Sombra</li><li>Esfera Aural</li><li>Brillo Mágico</li></ul>
-    ![][473]<br>[Mamoswine]<br>Nv. 69  | ![][choice-band]<br>Cinta Elección   | ?      | Sebo    | <ul><li>Terremoto</li><li>Chuzos</li><li>Roca Afilada</li><li>Fuerza Bruta</li></ul>
-    ![][210]<br>[Granbull]<br>Nv. 69   | ![][muscle-band]<br>Cinta Fuerte   | ?      | Intimidación   | <ul><li>Carantoña</li><li>A Bocajarro</li><li>Triturar</li><li>Terremoto</li></ul>
-    ![][463]<br>[Lickilicky]<br>Nv. 69 | ![][leftovers]<br>Restos       | ?      | Ritmo Propio    | <ul><li>Doble Filo</li><li>Terremoto</li><li>Machada</li><li>Danza Espada</li></ul>
-    ![][134]<br>[Vaporeon]<br>Nv. 69   | ![][wacan-berry]<br>Baya Gualot   | ?      | Absorbe Agua | <ul><li>Agua Lodosa</li><li>Rayo Hielo</li><li>Descanso</li><li>Sonámbulo</li></ul>
-    ![][389]<br>[Torterra]<br>Nv. 70   | ![][sitrus-berry]<br>Baya Zidra | ?      | Espesura     | <ul><li>Planta Feroz</li><li>Terremoto</li><li>Roca Afilada</li><li>Cabeza de Hierro</li></ul>
+    ![][065]<br>[Alakazam]<br>Lv. 69   | ![][life-orb]<br>Life Orb         | ?      | Magic Guard  | <ul><li>Psychic</li><li>Shadow Ball</li><li>Aura Sphere</li><li>Dazzling Gleam</li></ul>
+    ![][473]<br>[Mamoswine]<br>Lv. 69  | ![][choice-band]<br>Choice Band   | ?      | Thick Fat    | <ul><li>Earthquake</li><li>Icicle Crash</li><li>Stone Edge</li><li>Superpower</li></ul>
+    ![][210]<br>[Granbull]<br>Lv. 69   | ![][muscle-band]<br>Muscle Band   | ?      | Intimidate   | <ul><li>Play Rough</li><li>Close Combat</li><li>Crunch</li><li>Earthquake</li></ul>
+    ![][463]<br>[Lickilicky]<br>Lv. 69 | ![][leftovers]<br>Leftovers       | ?      | Own Tempo    | <ul><li>Double-Edge</li><li>Earthquake</li><li>Hammer Arm</li><li>Swords Dance</li></ul>
+    ![][134]<br>[Vaporeon]<br>Lv. 69   | ![][wacan-berry]<br>Wacan Berry   | ?      | Water Absorb | <ul><li>Muddy Water</li><li>Ice Beam</li><li>Rest</li><li>Sleep Talk</li></ul>
+    ![][389]<br>[Torterra]<br>Lv. 70   | ![][sitrus-berry]<br>Sitrus Berry | ?      | Overgrow     | <ul><li>Frenzy Plant</li><li>Earthquake</li><li>Stone Edge</li><li>Iron Head</li></ul>
 
-=== "Agua"
-    ![][lucas]                         | Objeto                              | Naturaleza | Habilidad     | Movimientos
+=== "Water"
+    ![][lucas]                         | Item                              | Nature | Ability     | Moves
     ---                                | ---                               | ---    | ---         | ---
-    ![][065]<br>[Alakazam]<br>Nv. 69   | ![][life-orb]<br>Vidasfera         | ?      | Muro Mágico | <ul><li>Psíquico</li><li>Bola Sombra</li><li>Esfera Aural</li><li>Brillo Mágico</li></ul>
-    ![][473]<br>[Mamoswine]<br>Nv. 69  | ![][choice-band]<br>Cinta Elección   | ?      | Sebo   | <ul><li>Terremoto</li><li>Chuzos</li><li>Roca Afilada</li><li>Fuerza Bruta</li></ul>
-    ![][210]<br>[Granbull]<br>Nv. 69   | ![][muscle-band]<br>Cinta Fuerte   | ?      | Intimidación  | <ul><li>Carantoña</li><li>A Bocajarro</li><li>Triturar</li><li>Terremoto</li></ul>
-    ![][463]<br>[Lickilicky]<br>Nv. 69 | ![][leftovers]<br>Restos       | ?      | Ritmo Propio   | <ul><li>Doble Filo</li><li>Terremoto</li><li>Machada</li><li>Danza Espada</li></ul>
-    ![][135]<br>[Jolteon]<br>Nv. 69    | ![][shuca-berry]<br>Baya Acardo   | ?      | Absorbe Electricidad | <ul><li>Rayo</li><li>Hierba Lazo</li><li>Bola Sombra</li><li>Onda Trueno</li></ul>
-    ![][392]<br>[Infernape]<br>Nv. 70  | ![][sitrus-berry]<br>Baya Zidra | ?      | Puño Férreo   | <ul><li>Anillo Ígneo</li><li>A Bocajarro</li><li>Roca Afilada</li><li>Puño Trueno</li></ul>
+    ![][065]<br>[Alakazam]<br>Lv. 69   | ![][life-orb]<br>Life Orb         | ?      | Magic Guard | <ul><li>Psychic</li><li>Shadow Ball</li><li>Aura Sphere</li><li>Dazzling Gleam</li></ul>
+    ![][473]<br>[Mamoswine]<br>Lv. 69  | ![][choice-band]<br>Choice Band   | ?      | Thick Fat   | <ul><li>Earthquake</li><li>Icicle Crash</li><li>Stone Edge</li><li>Superpower</li></ul>
+    ![][210]<br>[Granbull]<br>Lv. 69   | ![][muscle-band]<br>Muscle Band   | ?      | Intimidate  | <ul><li>Play Rough</li><li>Close Combat</li><li>Crunch</li><li>Earthquake</li></ul>
+    ![][463]<br>[Lickilicky]<br>Lv. 69 | ![][leftovers]<br>Leftovers       | ?      | Own Tempo   | <ul><li>Double-Edge</li><li>Earthquake</li><li>Hammer Arm</li><li>Swords Dance</li></ul>
+    ![][135]<br>[Jolteon]<br>Lv. 69    | ![][shuca-berry]<br>Shuca Berry   | ?      | Volt Absorb | <ul><li>Thunderbolt</li><li>Grass Knot</li><li>Shadow Ball</li><li>Thunder Wave</li></ul>
+    ![][392]<br>[Infernape]<br>Lv. 70  | ![][sitrus-berry]<br>Sitrus Berry | ?      | Iron Fist   | <ul><li>Blast Burn</li><li>Close Combat</li><li>Stone Edge</li><li>Thunder Punch</li></ul>
 
-## Revanchas {: #rematches }
+## Rematches
 
-Entrenador                                               | 1                               | 2                                 | 3                                  | 4
+Trainer                                               | 1                               | 2                                 | 3                                  | 4
 ---                                                   | ---                             | ---                               | ---                                | ---
-Veterano Armando :material-alpha-s-circle-outline:     | ![][089]<br>[Muk]<br>Nv. 77     | ![][262]<br>[Mightyena]<br>Nv. 77 | ![][463]<br>[Lickilicky]<br>Nv. 77 | ![][279]<br>[Pelipper]<br>Nv. 77
-Domadragón Hayden :material-alpha-s-circle-outline: | ![][334]<br>[Altaria]<br>Nv. 77 | ![][373]<br>[Salamence]<br>Nv. 77 | ![][230]<br>[Kingdra]<br>Nv. 77    | ![][149]<br>[Dragonite]<br>Nv. 77
+Veteran Armando :material-alpha-s-circle-outline:     | ![][089]<br>[Muk]<br>Lv. 77     | ![][262]<br>[Mightyena]<br>Lv. 77 | ![][463]<br>[Lickilicky]<br>Lv. 77 | ![][279]<br>[Pelipper]<br>Lv. 77
+Dragon Tamer Hayden :material-alpha-s-circle-outline: | ![][334]<br>[Altaria]<br>Lv. 77 | ![][373]<br>[Salamence]<br>Lv. 77 | ![][230]<br>[Kingdra]<br>Lv. 77    | ![][149]<br>[Dragonite]<br>Lv. 77
 
 --8<-- "includes/abilities.md"
 
@@ -122,8 +122,8 @@ Domadragón Hayden :material-alpha-s-circle-outline: | ![][334]<br>[Altaria]<br>
 
 --8<-- "includes/natures.md"
 
-[Entrenador Pokémon Maya]: #pkmn-trainer-dawn
-[Entrenador Pokémon León]: #pkmn-trainer-lucas
+[PKMN Trainer Dawn]: #pkmn-trainer-dawn
+[PKMN Trainer Lucas]: #pkmn-trainer-lucas
 [Clefable]: ../../pokemons/036/
 [Dugtrio]: ../../pokemons/051/
 [Alakazam]: ../../pokemons/065/

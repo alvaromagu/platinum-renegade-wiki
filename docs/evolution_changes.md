@@ -1,32 +1,32 @@
-# Cambios de evolución {: #evolution-changes }
+# Evolution Changes
 
-## Cambios en el uso de objetos {: #Item_Interaction_Changes }
+## Item Interaction Changes
 
-En este contexto, «objeto evolutivo» significa que se usa igual que una piedra evolutiva (p. ej., una Piedra Fuego). Mira [aquí](item_changes.md#Modified_Items) qué objetos cambian.
+Evolution-Item in this context means the item can be used exactly like an evolution stone (e.g. a Fire Stone). See [here](item_changes.md#Modified_Items) to see which Items are effected.
 
-Pokémon base             | Objeto evolutivo                        | Pokémon evolucionado
+Base-Pokémon             | Evolution-Item                        | Evolved-Pokemon
 ---                      | ---                                   | ---
-![][061]<br>[Poliwhirl]  | ![][kings-rock]<br>Roca del Rey        | ![][186]<br>[Politoed]
-![][079]<br>[Slowpoke]   | ![][kings-rock]<br>Roca del Rey        | ![][199]<br>[Slowking]
-![][095]<br>[Onix]       | ![][metal-coat]<br>Revest. Metálico         | ![][208]<br>[Steelix]
+![][061]<br>[Poliwhirl]  | ![][kings-rock]<br>King's Rock        | ![][186]<br>[Politoed]
+![][079]<br>[Slowpoke]   | ![][kings-rock]<br>King's Rock        | ![][199]<br>[Slowking]
+![][095]<br>[Onix]       | ![][metal-coat]<br>Metal Coat         | ![][208]<br>[Steelix]
 ![][112]<br>[Rhydon]     | ![][protector]<br>Protector           | ![][464]<br>[Rhyperior]
-![][117]<br>[Seadra]     | ![][dragon-scale]<br>Escama Dragón     | ![][230]<br>[Kingdra]
-![][123]<br>[Scyther]    | ![][metal-coat]<br>Revest. Metálico         | ![][212]<br>[Scizor]
-![][125]<br>[Electabuzz] | ![][electirizer]<br>Electrizador       | ![][466]<br>[Electivire]
-![][126]<br>[Magmar]     | ![][magmarizer]<br>Magmatizador         | ![][467]<br>[Magmortar]
+![][117]<br>[Seadra]     | ![][dragon-scale]<br>Dragon Scale     | ![][230]<br>[Kingdra]
+![][123]<br>[Scyther]    | ![][metal-coat]<br>Metal Coat         | ![][212]<br>[Scizor]
+![][125]<br>[Electabuzz] | ![][electirizer]<br>Electirizer       | ![][466]<br>[Electivire]
+![][126]<br>[Magmar]     | ![][magmarizer]<br>Magmarizer         | ![][467]<br>[Magmortar]
 ![][137]<br>[Porygon]    | ![][up-grade]<br>Up-Grade             | ![][233]<br>[Porygon2]
-![][233]<br>[Porygon2]   | ![][dubious-disc]<br>Disco Extraño     | ![][474]<br>[Porygon-Z]
-![][349]<br>[Feebas]     | ![][prism-scale]<br>Escama Bella       | ![][350]<br>[Milotic]
-![][356]<br>[Dusclops]   | ![][reaper-cloth]<br>Tela Terrible     | ![][477]<br>[Dusknoir]
-![][366]<br>[Clamperl]   | ![][deep-sea-scale]<br>Diente Marino | ![][367]<br>[Huntail]
-![][366]<br>[Clamperl]   | ![][deep-sea-tooth]<br>Escama Marina | ![][368]<br>[Gorebyss]
+![][233]<br>[Porygon2]   | ![][dubious-disc]<br>Dubious Disc     | ![][474]<br>[Porygon-Z]
+![][349]<br>[Feebas]     | ![][prism-scale]<br>Prism Scale       | ![][350]<br>[Milotic]
+![][356]<br>[Dusclops]   | ![][reaper-cloth]<br>Reaper Cloth     | ![][477]<br>[Dusknoir]
+![][366]<br>[Clamperl]   | ![][deep-sea-scale]<br>Deep Sea Tooth | ![][367]<br>[Huntail]
+![][366]<br>[Clamperl]   | ![][deep-sea-tooth]<br>Deep Sea Scale | ![][368]<br>[Gorebyss]
 
 
-## Cambios de nivel {: #level-changes }
+## Level Changes
 
-Algunos Pokémon evolucionan ahora a otro nivel.
+Some Pokemon now evolve at a different level.
 
-Pokémon base           | Nivel de evolución | Pokémon evolucionado
+Base-Pokémon           | Evolution-Level | Evolved-Pokemon
 ---                    | ---             | ---
 ![][077]<br>[Ponyta]   | 35              | ![][078]<br>[Rapidash]
 ![][079]<br>[Slowpoke] | 33              | ![][080]<br>[Slowbro]
@@ -53,24 +53,24 @@ Pokémon base           | Nivel de evolución | Pokémon evolucionado
 ![][451]<br>[Skorupi]  | 30              | ![][452]<br>[Drapion]
 ![][453]<br>[Croagunk] | 33              | ![][454]<br>[Toxicroak]
 
-## Cambios de método {: #method-changes }
+## Method Changes
 
-Algunos Pokémon evolucionan ahora con otro método.
+Some Pokémon now evolve through a different method.
 
-Pokémon base            | Método de evolución                  | Pokémon evolucionado
+Base-Pokémon            | Evolution-Method                  | Evolved-Pokemon
 ---                     | ---                               | ---
 ![][064]<br>[Kadabra]   | 36                                | ![][065]<br>[Alakazam]
 ![][067]<br>[Machoke]   | 36                                | ![][068]<br>[Machamp]
 ![][075]<br>[Graveler]  | 36                                | ![][076]<br>[Golem]
 ![][093]<br>[Haunter]   | 36                                | ![][094]<br>[Gengar]
-![][133]<br>[Eevee]     | ![][sun-stone]<br>Piedra Solar       | ![][196]<br>[Espeon]
-![][133]<br>[Eevee]     | ![][moon-stone]<br>Piedra Lunar     | ![][197]<br>[Umbreon]
-![][133]<br>[Eevee]     | ![][leaf-stone]<br>Piedra Hoja     | ![][470]<br>[Leafeon]
-![][133]<br>[Eevee]     | -<br>Piedra Hielo                    | ![][471]<br>[Glaceon]
-![][349]<br>[Feebas]    | ![][prism-scale]<br>Escama Bella   | ![][350]<br>[Milotic]
-![][406]<br>[Budew]     | por felicidad, a cualquier hora | ![][315]<br>[Roselia]
-![][433]<br>[Chingling] | por felicidad, a cualquier hora | ![][358]<br>[Chimecho]
-![][447]<br>[Riolu]     | por felicidad, a cualquier hora | ![][448]<br>[Lucario]
+![][133]<br>[Eevee]     | ![][sun-stone]<br>Sun Stone       | ![][196]<br>[Espeon]
+![][133]<br>[Eevee]     | ![][moon-stone]<br>Moon Stone     | ![][197]<br>[Umbreon]
+![][133]<br>[Eevee]     | ![][leaf-stone]<br>Leaf Stone     | ![][470]<br>[Leafeon]
+![][133]<br>[Eevee]     | -<br>Ice Stone                    | ![][471]<br>[Glaceon]
+![][349]<br>[Feebas]    | ![][prism-scale]<br>Prism Scale   | ![][350]<br>[Milotic]
+![][406]<br>[Budew]     | when happy regardless of the time | ![][315]<br>[Roselia]
+![][433]<br>[Chingling] | when happy regardless of the time | ![][358]<br>[Chimecho]
+![][447]<br>[Riolu]     | when happy regardless of the time | ![][448]<br>[Lucario]
 
 [Poliwhirl]: ../pokemons/061/
 [Kadabra]: ../pokemons/064/

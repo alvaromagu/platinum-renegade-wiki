@@ -1,25 +1,25 @@
-# Ruta 221 {: #route-221 }
+# Route 221
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_221/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_221/).
 
 
-Entrenador                                    | 1                                 | 2                                 | 3                                 | 4
+Trainer                                    | 1                                 | 2                                 | 3                                 | 4
 ---                                        | ---                               | ---                               | ---                               | ---
-Nadador Dillon                             | ![][260]<br>[Swampert]<br>Nv. 46  | &nbsp;                            | &nbsp;                            | &nbsp;
-Nadador Vanessa                            | ![][350]<br>[Milotic]<br>Nv. 46   | &nbsp;                            | &nbsp;                            | &nbsp;
-Pescador Cory                             | ![][340]<br>[Whiscash]<br>Nv. 44  | ![][099]<br>[Kingler]<br>Nv. 44   | ![][130]<br>[Gyarados]<br>Nv. 44  | &nbsp;
-:repeat: [Entrenador guay Shannon](#rematches) | ![][045]<br>[Vileplume]<br>Nv. 45 | ![][282]<br>[Gardevoir]<br>Nv. 45 | ![][428]<br>[Lopunny]<br>Nv. 45   | ![][031]<br>[Nidoqueen]<br>Nv. 45
-:repeat: [Entrenador guay Jake](#rematches)    | ![][344]<br>[Claydol]<br>Nv. 45   | ![][006]<br>[Charizard]<br>Nv. 45 | ![][103]<br>[Exeggutor]<br>Nv. 45 | ![][359]<br>[Absol]<br>Nv. 45
-:repeat: [Coleccionista Ivan](#rematches)      | ![][468]<br>[Togekiss]<br>Nv. 45  | ![][242]<br>[Blissey]<br>Nv. 45   | &nbsp;                            | &nbsp;
+Swimmer Dillon                             | ![][260]<br>[Swampert]<br>Lv. 46  | &nbsp;                            | &nbsp;                            | &nbsp;
+Swimmer Vanessa                            | ![][350]<br>[Milotic]<br>Lv. 46   | &nbsp;                            | &nbsp;                            | &nbsp;
+Fisherman Cory                             | ![][340]<br>[Whiscash]<br>Lv. 44  | ![][099]<br>[Kingler]<br>Lv. 44   | ![][130]<br>[Gyarados]<br>Lv. 44  | &nbsp;
+:repeat: [Ace Trainer Shannon](#rematches) | ![][045]<br>[Vileplume]<br>Lv. 45 | ![][282]<br>[Gardevoir]<br>Lv. 45 | ![][428]<br>[Lopunny]<br>Lv. 45   | ![][031]<br>[Nidoqueen]<br>Lv. 45
+:repeat: [Ace Trainer Jake](#rematches)    | ![][344]<br>[Claydol]<br>Lv. 45   | ![][006]<br>[Charizard]<br>Lv. 45 | ![][103]<br>[Exeggutor]<br>Lv. 45 | ![][359]<br>[Absol]<br>Lv. 45
+:repeat: [Collector Ivan](#rematches)      | ![][468]<br>[Togekiss]<br>Lv. 45  | ![][242]<br>[Blissey]<br>Lv. 45   | &nbsp;                            | &nbsp;
 
-## Revanchas {: #rematches }
+## Rematches
 
-Entrenador                                               | 1                                 | 2                                 | 3                                 | 4
+Trainer                                               | 1                                 | 2                                 | 3                                 | 4
 ---                                                   | ---                               | ---                               | ---                               | ---
-Entrenador guay Shannon :material-alpha-c-circle-outline: | ![][045]<br>[Vileplume]<br>Nv. 72 | ![][282]<br>[Gardevoir]<br>Nv. 72 | ![][428]<br>[Lopunny]<br>Nv. 72   | ![][031]<br>[Nidoqueen]<br>Nv. 72
-Entrenador guay Jake :material-alpha-c-circle-outline:    | ![][344]<br>[Claydol]<br>Nv. 72   | ![][006]<br>[Charizard]<br>Nv. 72 | ![][103]<br>[Exeggutor]<br>Nv. 72 | ![][359]<br>[Absol]<br>Nv. 72
-Coleccionista Ivan :material-alpha-c-circle-outline:      | ![][468]<br>[Togekiss]<br>Nv. 72  | ![][242]<br>[Blissey]<br>Nv. 72   | &nbsp;                            | &nbsp;
+Ace Trainer Shannon :material-alpha-c-circle-outline: | ![][045]<br>[Vileplume]<br>Lv. 72 | ![][282]<br>[Gardevoir]<br>Lv. 72 | ![][428]<br>[Lopunny]<br>Lv. 72   | ![][031]<br>[Nidoqueen]<br>Lv. 72
+Ace Trainer Jake :material-alpha-c-circle-outline:    | ![][344]<br>[Claydol]<br>Lv. 72   | ![][006]<br>[Charizard]<br>Lv. 72 | ![][103]<br>[Exeggutor]<br>Lv. 72 | ![][359]<br>[Absol]<br>Lv. 72
+Collector Ivan :material-alpha-c-circle-outline:      | ![][468]<br>[Togekiss]<br>Lv. 72  | ![][242]<br>[Blissey]<br>Lv. 72   | &nbsp;                            | &nbsp;
 
 [Charizard]: ../../pokemons/006/
 [Nidoqueen]: ../../pokemons/031/

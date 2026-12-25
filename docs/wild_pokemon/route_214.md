@@ -1,20 +1,20 @@
-# Ruta 214 {: #route-214 }
+# Route 214
 
-!!! note "Nota"
-    En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_214/).
+!!! note
+    There are trainer on this route. You can find out more [here](../../trainer_changes/route_214/).
 
 
-Zona                                         | Pokémon                       | &nbsp;                        | &nbsp;                          | &nbsp;                        | &nbsp;                        | &nbsp;
+Area                                         | Pokémon                       | &nbsp;                        | &nbsp;                          | &nbsp;                        | &nbsp;                        | &nbsp;
 ---                                          | ---                           | ---                           | ---                             | ---                           | ---                           | ---
-🌅<br>Mañana<br>Nv. 28 - 32                  | ![][075]<br>[Graveler]<br>30% | ![][228]<br>[Houndour]<br>20% | ![][111]<br>[Rhyhorn]<br>15%    | ![][322]<br>[Numel]<br>15%    | ![][325]<br>[Spoink]<br>10%   | ![][331]<br>[Cacnea]<br>10%
-🌞<br>Día<br>Nv. 28 - 32                      | ![][075]<br>[Graveler]<br>30% | ![][228]<br>[Houndour]<br>20% | ![][111]<br>[Rhyhorn]<br>15%    | ![][322]<br>[Numel]<br>15%    | ![][325]<br>[Spoink]<br>10%   | ![][331]<br>[Cacnea]<br>10%
-🌙<br>Noche<br>Nv. 28 - 32                    | ![][075]<br>[Graveler]<br>30% | ![][228]<br>[Houndour]<br>20% | ![][111]<br>[Rhyhorn]<br>15%    | ![][322]<br>[Numel]<br>15%    | ![][325]<br>[Spoink]<br>10%   | ![][331]<br>[Cacnea]<br>10%
-![][poke-radar]<br>Pokéradar<br>Nv. 28 - 32 | ![][327]<br>[Spinda]<br>22%   | &nbsp;                        | &nbsp;                          | &nbsp;                        | &nbsp;                        | &nbsp;
-🌊<br>Surf<br>Nv. 20 - 40                     | ![][054]<br>[Psyduck]<br>90%  | ![][055]<br>[Golduck]<br>10%  | &nbsp;                          | &nbsp;                        | &nbsp;                        | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Nv. 10            | ![][129]<br>[Magikarp]<br>65% | ![][118]<br>[Goldeen]<br>35%  | &nbsp;                          | &nbsp;                        | &nbsp;                        | &nbsp;
-![][good-rod]<br>Caña Buena<br>Nv. 25          | ![][129]<br>[Magikarp]<br>65% | ![][118]<br>[Goldeen]<br>35%  | &nbsp;                          | &nbsp;                        | &nbsp;                        | &nbsp;
-![][super-rod]<br>Supercaña<br>Nv. 50        | ![][130]<br>[Gyarados]<br>65% | ![][119]<br>[Seaking]<br>35%  | &nbsp;                          | &nbsp;                        | &nbsp;                        | &nbsp;
-![][honey]<br>Árbol de miel<br>Nv. 30           | ![][190]<br>[Aipom]<br>30%    | ![][288]<br>[Vigoroth]<br>20% | ![][012]<br>[Butterfree]<br>20% | ![][015]<br>[Beedrill]<br>20% | ![][446]<br>[Munchlax]<br>10% | &nbsp;
+🌅<br>Morning<br>Lv. 28 - 32                  | ![][075]<br>[Graveler]<br>30% | ![][228]<br>[Houndour]<br>20% | ![][111]<br>[Rhyhorn]<br>15%    | ![][322]<br>[Numel]<br>15%    | ![][325]<br>[Spoink]<br>10%   | ![][331]<br>[Cacnea]<br>10%
+🌞<br>Day<br>Lv. 28 - 32                      | ![][075]<br>[Graveler]<br>30% | ![][228]<br>[Houndour]<br>20% | ![][111]<br>[Rhyhorn]<br>15%    | ![][322]<br>[Numel]<br>15%    | ![][325]<br>[Spoink]<br>10%   | ![][331]<br>[Cacnea]<br>10%
+🌙<br>Night<br>Lv. 28 - 32                    | ![][075]<br>[Graveler]<br>30% | ![][228]<br>[Houndour]<br>20% | ![][111]<br>[Rhyhorn]<br>15%    | ![][322]<br>[Numel]<br>15%    | ![][325]<br>[Spoink]<br>10%   | ![][331]<br>[Cacnea]<br>10%
+![][poke-radar]<br>Poké Radar<br>Lv. 28 - 32 | ![][327]<br>[Spinda]<br>22%   | &nbsp;                        | &nbsp;                          | &nbsp;                        | &nbsp;                        | &nbsp;
+🌊<br>Surf<br>Lv. 20 - 40                     | ![][054]<br>[Psyduck]<br>90%  | ![][055]<br>[Golduck]<br>10%  | &nbsp;                          | &nbsp;                        | &nbsp;                        | &nbsp;
+![][old-rod]<br>Old Rod<br>Lv. 10            | ![][129]<br>[Magikarp]<br>65% | ![][118]<br>[Goldeen]<br>35%  | &nbsp;                          | &nbsp;                        | &nbsp;                        | &nbsp;
+![][good-rod]<br>Good Rod<br>Lv. 25          | ![][129]<br>[Magikarp]<br>65% | ![][118]<br>[Goldeen]<br>35%  | &nbsp;                          | &nbsp;                        | &nbsp;                        | &nbsp;
+![][super-rod]<br>Super Rod<br>Lv. 50        | ![][130]<br>[Gyarados]<br>65% | ![][119]<br>[Seaking]<br>35%  | &nbsp;                          | &nbsp;                        | &nbsp;                        | &nbsp;
+![][honey]<br>Honey Tree<br>Lv. 30           | ![][190]<br>[Aipom]<br>30%    | ![][288]<br>[Vigoroth]<br>20% | ![][012]<br>[Butterfree]<br>20% | ![][015]<br>[Beedrill]<br>20% | ![][446]<br>[Munchlax]<br>10% | &nbsp;
 
 [Butterfree]: ../../pokemons/012/
 [Beedrill]: ../../pokemons/015/

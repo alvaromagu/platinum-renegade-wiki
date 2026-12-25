@@ -1,22 +1,22 @@
-# Ciudad Jubileo {: #jubilife-city }
+# Jubilife City
 
-Entrenador            | 1                                | 2                                 | 3
+Trainer            | 1                                | 2                                 | 3
 ---                | ---                              | ---                               | ---
-Reportera Kayla     | ![][001]<br>[Bulbasaur]<br>Nv. 5 | ![][004]<br>[Charmander]<br>Nv. 5 | ![][007]<br>[Squirtle]<br>Nv. 5
+Reporter Kayla     | ![][001]<br>[Bulbasaur]<br>Lv. 5 | ![][004]<br>[Charmander]<br>Lv. 5 | ![][007]<br>[Squirtle]<br>Lv. 5
 
-!!! note "Nota"
-    Después del primer gimnasio
+!!! note
+    After the first gym
 
-Entrenador            | 1                                | 2                                 | 3
+Trainer            | 1                                | 2                                 | 3
 ---                | ---                              | ---                               | ---
-Recluta Galaxia     | ![][434]<br>[Stunky]<br>Nv. 13   | ![][266]<br>[Silcoon]<br>Nv. 13   | &nbsp;
-Recluta Galaxia     | ![][431]<br>[Glameow]<br>Nv. 13  | ![][268]<br>[Cascoon]<br>Nv. 13   | &nbsp;
-Entrenador Pokémon Maya  | ![][035]<br>[Clefairy]<br>Nv. 13 | ![][393]<br>[Piplup]<br>Nv. 14    | &nbsp;
-Entrenador Pokémon Maya  | ![][035]<br>[Clefairy]<br>Nv. 13 | ![][387]<br>[Turtwig]<br>Nv. 14   | &nbsp;
-Entrenador Pokémon Maya  | ![][035]<br>[Clefairy]<br>Nv. 13 | ![][390]<br>[Chimchar]<br>Nv. 14  | &nbsp;
-Entrenador Pokémon León | ![][209]<br>[Snubbull]<br>Nv. 13 | ![][393]<br>[Piplup]<br>Nv. 14    | &nbsp;
-Entrenador Pokémon León | ![][209]<br>[Snubbull]<br>Nv. 13 | ![][387]<br>[Turtwig]<br>Nv. 14   | &nbsp;
-Entrenador Pokémon León | ![][209]<br>[Snubbull]<br>Nv. 13 | ![][390]<br>[Chimchar]<br>Nv. 14  | &nbsp;
+Galactic Grunt     | ![][434]<br>[Stunky]<br>Lv. 13   | ![][266]<br>[Silcoon]<br>Lv. 13   | &nbsp;
+Galactic Grunt     | ![][431]<br>[Glameow]<br>Lv. 13  | ![][268]<br>[Cascoon]<br>Lv. 13   | &nbsp;
+PKMN Trainer Dawn  | ![][035]<br>[Clefairy]<br>Lv. 13 | ![][393]<br>[Piplup]<br>Lv. 14    | &nbsp;
+PKMN Trainer Dawn  | ![][035]<br>[Clefairy]<br>Lv. 13 | ![][387]<br>[Turtwig]<br>Lv. 14   | &nbsp;
+PKMN Trainer Dawn  | ![][035]<br>[Clefairy]<br>Lv. 13 | ![][390]<br>[Chimchar]<br>Lv. 14  | &nbsp;
+PKMN Trainer Lucas | ![][209]<br>[Snubbull]<br>Lv. 13 | ![][393]<br>[Piplup]<br>Lv. 14    | &nbsp;
+PKMN Trainer Lucas | ![][209]<br>[Snubbull]<br>Lv. 13 | ![][387]<br>[Turtwig]<br>Lv. 14   | &nbsp;
+PKMN Trainer Lucas | ![][209]<br>[Snubbull]<br>Lv. 13 | ![][390]<br>[Chimchar]<br>Lv. 14  | &nbsp;
 
 [Bulbasaur]: ../../pokemons/001/
 [Charmander]: ../../pokemons/004/

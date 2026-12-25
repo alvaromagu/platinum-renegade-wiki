@@ -1,21 +1,21 @@
-# Ruta 224 {: #route-224 }
+# Route 224
 
-!!! note "Nota"
-    En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_224/).
+!!! note
+    There are trainer on this route. You can find out more [here](../../trainer_changes/route_224/).
 
 
-Zona                                  | Pokémon                         | &nbsp;                        | &nbsp;                          | &nbsp;                      | &nbsp;                       | &nbsp;
+Area                                  | Pokémon                         | &nbsp;                        | &nbsp;                          | &nbsp;                      | &nbsp;                       | &nbsp;
 ---                                   | ---                             | ---                           | ---                             | ---                         | ---                          | ---
-🌅<br>Mañana<br>Nv. 59                | ![][267]<br>[Beautifly]<br>20%  | ![][269]<br>[Dustox]<br>20%   | ![][070]<br>[Weepinbell]<br>10% | ![][441]<br>[Chatot]<br>10% | ![][315]<br>[Roselia]<br>10% | ![][423]<br>[Gastrodon]<br>10%
+🌅<br>Morning<br>Lv. 59                | ![][267]<br>[Beautifly]<br>20%  | ![][269]<br>[Dustox]<br>20%   | ![][070]<br>[Weepinbell]<br>10% | ![][441]<br>[Chatot]<br>10% | ![][315]<br>[Roselia]<br>10% | ![][423]<br>[Gastrodon]<br>10%
 &nbsp;                                | ![][213]<br>[Shuckle]<br>10%    | ![][178]<br>[Xatu]<br>10%     | &nbsp;                          | &nbsp;                      | &nbsp;                       | &nbsp;
-🌞<br>Día<br>Nv. 59                    | ![][267]<br>[Beautifly]<br>20%  | ![][269]<br>[Dustox]<br>20%   | ![][070]<br>[Weepinbell]<br>10% | ![][441]<br>[Chatot]<br>10% | ![][315]<br>[Roselia]<br>10% | ![][423]<br>[Gastrodon]<br>10%
+🌞<br>Day<br>Lv. 59                    | ![][267]<br>[Beautifly]<br>20%  | ![][269]<br>[Dustox]<br>20%   | ![][070]<br>[Weepinbell]<br>10% | ![][441]<br>[Chatot]<br>10% | ![][315]<br>[Roselia]<br>10% | ![][423]<br>[Gastrodon]<br>10%
 &nbsp;                                | ![][213]<br>[Shuckle]<br>10%    | ![][178]<br>[Xatu]<br>10%     | &nbsp;                          | &nbsp;                      | &nbsp;                       | &nbsp;
-🌙<br>Noche<br>Nv. 59                  | ![][267]<br>[Beautifly]<br>20%  | ![][269]<br>[Dustox]<br>20%   | ![][070]<br>[Weepinbell]<br>10% | ![][044]<br>[Gloom]<br>10%  | ![][315]<br>[Roselia]<br>10% | ![][423]<br>[Gastrodon]<br>10%
+🌙<br>Night<br>Lv. 59                  | ![][267]<br>[Beautifly]<br>20%  | ![][269]<br>[Dustox]<br>20%   | ![][070]<br>[Weepinbell]<br>10% | ![][044]<br>[Gloom]<br>10%  | ![][315]<br>[Roselia]<br>10% | ![][423]<br>[Gastrodon]<br>10%
 &nbsp;                                | ![][213]<br>[Shuckle]<br>10%    | ![][178]<br>[Xatu]<br>10%     | &nbsp;                          | &nbsp;                      | &nbsp;                       | &nbsp;
-🌊<br>Surf<br>Nv. 50 - 60              | ![][073]<br>[Tentacruel]<br>60% | ![][279]<br>[Pelipper]<br>30% | ![][423]<br>[Gastrodon]<br>10%  | &nbsp;                      | &nbsp;                       | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Nv. 10     | ![][129]<br>[Magikarp]<br>60%   | ![][370]<br>[Luvdisc]<br>30%  | ![][222]<br>[Corsola]<br>10%    | &nbsp;                      | &nbsp;                       | &nbsp;
-![][good-rod]<br>Caña Buena<br>Nv. 25   | ![][129]<br>[Magikarp]<br>60%   | ![][370]<br>[Luvdisc]<br>30%  | ![][222]<br>[Corsola]<br>10%    | &nbsp;                      | &nbsp;                       | &nbsp;
-![][super-rod]<br>Supercaña<br>Nv. 50 | ![][130]<br>[Gyarados]<br>60%   | ![][370]<br>[Luvdisc]<br>30%  | ![][222]<br>[Corsola]<br>10%    | &nbsp;                      | &nbsp;                       | &nbsp;
+🌊<br>Surf<br>Lv. 50 - 60              | ![][073]<br>[Tentacruel]<br>60% | ![][279]<br>[Pelipper]<br>30% | ![][423]<br>[Gastrodon]<br>10%  | &nbsp;                      | &nbsp;                       | &nbsp;
+![][old-rod]<br>Old Rod<br>Lv. 10     | ![][129]<br>[Magikarp]<br>60%   | ![][370]<br>[Luvdisc]<br>30%  | ![][222]<br>[Corsola]<br>10%    | &nbsp;                      | &nbsp;                       | &nbsp;
+![][good-rod]<br>Good Rod<br>Lv. 25   | ![][129]<br>[Magikarp]<br>60%   | ![][370]<br>[Luvdisc]<br>30%  | ![][222]<br>[Corsola]<br>10%    | &nbsp;                      | &nbsp;                       | &nbsp;
+![][super-rod]<br>Super Rod<br>Lv. 50 | ![][130]<br>[Gyarados]<br>60%   | ![][370]<br>[Luvdisc]<br>30%  | ![][222]<br>[Corsola]<br>10%    | &nbsp;                      | &nbsp;                       | &nbsp;
 
 [Gloom]: ../../pokemons/044/
 [Weepinbell]: ../../pokemons/070/

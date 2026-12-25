@@ -1,12 +1,12 @@
-# Montaña Dura (interior) {: #stark-mountain-interior }
+# Stark Mountain (Interior)
 
-Zona                        | Pokémon                       | &nbsp;                       | &nbsp;                      | &nbsp;                        | &nbsp;                       | &nbsp;
+Area                        | Pokémon                       | &nbsp;                       | &nbsp;                      | &nbsp;                        | &nbsp;                       | &nbsp;
 ---                         | ---                           | ---                          | ---                         | ---                           | ---                          | ---
-🌅<br>Mañana<br>Nv. 67 - 69 | ![][219]<br>[Magcargo]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][042]<br>[Golbat]<br>10% | ![][075]<br>[Graveler]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][110]<br>[Weezing]<br>10%
+🌅<br>Morning<br>Lv. 67 - 69 | ![][219]<br>[Magcargo]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][042]<br>[Golbat]<br>10% | ![][075]<br>[Graveler]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][110]<br>[Weezing]<br>10%
 &nbsp;                      | ![][089]<br>[Muk]<br>10%      | ![][324]<br>[Torkoal]<br>10% | &nbsp;                      | &nbsp;                        | &nbsp;                       | &nbsp;
-🌞<br>Día<br>Nv. 67 - 69     | ![][219]<br>[Magcargo]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][042]<br>[Golbat]<br>10% | ![][075]<br>[Graveler]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][110]<br>[Weezing]<br>10%
+🌞<br>Day<br>Lv. 67 - 69     | ![][219]<br>[Magcargo]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][042]<br>[Golbat]<br>10% | ![][075]<br>[Graveler]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][110]<br>[Weezing]<br>10%
 &nbsp;                      | ![][089]<br>[Muk]<br>10%      | ![][324]<br>[Torkoal]<br>10% | &nbsp;                      | &nbsp;                        | &nbsp;                       | &nbsp;
-🌙<br>Noche<br>Nv. 67 - 69   | ![][219]<br>[Magcargo]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][042]<br>[Golbat]<br>10% | ![][075]<br>[Graveler]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][110]<br>[Weezing]<br>10%
+🌙<br>Night<br>Lv. 67 - 69   | ![][219]<br>[Magcargo]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][042]<br>[Golbat]<br>10% | ![][075]<br>[Graveler]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][110]<br>[Weezing]<br>10%
 &nbsp;                      | ![][089]<br>[Muk]<br>10%      | ![][324]<br>[Torkoal]<br>10% | &nbsp;                      | &nbsp;                        | &nbsp;                       | &nbsp;
 
 [Golbat]: ../../pokemons/042/

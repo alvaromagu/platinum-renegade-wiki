@@ -1,42 +1,42 @@
-# Sede Galaxia {: #galactic-hq }
+# Galactic HQ
 
-Entrenador                             | 1                                  | 2                                 | 3                                 | 4                                 | 5                                 | 6
+Trainer                             | 1                                  | 2                                 | 3                                 | 4                                 | 5                                 | 6
 ---                                 | ---                                | ---                               | ---                               | ---                               | ---                               | ---
-Recluta Galaxia                      | ![][042]<br>[Golbat]<br>Nv. 53     | ![][269]<br>[Dustox]<br>Nv. 53    | ![][047]<br>[Parasect]<br>Nv. 53  | &nbsp;                            | &nbsp;                            | &nbsp;
-Recluta Galaxia                      | ![][198]<br>[Murkrow]<br>Nv. 54    | ![][229]<br>[Houndoom]<br>Nv. 54  | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;
-Recluta Galaxia                      | ![][267]<br>[Beautifly]<br>Nv. 53  | ![][432]<br>[Purugly]<br>Nv. 53   | ![][416]<br>[Vespiquen]<br>Nv. 53 | &nbsp;                            | &nbsp;                            | &nbsp;
-Recluta Galaxia                      | ![][454]<br>[Toxicroak]<br>Nv. 54  | ![][435]<br>[Skuntank]<br>Nv. 54  | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;
-Científico Fredrick                  | ![][281]<br>[Kirlia]<br>Nv. 53     | ![][064]<br>[Kadabra]<br>Nv. 53   | ![][082]<br>[Magneton]<br>Nv. 53  | &nbsp;                            | &nbsp;                            | &nbsp;
-Recluta Galaxia                      | ![][123]<br>[Scyther]<br>Nv. 54    | ![][435]<br>[Skuntank]<br>Nv. 54  | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;
-Recluta Galaxia                      | ![][127]<br>[Pinsir]<br>Nv. 54     | ![][454]<br>[Toxicroak]<br>Nv. 54 | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;
-Recluta Galaxia                      | ![][042]<br>[Golbat]<br>Nv. 53     | ![][262]<br>[Mightyena]<br>Nv. 53 | ![][168]<br>[Ariados]<br>Nv. 53   | &nbsp;                            | &nbsp;                            | &nbsp;
-Recluta Galaxia                      | ![][042]<br>[Golbat]<br>Nv. 53     | ![][049]<br>[Venomoth]<br>Nv. 53  | ![][332]<br>[Cacturne]<br>Nv. 53  | &nbsp;                            | &nbsp;                            | &nbsp;
-Científico Darrius                   | ![][474]<br>[Porygon-Z]<br>Nv. 55  | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;
-Recluta Galaxia                      | ![][089]<br>[Muk]<br>Nv. 54        | ![][024]<br>[Arbok]<br>Nv. 54     | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;
-Recluta Galaxia                      | ![][205]<br>[Forretress]<br>Nv. 53 | ![][336]<br>[Seviper]<br>Nv. 53   | ![][469]<br>[Yanmega]<br>Nv. 53   | &nbsp;                            | &nbsp;                            | &nbsp;
-[Jefe Galaxia Helio]<br>![][cyrus] | ![][169]<br>[Crobat]<br>Nv. 57     | ![][430]<br>[Honchkrow]<br>Nv. 57 | ![][229]<br>[Houndoom]<br>Nv. 57  | ![][462]<br>[Magnezone]<br>Nv. 57 | ![][461]<br>[Weavile]<br>Nv. 58   | &nbsp;
-[Comandante Saturno]<br>![][saturn]   | ![][437]<br>[Bronzong]<br>Nv. 56   | ![][224]<br>[Octillery]<br>Nv. 56 | ![][065]<br>[Alakazam]<br>Nv. 56  | ![][464]<br>[Rhyperior]<br>Nv. 56 | ![][467]<br>[Magmortar]<br>Nv. 56 | ![][454]<br>[Toxicroak]<br>Nv. 57
+Galactic Grunt                      | ![][042]<br>[Golbat]<br>Lv. 53     | ![][269]<br>[Dustox]<br>Lv. 53    | ![][047]<br>[Parasect]<br>Lv. 53  | &nbsp;                            | &nbsp;                            | &nbsp;
+Galactic Grunt                      | ![][198]<br>[Murkrow]<br>Lv. 54    | ![][229]<br>[Houndoom]<br>Lv. 54  | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;
+Galactic Grunt                      | ![][267]<br>[Beautifly]<br>Lv. 53  | ![][432]<br>[Purugly]<br>Lv. 53   | ![][416]<br>[Vespiquen]<br>Lv. 53 | &nbsp;                            | &nbsp;                            | &nbsp;
+Galactic Grunt                      | ![][454]<br>[Toxicroak]<br>Lv. 54  | ![][435]<br>[Skuntank]<br>Lv. 54  | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;
+Scientist Fredrick                  | ![][281]<br>[Kirlia]<br>Lv. 53     | ![][064]<br>[Kadabra]<br>Lv. 53   | ![][082]<br>[Magneton]<br>Lv. 53  | &nbsp;                            | &nbsp;                            | &nbsp;
+Galactic Grunt                      | ![][123]<br>[Scyther]<br>Lv. 54    | ![][435]<br>[Skuntank]<br>Lv. 54  | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;
+Galactic Grunt                      | ![][127]<br>[Pinsir]<br>Lv. 54     | ![][454]<br>[Toxicroak]<br>Lv. 54 | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;
+Galactic Grunt                      | ![][042]<br>[Golbat]<br>Lv. 53     | ![][262]<br>[Mightyena]<br>Lv. 53 | ![][168]<br>[Ariados]<br>Lv. 53   | &nbsp;                            | &nbsp;                            | &nbsp;
+Galactic Grunt                      | ![][042]<br>[Golbat]<br>Lv. 53     | ![][049]<br>[Venomoth]<br>Lv. 53  | ![][332]<br>[Cacturne]<br>Lv. 53  | &nbsp;                            | &nbsp;                            | &nbsp;
+Scientist Darrius                   | ![][474]<br>[Porygon-Z]<br>Lv. 55  | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;
+Galactic Grunt                      | ![][089]<br>[Muk]<br>Lv. 54        | ![][024]<br>[Arbok]<br>Lv. 54     | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;
+Galactic Grunt                      | ![][205]<br>[Forretress]<br>Lv. 53 | ![][336]<br>[Seviper]<br>Lv. 53   | ![][469]<br>[Yanmega]<br>Lv. 53   | &nbsp;                            | &nbsp;                            | &nbsp;
+[Galactic Boss Cyrus]<br>![][cyrus] | ![][169]<br>[Crobat]<br>Lv. 57     | ![][430]<br>[Honchkrow]<br>Lv. 57 | ![][229]<br>[Houndoom]<br>Lv. 57  | ![][462]<br>[Magnezone]<br>Lv. 57 | ![][461]<br>[Weavile]<br>Lv. 58   | &nbsp;
+[Commander Saturn]<br>![][saturn]   | ![][437]<br>[Bronzong]<br>Lv. 56   | ![][224]<br>[Octillery]<br>Lv. 56 | ![][065]<br>[Alakazam]<br>Lv. 56  | ![][464]<br>[Rhyperior]<br>Lv. 56 | ![][467]<br>[Magmortar]<br>Lv. 56 | ![][454]<br>[Toxicroak]<br>Lv. 57
 
-## Jefe Galaxia Helio {: #galactic-boss-cyrus }
+## Galactic Boss Cyrus
 
-![][cyrus]                        | Objeto                              | Naturaleza | Habilidad         | Movimientos
+![][cyrus]                        | Item                              | Nature | Ability         | Moves
 ---                               | ---                               | ---    | ---             | ---
-![][169]<br>[Crobat]<br>Nv. 57    | ![][choice-band]<br>Cinta Elección   | ?      | Fuerza Mental     | <ul><li>Pájaro Osado</li><li>Ida y Vuelta</li><li>Veneno X</li><li>Cabezazo Zen</li></ul>
-![][430]<br>[Honchkrow]<br>Nv. 57 | ![][scope-lens]<br>Periscopio     | ?      | Afortunado      | <ul><li>Pájaro Osado</li><li>Tajo Umbrío</li><li>Onda Trueno</li><li>Onda Ígnea</li></ul>
-![][229]<br>[Houndoom]<br>Nv. 57  | ![][life-orb]<br>Vidasfera         | ?      | Intimidación [^1] | <ul><li>Pulso Umbrío</li><li>Lanzallamas</li><li>Bomba Lodo</li><li>Maquinación</li></ul>
-![][462]<br>[Magnezone]<br>Nv. 57 | ![][wise-glasses]<br>Gafas Especiales | ?      | Imán     | <ul><li>Rayo</li><li>Cañón Resplandor</li><li>Rayo Señal</li><li>Manto Espejo</li></ul>
-![][461]<br>[Weavile]<br>Nv. 58   | ![][expert-belt]<br>Cinta Experto   | ?      | Technican [^1]  | <ul><li>Triturar</li><li>Chuzos</li><li>Golpe Aéreo</li><li>Tijera X</li></ul>
+![][169]<br>[Crobat]<br>Lv. 57    | ![][choice-band]<br>Choice Band   | ?      | Inner Focus     | <ul><li>Brave Bird</li><li>U-turn</li><li>Cross Poison</li><li>Zen Headbutt</li></ul>
+![][430]<br>[Honchkrow]<br>Lv. 57 | ![][scope-lens]<br>Scope Lens     | ?      | Super Luck      | <ul><li>Brave Bird</li><li>Night Slash</li><li>Thunder Wave</li><li>Heat Wave</li></ul>
+![][229]<br>[Houndoom]<br>Lv. 57  | ![][life-orb]<br>Life Orb         | ?      | Intimidate [^1] | <ul><li>Dark Pulse</li><li>Flamethrower</li><li>Sludge Bomb</li><li>Nasty Plot</li></ul>
+![][462]<br>[Magnezone]<br>Lv. 57 | ![][wise-glasses]<br>Wise Glasses | ?      | Magnet Pull     | <ul><li>Thunderbolt</li><li>Flash Cannon</li><li>Signal Beam</li><li>Mirror Coat</li></ul>
+![][461]<br>[Weavile]<br>Lv. 58   | ![][expert-belt]<br>Expert Belt   | ?      | Technican [^1]  | <ul><li>Crunch</li><li>Icicle Crash</li><li>Aerial Ace</li><li>X-Scissor</li></ul>
 
-## Comandante Saturno {: #commander-saturn }
+## Commander Saturn
 
-![][saturn]                       | Objeto                              | Naturaleza | Habilidad      | Movimientos
+![][saturn]                       | Item                              | Nature | Ability      | Moves
 ---                               | ---                               | ---    | ---          | ---
-![][437]<br>[Bronzong]<br>Nv. 56  | ![][light-clay]<br>Refleluz     | ?      | Levitación     | <ul><li>Cabezazo Zen</li><li>Giro Bola</li><li>Reflejo</li><li>Pantalla de Luz</li></ul>
-![][224]<br>[Octillery]<br>Nv. 56 | ![][expert-belt]<br>Cinta Experto   | ?      | Ventosas | <ul><li>Hidrobomba</li><li>Ventisca</li><li>Llamarada</li><li>Energibola</li></ul>
-![][065]<br>[Alakazam]<br>Nv. 56  | ![][life-orb]<br>Vidasfera         | ?      | Muro Mágico  | <ul><li>Psíquico</li><li>Bola Sombra</li><li>Brillo Mágico</li><li>Onda Certera</li></ul>
-![][464]<br>[Rhyperior]<br>Nv. 56 | ![][choice-band]<br>Cinta Elección   | ?      | Roca Sólida   | <ul><li>Roca Afilada</li><li>Terremoto</li><li>Megacuerno</li></ul>
-![][467]<br>[Magmortar]<br>Nv. 56 | ![][choice-specs]<br>Gafas Elección | ?      | Cuerpo Llama   | <ul><li>Llamarada</li><li>Rayo</li><li>Esfera Aural</li><li>Psíquico</li></ul>
-![][454]<br>[Toxicroak]<br>Nv. 57 | ![][focus-sash]<br>Banda Aguante     | ?      | Piel Seca     | <ul><li>Tajo Cruzado</li><li>Lanzamugre</li><li>Puño Hielo</li><li>Sorpresa</li></ul>
+![][437]<br>[Bronzong]<br>Lv. 56  | ![][light-clay]<br>Light Clay     | ?      | Levitate     | <ul><li>Zen Headbutt</li><li>Gyro Ball</li><li>Reflect</li><li>Light Screen</li></ul>
+![][224]<br>[Octillery]<br>Lv. 56 | ![][expert-belt]<br>Expert Belt   | ?      | Suction Cups | <ul><li>Hydro Pump</li><li>Blizzard</li><li>Fire Blast</li><li>Energy Ball</li></ul>
+![][065]<br>[Alakazam]<br>Lv. 56  | ![][life-orb]<br>Life Orb         | ?      | Magic Guard  | <ul><li>Psychic</li><li>Shadow Ball</li><li>Dazzling Gleam</li><li>Focus Blast</li></ul>
+![][464]<br>[Rhyperior]<br>Lv. 56 | ![][choice-band]<br>Choice Band   | ?      | Solid Rock   | <ul><li>Stone Edge</li><li>Earthquake</li><li>Megahorn</li></ul>
+![][467]<br>[Magmortar]<br>Lv. 56 | ![][choice-specs]<br>Choice Specs | ?      | Flame Body   | <ul><li>Fire Blast</li><li>Thunderbolt</li><li>Aura Sphere</li><li>Psychic</li></ul>
+![][454]<br>[Toxicroak]<br>Lv. 57 | ![][focus-sash]<br>Focus Sash     | ?      | Dry Skin     | <ul><li>Cross Chop</li><li>Gunk Shot</li><li>Ice Punch</li><li>Fake Out</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -44,9 +44,9 @@ Recluta Galaxia                      | ![][205]<br>[Forretress]<br>Nv. 53 | ![][
 
 --8<-- "includes/natures.md"
 
-[^1]: Solo en la versión Complete
-[Comandante Saturno]: #commander-saturn
-[Jefe Galaxia Helio]: #galactic-boss-cyrus
+[^1]: Only in Complete version
+[Commander Saturn]: #commander-saturn
+[Galactic Boss Cyrus]: #galactic-boss-cyrus
 [Arbok]: ../../pokemons/024/
 [Golbat]: ../../pokemons/042/
 [Parasect]: ../../pokemons/047/

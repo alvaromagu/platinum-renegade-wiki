@@ -1,11 +1,11 @@
-# Solo en Battle Marathon {: #battle-marathon-only }
+# Battle Marathon Only
 
-Entrenador                           | 1                                | 2                                 | 3                                | 4                                  | 5                                  | 6
+Trainer                           | 1                                | 2                                 | 3                                | 4                                  | 5                                  | 6
 ---                               | ---                              | ---                               | ---                              | ---                                | ---                                | ---
-Comandante Venus<br>![][mars]       | ![][169]<br>[Crobat]<br>Nv. 81   | ![][469]<br>[Yanmega]<br>Nv. 81   | ![][437]<br>[Bronzong]<br>Nv. 81 | ![][466]<br>[Electivire]<br>Nv. 81 | ![][115]<br>[Kangaskhan]<br>Nv. 81 | ![][432]<br>[Purugly]<br>Nv. 82
-Comandante Ceres<br>![][jupiter] | ![][437]<br>[Bronzong]<br>Nv. 81 | ![][302]<br>[Sableye]<br>Nv. 81   | ![][169]<br>[Crobat]<br>Nv. 81   | ![][465]<br>[Tangrowth]<br>Nv. 81  | ![][423]<br>[Gastrodon]<br>Nv. 81  | ![][435]<br>[Skuntank]<br>Nv. 82
-Comandante Saturno<br>![][saturn]   | ![][437]<br>[Bronzong]<br>Nv. 81 | ![][224]<br>[Octillery]<br>Nv. 81 | ![][065]<br>[Alakazam]<br>Nv. 81 | ![][464]<br>[Rhyperior]<br>Nv. 81  | ![][467]<br>[Magmortar]<br>Nv. 81  | ![][454]<br>[Toxicroak]<br>Nv. 82
-Jefe Galaxia Helio<br>![][cyrus] | ![][169]<br>[Crobat]<br>Nv. 83   | ![][430]<br>[Honchkrow]<br>Nv. 83 | ![][229]<br>[Houndoom]<br>Nv. 83 | ![][130]<br>[Gyarados]<br>Nv. 83   | ![][462]<br>[Magnezone]<br>Nv. 83  | ![][461]<br>[Weavile]<br>Nv. 84
+Commander Mars<br>![][mars]       | ![][169]<br>[Crobat]<br>Lv. 81   | ![][469]<br>[Yanmega]<br>Lv. 81   | ![][437]<br>[Bronzong]<br>Lv. 81 | ![][466]<br>[Electivire]<br>Lv. 81 | ![][115]<br>[Kangaskhan]<br>Lv. 81 | ![][432]<br>[Purugly]<br>Lv. 82
+Commander Jupiter<br>![][jupiter] | ![][437]<br>[Bronzong]<br>Lv. 81 | ![][302]<br>[Sableye]<br>Lv. 81   | ![][169]<br>[Crobat]<br>Lv. 81   | ![][465]<br>[Tangrowth]<br>Lv. 81  | ![][423]<br>[Gastrodon]<br>Lv. 81  | ![][435]<br>[Skuntank]<br>Lv. 82
+Commander Saturn<br>![][saturn]   | ![][437]<br>[Bronzong]<br>Lv. 81 | ![][224]<br>[Octillery]<br>Lv. 81 | ![][065]<br>[Alakazam]<br>Lv. 81 | ![][464]<br>[Rhyperior]<br>Lv. 81  | ![][467]<br>[Magmortar]<br>Lv. 81  | ![][454]<br>[Toxicroak]<br>Lv. 82
+Galactic Boss Cyrus<br>![][cyrus] | ![][169]<br>[Crobat]<br>Lv. 83   | ![][430]<br>[Honchkrow]<br>Lv. 83 | ![][229]<br>[Houndoom]<br>Lv. 83 | ![][130]<br>[Gyarados]<br>Lv. 83   | ![][462]<br>[Magnezone]<br>Lv. 83  | ![][461]<br>[Weavile]<br>Lv. 84
 
 [Alakazam]: ../../pokemons/065/
 [Kangaskhan]: ../../pokemons/115/

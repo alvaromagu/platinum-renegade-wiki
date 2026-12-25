@@ -1,54 +1,54 @@
-# Cambios de intercambios {: #trade-changes }
+# Trade Changes
 
-## Cambios generales {: #general-changes }
-- Los cuatro intercambios aceptan ahora Pokémon distintos.
-- El intercambio de Ciudad Puntaneva se ha movido a Pueblo Aromaflor.
-- Se ha quitado la mecánica por la que los Pokémon intercambiados no obedecen sin ciertas medallas. Ahora siempre te harán caso.
+## General Changes
+- Each of the four trades has been modified to accept different Pokémon.
+- The trade that was previously in Snowpoint City has been moved to Floaroma Town.
+- The mechanic that causes traded Pokémon to not listen to you without certain badges has been removed. Traded Pokémon will now always listen to your commands.
 
-## Ciudad Pirita {: #oreburgh-city }
+## Oreburgh City
 ![][077] ![][363]
 
-Te pedirán un [Ponyta] a cambio de un [Spheal].
+You will be asked for a [Ponyta] in exchange for a [Spheal].
 
-Gaia el Spheal | Características
+Gaia the Spheal | Stats
 ---             | ---
-Objeto            | ![][never-melt-ice] Hielo Perpetuo
+Item            | ![][never-melt-ice] Never-Melt Ice
 IVs             | 31 HP / 31 Atk / 15 Def / 31 SAtk / 15 SDef / 15 Spd
-Naturaleza          | Mansa
+Nature          | Quiet
 
 
-## Pueblo Aromaflor {: #floaroma-town }
+## Floaroma Town
 ![][420] ![][451]
 
-Te pedirán un [Cherubi] a cambio de un [Skorupi].
+You will be asked for a [Cherubi] in exchange for a [Skorupi].
 
-Spike el Skorupi | Características
+Spike the Skorupi | Stats
 ---               | ---
-Objeto              | ![][poison-barb] Flecha Venenosa
+Item              | ![][poison-barb] Poison Barb
 IVs               | 15 HP / 31 Atk / 31 Def / 15 SAtk / 15 SDef / 31 Spd
-Naturaleza            | Alegre
+Nature            | Jolly
 
-## Ciudad Vetusta {: #eterna-city }
+## Eterna City
 ![][361] ![][441]
 
-Te pedirán un [Snorunt] a cambio de un [Chatot].
+You will be asked for a [Snorunt] in exchange for a [Chatot].
 
-Macaw el Chatot | Características
+Macaw the Chatot | Stats
 ---              | ---
-Objeto             | ![][sharp-beak] Pico Afilado
+Item             | ![][sharp-beak] Sharp Beak
 IVs              | 15 HP / 15 Atk / 15 Def / 31 SAtk / 31 SDef / 31 Spd
-Naturaleza           | Modesta
+Nature           | Modest
 
-## Ruta 226 {: #route-226 }
+## Route 226
 ![][129] ![][129]
 
-Te pedirán un [Magikarp] a cambio de un [Magikarp] (alemán).
+You will be asked for a [Magikarp] in exchange for a (German) [Magikarp].
 
-Foppa el Magikarp | Características
+Foppa the Magikarp | Stats
 ---                | ---
-Objeto               | ![][starf-berry] Baya Arabol
+Item               | ![][starf-berry] Starf Berry
 IVs                | 31 HP / 31 Atk / 31 Def / 31 SAtk / 31 SDef / 31 Spd
-Naturaleza             | Firme
+Nature             | Adamant
 
 [Ponyta]: ../pokemons/077/
 [Magikarp]: ../pokemons/129/

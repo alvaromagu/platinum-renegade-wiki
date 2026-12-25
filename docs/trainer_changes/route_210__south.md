@@ -1,27 +1,27 @@
-# Ruta 210 ~ sur {: #route-210-south }
+# Route 210 ~ South
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_210__south/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_210__south/).
 
 
-Entrenador                              | 1                                 | 2                                 | 3
+Trainer                              | 1                                 | 2                                 | 3
 ---                                  | ---                               | ---                               | ---
-Gemelas Teri & Tia                     | ![][162]<br>[Furret]<br>Nv. 32    | ![][264]<br>[Linoone]<br>Nv. 32   | &nbsp;
-Corredor Wyatt                         | ![][101]<br>[Electrode]<br>Nv. 33 | &nbsp;                            | &nbsp;
-Criapokémon Kahlil                  | ![][447]<br>[Riolu]<br>Nv. 31     | ![][433]<br>[Chingling]<br>Nv. 31 | ![][446]<br>[Munchlax]<br>Nv. 31
-Criapokémon Amber                   | ![][458]<br>[Mantyke]<br>Nv. 31   | ![][440]<br>[Happiny]<br>Nv. 31   | ![][360]<br>[Wynaut]<br>Nv. 31
-Hermana y padre Ava & Matt                | ![][128]<br>[Tauros]<br>Nv. 33    | ![][241]<br>[Miltank]<br>Nv. 33   | &nbsp;
-:repeat: [Rancher Marco](#rematches) | ![][078]<br>[Rapidash]<br>Nv. 33  | &nbsp;                            | &nbsp;
-Coleccionista Fernando                   | ![][147]<br>[Dratini]<br>Nv. 31   | ![][148]<br>[Dragonair]<br>Nv. 33 | &nbsp;
-Coleccionista Edwin                      | ![][371]<br>[Bagon]<br>Nv. 31     | ![][372]<br>[Shelgon]<br>Nv. 33   | &nbsp;
-Camarera Kati                        | ![][036]<br>[Clefable]<br>Nv. 33  | &nbsp;                            | &nbsp;
+Twins Teri & Tia                     | ![][162]<br>[Furret]<br>Lv. 32    | ![][264]<br>[Linoone]<br>Lv. 32   | &nbsp;
+Jogger Wyatt                         | ![][101]<br>[Electrode]<br>Lv. 33 | &nbsp;                            | &nbsp;
+PKMN Breeder Kahlil                  | ![][447]<br>[Riolu]<br>Lv. 31     | ![][433]<br>[Chingling]<br>Lv. 31 | ![][446]<br>[Munchlax]<br>Lv. 31
+PKMN Breeder Amber                   | ![][458]<br>[Mantyke]<br>Lv. 31   | ![][440]<br>[Happiny]<br>Lv. 31   | ![][360]<br>[Wynaut]<br>Lv. 31
+Belle & Pa Ava & Matt                | ![][128]<br>[Tauros]<br>Lv. 33    | ![][241]<br>[Miltank]<br>Lv. 33   | &nbsp;
+:repeat: [Rancher Marco](#rematches) | ![][078]<br>[Rapidash]<br>Lv. 33  | &nbsp;                            | &nbsp;
+Collector Fernando                   | ![][147]<br>[Dratini]<br>Lv. 31   | ![][148]<br>[Dragonair]<br>Lv. 33 | &nbsp;
+Collector Edwin                      | ![][371]<br>[Bagon]<br>Lv. 31     | ![][372]<br>[Shelgon]<br>Lv. 33   | &nbsp;
+Waitress Kati                        | ![][036]<br>[Clefable]<br>Lv. 33  | &nbsp;                            | &nbsp;
 
-## Revanchas {: #rematches }
+## Rematches
 
-Entrenador                                           | 1                                | 2                              | 3
+Trainer                                           | 1                                | 2                              | 3
 ---                                               | ---                              | ---                            | ---
-Rancher Marco :material-numeric-8-circle-outline: | ![][078]<br>[Rapidash]<br>Nv. 59 | ![][128]<br>[Tauros]<br>Nv. 59 | ![][241]<br>[Miltank]<br>Nv. 59
-Rancher Marco :material-alpha-c-circle-outline:   | ![][078]<br>[Rapidash]<br>Nv. 70 | ![][128]<br>[Tauros]<br>Nv. 70 | ![][241]<br>[Miltank]<br>Nv. 70
+Rancher Marco :material-numeric-8-circle-outline: | ![][078]<br>[Rapidash]<br>Lv. 59 | ![][128]<br>[Tauros]<br>Lv. 59 | ![][241]<br>[Miltank]<br>Lv. 59
+Rancher Marco :material-alpha-c-circle-outline:   | ![][078]<br>[Rapidash]<br>Lv. 70 | ![][128]<br>[Tauros]<br>Lv. 70 | ![][241]<br>[Miltank]<br>Lv. 70
 
 [Clefable]: ../../pokemons/036/
 [Rapidash]: ../../pokemons/078/

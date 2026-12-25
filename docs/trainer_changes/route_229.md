@@ -1,30 +1,30 @@
-# Ruta 229 {: #route-229 }
+# Route 229
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_229/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_229/).
 
 
-Entrenador                            | 1                                 | 2                                 | 3                                  | 4                                 | 5                                 | 6
+Trainer                            | 1                                 | 2                                 | 3                                  | 4                                 | 5                                 | 6
 ---                                | ---                               | ---                               | ---                                | ---                               | ---                               | ---
-Pokémon Ranger Deshawn                | ![][327]<br>[Spinda]<br>Nv. 74    | ![][352]<br>[Kecleon]<br>Nv. 74   | ![][210]<br>[Granbull]<br>Nv. 74   | &nbsp;                            | &nbsp;                            | &nbsp;
-Entrenador guay Felix                  | ![][477]<br>[Dusknoir]<br>Nv. 76  | ![][373]<br>[Salamence]<br>Nv. 76 | &nbsp;                             | &nbsp;                            | &nbsp;                            | &nbsp;
-Entrenador guay Dana                   | ![][262]<br>[Mightyena]<br>Nv. 75 | ![][282]<br>[Gardevoir]<br>Nv. 75 | ![][012]<br>[Butterfree]<br>Nv. 75 | &nbsp;                            | &nbsp;                            | &nbsp;
-Entrenador guay Sandra                 | ![][051]<br>[Dugtrio]<br>Nv. 74   | ![][026]<br>[Raichu]<br>Nv. 74    | ![][059]<br>[Arcanine]<br>Nv. 74   | ![][045]<br>[Vileplume]<br>Nv. 74 | &nbsp;                            | &nbsp;
-[Entrenador guay Gene]<br>![][ace_m_2] | ![][234]<br>[Stantler]<br>Nv. 76  | ![][085]<br>[Dodrio]<br>Nv. 76    | ![][203]<br>[Girafarig]<br>Nv. 76  | ![][400]<br>[Bibarel]<br>Nv. 76   | ![][474]<br>[Porygon-Z]<br>Nv. 76 | ![][143]<br>[Snorlax]<br>Nv. 77
+PKMN Ranger Deshawn                | ![][327]<br>[Spinda]<br>Lv. 74    | ![][352]<br>[Kecleon]<br>Lv. 74   | ![][210]<br>[Granbull]<br>Lv. 74   | &nbsp;                            | &nbsp;                            | &nbsp;
+Ace Trainer Felix                  | ![][477]<br>[Dusknoir]<br>Lv. 76  | ![][373]<br>[Salamence]<br>Lv. 76 | &nbsp;                             | &nbsp;                            | &nbsp;                            | &nbsp;
+Ace Trainer Dana                   | ![][262]<br>[Mightyena]<br>Lv. 75 | ![][282]<br>[Gardevoir]<br>Lv. 75 | ![][012]<br>[Butterfree]<br>Lv. 75 | &nbsp;                            | &nbsp;                            | &nbsp;
+Ace Trainer Sandra                 | ![][051]<br>[Dugtrio]<br>Lv. 74   | ![][026]<br>[Raichu]<br>Lv. 74    | ![][059]<br>[Arcanine]<br>Lv. 74   | ![][045]<br>[Vileplume]<br>Lv. 74 | &nbsp;                            | &nbsp;
+[Ace Trainer Gene]<br>![][ace_m_2] | ![][234]<br>[Stantler]<br>Lv. 76  | ![][085]<br>[Dodrio]<br>Lv. 76    | ![][203]<br>[Girafarig]<br>Lv. 76  | ![][400]<br>[Bibarel]<br>Lv. 76   | ![][474]<br>[Porygon-Z]<br>Lv. 76 | ![][143]<br>[Snorlax]<br>Lv. 77
 
-## Entrenador guay Gene {: #ace-trainer-gene }
+## Ace Trainer Gene
 
-!!! note "Nota"
-    Hay que vencer a este entrenador para avanzar en Montaña Dura
+!!! note
+    This trainer needs to be beaten to advance into Stark Mountain
 
-![][ace_m_2]                      | Objeto                              | Naturaleza | Habilidad      | Movimientos
+![][ace_m_2]                      | Item                              | Nature | Ability      | Moves
 ---                               | ---                               | ---    | ---          | ---
-![][234]<br>[Stantler]<br>Nv. 76  | ![][choice-scarf]<br>Pañuelo Elección | ?      | Intimidación   | <ul><li>Doble Filo</li><li>Patada Salto</li><li>Megacuerno</li><li>Cabezazo Zen</li></ul>
-![][085]<br>[Dodrio]<br>Nv. 76    | ![][muscle-band]<br>Cinta Fuerte   | ?      | Tumbos | <ul><li>Doble Filo</li><li>Pájaro Osado</li><li>Patada Salto Alta</li><li>Taladradora</li></ul>
-![][203]<br>[Girafarig]<br>Nv. 76 | ![][wise-glasses]<br>Gafas Especiales | ?      | Fuerza Mental  | <ul><li>Vozarrón</li><li>Psíquico</li><li>Rayo</li><li>Brillo Mágico</li></ul>
-![][400]<br>[Bibarel]<br>Nv. 76   | ![][chople-berry]<br>Baya Pomaro | ?      | Simple       | <ul><li>Doble Filo</li><li>Acua Cola</li><li>Triturar</li><li>Maldición</li></ul>
-![][474]<br>[Porygon-Z]<br>Nv. 76 | ![][life-orb]<br>Vidasfera         | ?      | Adaptable | <ul><li>Hiperrayo</li><li>Rayo</li><li>Rayo Hielo</li><li>Psíquico</li></ul>
-![][143]<br>[Snorlax]<br>Nv. 77   | ![][leftovers]<br>Restos       | ?      | Sebo    | <ul><li>Golpe Cuerpo</li><li>Terremoto</li><li>Maldición</li><li>Relajo</li></ul>
+![][234]<br>[Stantler]<br>Lv. 76  | ![][choice-scarf]<br>Choice Scarf | ?      | Intimidate   | <ul><li>Double-Edge</li><li>Jump Kick</li><li>Megahorn</li><li>Zen Headbutt</li></ul>
+![][085]<br>[Dodrio]<br>Lv. 76    | ![][muscle-band]<br>Muscle Band   | ?      | Tangled Feet | <ul><li>Double-Edge</li><li>Brave Bird</li><li>High Jump Kick</li><li>Drill Run</li></ul>
+![][203]<br>[Girafarig]<br>Lv. 76 | ![][wise-glasses]<br>Wise Glasses | ?      | Inner Focus  | <ul><li>Hyper Voice</li><li>Psychic</li><li>Thunderbolt</li><li>Dazzling Gleam</li></ul>
+![][400]<br>[Bibarel]<br>Lv. 76   | ![][chople-berry]<br>Chople Berry | ?      | Simple       | <ul><li>Double-Edge</li><li>Aqua Tail</li><li>Crunch</li><li>Curse</li></ul>
+![][474]<br>[Porygon-Z]<br>Lv. 76 | ![][life-orb]<br>Life Orb         | ?      | Adaptability | <ul><li>Hyper Beam</li><li>Thunderbolt</li><li>Ice Beam</li><li>Psychic</li></ul>
+![][143]<br>[Snorlax]<br>Lv. 77   | ![][leftovers]<br>Leftovers       | ?      | Thick Fat    | <ul><li>Body Slam</li><li>Earthquake</li><li>Curse</li><li>Slack Off</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -32,7 +32,7 @@ Entrenador guay Sandra                 | ![][051]<br>[Dugtrio]<br>Nv. 74   | ![]
 
 --8<-- "includes/natures.md"
 
-[Entrenador guay Gene]: #ace-trainer-gene
+[Ace Trainer Gene]: #ace-trainer-gene
 [Butterfree]: ../../pokemons/012/
 [Raichu]: ../../pokemons/026/
 [Vileplume]: ../../pokemons/045/

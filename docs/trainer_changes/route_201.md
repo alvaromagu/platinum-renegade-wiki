@@ -1,22 +1,22 @@
-# Ruta 201 {: #route-201 }
+# Route 201
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_201/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_201/).
 
-=== "Planta"
-    Entrenador                          | 1
+=== "Grass"
+    Trainer                          | 1
     ---                              | ---
-    Entrenador Pokémon Israel<br>![][barry] | ![][390]<br>[Chimchar]<br>Nv. 5
+    PKMN Trainer Barry<br>![][barry] | ![][390]<br>[Chimchar]<br>Lv. 5
 
-=== "Fuego"
-    Entrenador                          | 1
+=== "Fire"
+    Trainer                          | 1
     ---                              | ---
-    Entrenador Pokémon Israel<br>![][barry] | ![][393]<br>[Piplup]<br>Nv. 5
+    PKMN Trainer Barry<br>![][barry] | ![][393]<br>[Piplup]<br>Lv. 5
 
-=== "Agua"
-    Entrenador                          | 1
+=== "Water"
+    Trainer                          | 1
     ---                              | ---
-    Entrenador Pokémon Israel<br>![][barry] | ![][387]<br>[Turtwig]<br>Nv. 5
+    PKMN Trainer Barry<br>![][barry] | ![][387]<br>[Turtwig]<br>Lv. 5
 
 
 [Turtwig]: ../../pokemons/387/

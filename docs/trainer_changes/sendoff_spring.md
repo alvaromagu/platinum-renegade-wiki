@@ -1,13 +1,13 @@
-# Fuente Despedida {: #sendoff-spring }
+# Sendoff Spring
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/sendoff_spring/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/sendoff_spring/).
 
-## Maestro de tipo {: #master-trainer }
+## Master Trainer
 
-Ace Trainer???<br>![][ace_f]      | Objeto | Naturaleza | Habilidad | Movimientos
+Ace Trainer???<br>![][ace_f]      | Item | Nature | Ability | Moves
 ---                               | ---  | ---    | ---     | ---
-![][248]<br>[Tyranitar]<br>Nv. 85 | Ninguno | ?      | ?       | <ul><li>Patada Baja</li><li>Roca Afilada</li><li>Triturar</li><li>Terremoto</li></ul>
+![][248]<br>[Tyranitar]<br>Lv. 85 | None | ?      | ?       | <ul><li>Low Kick</li><li>Stone Edge</li><li>Crunch</li><li>Earthquake</li></ul>
 
 [Tyranitar]: ../../pokemons/248/
 [248]: ../img/pokemon/248.png

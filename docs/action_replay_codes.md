@@ -1,13 +1,13 @@
-# Códigos Action Replay {: #action-replay-codes }
+# Action Replay Codes
 
 ## General
-Estos códigos Action Replay pueden servir para agilizar un poco el juego.
-Ten en cuenta que el Game ID es distinto al del Platino original. Si lo necesitas, puedes averiguarlo con el programa R4 Cheat Code Editor.
-También se pueden aplicar a la ROM con un parche adicional incluido en la descarga.
+These are some Action Replay codes which might be helpful to make the game play a bit faster.
+Please note that the Game ID is different to the original Platinum. You can find this value out with the R4 Cheat Code Editor program if you need it.
+These can also be applied to the ROM as an additional patch which is supplied with the download.
 
-## Texto instantáneo {: #instant-text }
-Este código hace que todo el texto aparezca al instante en vez de desplazarse poco a poco.
-Ten en cuenta que dejarás de oír algunas fanfarrias (p. ej., el sonido tras una evolución).
+## Instant Text
+This code will make all text appear instantly instead of a gradual scroll.
+Please note that it will stop you hearing certain fanfares (e.g. the sound effect after an evolution).
 
 ```
 120023FC 00002100
@@ -19,9 +19,9 @@ Ten en cuenta que dejarás de oír algunas fanfarrias (p. ej., el sonido tras un
 1201D9CA 0000E7F1
 ```
 
-## Sin animación de barras {: #gauge-animation-cut }
-Este código hace que las barras de PS bajen al instante.
-No tiene efecto hasta que las barras superan cierto valor, así que al principio no se nota.
+## Gauge Animation Cut
+This code will make it so HP bars drop instantly instead of gradually.
+Please note that it won't have any effect until the HP bars are over a certain value, so the effect won't be immediately apparent early on.
 
 ```
 12268178 00001C20

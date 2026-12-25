@@ -1,18 +1,18 @@
-# Ruinas Sosiego {: #solaceon-ruins }
+# Solaceon Ruins
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/solaceon_ruins/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/solaceon_ruins/).
 
-Entrenador          | 1                               | 2                                | 3
+Trainer          | 1                               | 2                                | 3
 ---              | ---                             | ---                              | ---
-Ruinamaníaco Karl | ![][436]<br>[Bronzor]<br>Nv. 31 | ![][075]<br>[Graveler]<br>Nv. 31 | ![][028]<br>[Sandslash]<br>Nv. 31
+Ruin Maniac Karl | ![][436]<br>[Bronzor]<br>Lv. 31 | ![][075]<br>[Graveler]<br>Lv. 31 | ![][028]<br>[Sandslash]<br>Lv. 31
 
 
-## Maestro de tipo {: #master-trainer }
+## Master Trainer
 
-Psíquico Frasier<br>![][psychic_m] | Objeto | Naturaleza | Habilidad    | Movimientos
+Psychic Frasier<br>![][psychic_m] | Item | Nature | Ability    | Moves
 ---                               | ---  | ---    | ---        | ---
-![][376]<br>[Metagross]<br>Nv. 85 | Ninguno | ?      | Cuerpo Puro | <ul><li>Puño Meteoro</li><li>Puño Bala</li><li>Pantalla de Luz</li><li>Puño Trueno</li></ul>
+![][376]<br>[Metagross]<br>Lv. 85 | None | ?      | Clear Body | <ul><li>Meteor Mash</li><li>Bullet Punch</li><li>Light Screen</li><li>Thunder Punch</li></ul>
 
 --8<-- "includes/abilities.md"
 

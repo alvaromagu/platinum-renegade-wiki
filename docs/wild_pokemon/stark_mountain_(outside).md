@@ -1,12 +1,12 @@
-# Montaña Dura (exterior) {: #stark-mountain-outside }
+# Stark Mountain (Outside)
 
-Zona                        | Pokémon                     | &nbsp;                       | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
+Area                        | Pokémon                     | &nbsp;                       | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
 ---                         | ---                         | ---                          | ---                           | ---                          | ---                           | ---
-🌅<br>Mañana<br>Nv. 66 - 68 | ![][022]<br>[Fearow]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][323]<br>[Camerupt]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][227]<br>[Skarmory]<br>10% | ![][207]<br>[Gligar]<br>10%
+🌅<br>Morning<br>Lv. 66 - 68 | ![][022]<br>[Fearow]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][323]<br>[Camerupt]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][227]<br>[Skarmory]<br>10% | ![][207]<br>[Gligar]<br>10%
 &nbsp;                      | ![][126]<br>[Magmar]<br>10% | ![][324]<br>[Torkoal]<br>10% | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
-🌞<br>Día<br>Nv. 66 - 68     | ![][022]<br>[Fearow]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][323]<br>[Camerupt]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][227]<br>[Skarmory]<br>10% | ![][207]<br>[Gligar]<br>10%
+🌞<br>Day<br>Lv. 66 - 68     | ![][022]<br>[Fearow]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][323]<br>[Camerupt]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][227]<br>[Skarmory]<br>10% | ![][207]<br>[Gligar]<br>10%
 &nbsp;                      | ![][126]<br>[Magmar]<br>10% | ![][324]<br>[Torkoal]<br>10% | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
-🌙<br>Noche<br>Nv. 66 - 68   | ![][022]<br>[Fearow]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][323]<br>[Camerupt]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][227]<br>[Skarmory]<br>10% | ![][207]<br>[Gligar]<br>10%
+🌙<br>Night<br>Lv. 66 - 68   | ![][022]<br>[Fearow]<br>20% | ![][112]<br>[Rhydon]<br>20%  | ![][323]<br>[Camerupt]<br>10% | ![][067]<br>[Machoke]<br>10% | ![][227]<br>[Skarmory]<br>10% | ![][207]<br>[Gligar]<br>10%
 &nbsp;                      | ![][126]<br>[Magmar]<br>10% | ![][324]<br>[Torkoal]<br>10% | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
 
 [Fearow]: ../../pokemons/022/

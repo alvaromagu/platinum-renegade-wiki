@@ -1,33 +1,33 @@
-# Ruta 222 {: #route-222 }
+# Route 222
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_222/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_222/).
 
 
-Entrenador                               | 1                                 | 2                                 | 3                                 | 4
+Trainer                               | 1                                 | 2                                 | 3                                 | 4
 ---                                   | ---                               | ---                               | ---                               | ---
-:repeat: [Niño bien Trey](#rematches)  | ![][405]<br>[Luxray]<br>Nv. 57    | ![][254]<br>[Sceptile]<br>Nv. 57  | ![][264]<br>[Linoone]<br>Nv. 57   | &nbsp;
-Guapa Nicola                         | ![][428]<br>[Lopunny]<br>Nv. 57   | ![][136]<br>[Flareon]<br>Nv. 57   | ![][154]<br>[Meganium]<br>Nv. 57  | &nbsp;
-:crescent_moon: Policía Thomas      | ![][164]<br>[Noctowl]<br>Nv. 59   | &nbsp;                            | &nbsp;                            | &nbsp;
-:repeat: [Marinero Marc](#rematches)    | ![][171]<br>[Lanturn]<br>Nv. 57   | ![][068]<br>[Machamp]<br>Nv. 57   | ![][226]<br>[Mantine]<br>Nv. 57   | &nbsp;
-Bañista Conner                          | ![][223]<br>[Remoraid]<br>Nv. 57  | ![][223]<br>[Remoraid]<br>Nv. 57  | &nbsp;                            | &nbsp;
-Marinero Luther                         | ![][279]<br>[Pelipper]<br>Nv. 56  | ![][423]<br>[Gastrodon]<br>Nv. 56 | ![][062]<br>[Poliwrath]<br>Nv. 56 | ![][099]<br>[Kingler]<br>Nv. 56
-:repeat: [Pescador Alec](#rematches) | ![][130]<br>[Gyarados]<br>Nv. 57  | ![][130]<br>[Gyarados]<br>Nv. 57  | ![][130]<br>[Gyarados]<br>Nv. 57  | &nbsp;
-Pescador George                      | ![][224]<br>[Octillery]<br>Nv. 58 | ![][457]<br>[Lumineon]<br>Nv. 58  | &nbsp;                            | &nbsp;
-Pescador Brett                       | ![][211]<br>[Qwilfish]<br>Nv. 59  | &nbsp;                            | &nbsp;                            | &nbsp;
-Pescador Cole                        | ![][119]<br>[Seaking]<br>Nv. 57   | ![][319]<br>[Sharpedo]<br>Nv. 57  | ![][230]<br>[Kingdra]<br>Nv. 57   | &nbsp;
-Bañista Holly                           | ![][184]<br>[Azumarill]<br>Nv. 58 | &nbsp;                            | &nbsp;                            | &nbsp;
-Niña Pokémon Janet                        | ![][025]<br>[Pikachu]<br>Nv. 57   | ![][025]<br>[Pikachu]<br>Nv. 57   | &nbsp;                            | &nbsp;
+:repeat: [Rich Boy Trey](#rematches)  | ![][405]<br>[Luxray]<br>Lv. 57    | ![][254]<br>[Sceptile]<br>Lv. 57  | ![][264]<br>[Linoone]<br>Lv. 57   | &nbsp;
+Beauty Nicola                         | ![][428]<br>[Lopunny]<br>Lv. 57   | ![][136]<br>[Flareon]<br>Lv. 57   | ![][154]<br>[Meganium]<br>Lv. 57  | &nbsp;
+:crescent_moon: Policeman Thomas      | ![][164]<br>[Noctowl]<br>Lv. 59   | &nbsp;                            | &nbsp;                            | &nbsp;
+:repeat: [Sailor Marc](#rematches)    | ![][171]<br>[Lanturn]<br>Lv. 57   | ![][068]<br>[Machamp]<br>Lv. 57   | ![][226]<br>[Mantine]<br>Lv. 57   | &nbsp;
+Tuber Conner                          | ![][223]<br>[Remoraid]<br>Lv. 57  | ![][223]<br>[Remoraid]<br>Lv. 57  | &nbsp;                            | &nbsp;
+Sailor Luther                         | ![][279]<br>[Pelipper]<br>Lv. 56  | ![][423]<br>[Gastrodon]<br>Lv. 56 | ![][062]<br>[Poliwrath]<br>Lv. 56 | ![][099]<br>[Kingler]<br>Lv. 56
+:repeat: [Fisherman Alec](#rematches) | ![][130]<br>[Gyarados]<br>Lv. 57  | ![][130]<br>[Gyarados]<br>Lv. 57  | ![][130]<br>[Gyarados]<br>Lv. 57  | &nbsp;
+Fisherman George                      | ![][224]<br>[Octillery]<br>Lv. 58 | ![][457]<br>[Lumineon]<br>Lv. 58  | &nbsp;                            | &nbsp;
+Fisherman Brett                       | ![][211]<br>[Qwilfish]<br>Lv. 59  | &nbsp;                            | &nbsp;                            | &nbsp;
+Fisherman Cole                        | ![][119]<br>[Seaking]<br>Lv. 57   | ![][319]<br>[Sharpedo]<br>Lv. 57  | ![][230]<br>[Kingdra]<br>Lv. 57   | &nbsp;
+Tuber Holly                           | ![][184]<br>[Azumarill]<br>Lv. 58 | &nbsp;                            | &nbsp;                            | &nbsp;
+Poké Kid Janet                        | ![][025]<br>[Pikachu]<br>Lv. 57   | ![][025]<br>[Pikachu]<br>Lv. 57   | &nbsp;                            | &nbsp;
 
-## Revanchas {: #rematches }
+## Rematches
 
-Entrenador                                          | 1                                | 2                                | 3
+Trainer                                          | 1                                | 2                                | 3
 ---                                              | ---                              | ---                              | ---
-Niño bien Trey :material-alpha-c-circle-outline:  | ![][405]<br>[Luxray]<br>Nv. 70   | ![][254]<br>[Sceptile]<br>Nv. 70 | ![][264]<br>[Linoone]<br>Nv. 70
-Niño bien Trey :material-alpha-s-circle-outline:  | ![][405]<br>[Luxray]<br>Nv. 75   | ![][254]<br>[Sceptile]<br>Nv. 75 | ![][264]<br>[Linoone]<br>Nv. 75
-Marinero Marc :material-alpha-c-circle-outline:    | ![][171]<br>[Lanturn]<br>Nv. 70  | ![][068]<br>[Machamp]<br>Nv. 70  | ![][226]<br>[Mantine]<br>Nv. 70
-Marinero Marc :material-alpha-s-circle-outline:    | ![][171]<br>[Lanturn]<br>Nv. 75  | ![][068]<br>[Machamp]<br>Nv. 75  | ![][226]<br>[Mantine]<br>Nv. 75
-Pescador Alec :material-alpha-c-circle-outline: | ![][130]<br>[Gyarados]<br>Nv. 70 | ![][130]<br>[Gyarados]<br>Nv. 70 | ![][130]<br>[Gyarados]<br>Nv. 70
+Rich Boy Trey :material-alpha-c-circle-outline:  | ![][405]<br>[Luxray]<br>Lv. 70   | ![][254]<br>[Sceptile]<br>Lv. 70 | ![][264]<br>[Linoone]<br>Lv. 70
+Rich Boy Trey :material-alpha-s-circle-outline:  | ![][405]<br>[Luxray]<br>Lv. 75   | ![][254]<br>[Sceptile]<br>Lv. 75 | ![][264]<br>[Linoone]<br>Lv. 75
+Sailor Marc :material-alpha-c-circle-outline:    | ![][171]<br>[Lanturn]<br>Lv. 70  | ![][068]<br>[Machamp]<br>Lv. 70  | ![][226]<br>[Mantine]<br>Lv. 70
+Sailor Marc :material-alpha-s-circle-outline:    | ![][171]<br>[Lanturn]<br>Lv. 75  | ![][068]<br>[Machamp]<br>Lv. 75  | ![][226]<br>[Mantine]<br>Lv. 75
+Fisherman Alec :material-alpha-c-circle-outline: | ![][130]<br>[Gyarados]<br>Lv. 70 | ![][130]<br>[Gyarados]<br>Lv. 70 | ![][130]<br>[Gyarados]<br>Lv. 70
 
 [Pikachu]: ../../pokemons/025/
 [Poliwrath]: ../../pokemons/062/

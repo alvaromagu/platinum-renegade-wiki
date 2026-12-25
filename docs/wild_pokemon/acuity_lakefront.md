@@ -1,14 +1,14 @@
-# Orilla Agudeza {: #acuity-lakefront }
+# Acuity Lakefront
 
-Zona                                         | Pokémon                        | &nbsp;                       | &nbsp;                       | &nbsp;                    | &nbsp;                         | &nbsp;
+Area                                         | Pokémon                        | &nbsp;                       | &nbsp;                       | &nbsp;                    | &nbsp;                         | &nbsp;
 ---                                          | ---                            | ---                          | ---                          | ---                       | ---                            | ---
-🌅<br>Mañana<br>Nv. 45 - 49                  | ![][221]<br>[Piloswine]<br>30% | ![][361]<br>[Snorunt]<br>20% | ![][215]<br>[Sneasel]<br>10% | ![][124]<br>[Jynx]<br>10% | ![][460]<br>[Abomasnow]<br>10% | ![][362]<br>[Glalie]<br>10%
+🌅<br>Morning<br>Lv. 45 - 49                  | ![][221]<br>[Piloswine]<br>30% | ![][361]<br>[Snorunt]<br>20% | ![][215]<br>[Sneasel]<br>10% | ![][124]<br>[Jynx]<br>10% | ![][460]<br>[Abomasnow]<br>10% | ![][362]<br>[Glalie]<br>10%
 &nbsp;                                       | ![][225]<br>[Delibird]<br>10%  | &nbsp;                       | &nbsp;                       | &nbsp;                    | &nbsp;                         | &nbsp;
-🌞<br>Día<br>Nv. 45 - 49                      | ![][221]<br>[Piloswine]<br>30% | ![][361]<br>[Snorunt]<br>20% | ![][215]<br>[Sneasel]<br>10% | ![][124]<br>[Jynx]<br>10% | ![][460]<br>[Abomasnow]<br>10% | ![][362]<br>[Glalie]<br>10%
+🌞<br>Day<br>Lv. 45 - 49                      | ![][221]<br>[Piloswine]<br>30% | ![][361]<br>[Snorunt]<br>20% | ![][215]<br>[Sneasel]<br>10% | ![][124]<br>[Jynx]<br>10% | ![][460]<br>[Abomasnow]<br>10% | ![][362]<br>[Glalie]<br>10%
 &nbsp;                                       | ![][225]<br>[Delibird]<br>10%  | &nbsp;                       | &nbsp;                       | &nbsp;                    | &nbsp;                         | &nbsp;
-🌙<br>Noche<br>Nv. 45 - 49                    | ![][221]<br>[Piloswine]<br>30% | ![][361]<br>[Snorunt]<br>20% | ![][215]<br>[Sneasel]<br>10% | ![][124]<br>[Jynx]<br>10% | ![][460]<br>[Abomasnow]<br>10% | ![][362]<br>[Glalie]<br>10%
+🌙<br>Night<br>Lv. 45 - 49                    | ![][221]<br>[Piloswine]<br>30% | ![][361]<br>[Snorunt]<br>20% | ![][215]<br>[Sneasel]<br>10% | ![][124]<br>[Jynx]<br>10% | ![][460]<br>[Abomasnow]<br>10% | ![][362]<br>[Glalie]<br>10%
 &nbsp;                                       | ![][225]<br>[Delibird]<br>10%  | &nbsp;                       | &nbsp;                       | &nbsp;                    | &nbsp;                         | &nbsp;
-![][poke-radar]<br>Pokéradar<br>Nv. 45 - 49 | ![][478]<br>[Froslass]<br>22%  | &nbsp;                       | &nbsp;                       | &nbsp;                    | &nbsp;                         | &nbsp;
+![][poke-radar]<br>Poké Radar<br>Lv. 45 - 49 | ![][478]<br>[Froslass]<br>22%  | &nbsp;                       | &nbsp;                       | &nbsp;                    | &nbsp;                         | &nbsp;
 
 [Jynx]: ../../pokemons/124/
 [Sneasel]: ../../pokemons/215/

@@ -1,21 +1,21 @@
-# Ruta 205 ~ norte {: #route-205-north }
+# Route 205 ~ North
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_205__north/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_205__north/).
 
 
-Entrenador                                 | 1                                | 2                               | 3
+Trainer                                 | 1                                | 2                               | 3
 ---                                     | ---                              | ---                             | ---
-:repeat: [Pescador Joseph](#rematches) | ![][118]<br>[Goldeen]<br>Nv. 18  | ![][060]<br>[Poliwag]<br>Nv. 18 | ![][341]<br>[Corphish]<br>Nv. 18
-Pescador Andrew                        | ![][129]<br>[Magikarp]<br>Nv. 18 | ![][349]<br>[Feebas]<br>Nv. 18  | ![][129]<br>[Magikarp]<br>Nv. 18
-Pescador Zachary                       | ![][098]<br>[Krabby]<br>Nv. 19   | ![][456]<br>[Finneon]<br>Nv. 19 | &nbsp;
+:repeat: [Fisherman Joseph](#rematches) | ![][118]<br>[Goldeen]<br>Lv. 18  | ![][060]<br>[Poliwag]<br>Lv. 18 | ![][341]<br>[Corphish]<br>Lv. 18
+Fisherman Andrew                        | ![][129]<br>[Magikarp]<br>Lv. 18 | ![][349]<br>[Feebas]<br>Lv. 18  | ![][129]<br>[Magikarp]<br>Lv. 18
+Fisherman Zachary                       | ![][098]<br>[Krabby]<br>Lv. 19   | ![][456]<br>[Finneon]<br>Lv. 19 | &nbsp;
 
-## Revanchas {: #rematches }
+## Rematches
 
-Entrenador                                              | 1                               | 2                                 | 3
+Trainer                                              | 1                               | 2                                 | 3
 ---                                                  | ---                             | ---                               | ---
-Pescador Joseph :material-numeric-5-circle-outline: | ![][119]<br>[Seaking]<br>Nv. 38 | ![][061]<br>[Poliwhirl]<br>Nv. 38 | ![][342]<br>[Crawdaunt]<br>Nv. 38
-Pescador Joseph :material-alpha-c-circle-outline:   | ![][119]<br>[Seaking]<br>Nv. 70 | ![][186]<br>[Politoed]<br>Nv. 70  | ![][342]<br>[Crawdaunt]<br>Nv. 70
+Fisherman Joseph :material-numeric-5-circle-outline: | ![][119]<br>[Seaking]<br>Lv. 38 | ![][061]<br>[Poliwhirl]<br>Lv. 38 | ![][342]<br>[Crawdaunt]<br>Lv. 38
+Fisherman Joseph :material-alpha-c-circle-outline:   | ![][119]<br>[Seaking]<br>Lv. 70 | ![][186]<br>[Politoed]<br>Lv. 70  | ![][342]<br>[Crawdaunt]<br>Lv. 70
 
 [Poliwag]: ../../pokemons/060/
 [Poliwhirl]: ../../pokemons/061/

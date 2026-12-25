@@ -1,25 +1,25 @@
-*[Firme]: +Ataque -At. Esp.
-*[Tímida]: Sin efecto
-*[Osada]:    +Defensa -Ataque
-*[Audaz]:   +Ataque -Velocidad
-*[Serena]:    +Def. Esp. -Ataque
-*[Cauta]: +Def. Esp. -At. Esp.
-*[Dócil]:  Sin efecto
-*[Amable]:  +Def. Esp. -Defensa
-*[Fuerte]:   Sin efecto
-*[Activa]:   +Velocidad -Defensa
-*[Agitada]:  +Defensa -At. Esp.
-*[Alegre]:   +Velocidad -At. Esp.
-*[Floja]:     +Defensa -Def. Esp.
-*[Huraña]:  +Ataque -Defensa
-*[Afable]:    +At. Esp. -Defensa
-*[Modesta]:  +At. Esp. -Ataque
-*[Ingenua]:   +Velocidad -Def. Esp.
-*[Pícara]: +Ataque -Def. Esp.
-*[Mansa]:   +At. Esp. -Velocidad
-*[Rara]:  Sin efecto
-*[Alocada]:    +At. Esp. -Def. Esp.
-*[Plácida]: +Defensa -Velocidad
-*[Grosera]:   +Def. Esp. -Velocidad
-*[Seria]: Sin efecto
-*[Miedosa]:   +Velocidad -Ataque
+*[Adamant]: +Attack -Sp. Atk
+*[Bashful]: Nothing
+*[Bold]:    +Defense -Attack
+*[Brave]:   +Attack -Speed
+*[Calm]:    +Sp. Def -Attack
+*[Careful]: +Sp. Def -Sp. Atk
+*[Docile]:  Nothing
+*[Gentle]:  +Sp. Def -Defense
+*[Hardy]:   Nothing
+*[Hasty]:   +Speed -Defense
+*[Impish]:  +Defense -Sp. Atk
+*[Jolly]:   +Speed -Sp. Atk
+*[Lax]:     +Defense -Sp. Def
+*[Lonely]:  +Attack -Defense
+*[Mild]:    +Sp. Atk -Defense
+*[Modest]:  +Sp. Atk -Attack
+*[Naive]:   +Speed -Sp. Def
+*[Naughty]: +Attack -Sp. Def
+*[Quiet]:   +Sp. Atk -Speed
+*[Quirky]:  Nothing
+*[Rash]:    +Sp. Atk -Sp. Def
+*[Relaxed]: +Defense -Speed
+*[Sassy]:   +Sp. Def -Speed
+*[Serious]: Nothing
+*[Timid]:   +Speed -Attack

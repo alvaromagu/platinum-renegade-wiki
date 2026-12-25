@@ -1,27 +1,27 @@
-# Mundo Distorsión {: #distortion-world }
+# Distortion World
 
-Entrenador                             | 1                              | 2                                 | 3                                | 4                                | 5                                 | 6
+Trainer                             | 1                              | 2                                 | 3                                | 4                                | 5                                 | 6
 ---                                 | ---                            | ---                               | ---                              | ---                              | ---                               | ---
-[Jefe Galaxia Helio]<br>![][cyrus] | ![][484]<br>[Palkia]<br>Nv. 70 | ![][483]<br>[Dialga]<br>Nv. 70    | &nbsp;                           | &nbsp;                           | &nbsp;                            | &nbsp;
-[Jefe Galaxia Helio]<br>![][cyrus] | ![][169]<br>[Crobat]<br>Nv. 59 | ![][430]<br>[Honchkrow]<br>Nv. 59 | ![][229]<br>[Houndoom]<br>Nv. 59 | ![][130]<br>[Gyarados]<br>Nv. 59 | ![][462]<br>[Magnezone]<br>Nv. 59 | ![][461]<br>[Weavile]<br>Nv. 60
+[Galactic Boss Cyrus]<br>![][cyrus] | ![][484]<br>[Palkia]<br>Lv. 70 | ![][483]<br>[Dialga]<br>Lv. 70    | &nbsp;                           | &nbsp;                           | &nbsp;                            | &nbsp;
+[Galactic Boss Cyrus]<br>![][cyrus] | ![][169]<br>[Crobat]<br>Lv. 59 | ![][430]<br>[Honchkrow]<br>Lv. 59 | ![][229]<br>[Houndoom]<br>Lv. 59 | ![][130]<br>[Gyarados]<br>Lv. 59 | ![][462]<br>[Magnezone]<br>Lv. 59 | ![][461]<br>[Weavile]<br>Lv. 60
 
 
-## Jefe Galaxia Helio {: #galactic-boss-cyrus }
-Los dos combates van seguidos
+## Galactic Boss Cyrus
+Both Battles are back to back
 
-![][cyrus]                           | Objeto | Naturaleza | Habilidad  | Movimientos
+![][cyrus]                           | Item | Nature | Ability  | Moves
 ---                                  | ---  | ---    | ---      | ---
-![][484]<br>[Palkia]<br>Nv. 70  0 IV | Ninguno | ?      | Presión | <ul><li>Hidrobomba</li><li>Corte Vacío</li><li>Tierra Viva</li><li>Esfera Aural</li></ul>
-![][483]<br>[Dialga]<br>Nv. 70  0 IV | Ninguno | ?      | Presión | <ul><li>Cañón Resplandor</li><li>Distorsión</li><li>Tierra Viva</li><li>Esfera Aural</li></ul>
+![][484]<br>[Palkia]<br>Lv. 70  0 IV | None | ?      | Pressure | <ul><li>Hydro Pump</li><li>Spacial Rend</li><li>Earth Power</li><li>Aura Sphere</li></ul>
+![][483]<br>[Dialga]<br>Lv. 70  0 IV | None | ?      | Pressure | <ul><li>Flash Cannon</li><li>Roar of Time</li><li>Earth Power</li><li>Aura Sphere</li></ul>
 
-![][cyrus]                        | Objeto                              | Naturaleza  | Habilidad         | Movimientos
+![][cyrus]                        | Item                              | Nature  | Ability         | Moves
 ---                               | ---                               | ---     | ---             | ---
-![][169]<br>[Crobat]<br>Nv. 59    | ![][choice-band]<br>Cinta Elección   | Alegre   | Fuerza Mental     | <ul><li>Pájaro Osado</li><li>Ida y Vuelta</li><li>Veneno X</li><li>Cabezazo Zen</li></ul>
-![][430]<br>[Honchkrow]<br>Nv. 59 | ![][white-herb]<br>Hierba Blanca     | Pícara | Afortunado      | <ul><li>Pájaro Osado</li><li>Golpe Bajo</li><li>Onda Trueno</li><li>Fuerza Bruta</li></ul>
-![][229]<br>[Houndoom]<br>Nv. 59  | ![][life-orb]<br>Vidasfera         | Activa   | Intimidación [^1] | <ul><li>Pulso Umbrío</li><li>Lanzallamas</li><li>Bomba Lodo</li><li>Maquinación</li></ul>
-![][130]<br>[Gyarados]<br>Nv. 59  | ![][muscle-band]<br>Cinta Fuerte   | Alegre   | Intimidación      | <ul><li>Acua Cola</li><li>Roca Afilada</li><li>Colmillo Hielo</li><li>Danza Dragón</li></ul>
-![][462]<br>[Magnezone]<br>Nv. 59 | ![][wise-glasses]<br>Gafas Especiales | Modesta  | Imán     | <ul><li>Rayo</li><li>Cañón Resplandor</li><li>Rayo Señal</li><li>Manto Espejo</li></ul>
-![][461]<br>[Weavile]<br>Nv. 60   | ![][focus-sash]<br>Banda Aguante     | Alegre   | Experto [^1] | <ul><li>Finta</li><li>Chuzos</li><li>Golpe Aéreo</li><li>Danza Espada</li></ul>
+![][169]<br>[Crobat]<br>Lv. 59    | ![][choice-band]<br>Choice Band   | Jolly   | Inner Focus     | <ul><li>Brave Bird</li><li>U-turn</li><li>Cross Poison</li><li>Zen Headbutt</li></ul>
+![][430]<br>[Honchkrow]<br>Lv. 59 | ![][white-herb]<br>White Herb     | Naughty | Super Luck      | <ul><li>Brave Bird</li><li>Sucker Punch</li><li>Thunder Wave</li><li>Superpower</li></ul>
+![][229]<br>[Houndoom]<br>Lv. 59  | ![][life-orb]<br>Life Orb         | Hasty   | Intimidate [^1] | <ul><li>Dark Pulse</li><li>Flamethrower</li><li>Sludge Bomb</li><li>Nasty Plot</li></ul>
+![][130]<br>[Gyarados]<br>Lv. 59  | ![][muscle-band]<br>Muscle Band   | Jolly   | Intimidate      | <ul><li>Aqua Tail</li><li>Stone Edge</li><li>Ice Fang</li><li>Dragon Dance</li></ul>
+![][462]<br>[Magnezone]<br>Lv. 59 | ![][wise-glasses]<br>Wise Glasses | Modest  | Magnet Pull     | <ul><li>Thunderbolt</li><li>Flash Cannon</li><li>Signal Beam</li><li>Mirror Coat</li></ul>
+![][461]<br>[Weavile]<br>Lv. 60   | ![][focus-sash]<br>Focus Sash     | Jolly   | Technician [^1] | <ul><li>Feint Attack</li><li>Icicle Crash</li><li>Aerial Ace</li><li>Swords Dance</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -29,8 +29,8 @@ Los dos combates van seguidos
 
 --8<-- "includes/natures.md"
 
-[^1]: Solo en la versión Complete
-[Jefe Galaxia Helio]: #galactic-boss-cyrus
+[^1]: Only in Complete version
+[Galactic Boss Cyrus]: #galactic-boss-cyrus
 [Gyarados]: ../../pokemons/130/
 [Crobat]: ../../pokemons/169/
 [Houndoom]: ../../pokemons/229/

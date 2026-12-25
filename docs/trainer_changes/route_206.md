@@ -1,31 +1,31 @@
-# Ruta 206 {: #route-206 }
+# Route 206
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_206/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_206/).
 
 
-Entrenador                              | 1                                  | 2                                 | 3
+Trainer                              | 1                                  | 2                                 | 3
 ---                                  | ---                                | ---                               | ---
-Ciclista Axel                         | ![][172]<br>[Pichu]<br>Nv. 19      | ![][172]<br>[Pichu]<br>Nv. 19     | ![][025]<br>[Pikachu]<br>Nv. 19
-Ciclista Megan                        | ![][017]<br>[Pidgeotto]<br>Nv. 21  | &nbsp;                            | &nbsp;
-Ciclista James                        | ![][077]<br>[Ponyta]<br>Nv. 20     | ![][180]<br>[Flaaffy]<br>Nv. 20   | &nbsp;
-Ciclista Nicole                       | ![][276]<br>[Taillow]<br>Nv. 19    | ![][084]<br>[Doduo]<br>Nv. 19     | ![][278]<br>[Wingull]<br>Nv. 19
-:repeat: [Ciclista John](#rematches)  | ![][083]<br>[Farfetch'd]<br>Nv. 21 | &nbsp;                            | &nbsp;
-:repeat: [Ciclista Kayla](#rematches) | ![][100]<br>[Voltorb]<br>Nv. 19    | ![][081]<br>[Magnemite]<br>Nv. 19 | ![][309]<br>[Electrike]<br>Nv. 19
-Ciclista Ryan                         | ![][404]<br>[Luxio]<br>Nv. 21      | &nbsp;                            | &nbsp;
-Ciclista Rachel                       | ![][135]<br>[Jolteon]<br>Nv. 21    | &nbsp;                            | &nbsp;
-Montañero Theodore                       | ![][324]<br>[Torkoal]<br>Nv. 26    | &nbsp;                            | &nbsp;
+Cyclist Axel                         | ![][172]<br>[Pichu]<br>Lv. 19      | ![][172]<br>[Pichu]<br>Lv. 19     | ![][025]<br>[Pikachu]<br>Lv. 19
+Cyclist Megan                        | ![][017]<br>[Pidgeotto]<br>Lv. 21  | &nbsp;                            | &nbsp;
+Cyclist James                        | ![][077]<br>[Ponyta]<br>Lv. 20     | ![][180]<br>[Flaaffy]<br>Lv. 20   | &nbsp;
+Cyclist Nicole                       | ![][276]<br>[Taillow]<br>Lv. 19    | ![][084]<br>[Doduo]<br>Lv. 19     | ![][278]<br>[Wingull]<br>Lv. 19
+:repeat: [Cyclist John](#rematches)  | ![][083]<br>[Farfetch'd]<br>Lv. 21 | &nbsp;                            | &nbsp;
+:repeat: [Cyclist Kayla](#rematches) | ![][100]<br>[Voltorb]<br>Lv. 19    | ![][081]<br>[Magnemite]<br>Lv. 19 | ![][309]<br>[Electrike]<br>Lv. 19
+Cyclist Ryan                         | ![][404]<br>[Luxio]<br>Lv. 21      | &nbsp;                            | &nbsp;
+Cyclist Rachel                       | ![][135]<br>[Jolteon]<br>Lv. 21    | &nbsp;                            | &nbsp;
+Hiker Theodore                       | ![][324]<br>[Torkoal]<br>Lv. 26    | &nbsp;                            | &nbsp;
 
-## Revanchas {: #rematches }
+## Rematches
 
-Entrenador                                           | 1                                  | 2                                 | 3
+Trainer                                           | 1                                  | 2                                 | 3
 ---                                               | ---                                | ---                               | ---
-Ciclista John :material-numeric-5-circle-outline:  | ![][083]<br>[Farfetch'd]<br>Nv. 40 | &nbsp;                            | &nbsp;
-Ciclista John :material-numeric-8-circle-outline:  | ![][083]<br>[Farfetch'd]<br>Nv. 61 | &nbsp;                            | &nbsp;
-Ciclista John :material-alpha-c-circle-outline:    | ![][083]<br>[Farfetch'd]<br>Nv. 72 | &nbsp;                            | &nbsp;
-Ciclista Kayla :material-numeric-5-circle-outline: | ![][101]<br>[Electrode]<br>Nv. 38  | ![][082]<br>[Magneton]<br>Nv. 38  | ![][310]<br>[Manectric]<br>Nv. 38
-Ciclista Kayla :material-numeric-8-circle-outline: | ![][101]<br>[Electrode]<br>Nv. 59  | ![][082]<br>[Magneton]<br>Nv. 59  | ![][310]<br>[Manectric]<br>Nv. 59
-Ciclista Kayla :material-alpha-c-circle-outline:   | ![][101]<br>[Electrode]<br>Nv. 70  | ![][462]<br>[Magnezone]<br>Nv. 70 | ![][310]<br>[Manectric]<br>Nv. 70
+Cyclist John :material-numeric-5-circle-outline:  | ![][083]<br>[Farfetch'd]<br>Lv. 40 | &nbsp;                            | &nbsp;
+Cyclist John :material-numeric-8-circle-outline:  | ![][083]<br>[Farfetch'd]<br>Lv. 61 | &nbsp;                            | &nbsp;
+Cyclist John :material-alpha-c-circle-outline:    | ![][083]<br>[Farfetch'd]<br>Lv. 72 | &nbsp;                            | &nbsp;
+Cyclist Kayla :material-numeric-5-circle-outline: | ![][101]<br>[Electrode]<br>Lv. 38  | ![][082]<br>[Magneton]<br>Lv. 38  | ![][310]<br>[Manectric]<br>Lv. 38
+Cyclist Kayla :material-numeric-8-circle-outline: | ![][101]<br>[Electrode]<br>Lv. 59  | ![][082]<br>[Magneton]<br>Lv. 59  | ![][310]<br>[Manectric]<br>Lv. 59
+Cyclist Kayla :material-alpha-c-circle-outline:   | ![][101]<br>[Electrode]<br>Lv. 70  | ![][462]<br>[Magnezone]<br>Lv. 70 | ![][310]<br>[Manectric]<br>Lv. 70
 
 [Pidgeotto]: ../../pokemons/017/
 [Pikachu]: ../../pokemons/025/

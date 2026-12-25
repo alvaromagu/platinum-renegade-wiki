@@ -1,24 +1,24 @@
-# Ruta 211 ~ este {: #route-211-east }
+# Route 211 ~ East
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_211__east/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_211__east/).
 
 
-Entrenador                | 1
+Trainer                | 1
 ---                    | ---
-Ornitólogo Katherine  | ![][164]<br>[Noctowl]<br>Nv. 22
-Chico ninja Nick         | ![][291]<br>[Ninjask]<br>Nv. 20
-Karateka Sean        | ![][214]<br>[Heracross]<br>Nv. 22
-Ruinamaníaco Harry [^1] | ![][142]<br>[Aerodactyl]<br>Nv. 21
+Bird Keeper Katherine  | ![][164]<br>[Noctowl]<br>Lv. 22
+Ninja Boy Nick         | ![][291]<br>[Ninjask]<br>Lv. 20
+Black Belt Sean        | ![][214]<br>[Heracross]<br>Lv. 22
+Ruin Maniac Harry [^1] | ![][142]<br>[Aerodactyl]<br>Lv. 21
 
-## Revanchas {: #rematches }
+## Rematches
 
-Entrenador                                               | 1
+Trainer                                               | 1
 ---                                                   | ---
-Ruinamaníaco Harry :material-numeric-8-circle-outline: | ![][142]<br>[Aerodactyl]<br>Nv. 61
-Ruinamaníaco Harry :material-alpha-c-circle-outline:   | ![][142]<br>[Aerodactyl]<br>Nv. 72
+Ruin Maniac Harry :material-numeric-8-circle-outline: | ![][142]<br>[Aerodactyl]<br>Lv. 61
+Ruin Maniac Harry :material-alpha-c-circle-outline:   | ![][142]<br>[Aerodactyl]<br>Lv. 72
 
-[^1]: Solo en la versión Complete
+[^1]: Only in Complete version
 [Aerodactyl]: ../../pokemons/142/
 [Noctowl]: ../../pokemons/164/
 [Heracross]: ../../pokemons/214/

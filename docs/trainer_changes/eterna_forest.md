@@ -1,29 +1,29 @@
-# Bosque Vetusto {: #eterna-forest }
+# Eterna Forest
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/eterna_forest/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/eterna_forest/).
 
 
-Entrenador                              | 1                                 | 2                                 | 3                               | 4
+Trainer                              | 1                                 | 2                                 | 3                               | 4
 ---                                  | ---                               | ---                               | ---                             | ---
-[Entrenador Pokémon Malta]<br>![][cheryl] | ![][425]<br>[Drifloon]<br>Nv. 19  | ![][296]<br>[Makuhita]<br>Nv. 19  | ![][320]<br>[Wailmer]<br>Nv. 19 | ![][113]<br>[Chansey]<br>Nv. 20
-Cazabichos Jack                     | ![][283]<br>[Surskit]<br>Nv. 16   | ![][046]<br>[Paras]<br>Nv. 16     | ![][048]<br>[Venonat]<br>Nv. 16 | &nbsp;
-Chica Briana                          | ![][427]<br>[Buneary]<br>Nv. 17   | ![][183]<br>[Marill]<br>Nv. 17    | &nbsp;                          | &nbsp;
-Psíquico Lindsey                      | ![][079]<br>[Slowpoke]<br>Nv. 17  | ![][102]<br>[Exeggcute]<br>Nv. 17 | ![][177]<br>[Natu]<br>Nv. 17    | &nbsp;
-Psíquico Elijah                       | ![][325]<br>[Spoink]<br>Nv. 17    | ![][096]<br>[Drowzee]<br>Nv. 17   | ![][343]<br>[Baltoy]<br>Nv. 17  | &nbsp;
-Cazabichos Philip                   | ![][415]<br>[Combee]<br>Nv. 17    | ![][015]<br>[Beedrill]<br>Nv. 19  | &nbsp;                          | &nbsp;
-Cazabichos Donald                   | ![][290]<br>[Nincada]<br>Nv. 17   | ![][269]<br>[Dustox]<br>Nv. 19    | &nbsp;                          | &nbsp;
-Psíquico Kody                         | ![][439]<br>[Mime Jr.]<br>Nv. 18  | ![][122]<br>[Mr. Mime]<br>Nv. 20  | &nbsp;                          | &nbsp;
-Psíquico Rachael                      | ![][433]<br>[Chingling]<br>Nv. 18 | ![][358]<br>[Chimecho]<br>Nv. 20  | &nbsp;                          | &nbsp;
+[PKMN Trainer Cheryl]<br>![][cheryl] | ![][425]<br>[Drifloon]<br>Lv. 19  | ![][296]<br>[Makuhita]<br>Lv. 19  | ![][320]<br>[Wailmer]<br>Lv. 19 | ![][113]<br>[Chansey]<br>Lv. 20
+Bug Catcher Jack                     | ![][283]<br>[Surskit]<br>Lv. 16   | ![][046]<br>[Paras]<br>Lv. 16     | ![][048]<br>[Venonat]<br>Lv. 16 | &nbsp;
+Lass Briana                          | ![][427]<br>[Buneary]<br>Lv. 17   | ![][183]<br>[Marill]<br>Lv. 17    | &nbsp;                          | &nbsp;
+Psychic Lindsey                      | ![][079]<br>[Slowpoke]<br>Lv. 17  | ![][102]<br>[Exeggcute]<br>Lv. 17 | ![][177]<br>[Natu]<br>Lv. 17    | &nbsp;
+Psychic Elijah                       | ![][325]<br>[Spoink]<br>Lv. 17    | ![][096]<br>[Drowzee]<br>Lv. 17   | ![][343]<br>[Baltoy]<br>Lv. 17  | &nbsp;
+Bug Catcher Philip                   | ![][415]<br>[Combee]<br>Lv. 17    | ![][015]<br>[Beedrill]<br>Lv. 19  | &nbsp;                          | &nbsp;
+Bug Catcher Donald                   | ![][290]<br>[Nincada]<br>Lv. 17   | ![][269]<br>[Dustox]<br>Lv. 19    | &nbsp;                          | &nbsp;
+Psychic Kody                         | ![][439]<br>[Mime Jr.]<br>Lv. 18  | ![][122]<br>[Mr. Mime]<br>Lv. 20  | &nbsp;                          | &nbsp;
+Psychic Rachael                      | ![][433]<br>[Chingling]<br>Lv. 18 | ![][358]<br>[Chimecho]<br>Lv. 20  | &nbsp;                          | &nbsp;
 
-## Entrenador Pokémon Malta {: #pkmn-trainer-cheryl }
+## PKMN Trainer Cheryl
 
-![][cheryl]                      | Objeto                              | Naturaleza  | Habilidad      | Movimientos
+![][cheryl]                      | Item                              | Nature  | Ability      | Moves
 ---                              | ---                               | ---     | ---          | ---
-![][425]<br>[Drifloon]<br>Nv. 19 | ![][sitrus-berry]<br>Baya Zidra | Modesta  | Liviano     | <ul><li>Viento Aciago</li><li>Aire Afilado</li><li>Onda Voltio</li><li>Meteoros</li></ul>
-![][296]<br>[Makuhita]<br>Nv. 19 | Ninguno                              | Plácida | Sebo    | <ul><li>Desarme</li><li>Sorpresa</li><li>Demolición</li><li>Puño Bala</li></ul>
-![][320]<br>[Wailmer]<br>Nv. 19  | Ninguno                              | Plácida | Velo Agua   | <ul><li>Hidropulso</li><li>Tumba Rocas</li><li>Neblina</li><li>Rodar</li></ul>
-![][113]<br>[Chansey]<br>Nv. 20  | ![][sitrus-berry]<br>Baya Zidra | Mansa   | Dicha | <ul><li>Vozarrón</li><li>Ovocuración</li><li>Rayo Hielo</li><li>Rayo</li></ul>
+![][425]<br>[Drifloon]<br>Lv. 19 | ![][sitrus-berry]<br>Sitrus Berry | Modest  | Unburden     | <ul><li>Ominous Wind</li><li>Air Cutter</li><li>Shock Wave</li><li>Swift</li></ul>
+![][296]<br>[Makuhita]<br>Lv. 19 | None                              | Relaxed | Thick Fat    | <ul><li>Knock Off</li><li>Fake Out</li><li>Brick Break</li><li>Bullet Punch</li></ul>
+![][320]<br>[Wailmer]<br>Lv. 19  | None                              | Relaxed | Water Veil   | <ul><li>Water Pulse</li><li>Rock Tomb</li><li>Mist</li><li>Rollout</li></ul>
+![][113]<br>[Chansey]<br>Lv. 20  | ![][sitrus-berry]<br>Sitrus Berry | Quiet   | Serene Grace | <ul><li>Hyper Voice</li><li>Soft-Boiled</li><li>Ice Beam</li><li>Thunderbolt</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -31,7 +31,7 @@ Psíquico Rachael                      | ![][433]<br>[Chingling]<br>Nv. 18 | ![]
 
 --8<-- "includes/natures.md"
 
-[Entrenador Pokémon Malta]: #pkmn-trainer-cheryl
+[PKMN Trainer Cheryl]: #pkmn-trainer-cheryl
 [Beedrill]: ../../pokemons/015/
 [Paras]: ../../pokemons/046/
 [Venonat]: ../../pokemons/048/

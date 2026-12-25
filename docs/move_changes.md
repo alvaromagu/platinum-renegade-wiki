@@ -1,165 +1,165 @@
-# Cambios de movimientos {: #move-changes }
+# Move Changes
 
-## Cambios generales {: #general-changes }
+## General Changes
 
-- Las cifras de todos los movimientos (potencia, precisión, PP, probabilidad de efecto y prioridad) se han actualizado a Ultra Sun y Ultra Moon.
-- Maldición es ahora de tipo Fantasma, como en Ultra Sun y Ultra Moon.
-- Charm, Luz Lunar y Beso Dulce son ahora de tipo Hada, como en Ultra Sun y Ultra Moon.
+- The numbers of all moves (power, accuracy, PP, effect chance, priority) are updated to match Ultra Sun and Ultra Moon.
+- Curse is now a Ghost-type move as in Ultra Sun and Ultra Moon.
+- Charm, Moonlight and Sweet Kiss are now Fairy-type as in Ultra Sun and Ultra Moon.
 
-## Movimientos sustituidos {: #move-replacements }
+## Move Replacements
 
-Estos movimientos se han sustituido por movimientos de generaciones posteriores.
-Los movimientos de la columna "Movimiento antiguo" ya no están disponibles.
+The following moves have been replaced with moves from later generations.
+Moves under the "Old Move" column are now unavailable.
 
-Movimiento antiguo     | Movimiento nuevo
+Old Move     | New Move
 ---------    | ---------
-Bombardeo      | Beso Drenaje
-Salmuera        | Escaldar
-Restricción    | Chuzos
-Perforador   | Taladradora
-Danza Lunar  | Fuerza Lunar
-Resplandor | Brillo Mágico
-Bola Neblina    | Voz Cautivadora
-Bucle Arena    | Terratemblor
-Sumisión   | Carantoña
-Ciclón      | Vendaval
-Placaje Eléctrico  | Voltio Cruel
+Barrage      | Draining Kiss
+Brine        | Scald
+Constrict    | Icicle Crash
+Horn Drill   | Drill Run
+Lunar Dance  | Moonblast
+Luster Purge | Dazzling Gleam
+Mist Ball    | Disarming Voice
+Sand Tomb    | Bulldoze
+Submission   | Play Rough
+Twister      | Hurricane
+Volt Tackle  | Wild Charge
 
-## Movimientos modificados {: #move-modifications }
+## Move Modifications
 
-Algunos movimientos han cambiado sus cifras.
-En otros casos han perdido efectos que no se pueden reproducir en el motor de la 4.ª generación.
+Some moves have had changes to their numerical values.
+There are also some cases where moves have lost effects because it can't be replicated in the Gen IV engine.
 
-### Rayo Aurora {: #aurora-beam }
-Cambio                            | Antes | Ahora
+### Aurora Beam
+Change                            | Old | New
 ---                               | --- | ---
-Potencia:material-chevron-double-up: | 65  | 75
+Power:material-chevron-double-up: | 65  | 75
 PP:material-chevron-double-down:  | 20  | 15
 
-### Patada Ígnea {: #blaze-kick }
-Cambio                               | Antes | Ahora
+### Blaze Kick
+Change                               | Old | New
 ---                                  | --- | ---
-Potencia:material-chevron-double-up:    | 85  | 90
-Precisión:material-chevron-double-up: | 90  | 100
+Power:material-chevron-double-up:    | 85  | 90
+Accuracy:material-chevron-double-up: | 90  | 100
 
-### Rayo Burbuja {: #bubble-beam }
-Cambio                            | Antes | Ahora
+### Bubble Beam
+Change                            | Old | New
 ---                               | --- | ---
-Potencia:material-chevron-double-up: | 65  | 75
+Power:material-chevron-double-up: | 65  | 75
 PP:material-chevron-double-down:  | 20  | 15
 
-### Cháchara {: #chatter }
-Cambio                            | Antes | Ahora
+### Chatter
+Change                            | Old | New
 ---                               | --- | ---
-Potencia:material-chevron-double-up: | 65  | 90
+Power:material-chevron-double-up: | 65  | 90
 PP:material-chevron-double-down:  | 20  | 15
 
-### Veneno X {: #cross-poison }
-Cambio                            | Antes | Ahora
+### Cross Poison
+Change                            | Old | New
 ---                               | --- | ---
-Potencia:material-chevron-double-up: | 70  | 90
+Power:material-chevron-double-up: | 70  | 90
 PP:material-chevron-double-down:  | 20  | 15
 
-### Corte {: #cut }
-Cambio                               | Antes         | Ahora
+### Cut
+Change                               | Old         | New
 ---                                  | ---         | ---
-Potencia:material-chevron-double-up:    | 50          | 60
-Precisión:material-chevron-double-up: | 95%         | 100%
+Power:material-chevron-double-up:    | 50          | 60
+Accuracy:material-chevron-double-up: | 95%         | 100%
 PP:material-chevron-double-down:     | 30          | 25
-Tipo                                 | ![][normal] | ![][grass]
-Efecto:material-chevron-double-up:   | Sin efecto   | Alta probabilidad de crítico
+Type                                 | ![][normal] | ![][grass]
+Effect:material-chevron-double-up:   | No Effect   | High Critical Ratio
 
-### Voz Cautivadora {: #disarming-voice }
-Cambio                            | Antes | Ahora
+### Disarming Voice
+Change                            | Old | New
 ---                               | --- | ---
-Potencia:material-chevron-double-up: | 40  | 50
+Power:material-chevron-double-up: | 40  | 50
 
-### Beso Drenaje {: #draining-kiss }
-Cambio                                 | Antes | Ahora
+### Draining Kiss
+Change                                 | Old | New
 ---                                    | --- | ---
-Potencia:material-chevron-double-up:      | 50  | 75
-Recuperación:material-chevron-double-down: | 75% | 50 % (limitación del motor)
+Power:material-chevron-double-up:      | 50  | 75
+Recovery:material-chevron-double-down: | 75% | 50% (Engine limitation)
 
-### Rueda Fuego {: #flame-wheel }
-Cambio                            | Antes | Ahora
+### Flame Wheel
+Change                            | Old | New
 ---                               | --- | ---
-Potencia:material-chevron-double-up: | 60  | 75
+Power:material-chevron-double-up: | 60  | 75
 PP:material-chevron-double-down:  | 25  | 15
 
-### Vuelo {: #fly }
-Cambio                               | Antes | Ahora
+### Fly
+Change                               | Old | New
 ---                                  | --- | ---
-Potencia:material-chevron-double-up:    | 90  | 100
-Precisión:material-chevron-double-up: | 95% | 100%
+Power:material-chevron-double-up:    | 90  | 100
+Accuracy:material-chevron-double-up: | 95% | 100%
 
-### Vendaval {: #hurricane }
-Cambio                               | Antes             | Ahora
+### Hurricane
+Change                               | Old             | New
 ---                                  | ---             | ---
-Efecto:material-chevron-double-down: | Confusión (30 %) | Sin efecto (limitación del motor)
+Effect:material-chevron-double-down: | Confusion (30%) | No Effect (Engine limitation)
 
-### Brazo Pincho {: #needle-arm }
-Cambio                            | Antes | Ahora
+### Needle Arm
+Change                            | Old | New
 ---                               | --- | ---
-Potencia:material-chevron-double-up: | 60  | 90
+Power:material-chevron-double-up: | 60  | 90
 
-### Colmillo Veneno {: #poison-fang }
-Cambio                                 | Antes | Ahora
+### Poison Fang
+Change                                 | Old | New
 ---                                    | --- | ---
-Potencia:material-chevron-double-up:      | 50  | 65
-Precisión:material-chevron-double-down: | 100 | 95
+Power:material-chevron-double-up:      | 50  | 65
+Accuracy:material-chevron-double-down: | 100 | 95
 
-### Cola Veneno {: #poison-tail }
-Cambio                            | Antes | Ahora
+### Poison Tail
+Change                            | Old | New
 ---                               | --- | ---
-Potencia:material-chevron-double-up: | 50  | 90
+Power:material-chevron-double-up: | 50  | 90
 PP:material-chevron-double-down:  | 25  | 15
 
-### Treparrocas {: #rock-climb }
-Cambio                               | Antes         | Ahora
+### Rock Climb
+Change                               | Old         | New
 ---                                  | ---         | ---
-Potencia:material-chevron-double-down:  | 90          | 80
-Precisión:material-chevron-double-up: | 85%         | 95%
+Power:material-chevron-double-down:  | 90          | 80
+Accuracy:material-chevron-double-up: | 85%         | 95%
 PP:material-chevron-double-down:     | 20          | 10
-Tipo                                 | ![][normal] | ![][rock]
+Type                                 | ![][normal] | ![][rock]
 
-### Golpe Roca {: #rock-smash }
-Cambio                            | Antes | Ahora
+### Rock Smash
+Change                            | Old | New
 ---                               | --- | ---
-Potencia:material-chevron-double-up: | 40  | 60
+Power:material-chevron-double-up: | 40  | 60
 
-### Escaldar {: #scald }
-Cambio                             | Antes                                                | Ahora
+### Scald
+Change                             | Old                                                | New
 ---                                | ---                                                | ---
-Efecto:material-chevron-double-up: | Quema (30 %) + se descongela + descongela al rival | Quema (30 %) + se descongela (limitación del motor)
+Effect:material-chevron-double-up: | Burn (30%) + Self thaw + Thaw enemy frozen Pokémon | Burn (30%) + Self thaw (Engine limitation)
 
-### Garra Umbría {: #shadow-claw }
-Cambio                            | Antes | Ahora
+### Shadow Claw
+Change                            | Old | New
 ---                               | --- | ---
-Potencia:material-chevron-double-up: | 65  | 80
+Power:material-chevron-double-up: | 65  | 80
 PP                                | 15  | 15
 
-### Puño Sombra {: #shadow-punch }
-Cambio                            | Antes | Ahora
+### Shadow Punch
+Change                            | Old | New
 ---                               | --- | ---
-Potencia:material-chevron-double-up: | 60  | 80
+Power:material-chevron-double-up: | 60  | 80
 PP:material-chevron-double-down:  | 20  | 15
 
-### Residuos {: #sludge }
-Cambio                            | Antes | Ahora
+### Sludge
+Change                            | Old | New
 ---                               | --- | ---
-Potencia:material-chevron-double-up: | 65  | 75
+Power:material-chevron-double-up: | 65  | 75
 PP:material-chevron-double-down:  | 20  | 15
 
-### Fuerza {: #strength }
-Cambio                             | Antes       | Ahora
+### Strength
+Change                             | Old       | New
 ---                                | ---       | ---
-Potencia:material-chevron-double-up:  | 80        | 100
-Efecto:material-chevron-double-up: | Sin efecto | Puede subir el Ataque (10 %)
+Power:material-chevron-double-up:  | 80        | 100
+Effect:material-chevron-double-up: | No Effect | May Raise Attack (10%)
 
-### Voltio Cruel {: #wild-charge }
-Cambio                            | Antes | Ahora
+### Wild Charge
+Change                            | Old | New
 ---                               | --- | ---
-Potencia:material-chevron-double-up: | 90  | 100
+Power:material-chevron-double-up: | 90  | 100
 
 [normal]: ./img/types/normal.png
 [grass]: ./img/types/grass.png

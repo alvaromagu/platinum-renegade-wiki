@@ -1,33 +1,33 @@
-# Calle Victoria ~ este {: #victory-road-east }
+# Victory Road ~ East
 
-Entrenador                              | 1                                  | 2                                  | 3                                 | 4                              | 5                               | 6
+Trainer                              | 1                                  | 2                                  | 3                                 | 4                              | 5                               | 6
 ---                                  | ---                                | ---                                | ---                               | ---                            | ---                             | ---
-[Entrenador Pokémon Sémola]<br>![][marley] | ![][121]<br>[Starmie]<br>Nv. 65    | ![][101]<br>[Electrode]<br>Nv. 65  | ![][254]<br>[Sceptile]<br>Nv. 65  | ![][169]<br>[Crobat]<br>Nv. 65 | ![][461]<br>[Weavile]<br>Nv. 65 | ![][059]<br>[Arcanine]<br>Nv. 66
-Entrenador guay Micah                    | ![][376]<br>[Metagross]<br>Nv. 65  | ![][272]<br>[Ludicolo]<br>Nv. 65   | ![][257]<br>[Blaziken]<br>Nv. 65  | &nbsp;                         | &nbsp;                          | &nbsp;
-Entrenador guay Brandi                   | ![][031]<br>[Nidoqueen]<br>Nv. 65  | ![][115]<br>[Kangaskhan]<br>Nv. 65 | ![][124]<br>[Jynx]<br>Nv. 65      | &nbsp;                         | &nbsp;                          | &nbsp;
-Psíquico Desiree                      | ![][122]<br>[Mr. Mime]<br>Nv. 64   | ![][426]<br>[Drifblim]<br>Nv. 64   | ![][097]<br>[Hypno]<br>Nv. 64     | &nbsp;                         | &nbsp;                          | &nbsp;
-Psíquico Landon                       | ![][354]<br>[Banette]<br>Nv. 64    | ![][065]<br>[Alakazam]<br>Nv. 64   | ![][203]<br>[Girafarig]<br>Nv. 64 | &nbsp;                         | &nbsp;                          | &nbsp;
-Karateka Eddie                     | ![][057]<br>[Primeape]<br>Nv. 64   | ![][286]<br>[Breloom]<br>Nv. 64    | ![][392]<br>[Infernape]<br>Nv. 64 | &nbsp;                         | &nbsp;                          | &nbsp;
-Veterano Terrell                      | ![][047]<br>[Parasect]<br>Nv. 66   | ![][195]<br>[Quagsire]<br>Nv. 66   | ![][229]<br>[Houndoom]<br>Nv. 66  | &nbsp;                         | &nbsp;                          | &nbsp;
-Domadragón Joe                     | ![][148]<br>[Dragonair]<br>Nv. 65  | ![][373]<br>[Salamence]<br>Nv. 65  | ![][230]<br>[Kingdra]<br>Nv. 65   | &nbsp;                         | &nbsp;                          | &nbsp;
-Ornitólogo Autumn                   | ![][178]<br>[Xatu]<br>Nv. 64       | ![][279]<br>[Pelipper]<br>Nv. 64   | ![][225]<br>[Delibird]<br>Nv. 64  | &nbsp;                         | &nbsp;                          | &nbsp;
-Psíquico Deandre                      | ![][356]<br>[Dusclops]<br>Nv. 64   | ![][302]<br>[Sableye]<br>Nv. 64    | ![][477]<br>[Dusknoir]<br>Nv. 64  | &nbsp;                         | &nbsp;                          | &nbsp;
-Psíquico Kendra                       | ![][358]<br>[Chimecho]<br>Nv. 64   | ![][478]<br>[Froslass]<br>Nv. 64   | ![][202]<br>[Wobbuffet]<br>Nv. 64 | &nbsp;                         | &nbsp;                          | &nbsp;
-Karateka Willie                    | ![][214]<br>[Heracross]<br>Nv. 64  | ![][068]<br>[Machamp]<br>Nv. 64    | ![][454]<br>[Toxicroak]<br>Nv. 64 | &nbsp;                         | &nbsp;                          | &nbsp;
-Veterano Brenden                      | ![][205]<br>[Forretress]<br>Nv. 66 | ![][141]<br>[Kabutops]<br>Nv. 66   | ![][232]<br>[Donphan]<br>Nv. 66   | &nbsp;                         | &nbsp;                          | &nbsp;
-Entrenador guay Arthur                   | ![][423]<br>[Gastrodon]<br>Nv. 64  | ![][015]<br>[Beedrill]<br>Nv. 64   | ![][181]<br>[Ampharos]<br>Nv. 64  | &nbsp;                         | &nbsp;                          | &nbsp;
-Entrenador guay Clarice                  | ![][317]<br>[Swalot]<br>Nv. 64     | ![][038]<br>[Ninetales]<br>Nv. 64  | ![][212]<br>[Scizor]<br>Nv. 64    | &nbsp;                         | &nbsp;                          | &nbsp;
+[PKMN Trainer Marley]<br>![][marley] | ![][121]<br>[Starmie]<br>Lv. 65    | ![][101]<br>[Electrode]<br>Lv. 65  | ![][254]<br>[Sceptile]<br>Lv. 65  | ![][169]<br>[Crobat]<br>Lv. 65 | ![][461]<br>[Weavile]<br>Lv. 65 | ![][059]<br>[Arcanine]<br>Lv. 66
+Ace Trainer Micah                    | ![][376]<br>[Metagross]<br>Lv. 65  | ![][272]<br>[Ludicolo]<br>Lv. 65   | ![][257]<br>[Blaziken]<br>Lv. 65  | &nbsp;                         | &nbsp;                          | &nbsp;
+Ace Trainer Brandi                   | ![][031]<br>[Nidoqueen]<br>Lv. 65  | ![][115]<br>[Kangaskhan]<br>Lv. 65 | ![][124]<br>[Jynx]<br>Lv. 65      | &nbsp;                         | &nbsp;                          | &nbsp;
+Psychic Desiree                      | ![][122]<br>[Mr. Mime]<br>Lv. 64   | ![][426]<br>[Drifblim]<br>Lv. 64   | ![][097]<br>[Hypno]<br>Lv. 64     | &nbsp;                         | &nbsp;                          | &nbsp;
+Psychic Landon                       | ![][354]<br>[Banette]<br>Lv. 64    | ![][065]<br>[Alakazam]<br>Lv. 64   | ![][203]<br>[Girafarig]<br>Lv. 64 | &nbsp;                         | &nbsp;                          | &nbsp;
+Black Belt Eddie                     | ![][057]<br>[Primeape]<br>Lv. 64   | ![][286]<br>[Breloom]<br>Lv. 64    | ![][392]<br>[Infernape]<br>Lv. 64 | &nbsp;                         | &nbsp;                          | &nbsp;
+Veteran Terrell                      | ![][047]<br>[Parasect]<br>Lv. 66   | ![][195]<br>[Quagsire]<br>Lv. 66   | ![][229]<br>[Houndoom]<br>Lv. 66  | &nbsp;                         | &nbsp;                          | &nbsp;
+Dragon Tamer Joe                     | ![][148]<br>[Dragonair]<br>Lv. 65  | ![][373]<br>[Salamence]<br>Lv. 65  | ![][230]<br>[Kingdra]<br>Lv. 65   | &nbsp;                         | &nbsp;                          | &nbsp;
+Bird Keeper Autumn                   | ![][178]<br>[Xatu]<br>Lv. 64       | ![][279]<br>[Pelipper]<br>Lv. 64   | ![][225]<br>[Delibird]<br>Lv. 64  | &nbsp;                         | &nbsp;                          | &nbsp;
+Psychic Deandre                      | ![][356]<br>[Dusclops]<br>Lv. 64   | ![][302]<br>[Sableye]<br>Lv. 64    | ![][477]<br>[Dusknoir]<br>Lv. 64  | &nbsp;                         | &nbsp;                          | &nbsp;
+Psychic Kendra                       | ![][358]<br>[Chimecho]<br>Lv. 64   | ![][478]<br>[Froslass]<br>Lv. 64   | ![][202]<br>[Wobbuffet]<br>Lv. 64 | &nbsp;                         | &nbsp;                          | &nbsp;
+Black Belt Willie                    | ![][214]<br>[Heracross]<br>Lv. 64  | ![][068]<br>[Machamp]<br>Lv. 64    | ![][454]<br>[Toxicroak]<br>Lv. 64 | &nbsp;                         | &nbsp;                          | &nbsp;
+Veteran Brenden                      | ![][205]<br>[Forretress]<br>Lv. 66 | ![][141]<br>[Kabutops]<br>Lv. 66   | ![][232]<br>[Donphan]<br>Lv. 66   | &nbsp;                         | &nbsp;                          | &nbsp;
+Ace Trainer Arthur                   | ![][423]<br>[Gastrodon]<br>Lv. 64  | ![][015]<br>[Beedrill]<br>Lv. 64   | ![][181]<br>[Ampharos]<br>Lv. 64  | &nbsp;                         | &nbsp;                          | &nbsp;
+Ace Trainer Clarice                  | ![][317]<br>[Swalot]<br>Lv. 64     | ![][038]<br>[Ninetales]<br>Lv. 64  | ![][212]<br>[Scizor]<br>Lv. 64    | &nbsp;                         | &nbsp;                          | &nbsp;
 
-## Entrenador Pokémon Sémola {: #pkmn-trainer-marley }
+## PKMN Trainer Marley
 
-![][marley]                       | Objeto                                | Naturaleza | Habilidad     | Movimientos
+![][marley]                       | Item                                | Nature | Ability     | Moves
 ---                               | ---                                 | ---    | ---         | ---
-![][121]<br>[Starmie]<br>Nv. 65   | ![][expert-belt]<br>Cinta Experto     | ?      | Iluminación  | <ul><li>Hidrobomba</li><li>Ventisca</li><li>Trueno</li><li>Psíquico</li></ul>
-![][101]<br>[Electrode]<br>Nv. 65 | ![][light-clay]<br>Refleluz       | ?      | Insonorizar  | <ul><li>Rayo</li><li>Onda Trueno</li><li>Pantalla de Luz</li><li>Explosión</li></ul>
-![][254]<br>[Sceptile]<br>Nv. 65  | ![][petaya-berry]<br>Baya Yapati   | ?      | Liviano    | <ul><li>Energibola</li><li>Pulso Dragón</li><li>Onda Certera</li><li>Aguante</li></ul>
-![][169]<br>[Crobat]<br>Nv. 65    | ![][bright-powder]<br>Polvo Brillo | ?      | Fuerza Mental | <ul><li>Pájaro Osado</li><li>Veneno X</li><li>Hipnosis</li><li>Respiro</li></ul>
-![][461]<br>[Weavile]<br>Nv. 65   | ![][life-orb]<br>Vidasfera           | ?      | Experto  | <ul><li>Triturar</li><li>Chuzos</li><li>Golpe Aéreo</li><li>Patada Baja</li></ul>
-![][059]<br>[Arcanine]<br>Nv. 66  | ![][sitrus-berry]<br>Baya Zidra   | ?      | Intimidación  | <ul><li>Envite Ígneo</li><li>A Bocajarro</li><li>Triturar</li><li>Velocidad Extrema</li></ul>
+![][121]<br>[Starmie]<br>Lv. 65   | ![][expert-belt]<br>Expert Belt     | ?      | Illuminate  | <ul><li>Hydro Pump</li><li>Blizzard</li><li>Thunder</li><li>Psychic</li></ul>
+![][101]<br>[Electrode]<br>Lv. 65 | ![][light-clay]<br>Light Clay       | ?      | Soundproof  | <ul><li>Thunderbolt</li><li>Thunder Wave</li><li>Light Screen</li><li>Explosion</li></ul>
+![][254]<br>[Sceptile]<br>Lv. 65  | ![][petaya-berry]<br>Petaya Berry   | ?      | Unburden    | <ul><li>Energy Ball</li><li>Dragon Pulse</li><li>Focus Blast</li><li>Endure</li></ul>
+![][169]<br>[Crobat]<br>Lv. 65    | ![][bright-powder]<br>Bright Powder | ?      | Inner Focus | <ul><li>Brave Bird</li><li>Cross Poison</li><li>Hypnosis</li><li>Roost</li></ul>
+![][461]<br>[Weavile]<br>Lv. 65   | ![][life-orb]<br>Life Orb           | ?      | Technician  | <ul><li>Crunch</li><li>Icicle Crash</li><li>Aerial Ace</li><li>Low Kick</li></ul>
+![][059]<br>[Arcanine]<br>Lv. 66  | ![][sitrus-berry]<br>Sitrus Berry   | ?      | Intimidate  | <ul><li>Flare Blitz</li><li>Close Combat</li><li>Crunch</li><li>Extreme Speed</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -35,7 +35,7 @@ Entrenador guay Clarice                  | ![][317]<br>[Swalot]<br>Nv. 64     | 
 
 --8<-- "includes/natures.md"
 
-[Entrenador Pokémon Sémola]: #pkmn-trainer-marley
+[PKMN Trainer Marley]: #pkmn-trainer-marley
 [Beedrill]: ../../pokemons/015/
 [Nidoqueen]: ../../pokemons/031/
 [Ninetales]: ../../pokemons/038/

@@ -1,141 +1,141 @@
-*[Baya Zreza]: Se consume al estar paralizado y cura la parálisis.
-*[Baya Atania]: Se consume al estar dormido y lo despierta.
-*[Baya Meloc]: Se consume al estar envenenado y cura el veneno.
-*[Baya Safre]: Se consume al estar quemado y cura la quemadura.
-*[Baya Perasi]: Se consume al estar congelado y lo descongela.
-*[Baya Zanama]: Se consume cuando un movimiento se queda sin PP y le restaura 10.
-*[Baya Aranja]: Se consume con la mitad de los PS máx. y recupera 10 PS.
-*[Baya Caquic]: Se consume al estar confuso y cura la confusión.
-*[Baya Ziuela]: Se consume y cura cualquier problema de estado o la confusión.
-*[Baya Zidra]: Se consume con la mitad de los PS máx. y recupera 1/4 de los PS máx.
-*[Baya Higog]: Se consume con la mitad de los PS máx. y restaura 1/8. Confunde a los Pokémon a los que no les gusta el sabor picante.
-*[Baya Wiki]: Se consume con la mitad de los PS máx. y restaura 1/8. Confunde a los Pokémon a los que no les gusta el sabor seco.
-*[Baya Ango]: Se consume con la mitad de los PS máx. y restaura 1/8. Confunde a los Pokémon a los que no les gusta el sabor dulce.
-*[Baya Guaya]: Se consume con la mitad de los PS máx. y restaura 1/8. Confunde a los Pokémon a los que no les gusta el sabor amargo.
-*[Baya Pabaya]: Se consume con la mitad de los PS máx. y restaura 1/8. Confunde a los Pokémon a los que no les gusta el sabor ácido.
-*[Baya Caoca]: Se consume al recibir un ataque supereficaz de tipo Fuego y reduce el daño a la mitad.
-*[Baya Pasio]: Se consume al recibir un ataque supereficaz de tipo Agua y reduce el daño a la mitad.
-*[Baya Gualot]: Se consume al recibir un ataque supereficaz de tipo Eléctrico y reduce el daño a la mitad.
-*[Baya Tamar]: Se consume al recibir un ataque supereficaz de tipo Planta y reduce el daño a la mitad.
-*[Baya Rimoya]: Se consume al recibir un ataque supereficaz de tipo Hielo y reduce el daño a la mitad.
-*[Baya Pomaro]: Se consume al recibir un ataque supereficaz de tipo Lucha y reduce el daño a la mitad.
-*[Baya Kebia]: Se consume al recibir un ataque supereficaz de tipo Veneno y reduce el daño a la mitad.
-*[Baya Acardo]: Se consume al recibir un ataque supereficaz de tipo Tierra y reduce el daño a la mitad.
-*[Baya Kouba]: Se consume al recibir un ataque supereficaz de tipo Volador y reduce el daño a la mitad.
-*[Baya Payapa]: Se consume al recibir un ataque supereficaz de tipo Psíquico y reduce el daño a la mitad.
-*[Baya Yecana]: Se consume al recibir un ataque supereficaz de tipo Bicho y reduce el daño a la mitad.
-*[Baya Alcho]: Se consume al recibir un ataque supereficaz de tipo Roca y reduce el daño a la mitad.
-*[Baya Drasi]: Se consume al recibir un ataque supereficaz de tipo Fantasma y reduce el daño a la mitad.
-*[Baya Anjiro]: Se consume al recibir un ataque supereficaz de tipo Dragón y reduce el daño a la mitad.
-*[Baya Dillo]: Se consume al recibir un ataque supereficaz de tipo Siniestro y reduce el daño a la mitad.
-*[Baya Baribá]: Se consume al recibir un ataque supereficaz de tipo Acero y reduce el daño a la mitad.
-*[Baya Chilan]: Se consume al recibir un ataque de tipo Normal y reduce el daño a la mitad.
-*[Baya Lichi]: Se consume con 1/4 de los PS máx. y sube el Ataque.
-*[Baya Gonlan]: Se consume con 1/4 de los PS máx. y sube la Defensa.
-*[Baya Aslac]: Se consume con 1/4 de los PS máx. y sube la Velocidad.
-*[Baya Yapati]: Se consume con 1/4 de los PS máx. y sube el Ataque Especial.
-*[Baya Aricoc]: Se consume con 1/4 de los PS máx. y sube la Defensa Especial.
-*[Baya Zonlan]: Se consume con 1/4 de los PS máx. y sube la probabilidad de golpe crítico dos niveles.
-*[Baya Arabol]: Se consume con 1/4 de los PS máx. y sube una característica al azar dos niveles.
-*[Baya Enigma]: Se consume al recibir un ataque supereficaz y restaura 1/4 de los PS máx.
-*[Baya Lagro]: Se consume con 1/4 de los PS máx. y aumenta un 20 % la precisión del siguiente movimiento. (4.ª gen.: precisión perfecta)
-*[Baya Chiri]: Se consume con 1/4 de los PS máx. al usar un movimiento para actuar primero.
-*[Baya Jaboca]: Se consume al recibir un ataque físico y quita al atacante 1/8 de sus PS máx.
-*[Baya Magua]: Se consume al recibir un ataque especial y quita al atacante 1/8 de sus PS máx.
-*[Polvo Brillo]: Aumenta 1/9 (11 1/9 %) la evasión del portador.
-*[Hierba Blanca]: Restablece al final del turno las características bajadas. Se consume al usarse.
-*[Brazal Firme]: El portador gana el doble de puntos de esfuerzo en combate, pero tiene la mitad de Velocidad.
-*[Repartir Exp]: La mitad de la experiencia del combate se reparte entre los Pokémon que lleven este objeto.
-*[Garra Rápida]: El portador tiene 3/16 (18,75 %) de probabilidad de actuar primero.
-*[Cascabel Alivio]: Duplica la felicidad que gana el portador.
-*[Hierba Mental]: Se consume y cura el enamoramiento. 5.ª gen.: también quita Mofa, Otra Vez, Tormento, Anulación y Cuerpo Maldito.
-*[Cinta Elección]: Aumenta un 50 % el Ataque, pero limita al portador a un solo movimiento.
-*[Roca del Rey]: Los movimientos de daño ganan un 10 % de probabilidad de amedrentar.
-*[Polvo Plata]: Los movimientos Bicho del portador hacen un 20 % más de daño.
-*[Moneda Amuleto]: Duplica el dinero ganado en combate. No se acumula con Incienso Duplo.
-*[Bola de Humo]: Permite huir de cualquier combate salvaje.
-*[Piedra Eterna]: Impide la evolución por nivel.
-*[Cinta Aguante]: El portador tiene un 10 % de probabilidad de resistir con 1 PS ataques o daño propio.
-*[Huevo Suerte]: Aumenta un 50 % la experiencia ganada en combate.
-*[Periscopio]: Sube un nivel la probabilidad de golpe crítico del portador.
-*[Revest. Metálico]: Los movimientos Acero del portador hacen un 20 % más de daño.
-*[Restos]: Restaura 1/16 (6,25 %) de los PS máx. del portador al final de cada turno.
-*[Arena Fina]: Los movimientos Tierra del portador hacen un 20 % más de daño.
-*[Piedra Dura]: Los movimientos Roca del portador hacen un 20 % más de daño.
-*[Semilla Milagro]: Los movimientos Planta del portador hacen un 20 % más de daño.
-*[Gafas de Sol]: Los movimientos Siniestro del portador hacen un 20 % más de daño.
-*[Cinturón Negro]: Los movimientos Lucha del portador hacen un 20 % más de daño.
-*[Imán]: Los movimientos Eléctrico del portador hacen un 20 % más de daño.
-*[Agua Mística]: Los movimientos Agua del portador hacen un 20 % más de daño.
-*[Pico Afilado]: Los movimientos Volador del portador hacen un 20 % más de daño.
-*[Flecha Venenosa]: Los movimientos Veneno del portador hacen un 20 % más de daño.
-*[Hielo Perpetuo]: Los movimientos Hielo del portador hacen un 20 % más de daño.
-*[Hechizo]: Los movimientos Fantasma del portador hacen un 20 % más de daño.
-*[Cuchara Torcida]: Los movimientos Psíquico del portador hacen un 20 % más de daño.
-*[Carbón]: Los movimientos Fuego del portador hacen un 20 % más de daño.
-*[Colmillo de Dragón]: Los movimientos Dragón del portador hacen un 20 % más de daño.
-*[Pañuelo de Seda]: Los movimientos Normal del portador hacen un 20 % más de daño.
-*[Cascabel Concha]: El portador recupera 1/8 del daño que inflige al atacar.
-*[Incienso Marino]: Los movimientos Agua del portador hacen un 20 % más de daño. Crianza: Marill o Azumarill dan un Huevo de Azurill.
-*[Incienso Suave]: Aumenta un 5 % la evasión del portador. Crianza: Wobbuffet da un Huevo de Wynaut.
-*[Pañuelo Rojo]: Aumenta Carisma del portador en los concursos.
-*[Pañuelo Azul]: Aumenta Belleza del portador en los concursos.
-*[Pañuelo Rosa]: Aumenta Dulzura del portador en los concursos.
-*[Pañuelo Verde]: Aumenta Ingenio del portador en los concursos.
-*[Pañuelo Amarillo]: Aumenta Dureza del portador en los concursos.
-*[Lupa]: Aumenta 1/10 (10 %) la precisión del portador.
-*[Cinta Fuerte]: Aumenta un 10 % el daño de los movimientos físicos del portador.
-*[Gafas Especiales]: Aumenta 1/10 (10 %) el daño de los movimientos especiales del portador.
-*[Cinta Experto]: Los movimientos supereficaces del portador hacen un 20 % más de daño.
-*[Refleluz]: Pantalla de Luz y Reflejo del portador duran 8 turnos en vez de 5.
-*[Vidasfera]: Los movimientos del portador hacen un 30 % más de daño, pero cuestan un 10 % de los PS máx.
-*[Hierba Única]: Los dos turnos de un movimiento con carga se hacen a la vez. Se consume al usarse.
-*[Toxisfera]: Envenena gravemente al portador al final del turno. Se activa después del momento del daño por veneno.
-*[Llamasfera]: Quema al portador al final del turno. Se activa después del momento del daño por quemadura.
-*[Banda Aguante]: Con todos los PS, el portador resiste cualquier golpe único con 1 PS; después el objeto se consume.
-*[Telescopio]: Aumenta 1/5 (20 %) la precisión si el portador actúa después del objetivo.
-*[Metrónomo]: Usar seguido el mismo ataque acumula un 10 % más de daño, hasta un máximo del 100 %.
-*[Bola Férrea]: Reduce a la mitad la Velocidad del portador. Anula las inmunidades a Tierra y hace que los Volador reciban daño neutro de ese tipo. Trampa Arena, Púas y Púas Tóxicas afectan al portador.
-*[Cola Plúmbea]: El portador actúa el último dentro de su nivel de prioridad.
-*[Lazo Destino]: Enamora al rival cuando el portador se enamora.
-*[Lodo Negro]: El portador de tipo Veneno recupera 1/16 (6,25 %) de los PS máx. cada turno. Los demás pierden 1/8 (12,5 %).
-*[Roca Helada]: El granizo del portador dura 8 turnos en vez de 5.
-*[Roca Suave]: La tormenta de arena del portador dura 8 turnos en vez de 5.
-*[Roca Calor]: Día Soleado del portador dura 8 turnos en vez de 5.
-*[Roca Lluvia]: Danza Lluvia del portador dura 8 turnos en vez de 5.
-*[Garra Garfio]: Los movimientos del portador que atrapan varios turnos duran 5.
-*[Pañuelo Elección]: Aumenta un 50 % la Velocidad, pero limita al portador a un solo movimiento.
-*[Toxiestrella]: El portador pierde 1/8 (12,5 %) de sus PS máx. al final de cada turno. Si recibe un movimiento de contacto, el atacante pierde 1/8 de sus PS máx. y se queda el objeto si no lleva ninguno.
-*[Brazal Recio]: El portador gana 4 puntos de esfuerzo de Ataque, pero tiene la mitad de Velocidad en combate.
-*[Cinto Recio]: El portador gana 4 puntos de esfuerzo de Defensa, pero tiene la mitad de Velocidad en combate.
-*[Lente Recia]: El portador gana 4 puntos de esfuerzo de Ataque Especial, pero tiene la mitad de Velocidad en combate.
-*[Banda Recia]: El portador gana 4 puntos de esfuerzo de Defensa Especial, pero tiene la mitad de Velocidad en combate.
-*[Franja Recia]: El portador gana 4 puntos de esfuerzo de Velocidad, pero tiene la mitad de Velocidad en combate.
-*[Pesa Recia]: El portador gana 4 puntos de esfuerzo de PS, pero tiene la mitad de Velocidad en combate.
-*[Muda Concha]: El portador puede retirarse pese a cualquier efecto que lo atrape. No puede hacerlo durante movimientos de varios turnos.
-*[Raíz Grande]: Aumenta 3/10 (30 %) los PS recuperados con movimientos drenadores, Arraigo y Acua Aro.
-*[Gafas Elección]: Aumenta un 50 % el Ataque Especial, pero limita al portador a un solo movimiento.
-*[Tabla Llama]: Los movimientos Fuego del portador hacen un 20 % más de daño. Cambia a Fuego el tipo de Arceus y de Sentencia.
-*[Tabla Linfa]: Los movimientos Agua del portador hacen un 20 % más de daño. Cambia a Agua el tipo de Arceus y de Sentencia.
-*[Tabla Trueno]: Los movimientos Eléctrico del portador hacen un 20 % más de daño. Cambia a Eléctrico el tipo de Arceus y de Sentencia.
-*[Tabla Pradal]: Los movimientos Planta del portador hacen un 20 % más de daño. Cambia a Planta el tipo de Arceus y de Sentencia.
-*[Tabla Helada]: Los movimientos Hielo del portador hacen un 20 % más de daño. Cambia a Hielo el tipo de Arceus y de Sentencia.
-*[Tabla Fuerte]: Los movimientos Lucha del portador hacen un 20 % más de daño. Cambia a Lucha el tipo de Arceus y de Sentencia.
-*[Tabla Tóxica]: Los movimientos Veneno del portador hacen un 20 % más de daño. Cambia a Veneno el tipo de Arceus y de Sentencia.
-*[Tabla Terrax]: Los movimientos Tierra del portador hacen un 20 % más de daño. Cambia a Tierra el tipo de Arceus y de Sentencia.
-*[Tabla Cielo]: Los movimientos Volador del portador hacen un 20 % más de daño. Cambia a Volador el tipo de Arceus y de Sentencia.
-*[Tabla Mental]: Los movimientos Psíquico del portador hacen un 20 % más de daño. Cambia a Psíquico el tipo de Arceus y de Sentencia.
-*[Tabla Bicho]: Los movimientos Bicho del portador hacen un 20 % más de daño. Cambia a Bicho el tipo de Arceus y de Sentencia.
-*[Tabla Pétrea]: Los movimientos Roca del portador hacen un 20 % más de daño. Cambia a Roca el tipo de Arceus y de Sentencia.
-*[Tabla Terror]: Los movimientos Fantasma del portador hacen un 20 % más de daño. Cambia a Fantasma el tipo de Arceus y de Sentencia.
-*[Tabla Draco]: Los movimientos Dragón del portador hacen un 20 % más de daño. Cambia a Dragón el tipo de Arceus y de Sentencia.
-*[Tabla Oscura]: Los movimientos Siniestro del portador hacen un 20 % más de daño. Cambia a Siniestro el tipo de Arceus y de Sentencia.
-*[Tabla Acero]: Los movimientos Acero del portador hacen un 20 % más de daño. Cambia a Acero el tipo de Arceus y de Sentencia.
-*[Incienso Raro]: Los movimientos Psíquico del portador hacen un 20 % más de daño. Crianza: Mr. Mime da un Huevo de Mime Jr..
-*[Incienso Roca]: Los movimientos Roca del portador hacen un 20 % más de daño. Crianza: Sudowoodo da un Huevo de Bonsly.
-*[Incienso Lento]: El portador actúa el último dentro de su nivel de prioridad. Crianza: Snorlax da un Huevo de Munchlax.
-*[Incienso Acua]: Los movimientos Agua del portador hacen un 20 % más de daño. Crianza: Mantine da un Huevo de Mantyke.
-*[Incienso Floral]: Los movimientos Planta del portador hacen un 20 % más de daño. Crianza: Roselia o Roserade dan un Huevo de Budew.
-*[Incienso Duplo]: Duplica el dinero ganado en combate. No se acumula con Moneda Amuleto. Crianza: Chansey y Blissey dan un Huevo de Happiny.
-*[Garra Afilada]: Sube un nivel la probabilidad de golpe crítico del portador.
-*[Colmillo Agudo]: Los movimientos de daño ganan un 10 % de probabilidad de amedrentar.
+*[Cheri Berry]: Consumed when paralyzed to cure paralysis.
+*[Chesto Berry]: Consumed when asleep to cure sleep.
+*[Pecha Berry]: Consumed when poisoned to cure poison.
+*[Rawst Berry]: Consumed when burned to cure a burn.
+*[Aspear Berry]: Consumed when frozen to cure frozen.
+*[Leppa Berry]: Consumed when a move runs out of PP to restore its PP by 10.
+*[Oran Berry]: Consumed at 1/2 max HP to recover 10 HP.
+*[Persim Berry]: Consumed when confused to cure confusion.
+*[Lum Berry]: Consumed to cure any status condition or confusion.
+*[Sitrus Berry]: Consumed at 1/2 max HP to recover 1/4 max HP.
+*[Figy Berry]: Consumed at 1/2 max HP to restore 1/8 max HP. Confuses Pokémon that dislike spicy flavor.
+*[Wiki Berry]: Consumed at 1/2 max HP to restore 1/8 max HP. Confuses Pokémon that dislike dry flavor.
+*[Mago Berry]: Consumed at 1/2 max HP to restore 1/8 max HP. Confuses Pokémon that dislike sweet flavor.
+*[Aguav Berry]: Consumed at 1/2 max HP to restore 1/8 max HP. Confuses Pokémon that dislike bitter flavor.
+*[Iapapa Berry]: Consumed at 1/2 max HP to restore 1/8 max HP. Confuses Pokémon that dislike sour flavor.
+*[Occa Berry]: Consumed when struck by a super-effective Fire-type attack to halve the damage.
+*[Passho Berry]: Consumed when struck by a super-effective Water-type attack to halve the damage.
+*[Wacan Berry]: Consumed when struck by a super-effective Electric-type attack to halve the damage.
+*[Rindo Berry]: Consumed when struck by a super-effective Grass-type attack to halve the damage.
+*[Yache Berry]: Consumed when struck by a super-effective Ice-type attack to halve the damage.
+*[Chople Berry]: Consumed when struck by a super-effective Fighting-type attack to halve the damage.
+*[Kebia Berry]: Consumed when struck by a super-effective Poison-type attack to halve the damage.
+*[Shuca Berry]: Consumed when struck by a super-effective Ground-type attack to halve the damage.
+*[Coba Berry]: Consumed when struck by a super-effective Flying-type attack to halve the damage.
+*[Payapa Berry]: Consumed when struck by a super-effective Psychic-type attack to halve the damage.
+*[Tanga Berry]: Consumed when struck by a super-effective Bug-type attack to halve the damage.
+*[Charti Berry]: Consumed when struck by a super-effective Rock-type attack to halve the damage.
+*[Kasib Berry]: Consumed when struck by a super-effective Ghost-type attack to halve the damage.
+*[Haban Berry]: Consumed when struck by a super-effective Dragon-type attack to halve the damage.
+*[Colbur Berry]: Consumed when struck by a super-effective Dark-type attack to halve the damage.
+*[Babiri Berry]: Consumed when struck by a super-effective Steel-type attack to halve the damage.
+*[Chilan Berry]: Consumed when struck by a Normal-type attack to halve the damage.
+*[Liechi Berry]: Consumed at 1/4 max HP to boost Attack.
+*[Ganlon Berry]: Consumed at 1/4 max HP to boost Defense.
+*[Salac Berry]: Consumed at 1/4 max HP to boost Speed.
+*[Petaya Berry]: Consumed at 1/4 max HP to boost Special Attack.
+*[Apicot Berry]: Consumed at 1/4 max HP to boost Special Defense.
+*[Lansat Berry]: Consumed at 1/4 max HP to boost critical hit ratio by two stages.
+*[Starf Berry]: Consumed at 1/4 max HP to boost a random stat by two stages.
+*[Enigma Berry]: Consumed when struck by a super-effective attack to restore 1/4 max HP.
+*[Micle Berry]: Consumed at 1/4 max HP to boost accuracy of next move by 20%. (Gen IV: Perfect accuracy)
+*[Custap Berry]: Consumed at 1/4 max HP when using a move to go first.
+*[Jaboca Berry]: Consumed to deal 1/8 attacker's max HP when holder is struck by a physical attack.
+*[Rowap Berry]: Consumed to deal 1/8 attacker's max HP when holder is struck by a special attack.
+*[Bright Powder]: Increases the holder's evasion by 1/9 (11 1/9%).
+*[White Herb]: Resets all lowered stats to normal at end of turn. Consumed after use.
+*[Macho Brace]: Holder gains double effort values from battles, but has halved Speed in battle.
+*[Exp. Share]: Half the experience from a battle is split between Pokémon holding this item.
+*[Quick Claw]: Holder has a 3/16 (18.75%) chance to move first.
+*[Soothe Bell]: Doubles the happiness earned by the holder.
+*[Mental Herb]: Consumed to cure infatuation. Gen V: Also removes Taunt, Encore, Torment, Disable, and Cursed Body.
+*[Choice Band]: Increases Attack by 50%, but restricts the holder to only one move.
+*[King’s Rock]: Damaging moves gain a 10% chance to make their target flinch.
+*[Silver Powder]: Bug-Type moves from holder do 20% more damage.
+*[Amulet Coin]: Doubles the money earned from a battle. Does not stack with Luck Incense.
+*[Smoke Ball]: Allows the Holder to escape from any wild battle.
+*[Everstone]: Prevents level-based evolution from occuring.
+*[Focus Band]: Holder has 10% chance to survive attacks or self-inflicted damage at 1 HP.
+*[Lucky Egg]: Increases EXP earned in battle by 50%.
+*[Scope Lens]: Raises the holder's critical hit ratio by one stage.
+*[Metal Coat]: Steel-Type moves from holder do 20% more damage.
+*[Leftovers]: Restores 1/16 (6.25%) holder's max HP at the end of each turn.
+*[Soft Sand]: Ground-Type moves from holder do 20% more damage.
+*[Hard Stone]: Rock-Type moves from holder do 20% more damage.
+*[Miracle Seed]: Grass-Type moves from holder do 20% more damage.
+*[Black Glasses]: Dark-Type moves from holder do 20% more damage.
+*[Black Belt]: Fighting-Type moves from holder do 20% more damage.
+*[Magnet]: Electric-Type moves from holder do 20% more damage.
+*[Mystic Water]: Water-Type moves from holder do 20% more damage.
+*[Sharp Beak]: Flying-Type moves from holder do 20% more damage.
+*[Poison Barb]: Poison-Type moves from holder do 20% more damage.
+*[Never-Melt Ice]: Ice-Type moves from holder do 20% more damage.
+*[Spell Tag]: Ghost-Type moves from holder do 20% more damage.
+*[Twisted Spoon]: Psychic-Type moves from holder do 20% more damage.
+*[Charcoal]: Fire-Type moves from holder do 20% more damage.
+*[Dragon Fang]: Dragon-Type moves from holder do 20% more damage.
+*[Silk Scarf]: Normal-Type moves from holder do 20% more damage.
+*[Shell Bell]: Holder receives 1/8 of the damage it deals when attacking.
+*[Sea Incense]: Water-Type moves from holder do 20% more damage. Breeding: Marill or Azumarill beget an Azurill Egg.
+*[Lax Incense]: Holder's evasion is increased by 5%. Breeding: Wobbuffet begets a Wynaut Egg.
+*[Red Scarf]: Raises the holder's Coolness while in a contest.
+*[Blue Scarf]: Raises the holder's Beauty while in a contest.
+*[Pink Scarf]: Raises the holder's Cuteness while in a contest.
+*[Green Scarf]: Raises the holder's Smartness while in a contest.
+*[Yellow Scarf]: Raises the holder's Toughness while in a contest.
+*[Wide Lens]: Provides a 1/10 (10%) boost in accuracy to the holder.
+*[Muscle Band]: Boosts the damage of physical moves used by the holder by 10%.
+*[Wise Glasses]: Boosts the damage of special moves used by the holder by 1/10 (10%).
+*[Expert Belt]: Holder's Super Effective moves do 20% extra damage.
+*[Light Clay]: Light Screen and Reflect used by the holder last 8 rounds instead of 5.
+*[Life Orb]: Holder's moves inflict 30% extra damage, but cost 10% max HP.
+*[Power Herb]: Both turns of a two-turn charge move happen at once. Consumed upon use.
+*[Toxic Orb]: Inflicts Toxic on the holder at the end of the turn. Activates after Poison damage would occur.
+*[Flame Orb]: Inflicts Burn on the holder at the end of the turn. Activates after Burn damage would occur.
+*[Focus Sash]: Holder survives any single-hit attack at 1 HP if at max HP, then the item is consumed.
+*[Zoom Lens]: Provides a 1/5 (20%) boost in accuracy if the holder moves after the target.
+*[Metronome]: Consectutive uses of the same attack have a cumulative damage boost of 10%. Maximum 100% boost.
+*[Iron Ball]: Holder's Speed is halved. Negates all Ground-type immunities, and makes Flying-types take neutral damage from Ground-type moves. Arena Trap. Spikes, and Toxic Spikes affect the holder.
+*[Lagging Tail]: Holder moves last in its priority bracket.
+*[Destiny Knot]: Infatuates opposing Pokémon when holder is inflicted with infatuation.
+*[Black Sludge]: Poison-type holder recovers 1/16 (6.25%) max HP each turn. Non-Poison-Types take 1/8 (12.5%) max HP damage.
+*[Icy Rock]: Hail by the holder lasts 8 rounds instead of 5.
+*[Smooth Rock]: Sandstorm by the holder lasts 8 rounds instead of 5.
+*[Heat Rock]: Sunny Day by the holder lasts 8 rounds instead of 5.
+*[Damp Rock]: Rain Dance by the holder lasts 8 rounds instead of 5.
+*[Grip Claw]: Holder's multi-turn trapping moves last 5 turns.
+*[Choice Scarf]: Increases Speed by 50%, but restricts the holder to only one move.
+*[Sticky Barb]: Holder takes 1/8 (12.5%) its max HP at the end of each turn. When the holder is hit by a contact move, the attacking Pokémon takes 1/8 its max HP in damage and receive the item if not holding one.
+*[Power Bracer]: Holder gains 4 Attack effort values, but has halved Speed in battle.
+*[Power Belt]: Holder gains 4 Defense effort values, but has halved Speed in battle.
+*[Power Lens]: Holder gains 4 Special Attack effort values, but has halved Speed in battle.
+*[Power Band]: Holder gains 4 Special Defense effort values, but has halved Speed in battle.
+*[Power Anklet]: Holder gains 4 Speed effort values, but has halved Speed in battle.
+*[Power Weight]: Holder gains 4 HP effort values, but has halved Speed in battle.
+*[Shed Shell]: Holder can bypass all trapping effects and switch out. Multi-turn moves still cannot be switched out of.
+*[Big Root]: Increases HP recovered from draining moves, Ingrain, and Aqua Ring by 3/10 (30%).
+*[Choice Specs]: Increases Special Attack by 50%, but restricts the holder to only one move.
+*[Flame Plate]: Fire-Type moves from holder do 20% more damage. Changes Arceus's and Judgment's type to Fire.
+*[Splash Plate]: Water-Type moves from holder do 20% more damage. Changes Arceus's and Judgment's type to Water.
+*[Zap Plate]: Electric-Type moves from holder do 20% more damage. Changes Arceus's and Judgment's type to Electric.
+*[Meadow Plate]: Grass-Type moves from holder do 20% more damage. Changes Arceus's and Judgment's type to Grass.
+*[Icicle Plate]: Ice-Type moves from holder do 20% more damage. Changes Arceus's and Judgment's type to Ice.
+*[Fist Plate]: Fighting-Type moves from holder do 20% more damage. Changes Arceus's and Judgment's type to Fighting.
+*[Toxic Plate]: Posion-Type moves from holder do 20% more damage. Changes Arceus's and Judgment's type to Posion.
+*[Earth Plate]: Ground-Type moves from holder do 20% more damage. Changes Arceus's and Judgment's type to Ground.
+*[Sky Plate]: Flying-Type moves from holder do 20% more damage. Changes Arceus's and Judgment's type to Flying.
+*[Mind Plate]: Psychic-Type moves from holder do 20% more damage. Changes Arceus's and Judgment's type to Psychic.
+*[Insect Plate]: Bug-Type moves from holder do 20% more damage. Changes Arceus's and Judgment's type to Bug.
+*[Stone Plate]: Rock-Type moves from holder do 20% more damage. Changes Arceus's and Judgment's type to Rock.
+*[Spooky Plate]: Ghost-Type moves from holder do 20% more damage. Changes Arceus's and Judgment's type to Ghost.
+*[Draco Plate]: Dragon-Type moves from holder do 20% more damage. Changes Arceus's and Judgment's type to Dragon.
+*[Dread Plate]: Dark-Type moves from holder do 20% more damage. Changes Arceus's and Judgment's type to Dark.
+*[Iron Plate]: Steel-Type moves from holder do 20% more damage. Changes Arceus's and Judgment's type to Steel.
+*[Odd Incense]: Psychic-Type moves from holder do 20% more damage. Breeding: Mr. Mime begets a Mime Jr. Egg.
+*[Rock Incense]: Rock-Type moves from holder do 20% more damage. Breeding: Sudowoodo begets a Bonsly Egg.
+*[Full Incense]: Holder moves last in its priority bracket. Breeding: Snorlax begets a Munchlax Egg.
+*[Wave Incense]: Water-Type moves from holder do 20% more damage. Breeding: Mantine begets a Mantyke Egg.
+*[Rose Incense]: Grass-Type moves from holder do 20% more damage. Breeding: Roselia or Roserade beget a Budew Egg.
+*[Luck Incense]: Doubles the money earned from a battle. Does not stack with Amulet Coin. Breeding: Chansey and Blissey beget a Happiny Egg.
+*[Razor Claw]: Raises the holder's critical hit ratio by one stage.
+*[Razor Fang]: Damaging moves gain a 10% chance to make their target flinch.

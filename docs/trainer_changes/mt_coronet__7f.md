@@ -1,12 +1,12 @@
-# Monte Corona ~ 7F {: #mt-coronet-7f }
+# Mt. Coronet ~ 7F
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/mt_coronet__7f/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/mt_coronet__7f/).
 
 
-Entrenador        | 1                               | 2                              | 3                                 | 4
+Trainer        | 1                               | 2                              | 3                                 | 4
 ---            | ---                             | ---                            | ---                               | ---
-Recluta Galaxia | ![][198]<br>[Murkrow]<br>Nv. 55 | ![][042]<br>[Golbat]<br>Nv. 55 | ![][454]<br>[Toxicroak]<br>Nv. 55 | ![][127]<br>[Pinsir]<br>Nv. 55
+Galactic Grunt | ![][198]<br>[Murkrow]<br>Lv. 55 | ![][042]<br>[Golbat]<br>Lv. 55 | ![][454]<br>[Toxicroak]<br>Lv. 55 | ![][127]<br>[Pinsir]<br>Lv. 55
 
 [Golbat]: ../../pokemons/042/
 [Pinsir]: ../../pokemons/127/

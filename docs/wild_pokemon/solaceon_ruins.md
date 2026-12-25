@@ -1,14 +1,14 @@
-# Ruinas Sosiego {: #solaceon-ruins }
+# Solaceon Ruins
 
-!!! note "Nota"
-    En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/solaceon_ruins/).
+!!! note
+    There are trainer on this route. You can find out more [here](../../trainer_changes/solaceon_ruins/).
 
 
-Zona                        | Pokémon
+Area                        | Pokémon
 ---                         | ---
-🌅<br>Mañana<br>Nv. 20 - 30 | ![][201]<br>[Unown]<br>100%
-🌞<br>Día<br>Nv. 20 - 30     | ![][201]<br>[Unown]<br>100%
-🌙<br>Noche<br>Nv. 20 - 30   | ![][201]<br>[Unown]<br>100%
+🌅<br>Morning<br>Lv. 20 - 30 | ![][201]<br>[Unown]<br>100%
+🌞<br>Day<br>Lv. 20 - 30     | ![][201]<br>[Unown]<br>100%
+🌙<br>Night<br>Lv. 20 - 30   | ![][201]<br>[Unown]<br>100%
 
 [Unown]: ../../pokemons/201/
 [201]: ../img/pokemon/201.png

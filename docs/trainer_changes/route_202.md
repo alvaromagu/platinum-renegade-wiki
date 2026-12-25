@@ -1,55 +1,55 @@
-# Ruta 202 {: #route-202 }
+# Route 202
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_202/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_202/).
 
-=== "León"
-    === "Planta"
-        Entrenador                          | 1
+=== "Lucas"
+    === "Grass"
+        Trainer                          | 1
         ---                              | ---
-        Entrenador Pokémon León<br>![][lucas] | ![][393]<br>[Piplup]<br>Nv. 9
-    === "Fuego"
-        Entrenador                          | 1
+        PKMN Trainer Lucas<br>![][lucas] | ![][393]<br>[Piplup]<br>Lv. 9
+    === "Fire"
+        Trainer                          | 1
         ---                              | ---
-        Entrenador Pokémon León<br>![][lucas] | ![][387]<br>[Turtwig]<br>Nv. 9
-    === "Agua"
-        Entrenador                          | 1
+        PKMN Trainer Lucas<br>![][lucas] | ![][387]<br>[Turtwig]<br>Lv. 9
+    === "Water"
+        Trainer                          | 1
         ---                              | ---
-        Entrenador Pokémon León<br>![][lucas] | ![][390]<br>[Chimchar]<br>Nv. 9
+        PKMN Trainer Lucas<br>![][lucas] | ![][390]<br>[Chimchar]<br>Lv. 9
 
-=== "Maya"
-    === "Planta"
-        Entrenador                        | 1
+=== "Dawn"
+    === "Grass"
+        Trainer                        | 1
         ---                            | ---
-        Entrenador Pokémon Maya<br>![][dawn] | ![][393]<br>[Piplup]<br>Nv. 9
-    === "Fuego"
-        Entrenador                        | 1
+        PKMN Trainer Dawn<br>![][dawn] | ![][393]<br>[Piplup]<br>Lv. 9
+    === "Fire"
+        Trainer                        | 1
         ---                            | ---
-        Entrenador Pokémon Maya<br>![][dawn] | ![][387]<br>[Turtwig]<br>Nv. 9
-    === "Agua"
-        Entrenador                        | 1
+        PKMN Trainer Dawn<br>![][dawn] | ![][387]<br>[Turtwig]<br>Lv. 9
+    === "Water"
+        Trainer                        | 1
         ---                            | ---
-        Entrenador Pokémon Maya<br>![][dawn] | ![][390]<br>[Chimchar]<br>Nv. 9
+        PKMN Trainer Dawn<br>![][dawn] | ![][390]<br>[Chimchar]<br>Lv. 9
 
-Entrenador                                  | 1                                | 2                             | 3
+Trainer                                  | 1                                | 2                             | 3
 ---                                      | ---                              | ---                           | ---
-Chica Natalie                             | ![][161]<br>[Sentret]<br>Nv. 7   | ![][399]<br>[Bidoof]<br>Nv. 7 | &nbsp;
-:repeat: [Joven Tristan](#rematches) | ![][163]<br>[Hoothoot]<br>Nv. 7  | ![][396]<br>[Starly]<br>Nv. 7 | &nbsp;
-Joven Logan                          | ![][058]<br>[Growlithe]<br>Nv. 7 | ![][412]<br>[Burmy]<br>Nv. 7  | ![][263]<br>[Zigzagoon]<br>Nv. 7
+Lass Natalie                             | ![][161]<br>[Sentret]<br>Lv. 7   | ![][399]<br>[Bidoof]<br>Lv. 7 | &nbsp;
+:repeat: [Youngster Tristan](#rematches) | ![][163]<br>[Hoothoot]<br>Lv. 7  | ![][396]<br>[Starly]<br>Lv. 7 | &nbsp;
+Youngster Logan                          | ![][058]<br>[Growlithe]<br>Lv. 7 | ![][412]<br>[Burmy]<br>Lv. 7  | ![][263]<br>[Zigzagoon]<br>Lv. 7
 
-## Revanchas {: #rematches }
+## Rematches
 
-Entrenador                                               | 1                               | 2                                 | 3
+Trainer                                               | 1                               | 2                                 | 3
 ---                                                   | ---                             | ---                               | ---
-Joven Tristan :material-numeric-3-circle-outline: | ![][164]<br>[Noctowl]<br>Nv. 27 | ![][397]<br>[Staravia]<br>Nv. 27  | &nbsp;
-Joven Tristan :material-numeric-5-circle-outline: | ![][164]<br>[Noctowl]<br>Nv. 39 | ![][398]<br>[Staraptor]<br>Nv. 39 | &nbsp;
-Joven Tristan :material-numeric-8-circle-outline: | ![][164]<br>[Noctowl]<br>Nv. 59 | ![][398]<br>[Staraptor]<br>Nv. 59 | ![][018]<br>[Pidgeot]<br>Nv. 59
+Youngster Tristan :material-numeric-3-circle-outline: | ![][164]<br>[Noctowl]<br>Lv. 27 | ![][397]<br>[Staravia]<br>Lv. 27  | &nbsp;
+Youngster Tristan :material-numeric-5-circle-outline: | ![][164]<br>[Noctowl]<br>Lv. 39 | ![][398]<br>[Staraptor]<br>Lv. 39 | &nbsp;
+Youngster Tristan :material-numeric-8-circle-outline: | ![][164]<br>[Noctowl]<br>Lv. 59 | ![][398]<br>[Staraptor]<br>Lv. 59 | ![][018]<br>[Pidgeot]<br>Lv. 59
 
-## Maestro de tipo {: #master-trainer }
+## Master Trainer
 
-Cazabichos Louie<br>![][bug_catcher] | Objeto | Naturaleza | Habilidad | Movimientos
+Bug Catcher Louie<br>![][bug_catcher] | Item | Nature | Ability | Moves
 ---                                   | ---  | ---    | ---     | ---
-![][469]<br>[Yanmega]<br>Nv. 85       | Ninguno | ?      | ?       | <ul><li>Tajo Aéreo</li><li>Protección</li><li>Zumbido</li><li>Sustituto</li></ul>
+![][469]<br>[Yanmega]<br>Lv. 85       | None | ?      | ?       | <ul><li>Air Slash</li><li>Protect</li><li>Bug Buzz</li><li>Substitute</li></ul>
 
 [Pidgeot]: ../../pokemons/018/
 [Growlithe]: ../../pokemons/058/

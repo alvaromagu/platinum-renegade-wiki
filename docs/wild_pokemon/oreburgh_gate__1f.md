@@ -1,10 +1,10 @@
-# Puerta Pirita ~ 1F {: #oreburgh-gate-1f }
+# Oreburgh Gate ~ 1F
 
-Zona                      | Pokémon                    | &nbsp;                       | &nbsp;                       | &nbsp;
+Area                      | Pokémon                    | &nbsp;                       | &nbsp;                       | &nbsp;
 ---                       | ---                        | ---                          | ---                          | ---
-🌅<br>Mañana<br>Nv. 7 - 9 | ![][041]<br>[Zubat]<br>35% | ![][074]<br>[Geodude]<br>35% | ![][050]<br>[Diglett]<br>20% | ![][447]<br>[Riolu]<br>10%
-🌞<br>Día<br>Nv. 7 - 9     | ![][041]<br>[Zubat]<br>35% | ![][074]<br>[Geodude]<br>35% | ![][050]<br>[Diglett]<br>20% | ![][447]<br>[Riolu]<br>10%
-🌙<br>Noche<br>Nv. 7 - 9   | ![][041]<br>[Zubat]<br>35% | ![][074]<br>[Geodude]<br>35% | ![][050]<br>[Diglett]<br>20% | ![][447]<br>[Riolu]<br>10%
+🌅<br>Morning<br>Lv. 7 - 9 | ![][041]<br>[Zubat]<br>35% | ![][074]<br>[Geodude]<br>35% | ![][050]<br>[Diglett]<br>20% | ![][447]<br>[Riolu]<br>10%
+🌞<br>Day<br>Lv. 7 - 9     | ![][041]<br>[Zubat]<br>35% | ![][074]<br>[Geodude]<br>35% | ![][050]<br>[Diglett]<br>20% | ![][447]<br>[Riolu]<br>10%
+🌙<br>Night<br>Lv. 7 - 9   | ![][041]<br>[Zubat]<br>35% | ![][074]<br>[Geodude]<br>35% | ![][050]<br>[Diglett]<br>20% | ![][447]<br>[Riolu]<br>10%
 
 [Zubat]: ../../pokemons/041/
 [Diglett]: ../../pokemons/050/

@@ -1,25 +1,25 @@
 # Seven Stars Restaurant
 
-Entrenador                | 1
+Trainer                | 1
 ---                    | ---
-Artist Ismael          | ![][235]<br>[Smeargle]<br>Nv. 37
-Guapa Harley          | ![][055]<br>[Golduck]<br>Nv. 37
-Niño bien Roman         | ![][059]<br>[Arcanine]<br>Nv. 37
-Damisela Kylie             | ![][045]<br>[Vileplume]<br>Nv. 37
-Caballero Leonardo     | ![][441]<br>[Chatot]<br>Nv. 37
-Dama de sociedad Rebecca      | ![][053]<br>[Persian]<br>Nv. 37
-Coleccionista Eugene       | ![][350]<br>[Milotic]<br>Nv. 37
-Dama Aroma Alison      | ![][154]<br>[Meganium]<br>Nv. 37
-Escolar Esteban     | ![][195]<br>[Quagsire]<br>Nv. 37
-Pokéfan Meredith       | ![][417]<br>[Pachirisu]<br>Nv. 37
-Veterano Emanuel        | ![][257]<br>[Blaziken]<br>Nv. 37
-Chica Blythe            | ![][428]<br>[Lopunny]<br>Nv. 37
-Cámara Darryl       | ![][082]<br>[Magneton]<br>Nv. 37
-Reportera Valerie       | ![][294]<br>[Loudred]<br>Nv. 37
-PI Kendrick            | ![][112]<br>[Rhydon]<br>Nv. 37
-Guapa Gabriella       | ![][457]<br>[Lumineon]<br>Nv. 37
-Científico Emilio       | ![][065]<br>[Alakazam]<br>Nv. 37
-Pokémon Breeder Kaylee | ![][184]<br>[Azumarill]<br>Nv. 37
+Artist Ismael          | ![][235]<br>[Smeargle]<br>Lv. 37
+Beauty Harley          | ![][055]<br>[Golduck]<br>Lv. 37
+Rich Boy Roman         | ![][059]<br>[Arcanine]<br>Lv. 37
+Lady Kylie             | ![][045]<br>[Vileplume]<br>Lv. 37
+Gentleman Leonardo     | ![][441]<br>[Chatot]<br>Lv. 37
+Socialite Rebecca      | ![][053]<br>[Persian]<br>Lv. 37
+Collector Eugene       | ![][350]<br>[Milotic]<br>Lv. 37
+Aroma Lady Alison      | ![][154]<br>[Meganium]<br>Lv. 37
+School Kid Esteban     | ![][195]<br>[Quagsire]<br>Lv. 37
+Pokéfan Meredith       | ![][417]<br>[Pachirisu]<br>Lv. 37
+Veteran Emanuel        | ![][257]<br>[Blaziken]<br>Lv. 37
+Lass Blythe            | ![][428]<br>[Lopunny]<br>Lv. 37
+Cameraman Darryl       | ![][082]<br>[Magneton]<br>Lv. 37
+Reporter Valerie       | ![][294]<br>[Loudred]<br>Lv. 37
+PI Kendrick            | ![][112]<br>[Rhydon]<br>Lv. 37
+Beauty Gabriella       | ![][457]<br>[Lumineon]<br>Lv. 37
+Scientist Emilio       | ![][065]<br>[Alakazam]<br>Lv. 37
+Pokémon Breeder Kaylee | ![][184]<br>[Azumarill]<br>Lv. 37
 
 [Vileplume]: ../../pokemons/045/
 [Persian]: ../../pokemons/053/

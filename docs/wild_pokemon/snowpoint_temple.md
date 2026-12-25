@@ -1,12 +1,12 @@
-# Templo Puntaneva {: #snowpoint-temple }
+# Snowpoint Temple
 
-Zona                        | Pokémon                      | &nbsp;                        | &nbsp;                       | &nbsp;                       | &nbsp;                    | &nbsp;
+Area                        | Pokémon                      | &nbsp;                        | &nbsp;                       | &nbsp;                       | &nbsp;                    | &nbsp;
 ---                         | ---                          | ---                           | ---                          | ---                          | ---                       | ---
-🌅<br>Mañana<br>Nv. 47 - 50 | ![][042]<br>[Golbat]<br>25%  | ![][075]<br>[Graveler]<br>20% | ![][215]<br>[Sneasel]<br>20% | ![][208]<br>[Steelix]<br>10% | ![][124]<br>[Jynx]<br>10% | ![][362]<br>[Glalie]<br>5%
+🌅<br>Morning<br>Lv. 47 - 50 | ![][042]<br>[Golbat]<br>25%  | ![][075]<br>[Graveler]<br>20% | ![][215]<br>[Sneasel]<br>20% | ![][208]<br>[Steelix]<br>10% | ![][124]<br>[Jynx]<br>10% | ![][362]<br>[Glalie]<br>5%
 &nbsp;                      | ![][478]<br>[Froslass]<br>5% | ![][461]<br>[Weavile]<br>5%   | &nbsp;                       | &nbsp;                       | &nbsp;                    | &nbsp;
-🌞<br>Día<br>Nv. 47 - 50     | ![][042]<br>[Golbat]<br>25%  | ![][075]<br>[Graveler]<br>20% | ![][215]<br>[Sneasel]<br>20% | ![][208]<br>[Steelix]<br>10% | ![][124]<br>[Jynx]<br>10% | ![][362]<br>[Glalie]<br>5%
+🌞<br>Day<br>Lv. 47 - 50     | ![][042]<br>[Golbat]<br>25%  | ![][075]<br>[Graveler]<br>20% | ![][215]<br>[Sneasel]<br>20% | ![][208]<br>[Steelix]<br>10% | ![][124]<br>[Jynx]<br>10% | ![][362]<br>[Glalie]<br>5%
 &nbsp;                      | ![][478]<br>[Froslass]<br>5% | ![][461]<br>[Weavile]<br>5%   | &nbsp;                       | &nbsp;                       | &nbsp;                    | &nbsp;
-🌙<br>Noche<br>Nv. 47 - 50   | ![][042]<br>[Golbat]<br>25%  | ![][075]<br>[Graveler]<br>20% | ![][215]<br>[Sneasel]<br>20% | ![][208]<br>[Steelix]<br>10% | ![][124]<br>[Jynx]<br>10% | ![][362]<br>[Glalie]<br>5%
+🌙<br>Night<br>Lv. 47 - 50   | ![][042]<br>[Golbat]<br>25%  | ![][075]<br>[Graveler]<br>20% | ![][215]<br>[Sneasel]<br>20% | ![][208]<br>[Steelix]<br>10% | ![][124]<br>[Jynx]<br>10% | ![][362]<br>[Glalie]<br>5%
 &nbsp;                      | ![][478]<br>[Froslass]<br>5% | ![][461]<br>[Weavile]<br>5%   | &nbsp;                       | &nbsp;                       | &nbsp;                    | &nbsp;
 
 [Golbat]: ../../pokemons/042/

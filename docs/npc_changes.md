@@ -1,104 +1,104 @@
-# Cambios de PNJ {: #npc-changes }
+# NPC Changes
 
-## Intercambios modificados {: #changed-trades }
+## Changed trades
 
-Mira [aquí](trade_changes.md) cómo cambian los intercambios.
+See [here](trade_changes.md) how the trades are changed.
 
 
-## Vendedora de objetos evolutivos (nuevo) {: #evolution-item-seller-new }
+## Evolution Item Seller (New)
 ![](./img/npc_changes/evolution_item_seller.png)
 
-**Location:** Ciudad Puntaneva
+**Location:** Snowpoint City
 
-- En la casa de arriba a la izquierda hay ahora un PNJ que vende objetos evolutivos.
-- Solo vende los que no hay en el Centro Comercial de Rocavelo ni en el Casino.
-- Cada unidad cuesta 10.000 $.
+- The top left house is now occupied by an NPC who will sell evolution items to you.
+- She only sells items that are not available in the Veilstone Dept. Store or the Game Corner.
+- One of any item will cost you $10,000.
 
-## Adivino de Poder Oculto (nuevo) {: #hidden-power-teller-new }
+## Hidden Power Teller (New)
 ![](./img/npc_changes/hidden_power_teller.png)
 
-**Lugar:** Escuela de Entrenadores de Jubileo
+**Location:** Jubilife Trainers' School
 
-- Un PNJ de la escuela te dice de qué tipo será el Poder Oculto de un Pokémon.
-- La potencia de Poder Oculto sigue dependiendo de los IV; el PNJ no puede decírtela.
-- El adivino de Ciudad Rocavelo sigue estando.
+- An NPC has been placed in the school who can tell you what type a Pokémon's Hidden Power will be.
+- The power of Hidden Power is still based on IVs in Renegade Platinum - the NPC unfortunately cannot tell you this.
+- The Hidden Power teller is still in Veilstone City as well.
 
-## Fanático de los objetos (nuevo) {: #item-fanatic-new }
+## Item Fanatic (New)
 ![](./img/npc_changes/item_fanatic.png)
 
-**Location:** Pueblo Aromaflor
+**Location:** Floaroma Town
 
-- En la casa a la derecha del Centro Pokémon está el "Item Fanatic".
-- Habla con él: te puede dar objetos que solo usan ciertos Pokémon.
-- Habla con él con un [Pikachu] en el equipo para recibir una Bola Luminosa.
-- Con un [Farfetch'd] en el equipo te da un Stick.
-- Con un [Cubone] o Marowak te da un Hueso Grueso.
-- Con un [Chansey] te da un Puño Suerte.
-- Con un [Ditto] te da Polvo Veloz y Polvo Metálico.
-- Con un [Clamperl] te da Diente Marino y Escama Marina.
+- The house to the right of the Pokémon Center contains the "Item Fanatic".
+- Talk to him and he'll mention that he can give you items only particular Pokémon can use.
+- Talk to him with a [Pikachu] in your party to get a Light Ball.
+- Talk to him with a [Farfetch'd] in your party to get a Stick.
+- Talk to him with a [Cubone] or Marowak in your party to get a Thick Club.
+- Talk to him with a [Chansey] in your party to get a Lucky Punch.
+- Talk to him with a [Ditto] in your party to get a Quick Powder and Metal Powder.
+- Talk to him with a [Clamperl] in your party to get a Deep Sea Tooth and Deep Sea Scale.
 
-## Quitamovimientos {: #move-deleter }
+## Move Deleter
 ![](./img/npc_changes/move_deleter.png)
 
-**Location:** Ciudad Pirita
+**Location:** Oreburgh City
 
-- El quitamovimientos se ha mudado a la casa a la izquierda del Centro Pokémon de Ciudad Pirita.
-- Sin más cambios.
+- The move deleter has moved into the house left of the Pokémon Center in Oreburgh City.
+- No other changes.
 
-## Recordador de movimientos {: #move-relearner }
+## Move Relearner
 ![](./img/npc_changes/move_relearner.png)
 
-**Location:** Ciudad Pradera
+**Location:** Pastoria City
 
-- El recordador de movimientos está donde siempre.
-- Ya no pide Escamas Corazón ni ningún pago: habla con él para aprender movimientos.
+- The move relearner is in the same place as before.
+- Heart Scales or any payment is no longer required - just speak to him to learn some moves.
 
-## Tutores de movimientos {: #move-tutors }
+## Move Tutors
 ![](./img/npc_changes/move_tutors.png)
 
-**Lugar:** Ruta 212 (sur)
+**Location:** Route 212 (South)
 
-- Los tutores de la Ruta 212, Ciudad Puntaneva y la Zona Supervivencia están ahora todos en la casa de la Ruta 212.
-- Ya no piden partes ni ningún pago: habla con ellos para aprender un movimiento.
+- The move tutors from Route 212, Snowpoint City and the Survival Area are now all present in the house on Route 212.
+- Shards or any payment is no longer required - just speak to them to learn a move.
 
 
-## Vendedora de bayas raras (nuevo) {: #rare-berry-seller-new }
+## Rare Berry Seller (New)
 ![](./img/npc_changes/rare_berry_seller.png)
 
-**Location:** Ruta 208
+**Location:** Route 208
 
-- En la casa del Maestro de las Bayas, a la izquierda de la entrada a Ciudad Corazón, hay ahora una científica.
-- Vende bayas raras que no se pueden conseguir normalmente en Platino, como Liechi y Salac.
-- Puedes comprar cada baya sin límite a 10.000 $ por compra.
+- The house just left of the gatehouse to Hearthome City where the Berry Master lives now has a female scientist NPC.
+- This NPC will sell you rare berries that can't be obtained in Platinum normally, such as the Liechi and Salac Berries.
+- Each berry can be bought infinite times but will cost $10,000 per purchase.
 
 
-## PNJ de entrenamiento (nuevo) {: #training-npcs-new }
+## Training NPCs (New)
 ![](./img/npc_changes/training_npcs.png)
 
-**Location:** Pueblo Sosiego
+**Location:** Solaceon Town
 
-- Son unos PNJ nuevos de la Guardería de Sosiego.
-- La vaquera de la derecha te ofrece entrenar experiencia o una característica concreta.
-- El granjero de la izquierda vende un lote con 15 bayas de cada tipo que reduce EV por 5.000 $.
+- The training NPCs are a new set of NPCs found in the Solaceon Day Care.
+- The Cowgirl on the right will offer you training for either experience or a particular stat.
+- The Farmer on the left will sell you a bundle with 15 of each EV reducing berry for $5,000.
 
-### Experiencia: {: #experience }
+### Experience:
 
-- Si eliges experiencia, te enfrentarás a un equipo de Chansey o Blissey del nivel elegido.
-- Todos saben solo Deseo Cura y llevan una Toxisfera.
-- A medida que avanzas se desbloquean niveles más altos.
-- El Nv. 35 se desbloquea al vencer a Brega.
-- El Nv. 45 se desbloquea al llegar a Pueblo Caelestis.
-- El Nv. 55 se desbloquea al vencer a Inverna.
-- El Nv. 65 se desbloquea al completar Calle Victoria.
-- El Nv. 75 se desbloquea al ser Campeón.
-- El Nv. 85 se desbloquea al completar los eventos de Montaña Dura.
+- Choosing experience will pit you against a team of Chansey or Blissey at the chosen level.
+- The Chansey or Blissey all only know Healing Wish and hold a Toxic Orb.
+- You gain access to higher levels of experience training as you progress.
+- Lv. 35 is unlocked when Maylene is beaten.
+- Lv. 45 is unlocked when you reach Celestic Town.
+- Lv. 55 is unlocked when Candice is beaten.
+- Lv. 65 is unlocked after completing Victory Road.
+- Lv. 75 is unlocked after becoming Champion.
+- Lv. 85 is unlocked after completing the Stark Mountain events.
 
-### Características: {: #stats }
+### Stats:
 
-- Si eliges una característica, podrás escoger Low, Medium o High.
-- Con Low te enfrentas a Pokémon de nivel 10 que dan 1 EV de esa característica.
-- Con Medium te enfrentas a Pokémon de nivel 10 que dan 2 EV de esa característica.
-- Con High te enfrentas a Pokémon de nivel 10 que dan 3 EV de esa característica.
+- Choosing a stat will ask you to select Low, Medium or High.
+- Choosing Low will pit you against a team of Level 10 Pokémon who give 1 EV of that stat each.
+- Choosing Medium will pit you against a team of Level 10 Pokémon who give 2 EV of that stat each.
+- Choosing High will pit you against a team of Level 10 Pokémon who give 3 EV of that stat each.
 
 [Pikachu]: ../pokemons/025/
 [Farfetch'd]: ../pokemons/083/

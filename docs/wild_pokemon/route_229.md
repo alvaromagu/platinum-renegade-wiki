@@ -1,21 +1,21 @@
-# Ruta 229 {: #route-229 }
+# Route 229
 
-!!! note "Nota"
-    En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_229/).
+!!! note
+    There are trainer on this route. You can find out more [here](../../trainer_changes/route_229/).
 
 
-Zona                                  | Pokémon                          | &nbsp;                         | &nbsp;                       | &nbsp;                       | &nbsp;                        | &nbsp;
+Area                                  | Pokémon                          | &nbsp;                         | &nbsp;                       | &nbsp;                       | &nbsp;                        | &nbsp;
 ---                                   | ---                              | ---                            | ---                          | ---                          | ---                           | ---
-🌅<br>Mañana<br>Nv. 65 - 67           | ![][123]<br>[Scyther]<br>20%     | ![][127]<br>[Pinsir]<br>20%    | ![][166]<br>[Ledian]<br>20%  | ![][315]<br>[Roselia]<br>15% | ![][049]<br>[Venomoth]<br>10% | ![][314]<br>[Illumise]<br>5%
+🌅<br>Morning<br>Lv. 65 - 67           | ![][123]<br>[Scyther]<br>20%     | ![][127]<br>[Pinsir]<br>20%    | ![][166]<br>[Ledian]<br>20%  | ![][315]<br>[Roselia]<br>15% | ![][049]<br>[Venomoth]<br>10% | ![][314]<br>[Illumise]<br>5%
 &nbsp;                                | ![][313]<br>[Volbeat]<br>5%      | ![][070]<br>[Weepinbell]<br>5% | &nbsp;                       | &nbsp;                       | &nbsp;                        | &nbsp;
-🌞<br>Día<br>Nv. 65 - 67               | ![][123]<br>[Scyther]<br>20%     | ![][127]<br>[Pinsir]<br>20%    | ![][191]<br>[Sunkern]<br>20% | ![][315]<br>[Roselia]<br>15% | ![][049]<br>[Venomoth]<br>10% | ![][314]<br>[Illumise]<br>5%
+🌞<br>Day<br>Lv. 65 - 67               | ![][123]<br>[Scyther]<br>20%     | ![][127]<br>[Pinsir]<br>20%    | ![][191]<br>[Sunkern]<br>20% | ![][315]<br>[Roselia]<br>15% | ![][049]<br>[Venomoth]<br>10% | ![][314]<br>[Illumise]<br>5%
 &nbsp;                                | ![][313]<br>[Volbeat]<br>5%      | ![][070]<br>[Weepinbell]<br>5% | &nbsp;                       | &nbsp;                       | &nbsp;                        | &nbsp;
-🌙<br>Noche<br>Nv. 65 - 67             | ![][123]<br>[Scyther]<br>20%     | ![][127]<br>[Pinsir]<br>20%    | ![][168]<br>[Ariados]<br>20% | ![][315]<br>[Roselia]<br>15% | ![][049]<br>[Venomoth]<br>10% | ![][314]<br>[Illumise]<br>5%
+🌙<br>Night<br>Lv. 65 - 67             | ![][123]<br>[Scyther]<br>20%     | ![][127]<br>[Pinsir]<br>20%    | ![][168]<br>[Ariados]<br>20% | ![][315]<br>[Roselia]<br>15% | ![][049]<br>[Venomoth]<br>10% | ![][314]<br>[Illumise]<br>5%
 &nbsp;                                | ![][313]<br>[Volbeat]<br>5%      | ![][070]<br>[Weepinbell]<br>5% | &nbsp;                       | &nbsp;                       | &nbsp;                        | &nbsp;
-🌊<br>Surf<br>Nv. 65 - 67              | ![][284]<br>[Masquerain]<br>100% | &nbsp;                         | &nbsp;                       | &nbsp;                       | &nbsp;                        | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Nv. 10     | ![][129]<br>[Magikarp]<br>65%    | ![][118]<br>[Goldeen]<br>35%   | &nbsp;                       | &nbsp;                       | &nbsp;                        | &nbsp;
-![][good-rod]<br>Caña Buena<br>Nv. 25   | ![][129]<br>[Magikarp]<br>65%    | ![][118]<br>[Goldeen]<br>35%   | &nbsp;                       | &nbsp;                       | &nbsp;                        | &nbsp;
-![][super-rod]<br>Supercaña<br>Nv. 50 | ![][130]<br>[Gyarados]<br>65%    | ![][119]<br>[Seaking]<br>35%   | &nbsp;                       | &nbsp;                       | &nbsp;                        | &nbsp;
+🌊<br>Surf<br>Lv. 65 - 67              | ![][284]<br>[Masquerain]<br>100% | &nbsp;                         | &nbsp;                       | &nbsp;                       | &nbsp;                        | &nbsp;
+![][old-rod]<br>Old Rod<br>Lv. 10     | ![][129]<br>[Magikarp]<br>65%    | ![][118]<br>[Goldeen]<br>35%   | &nbsp;                       | &nbsp;                       | &nbsp;                        | &nbsp;
+![][good-rod]<br>Good Rod<br>Lv. 25   | ![][129]<br>[Magikarp]<br>65%    | ![][118]<br>[Goldeen]<br>35%   | &nbsp;                       | &nbsp;                       | &nbsp;                        | &nbsp;
+![][super-rod]<br>Super Rod<br>Lv. 50 | ![][130]<br>[Gyarados]<br>65%    | ![][119]<br>[Seaking]<br>35%   | &nbsp;                       | &nbsp;                       | &nbsp;                        | &nbsp;
 
 [Venomoth]: ../../pokemons/049/
 [Weepinbell]: ../../pokemons/070/

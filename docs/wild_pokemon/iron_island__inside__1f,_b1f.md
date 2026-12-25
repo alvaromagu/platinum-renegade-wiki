@@ -1,12 +1,12 @@
-# Isla Hierro ~ interior ~ 1F, B1F {: #iron-island-inside-1f-b1f }
+# Iron Island ~ Inside ~ 1F, B1F
 
-Zona                        | Pokémon                       | &nbsp;                      | &nbsp;                      | &nbsp;                      | &nbsp;                       | &nbsp;
+Area                        | Pokémon                       | &nbsp;                      | &nbsp;                      | &nbsp;                      | &nbsp;                       | &nbsp;
 ---                         | ---                           | ---                         | ---                         | ---                         | ---                          | ---
-🌅<br>Mañana<br>Nv. 41 - 43 | ![][075]<br>[Graveler]<br>25% | ![][042]<br>[Golbat]<br>20% | ![][305]<br>[Lairon]<br>15% | ![][303]<br>[Mawile]<br>10% | ![][302]<br>[Sableye]<br>10% | ![][299]<br>[Nosepass]<br>10%
+🌅<br>Morning<br>Lv. 41 - 43 | ![][075]<br>[Graveler]<br>25% | ![][042]<br>[Golbat]<br>20% | ![][305]<br>[Lairon]<br>15% | ![][303]<br>[Mawile]<br>10% | ![][302]<br>[Sableye]<br>10% | ![][299]<br>[Nosepass]<br>10%
 &nbsp;                      | ![][112]<br>[Rhydon]<br>5%    | ![][208]<br>[Steelix]<br>5% | &nbsp;                      | &nbsp;                      | &nbsp;                       | &nbsp;
-🌞<br>Día<br>Nv. 41 - 43     | ![][075]<br>[Graveler]<br>25% | ![][042]<br>[Golbat]<br>20% | ![][305]<br>[Lairon]<br>15% | ![][303]<br>[Mawile]<br>10% | ![][302]<br>[Sableye]<br>10% | ![][299]<br>[Nosepass]<br>10%
+🌞<br>Day<br>Lv. 41 - 43     | ![][075]<br>[Graveler]<br>25% | ![][042]<br>[Golbat]<br>20% | ![][305]<br>[Lairon]<br>15% | ![][303]<br>[Mawile]<br>10% | ![][302]<br>[Sableye]<br>10% | ![][299]<br>[Nosepass]<br>10%
 &nbsp;                      | ![][112]<br>[Rhydon]<br>5%    | ![][208]<br>[Steelix]<br>5% | &nbsp;                      | &nbsp;                      | &nbsp;                       | &nbsp;
-🌙<br>Noche<br>Nv. 41 - 43   | ![][075]<br>[Graveler]<br>25% | ![][042]<br>[Golbat]<br>20% | ![][305]<br>[Lairon]<br>15% | ![][303]<br>[Mawile]<br>10% | ![][302]<br>[Sableye]<br>10% | ![][299]<br>[Nosepass]<br>10%
+🌙<br>Night<br>Lv. 41 - 43   | ![][075]<br>[Graveler]<br>25% | ![][042]<br>[Golbat]<br>20% | ![][305]<br>[Lairon]<br>15% | ![][303]<br>[Mawile]<br>10% | ![][302]<br>[Sableye]<br>10% | ![][299]<br>[Nosepass]<br>10%
 &nbsp;                      | ![][112]<br>[Rhydon]<br>5%    | ![][208]<br>[Steelix]<br>5% | &nbsp;                      | &nbsp;                      | &nbsp;                       | &nbsp;
 
 [Golbat]: ../../pokemons/042/

@@ -1,10 +1,10 @@
-# Mina Pirita ~ B1F {: #oreburgh-mine-b1f }
+# Oreburgh Mine ~ B1F
 
-Zona                        | Pokémon                      | &nbsp;                     | &nbsp;                       | &nbsp;                    | &nbsp;                    | &nbsp;
+Area                        | Pokémon                      | &nbsp;                     | &nbsp;                       | &nbsp;                    | &nbsp;                    | &nbsp;
 ---                         | ---                          | ---                        | ---                          | ---                       | ---                       | ---
-🌅<br>Mañana<br>Nv. 10 - 11 | ![][074]<br>[Geodude]<br>25% | ![][041]<br>[Zubat]<br>25% | ![][293]<br>[Whismur]<br>20% | ![][304]<br>[Aron]<br>10% | ![][095]<br>[Onix]<br>10% | ![][328]<br>[Trapinch]<br>10%
-🌞<br>Día<br>Nv. 10 - 11     | ![][074]<br>[Geodude]<br>25% | ![][041]<br>[Zubat]<br>25% | ![][293]<br>[Whismur]<br>20% | ![][304]<br>[Aron]<br>10% | ![][095]<br>[Onix]<br>10% | ![][328]<br>[Trapinch]<br>10%
-🌙<br>Noche<br>Nv. 10 - 11   | ![][074]<br>[Geodude]<br>25% | ![][041]<br>[Zubat]<br>25% | ![][293]<br>[Whismur]<br>20% | ![][304]<br>[Aron]<br>10% | ![][095]<br>[Onix]<br>10% | ![][328]<br>[Trapinch]<br>10%
+🌅<br>Morning<br>Lv. 10 - 11 | ![][074]<br>[Geodude]<br>25% | ![][041]<br>[Zubat]<br>25% | ![][293]<br>[Whismur]<br>20% | ![][304]<br>[Aron]<br>10% | ![][095]<br>[Onix]<br>10% | ![][328]<br>[Trapinch]<br>10%
+🌞<br>Day<br>Lv. 10 - 11     | ![][074]<br>[Geodude]<br>25% | ![][041]<br>[Zubat]<br>25% | ![][293]<br>[Whismur]<br>20% | ![][304]<br>[Aron]<br>10% | ![][095]<br>[Onix]<br>10% | ![][328]<br>[Trapinch]<br>10%
+🌙<br>Night<br>Lv. 10 - 11   | ![][074]<br>[Geodude]<br>25% | ![][041]<br>[Zubat]<br>25% | ![][293]<br>[Whismur]<br>20% | ![][304]<br>[Aron]<br>10% | ![][095]<br>[Onix]<br>10% | ![][328]<br>[Trapinch]<br>10%
 
 [Zubat]: ../../pokemons/041/
 [Geodude]: ../../pokemons/074/

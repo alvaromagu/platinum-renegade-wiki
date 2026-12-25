@@ -1,39 +1,39 @@
-# Isla Hierro {: #iron-island }
+# Iron Island
 
-Entrenador                            | 1                                  | 2                                 | 3                                 | 4                                 | 5                               | 6
+Trainer                            | 1                                  | 2                                 | 3                                 | 4                                 | 5                               | 6
 ---                                | ---                                | ---                               | ---                               | ---                               | ---                             | ---
-[Entrenador Pokémon Quinoa]<br>![][riley] | ![][359]<br>[Absol]<br>Nv. 49      | ![][217]<br>[Ursaring]<br>Nv. 49  | ![][376]<br>[Metagross]<br>Nv. 49 | ![][373]<br>[Salamence]<br>Nv. 49 | ![][289]<br>[Slaking]<br>Nv. 49 | ![][448]<br>[Lucario]<br>Nv. 50
-Campista Lawrence                    | ![][005]<br>[Charmeleon]<br>Nv. 46 | ![][424]<br>[Ambipom]<br>Nv. 46   | ![][419]<br>[Floatzel]<br>Nv. 46  | &nbsp;                            | &nbsp;                          | &nbsp;
-Dominguera Summer                   | ![][253]<br>[Grovyle]<br>Nv. 46    | ![][022]<br>[Fearow]<br>Nv. 46    | ![][026]<br>[Raichu]<br>Nv. 46    | &nbsp;                            | &nbsp;                          | &nbsp;
-Obrero Noel                        | ![][232]<br>[Donphan]<br>Nv. 48    | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;                          | &nbsp;
-Obrero Braden                      | ![][323]<br>[Camerupt]<br>Nv. 48   | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;                          | &nbsp;
-Montañero Damon                        | ![][247]<br>[Pupitar]<br>Nv. 46    | ![][476]<br>[Probopass]<br>Nv. 46 | ![][208]<br>[Steelix]<br>Nv. 46   | &nbsp;                            | &nbsp;                          | &nbsp;
-Montañero Maurice                      | ![][112]<br>[Rhydon]<br>Nv. 47     | ![][076]<br>[Golem]<br>Nv. 47     | &nbsp;                            | &nbsp;                            | &nbsp;                          | &nbsp;
-Karateka Kendal                  | ![][062]<br>[Poliwrath]<br>Nv. 48  | ![][297]<br>[Hariyama]<br>Nv. 48  | &nbsp;                            | &nbsp;                            | &nbsp;                          | &nbsp;
-Luchadora Tyler                  | ![][237]<br>[Hitmontop]<br>Nv. 48  | ![][057]<br>[Primeape]<br>Nv. 48  | &nbsp;                            | &nbsp;                            | &nbsp;                          | &nbsp;
-Obrero Brendon                     | ![][082]<br>[Magneton]<br>Nv. 47   | ![][067]<br>[Machoke]<br>Nv. 47   | &nbsp;                            | &nbsp;                            | &nbsp;                          | &nbsp;
-Obrero Quentin                     | ![][305]<br>[Lairon]<br>Nv. 47     | ![][075]<br>[Graveler]<br>Nv. 47  | &nbsp;                            | &nbsp;                            | &nbsp;                          | &nbsp;
-Entrenador guay Jonah                  | ![][284]<br>[Masquerain]<br>Nv. 48 | ![][346]<br>[Cradily]<br>Nv. 48   | ![][450]<br>[Hippowdon]<br>Nv. 48 | &nbsp;                            | &nbsp;                          | &nbsp;
-Entrenador guay Brenda                 | ![][282]<br>[Gardevoir]<br>Nv. 48  | ![][428]<br>[Lopunny]<br>Nv. 48   | ![][308]<br>[Medicham]<br>Nv. 48  | &nbsp;                            | &nbsp;                          | &nbsp;
-Recluta Galaxia                     | ![][042]<br>[Golbat]<br>Nv. 46     | ![][229]<br>[Houndoom]<br>Nv. 46  | ![][089]<br>[Muk]<br>Nv. 46       | &nbsp;                            | &nbsp;                          | &nbsp;
-Recluta Galaxia                     | ![][432]<br>[Purugly]<br>Nv. 46    | ![][454]<br>[Toxicroak]<br>Nv. 46 | ![][435]<br>[Skuntank]<br>Nv. 46  | &nbsp;                            | &nbsp;                          | &nbsp;
+[PKMN Trainer Riley]<br>![][riley] | ![][359]<br>[Absol]<br>Lv. 49      | ![][217]<br>[Ursaring]<br>Lv. 49  | ![][376]<br>[Metagross]<br>Lv. 49 | ![][373]<br>[Salamence]<br>Lv. 49 | ![][289]<br>[Slaking]<br>Lv. 49 | ![][448]<br>[Lucario]<br>Lv. 50
+Camper Lawrence                    | ![][005]<br>[Charmeleon]<br>Lv. 46 | ![][424]<br>[Ambipom]<br>Lv. 46   | ![][419]<br>[Floatzel]<br>Lv. 46  | &nbsp;                            | &nbsp;                          | &nbsp;
+Picnicker Summer                   | ![][253]<br>[Grovyle]<br>Lv. 46    | ![][022]<br>[Fearow]<br>Lv. 46    | ![][026]<br>[Raichu]<br>Lv. 46    | &nbsp;                            | &nbsp;                          | &nbsp;
+Worker Noel                        | ![][232]<br>[Donphan]<br>Lv. 48    | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;                          | &nbsp;
+Worker Braden                      | ![][323]<br>[Camerupt]<br>Lv. 48   | &nbsp;                            | &nbsp;                            | &nbsp;                            | &nbsp;                          | &nbsp;
+Hiker Damon                        | ![][247]<br>[Pupitar]<br>Lv. 46    | ![][476]<br>[Probopass]<br>Lv. 46 | ![][208]<br>[Steelix]<br>Lv. 46   | &nbsp;                            | &nbsp;                          | &nbsp;
+Hiker Maurice                      | ![][112]<br>[Rhydon]<br>Lv. 47     | ![][076]<br>[Golem]<br>Lv. 47     | &nbsp;                            | &nbsp;                            | &nbsp;                          | &nbsp;
+Black Belt Kendal                  | ![][062]<br>[Poliwrath]<br>Lv. 48  | ![][297]<br>[Hariyama]<br>Lv. 48  | &nbsp;                            | &nbsp;                            | &nbsp;                          | &nbsp;
+Battle Girl Tyler                  | ![][237]<br>[Hitmontop]<br>Lv. 48  | ![][057]<br>[Primeape]<br>Lv. 48  | &nbsp;                            | &nbsp;                            | &nbsp;                          | &nbsp;
+Worker Brendon                     | ![][082]<br>[Magneton]<br>Lv. 47   | ![][067]<br>[Machoke]<br>Lv. 47   | &nbsp;                            | &nbsp;                            | &nbsp;                          | &nbsp;
+Worker Quentin                     | ![][305]<br>[Lairon]<br>Lv. 47     | ![][075]<br>[Graveler]<br>Lv. 47  | &nbsp;                            | &nbsp;                            | &nbsp;                          | &nbsp;
+Ace Trainer Jonah                  | ![][284]<br>[Masquerain]<br>Lv. 48 | ![][346]<br>[Cradily]<br>Lv. 48   | ![][450]<br>[Hippowdon]<br>Lv. 48 | &nbsp;                            | &nbsp;                          | &nbsp;
+Ace Trainer Brenda                 | ![][282]<br>[Gardevoir]<br>Lv. 48  | ![][428]<br>[Lopunny]<br>Lv. 48   | ![][308]<br>[Medicham]<br>Lv. 48  | &nbsp;                            | &nbsp;                          | &nbsp;
+Galactic Grunt                     | ![][042]<br>[Golbat]<br>Lv. 46     | ![][229]<br>[Houndoom]<br>Lv. 46  | ![][089]<br>[Muk]<br>Lv. 46       | &nbsp;                            | &nbsp;                          | &nbsp;
+Galactic Grunt                     | ![][432]<br>[Purugly]<br>Lv. 46    | ![][454]<br>[Toxicroak]<br>Lv. 46 | ![][435]<br>[Skuntank]<br>Lv. 46  | &nbsp;                            | &nbsp;                          | &nbsp;
 
-## Entrenador Pokémon Quinoa {: #pkmn-trainer-riley }
+## PKMN Trainer Riley
 
-![][riley]                        | Objeto                              | Naturaleza | Habilidad      | Movimientos
+![][riley]                        | Item                              | Nature | Ability      | Moves
 ---                               | ---                               | ---    | ---          | ---
-![][359]<br>[Absol]<br>Nv. 49     | ![][scope-lens]<br>Periscopio     | ?      | Afortunado   | <ul><li>Tajo Umbrío</li><li>Psicocorte</li><li>Megacuerno</li><li>Carantoña</li></ul>
-![][217]<br>[Ursaring]<br>Nv. 49  | ![][flame-orb]<br>Llamasfera       | ?      | Agallas         | <ul><li>Fuerza</li><li>A Bocajarro</li><li>Carantoña</li><li>Protección</li></ul>
-![][376]<br>[Metagross]<br>Nv. 49 | ![][liechi-berry]<br>Baya Lichi | ?      | Cuerpo Puro   | <ul><li>Puño Meteoro</li><li>Terremoto</li><li>Cabezazo Zen</li><li>Agilidad</li></ul>
-![][373]<br>[Salamence]<br>Nv. 49 | ![][power-herb]<br>Hierba Única     | ?      | Intimidación   | <ul><li>Carga Dragón</li><li>Vuelo</li><li>Triturar</li><li>Danza Dragón</li></ul>
-![][289]<br>[Slaking]<br>Nv. 49   | ![][sitrus-berry]<br>Baya Zidra | ?      | Ausente       | <ul><li>Golpe Cuerpo</li><li>Machada</li><li>Carantoña</li><li>Relajo</li></ul>
-![][448]<br>[Lucario]<br>Nv. 50   | ![][life-orb]<br>Vidasfera         | ?      | Adaptable | <ul><li>Patada Salto Alta</li><li>Puño Meteoro</li><li>Patada Ígnea</li><li>Puño Bala</li></ul>
+![][359]<br>[Absol]<br>Lv. 49     | ![][scope-lens]<br>Scope Lens     | ?      | Super Luck   | <ul><li>Night Slash</li><li>Psycho Cut</li><li>Megahorn</li><li>Play Rough</li></ul>
+![][217]<br>[Ursaring]<br>Lv. 49  | ![][flame-orb]<br>Flame Orb       | ?      | Guts         | <ul><li>Strength</li><li>Close Combat</li><li>Play Rough</li><li>Protect</li></ul>
+![][376]<br>[Metagross]<br>Lv. 49 | ![][liechi-berry]<br>Liechi Berry | ?      | Clear Body   | <ul><li>Meteor Mash</li><li>Earthquake</li><li>Zen Headbutt</li><li>Agility</li></ul>
+![][373]<br>[Salamence]<br>Lv. 49 | ![][power-herb]<br>Power Herb     | ?      | Intimidate   | <ul><li>Dragon Rush</li><li>Fly</li><li>Crunch</li><li>Dragon Dance</li></ul>
+![][289]<br>[Slaking]<br>Lv. 49   | ![][sitrus-berry]<br>Sitrus Berry | ?      | Truant       | <ul><li>Body Slam</li><li>Hammer Arm</li><li>Play Rough</li><li>Slack Off</li></ul>
+![][448]<br>[Lucario]<br>Lv. 50   | ![][life-orb]<br>Life Orb         | ?      | Adaptability | <ul><li>High Jump Kick</li><li>Meteor Mash</li><li>Blaze Kick</li><li>Bullet Punch</li></ul>
 
-## Maestro de tipo {: #master-trainer }
+## Master Trainer
 
-Científico Julian<br>![][scientist] | Objeto | Naturaleza | Habilidad | Movimientos
+Scientist Julian<br>![][scientist] | Item | Nature | Ability | Moves
 ---                                | ---  | ---    | ---     | ---
-![][448]<br>[Lucario]<br>Nv. 85    | Ninguno | ?      | ?       | <ul><li>A Bocajarro</li><li>Patada Ígnea</li><li>Terremoto</li><li>-</li></ul>
+![][448]<br>[Lucario]<br>Lv. 85    | None | ?      | ?       | <ul><li>Close Combat</li><li>Blaze Kick</li><li>Earthquake</li><li>-</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -41,7 +41,7 @@ Científico Julian<br>![][scientist] | Objeto | Naturaleza | Habilidad | Movimie
 
 --8<-- "includes/natures.md"
 
-[Entrenador Pokémon Quinoa]: #pkmn-trainer-riley
+[PKMN Trainer Riley]: #pkmn-trainer-riley
 [Charmeleon]: ../../pokemons/005/
 [Fearow]: ../../pokemons/022/
 [Raichu]: ../../pokemons/026/

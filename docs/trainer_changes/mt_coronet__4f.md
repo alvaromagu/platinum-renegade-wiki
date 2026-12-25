@@ -1,13 +1,13 @@
-# Monte Corona ~ 4F {: #mt-coronet-4f }
+# Mt. Coronet ~ 4F
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/mt_coronet__4f/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/mt_coronet__4f/).
 
 
-Entrenador        | 1                                | 2                               | 3
+Trainer        | 1                                | 2                               | 3
 ---            | ---                              | ---                             | ---
-Recluta Galaxia | ![][229]<br>[Houndoom]<br>Nv. 54 | ![][042]<br>[Golbat]<br>Nv. 54  | ![][015]<br>[Beedrill]<br>Nv. 54
-Recluta Galaxia | ![][166]<br>[Ledian]<br>Nv. 55   | ![][110]<br>[Weezing]<br>Nv. 55 | &nbsp;
+Galactic Grunt | ![][229]<br>[Houndoom]<br>Lv. 54 | ![][042]<br>[Golbat]<br>Lv. 54  | ![][015]<br>[Beedrill]<br>Lv. 54
+Galactic Grunt | ![][166]<br>[Ledian]<br>Lv. 55   | ![][110]<br>[Weezing]<br>Lv. 55 | &nbsp;
 
 [Beedrill]: ../../pokemons/015/
 [Golbat]: ../../pokemons/042/

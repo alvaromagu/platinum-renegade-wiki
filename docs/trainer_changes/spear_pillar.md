@@ -1,57 +1,57 @@
-# Columna Lanza {: #spear-pillar }
+# Spear Pillar
 
-Entrenador        | 1                                 | 2                                 | 3
+Trainer        | 1                                 | 2                                 | 3
 ---            | ---                               | ---                               | ---
-Recluta Galaxia | ![][454]<br>[Toxicroak]<br>Nv. 56 | ![][049]<br>[Venomoth]<br>Nv. 56  | ![][042]<br>[Golbat]<br>Nv. 56
-Recluta Galaxia | ![][053]<br>[Persian]<br>Nv. 56   | ![][267]<br>[Beautifly]<br>Nv. 56 | ![][097]<br>[Hypno]<br>Nv. 56
+Galactic Grunt | ![][454]<br>[Toxicroak]<br>Lv. 56 | ![][049]<br>[Venomoth]<br>Lv. 56  | ![][042]<br>[Golbat]<br>Lv. 56
+Galactic Grunt | ![][053]<br>[Persian]<br>Lv. 56   | ![][267]<br>[Beautifly]<br>Lv. 56 | ![][097]<br>[Hypno]<br>Lv. 56
 
 ## Double Battle
 
-Este combate doble es contra Venus y Ceres a la vez. Israel te ayuda con uno de [estos](#barrys-teams) equipos según tu inicial.
+This Double Battle is against both Mars and Jupiter. Barry will assist you with one of [these](#barrys-teams) teams depending on your Starter.
 
-Entrenador                             | 1                              | 2                               | 3                                | 4                                  | 5                                  | 6
+Trainer                             | 1                              | 2                               | 3                                | 4                                  | 5                                  | 6
 ---                                 | ---                            | ---                             | ---                              | ---                                | ---                                | ---
-[Comandante Venus]<br>![][mars]       | ![][169]<br>[Crobat]<br>Nv. 57 | ![][469]<br>[Yanmega]<br>Nv. 57 | ![][437]<br>[Bronzong]<br>Nv. 57 | ![][466]<br>[Electivire]<br>Nv. 57 | ![][115]<br>[Kangaskhan]<br>Nv. 57 | ![][432]<br>[Purugly]<br>Nv. 58
-[Comandante Ceres]<br>![][jupiter] | ![][169]<br>[Crobat]<br>Nv. 57 | ![][302]<br>[Sableye]<br>Nv. 57 | ![][437]<br>[Bronzong]<br>Nv. 57 | ![][465]<br>[Tangrowth]<br>Nv. 57  | ![][423]<br>[Gastrodon]<br>Nv. 57  | ![][435]<br>[Skuntank]<br>Nv. 58
+[Commander Mars]<br>![][mars]       | ![][169]<br>[Crobat]<br>Lv. 57 | ![][469]<br>[Yanmega]<br>Lv. 57 | ![][437]<br>[Bronzong]<br>Lv. 57 | ![][466]<br>[Electivire]<br>Lv. 57 | ![][115]<br>[Kangaskhan]<br>Lv. 57 | ![][432]<br>[Purugly]<br>Lv. 58
+[Commander Jupiter]<br>![][jupiter] | ![][169]<br>[Crobat]<br>Lv. 57 | ![][302]<br>[Sableye]<br>Lv. 57 | ![][437]<br>[Bronzong]<br>Lv. 57 | ![][465]<br>[Tangrowth]<br>Lv. 57  | ![][423]<br>[Gastrodon]<br>Lv. 57  | ![][435]<br>[Skuntank]<br>Lv. 58
 
 ### Barrys Teams
 
-=== "Planta"
-    Entrenador                          | 1                                 | 2                                 | 3                               | 4                                 | 5                               | 6
+=== "Grass"
+    Trainer                          | 1                                 | 2                                 | 3                               | 4                                 | 5                               | 6
     ---                              | ---                               | ---                               | ---                             | ---                               | ---                             | ---
-    Entrenador Pokémon Israel<br>![][barry] | ![][398]<br>[Staraptor]<br>Nv. 58 | ![][214]<br>[Heracross]<br>Nv. 58 | ![][143]<br>[Snorlax]<br>Nv. 58 | ![][184]<br>[Azumarill]<br>Nv. 58 | ![][286]<br>[Breloom]<br>Nv. 58 | ![][392]<br>[Infernape]<br>Nv. 59
+    PKMN Trainer Barry<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 58 | ![][214]<br>[Heracross]<br>Lv. 58 | ![][143]<br>[Snorlax]<br>Lv. 58 | ![][184]<br>[Azumarill]<br>Lv. 58 | ![][286]<br>[Breloom]<br>Lv. 58 | ![][392]<br>[Infernape]<br>Lv. 59
 
-=== "Fuego"
-    Entrenador                          | 1                                 | 2                                 | 3                               | 4                               | 5                                | 6
+=== "Fire"
+    Trainer                          | 1                                 | 2                                 | 3                               | 4                               | 5                                | 6
     ---                              | ---                               | ---                               | ---                             | ---                             | ---                              | ---
-    Entrenador Pokémon Israel<br>![][barry] | ![][398]<br>[Staraptor]<br>Nv. 58 | ![][214]<br>[Heracross]<br>Nv. 58 | ![][143]<br>[Snorlax]<br>Nv. 58 | ![][286]<br>[Breloom]<br>Nv. 58 | ![][059]<br>[Arcanine]<br>Nv. 58 | ![][395]<br>[Empoleon]<br>Nv. 59
+    PKMN Trainer Barry<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 58 | ![][214]<br>[Heracross]<br>Lv. 58 | ![][143]<br>[Snorlax]<br>Lv. 58 | ![][286]<br>[Breloom]<br>Lv. 58 | ![][059]<br>[Arcanine]<br>Lv. 58 | ![][395]<br>[Empoleon]<br>Lv. 59
 
-=== "Agua"
-    Entrenador                          | 1                                 | 2                                 | 3                               | 4                                 | 5                                | 6
+=== "Water"
+    Trainer                          | 1                                 | 2                                 | 3                               | 4                                 | 5                                | 6
     ---                              | ---                               | ---                               | ---                             | ---                               | ---                              | ---
-    Entrenador Pokémon Israel<br>![][barry] | ![][398]<br>[Staraptor]<br>Nv. 58 | ![][214]<br>[Heracross]<br>Nv. 58 | ![][143]<br>[Snorlax]<br>Nv. 58 | ![][184]<br>[Azumarill]<br>Nv. 58 | ![][059]<br>[Arcanine]<br>Nv. 58 | ![][389]<br>[Torterra]<br>Nv. 59
+    PKMN Trainer Barry<br>![][barry] | ![][398]<br>[Staraptor]<br>Lv. 58 | ![][214]<br>[Heracross]<br>Lv. 58 | ![][143]<br>[Snorlax]<br>Lv. 58 | ![][184]<br>[Azumarill]<br>Lv. 58 | ![][059]<br>[Arcanine]<br>Lv. 58 | ![][389]<br>[Torterra]<br>Lv. 59
 
-## Comandante Venus {: #commander-mars }
+## Commander Mars
 
-![][mars]                          | Objeto                              | Naturaleza | Habilidad     | Movimientos
+![][mars]                          | Item                              | Nature | Ability     | Moves
 ---                                | ---                               | ---    | ---         | ---
-![][169]<br>[Crobat]<br>Nv. 57     | ![][life-orb]<br>Vidasfera         | ?      | Fuerza Mental | <ul><li>Pájaro Osado</li><li>Bomba Lodo</li><li>Rayo Confuso</li><li>Tormento</li></ul>
-![][469]<br>[Yanmega]<br>Nv. 57    | ![][wise-glasses]<br>Gafas Especiales | ?      | Impulso | <ul><li>Zumbido</li><li>Vendaval</li><li>Bola Sombra</li><li>Detección</li></ul>
-![][437]<br>[Bronzong]<br>Nv. 57   | ![][leftovers]<br>Restos       | ?      | Levitación    | <ul><li>Trampa Rocas</li><li>Cabezazo Zen</li><li>Giro Bola</li><li>Terremoto</li></ul>
-![][466]<br>[Electivire]<br>Nv. 57 | ![][expert-belt]<br>Cinta Experto   | ?      | Electromotor | <ul><li>Puño Trueno</li><li>Puño Hielo</li><li>Tajo Cruzado</li><li>Puño Fuego</li></ul>
-![][115]<br>[Kangaskhan]<br>Nv. 57 | ![][muscle-band]<br>Cinta Fuerte   | ?      | Intrépido     | <ul><li>Golpe Cuerpo</li><li>Triturar</li><li>Machada</li><li>Sorpresa</li></ul>
-![][432]<br>[Purugly]<br>Nv. 58    | ![][sitrus-berry]<br>Baya Zidra | ?      | Sebo   | <ul><li>Golpe Cuerpo</li><li>Carantoña</li><li>Sorpresa</li><li>Hipnosis</li></ul>
+![][169]<br>[Crobat]<br>Lv. 57     | ![][life-orb]<br>Life Orb         | ?      | Inner Focus | <ul><li>Brave Bird</li><li>Sludge Bomb</li><li>Confuse Ray</li><li>Torment</li></ul>
+![][469]<br>[Yanmega]<br>Lv. 57    | ![][wise-glasses]<br>Wise Glasses | ?      | Speed Boost | <ul><li>Bug Buzz</li><li>Hurricane</li><li>Shadow Ball</li><li>Detect</li></ul>
+![][437]<br>[Bronzong]<br>Lv. 57   | ![][leftovers]<br>Leftovers       | ?      | Levitate    | <ul><li>Stealth Rock</li><li>Zen Headbutt</li><li>Gyro Ball</li><li>Earthquake</li></ul>
+![][466]<br>[Electivire]<br>Lv. 57 | ![][expert-belt]<br>Expert Belt   | ?      | Motor Drive | <ul><li>Thunder Punch</li><li>Ice Punch</li><li>Cross Chop</li><li>Fire Punch</li></ul>
+![][115]<br>[Kangaskhan]<br>Lv. 57 | ![][muscle-band]<br>Muscle Band   | ?      | Scrappy     | <ul><li>Body Slam</li><li>Crunch</li><li>Hammer Arm</li><li>Fake Out</li></ul>
+![][432]<br>[Purugly]<br>Lv. 58    | ![][sitrus-berry]<br>Sitrus Berry | ?      | Thick Fat   | <ul><li>Body Slam</li><li>Play Rough</li><li>Fake Out</li><li>Hypnosis</li></ul>
 
-## Comandante Ceres {: #commander-jupiter }
+## Commander Jupiter
 
-![][jupiter]                      | Objeto                                | Naturaleza | Habilidad          | Movimientos
+![][jupiter]                      | Item                                | Nature | Ability          | Moves
 ---                               | ---                                 | ---    | ---              | ---
-![][169]<br>[Crobat]<br>Nv. 57    | ![][bright-powder]<br>Polvo Brillo | ?      | Fuerza Mental      | <ul><li>Pájaro Osado</li><li>Bomba Lodo</li><li>Doble Equipo</li><li>Hipnosis</li></ul>
-![][302]<br>[Sableye]<br>Nv. 57   | ![][muscle-band]<br>Cinta Fuerte     | ?      | Muro Mágico [^1] | <ul><li>Garra Umbría</li><li>Golpe Bajo</li><li>Cabezazo Zen</li><li>Sorpresa</li></ul>
-![][437]<br>[Bronzong]<br>Nv. 57  | ![][leftovers]<br>Restos         | ?      | Levitación         | <ul><li>Fanfarronear</li><li>Psíquico</li><li>Cañón Resplandor</li><li>Hierba Lazo</li></ul>
-![][465]<br>[Tangrowth]<br>Nv. 57 | ![][big-root]<br>Raíz Grande           | ?      | Clorofila      | <ul><li>Gigadrenado</li><li>Drenadoras</li><li>Onda Certera</li><li>Bomba Lodo</li></ul>
-![][423]<br>[Gastrodon]<br>Nv. 57 | ![][wise-glasses]<br>Gafas Especiales   | ?      | Viscosidad      | <ul><li>Agua Lodosa</li><li>Tierra Viva</li><li>Rayo Hielo</li><li>Recuperación</li></ul>
-![][435]<br>[Skuntank]<br>Nv. 58  | ![][sitrus-berry]<br>Baya Zidra   | ?      | Detonación        | <ul><li>Lanzamugre</li><li>Triturar</li><li>Carantoña</li><li>Tóxico</li></ul>
+![][169]<br>[Crobat]<br>Lv. 57    | ![][bright-powder]<br>Bright Powder | ?      | Inner Focus      | <ul><li>Brave Bird</li><li>Sludge Bomb</li><li>Double Team</li><li>Hypnosis</li></ul>
+![][302]<br>[Sableye]<br>Lv. 57   | ![][muscle-band]<br>Muscle Band     | ?      | Magic Guard [^1] | <ul><li>Shadow Claw</li><li>Sucker Punch</li><li>Zen Headbutt</li><li>Fake Out</li></ul>
+![][437]<br>[Bronzong]<br>Lv. 57  | ![][leftovers]<br>Leftovers         | ?      | Levitate         | <ul><li>Swagger</li><li>Psychic</li><li>Flash Cannon</li><li>Grass Knot</li></ul>
+![][465]<br>[Tangrowth]<br>Lv. 57 | ![][big-root]<br>Big Root           | ?      | Chlorophyll      | <ul><li>Giga Drain</li><li>Leech Seed</li><li>Focus Blast</li><li>Sludge Bomb</li></ul>
+![][423]<br>[Gastrodon]<br>Lv. 57 | ![][wise-glasses]<br>Wise Glasses   | ?      | Sticky Hold      | <ul><li>Muddy Water</li><li>Earth Power</li><li>Ice Beam</li><li>Recover</li></ul>
+![][435]<br>[Skuntank]<br>Lv. 58  | ![][sitrus-berry]<br>Sitrus Berry   | ?      | Aftermath        | <ul><li>Gunk Shot</li><li>Crunch</li><li>Play Rough</li><li>Toxic</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -59,9 +59,9 @@ Entrenador                             | 1                              | 2     
 
 --8<-- "includes/natures.md"
 
-[^1]: Solo en la versión Complete
-[Comandante Venus]: #commander-mars
-[Comandante Ceres]: #commander-jupiter
+[^1]: Only in Complete version
+[Commander Mars]: #commander-mars
+[Commander Jupiter]: #commander-jupiter
 [Golbat]: ../../pokemons/042/
 [Venomoth]: ../../pokemons/049/
 [Persian]: ../../pokemons/053/

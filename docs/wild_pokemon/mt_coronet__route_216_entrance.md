@@ -1,12 +1,12 @@
-# Monte Corona ~ Ruta 216 entrada {: #mt-coronet-route-216-entrance }
+# Mt. Coronet ~ Route 216 Entrance
 
-Zona                       | Pokémon                      | &nbsp;                       | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
+Area                       | Pokémon                      | &nbsp;                       | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
 ---                        | ---                          | ---                          | ---                           | ---                           | ---                           | ---
-🌅<br>Mañana<br>Nv. 18 -19 | ![][074]<br>[Geodude]<br>20% | ![][436]<br>[Bronzor]<br>20% | ![][035]<br>[Clefairy]<br>10% | ![][299]<br>[Nosepass]<br>10% | ![][358]<br>[Chimecho]<br>10% | ![][041]<br>[Zubat]<br>10%
+🌅<br>Morning<br>Lv. 18 -19 | ![][074]<br>[Geodude]<br>20% | ![][436]<br>[Bronzor]<br>20% | ![][035]<br>[Clefairy]<br>10% | ![][299]<br>[Nosepass]<br>10% | ![][358]<br>[Chimecho]<br>10% | ![][041]<br>[Zubat]<br>10%
 &nbsp;                     | ![][374]<br>[Beldum]<br>10%  | ![][338]<br>[Solrock]<br>5%  | ![][337]<br>[Lunatone]<br>5%  | &nbsp;                        | &nbsp;                        | &nbsp;
-🌞<br>Día<br>Nv. 18 -19     | ![][074]<br>[Geodude]<br>20% | ![][436]<br>[Bronzor]<br>20% | ![][035]<br>[Clefairy]<br>10% | ![][299]<br>[Nosepass]<br>10% | ![][358]<br>[Chimecho]<br>10% | ![][041]<br>[Zubat]<br>10%
+🌞<br>Day<br>Lv. 18 -19     | ![][074]<br>[Geodude]<br>20% | ![][436]<br>[Bronzor]<br>20% | ![][035]<br>[Clefairy]<br>10% | ![][299]<br>[Nosepass]<br>10% | ![][358]<br>[Chimecho]<br>10% | ![][041]<br>[Zubat]<br>10%
 &nbsp;                     | ![][374]<br>[Beldum]<br>10%  | ![][338]<br>[Solrock]<br>5%  | ![][337]<br>[Lunatone]<br>5%  | &nbsp;                        | &nbsp;                        | &nbsp;
-🌙<br>Noche<br>Nv. 18 -19   | ![][074]<br>[Geodude]<br>20% | ![][436]<br>[Bronzor]<br>20% | ![][035]<br>[Clefairy]<br>10% | ![][299]<br>[Nosepass]<br>10% | ![][358]<br>[Chimecho]<br>10% | ![][041]<br>[Zubat]<br>10%
+🌙<br>Night<br>Lv. 18 -19   | ![][074]<br>[Geodude]<br>20% | ![][436]<br>[Bronzor]<br>20% | ![][035]<br>[Clefairy]<br>10% | ![][299]<br>[Nosepass]<br>10% | ![][358]<br>[Chimecho]<br>10% | ![][041]<br>[Zubat]<br>10%
 &nbsp;                     | ![][374]<br>[Beldum]<br>10%  | ![][338]<br>[Solrock]<br>5%  | ![][337]<br>[Lunatone]<br>5%  | &nbsp;                        | &nbsp;                        | &nbsp;
 
 [Clefairy]: ../../pokemons/035/

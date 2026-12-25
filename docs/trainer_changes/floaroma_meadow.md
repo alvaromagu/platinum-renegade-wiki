@@ -1,13 +1,13 @@
-# Prado Aromaflor {: #floaroma-meadow }
+# Floaroma Meadow
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/floaroma_meadow/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/floaroma_meadow/).
 
 
-Entrenador        | 1                                | 2
+Trainer        | 1                                | 2
 ---            | ---                              | ---
-Recluta Galaxia | ![][041]<br>[Zubat]<br>Nv. 15    | ![][167]<br>[Spinarak]<br>Nv. 15
-Recluta Galaxia | ![][453]<br>[Croagunk]<br>Nv. 15 | ![][165]<br>[Ledyba]<br>Nv. 15
+Galactic Grunt | ![][041]<br>[Zubat]<br>Lv. 15    | ![][167]<br>[Spinarak]<br>Lv. 15
+Galactic Grunt | ![][453]<br>[Croagunk]<br>Lv. 15 | ![][165]<br>[Ledyba]<br>Lv. 15
 
 [Zubat]: ../../pokemons/041/
 [Ledyba]: ../../pokemons/165/

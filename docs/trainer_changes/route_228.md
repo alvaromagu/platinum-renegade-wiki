@@ -1,43 +1,43 @@
-# Ruta 228 {: #route-228 }
+# Route 228
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_228/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_228/).
 
 
-Entrenador                                  | 1                                 | 2                                 | 3                                 | 4                                | 5                                 | 6
+Trainer                                  | 1                                 | 2                                 | 3                                 | 4                                | 5                                 | 6
 ---                                      | ---                               | ---                               | ---                               | ---                              | ---                               | ---
-Entrenador guay Jose                         | ![][419]<br>[Floatzel]<br>Nv. 76  | ![][028]<br>[Sandslash]<br>Nv. 76 | ![][310]<br>[Manectric]<br>Nv. 76 | &nbsp;                           | &nbsp;                            | &nbsp;
-:repeat: [Entrenador guay Moira](#rematches) | ![][332]<br>[Cacturne]<br>Nv. 76  | ![][423]<br>[Gastrodon]<br>Nv. 76 | ![][344]<br>[Claydol]<br>Nv. 76   | &nbsp;                           | &nbsp;                            | &nbsp;
-:repeat: [Pokémon Ranger Kyler](#rematches) | ![][103]<br>[Exeggutor]<br>Nv. 75 | ![][335]<br>[Zangoose]<br>Nv. 75  | ![][395]<br>[Empoleon]<br>Nv. 75  | &nbsp;                           | &nbsp;                            | &nbsp;
-Pokémon Ranger Krista                       | ![][105]<br>[Marowak]<br>Nv. 76   | ![][306]<br>[Aggron]<br>Nv. 76    | &nbsp;                            | &nbsp;                           | &nbsp;                            | &nbsp;
-Domadragón Keegan                      | ![][330]<br>[Flygon]<br>Nv. 76    | &nbsp;                            | &nbsp;                            | &nbsp;                           | &nbsp;                            | &nbsp;
-:repeat: [Psíquico Corbin](#rematches)    | ![][097]<br>[Hypno]<br>Nv. 76     | ![][475]<br>[Gallade]<br>Nv. 76   | &nbsp;                            | &nbsp;                           | &nbsp;                            | &nbsp;
-Entrenador guay Meagan                       | ![][301]<br>[Delcatty]<br>Nv. 77  | ![][460]<br>[Abomasnow]<br>Nv. 77 | &nbsp;                            | &nbsp;                           | &nbsp;                            | &nbsp;
-:repeat: [Karateka Davon](#rematches)  | ![][297]<br>[Hariyama]<br>Nv. 75  | ![][068]<br>[Machamp]<br>Nv. 75   | ![][057]<br>[Primeape]<br>Nv. 75  | &nbsp;                           | &nbsp;                            | &nbsp;
-[Entrenador guay Shade]<br>![][ace_m_2]      | ![][229]<br>[Houndoom]<br>Nv. 76  | ![][461]<br>[Weavile]<br>Nv. 76   | ![][275]<br>[Shiftry]<br>Nv. 76   | ![][319]<br>[Sharpedo]<br>Nv. 76 | ![][442]<br>[Spiritomb]<br>Nv. 76 | ![][248]<br>[Tyranitar]<br>Nv. 77
+Ace Trainer Jose                         | ![][419]<br>[Floatzel]<br>Lv. 76  | ![][028]<br>[Sandslash]<br>Lv. 76 | ![][310]<br>[Manectric]<br>Lv. 76 | &nbsp;                           | &nbsp;                            | &nbsp;
+:repeat: [Ace Trainer Moira](#rematches) | ![][332]<br>[Cacturne]<br>Lv. 76  | ![][423]<br>[Gastrodon]<br>Lv. 76 | ![][344]<br>[Claydol]<br>Lv. 76   | &nbsp;                           | &nbsp;                            | &nbsp;
+:repeat: [PKMN Ranger Kyler](#rematches) | ![][103]<br>[Exeggutor]<br>Lv. 75 | ![][335]<br>[Zangoose]<br>Lv. 75  | ![][395]<br>[Empoleon]<br>Lv. 75  | &nbsp;                           | &nbsp;                            | &nbsp;
+PKMN Ranger Krista                       | ![][105]<br>[Marowak]<br>Lv. 76   | ![][306]<br>[Aggron]<br>Lv. 76    | &nbsp;                            | &nbsp;                           | &nbsp;                            | &nbsp;
+Dragon Tamer Keegan                      | ![][330]<br>[Flygon]<br>Lv. 76    | &nbsp;                            | &nbsp;                            | &nbsp;                           | &nbsp;                            | &nbsp;
+:repeat: [Psychic Corbin](#rematches)    | ![][097]<br>[Hypno]<br>Lv. 76     | ![][475]<br>[Gallade]<br>Lv. 76   | &nbsp;                            | &nbsp;                           | &nbsp;                            | &nbsp;
+Ace Trainer Meagan                       | ![][301]<br>[Delcatty]<br>Lv. 77  | ![][460]<br>[Abomasnow]<br>Lv. 77 | &nbsp;                            | &nbsp;                           | &nbsp;                            | &nbsp;
+:repeat: [Black Belt Davon](#rematches)  | ![][297]<br>[Hariyama]<br>Lv. 75  | ![][068]<br>[Machamp]<br>Lv. 75   | ![][057]<br>[Primeape]<br>Lv. 75  | &nbsp;                           | &nbsp;                            | &nbsp;
+[Ace Trainer Shade]<br>![][ace_m_2]      | ![][229]<br>[Houndoom]<br>Lv. 76  | ![][461]<br>[Weavile]<br>Lv. 76   | ![][275]<br>[Shiftry]<br>Lv. 76   | ![][319]<br>[Sharpedo]<br>Lv. 76 | ![][442]<br>[Spiritomb]<br>Lv. 76 | ![][248]<br>[Tyranitar]<br>Lv. 77
 
-## Entrenador guay Shade {: #ace-trainer-shade }
+## Ace Trainer Shade
 
-!!! note "Nota"
-    Hay que vencer a este entrenador para avanzar en Montaña Dura
+!!! note
+    This trainer needs to be beaten to advance into Stark Mountain
 
-![][ace_m_2]                      | Objeto                              | Naturaleza | Habilidad         | Movimientos
+![][ace_m_2]                      | Item                              | Nature | Ability         | Moves
 ---                               | ---                               | ---    | ---             | ---
-![][229]<br>[Houndoom]<br>Nv. 76  | ![][white-herb]<br>Hierba Blanca     | ?      | Intimidación [^1] | <ul><li>Pulso Umbrío</li><li>Sofoco</li><li>Bomba Lodo</li><li>Colmillo Rayo</li></ul>
-![][461]<br>[Weavile]<br>Nv. 76   | ![][muscle-band]<br>Cinta Fuerte   | ?      | Experto [^1] | <ul><li>Chuzos</li><li>Finta</li><li>Golpe Aéreo</li><li>Patada Baja</li></ul>
-![][275]<br>[Shiftry]<br>Nv. 76   | ![][wise-glasses]<br>Gafas Especiales | ?      | Clorofila     | <ul><li>Energibola</li><li>Pulso Umbrío</li><li>Vendaval</li><li>Onda Certera</li></ul>
-![][319]<br>[Sharpedo]<br>Nv. 76  | ![][expert-belt]<br>Cinta Experto   | ?      | Impulso     | <ul><li>Cascada</li><li>Triturar</li><li>Colmillo Hielo</li><li>Cabezazo Zen</li></ul>
-![][442]<br>[Spiritomb]<br>Nv. 76 | ![][leftovers]<br>Restos       | ?      | Presión        | <ul><li>Pulso Umbrío</li><li>Psíquico</li><li>Hipnosis</li><li>Doble Equipo</li></ul>
-![][248]<br>[Tyranitar]<br>Nv. 77 | ![][chople-berry]<br>Baya Pomaro | ?      | Chorro Arena     | <ul><li>Triturar</li><li>Roca Afilada</li><li>Cola Férrea</li><li>Puño Fuego</li></ul>
+![][229]<br>[Houndoom]<br>Lv. 76  | ![][white-herb]<br>White Herb     | ?      | Intimidate [^1] | <ul><li>Dark Pulse</li><li>Overheat</li><li>Sludge Bomb</li><li>Thunder Fang</li></ul>
+![][461]<br>[Weavile]<br>Lv. 76   | ![][muscle-band]<br>Muscle Band   | ?      | Technician [^1] | <ul><li>Icicle Crash</li><li>Feint Attack</li><li>Aerial Ace</li><li>Low Kick</li></ul>
+![][275]<br>[Shiftry]<br>Lv. 76   | ![][wise-glasses]<br>Wise Glasses | ?      | Chlorophyll     | <ul><li>Energy Ball</li><li>Dark Pulse</li><li>Hurricane</li><li>Focus Blast</li></ul>
+![][319]<br>[Sharpedo]<br>Lv. 76  | ![][expert-belt]<br>Expert Belt   | ?      | Speed Boost     | <ul><li>Waterfall</li><li>Crunch</li><li>Ice Fang</li><li>Zen Headbutt</li></ul>
+![][442]<br>[Spiritomb]<br>Lv. 76 | ![][leftovers]<br>Leftovers       | ?      | Pressure        | <ul><li>Dark Pulse</li><li>Psychic</li><li>Hypnosis</li><li>Double Team</li></ul>
+![][248]<br>[Tyranitar]<br>Lv. 77 | ![][chople-berry]<br>Chople Berry | ?      | Sand Stream     | <ul><li>Crunch</li><li>Stone Edge</li><li>Iron Tail</li><li>Fire Punch</li></ul>
 
-## Revanchas {: #rematches }
+## Rematches
 
-Entrenador                                             | 1                                 | 2                                 | 3
+Trainer                                             | 1                                 | 2                                 | 3
 ---                                                 | ---                               | ---                               | ---
-Entrenador guay Moira :material-alpha-s-circle-outline: | ![][332]<br>[Cacturne]<br>Nv. 79  | ![][423]<br>[Gastrodon]<br>Nv. 79 | ![][344]<br>[Claydol]<br>Nv. 79
-Pokémon Ranger Kyler :material-alpha-s-circle-outline: | ![][103]<br>[Exeggutor]<br>Nv. 78 | ![][335]<br>[Zangoose]<br>Nv. 78  | ![][395]<br>[Empoleon]<br>Nv. 78
-Psíquico Corbin :material-alpha-s-circle-outline:    | ![][097]<br>[Hypno]<br>Nv. 78     | ![][475]<br>[Gallade]<br>Nv. 78   | ![][178]<br>[Xatu]<br>Nv. 78
-Karateka Davon :material-alpha-s-circle-outline:  | ![][297]<br>[Hariyama]<br>Nv. 78  | ![][068]<br>[Machamp]<br>Nv. 78   | ![][057]<br>[Primeape]<br>Nv. 78
+Ace Trainer Moira :material-alpha-s-circle-outline: | ![][332]<br>[Cacturne]<br>Lv. 79  | ![][423]<br>[Gastrodon]<br>Lv. 79 | ![][344]<br>[Claydol]<br>Lv. 79
+PKMN Ranger Kyler :material-alpha-s-circle-outline: | ![][103]<br>[Exeggutor]<br>Lv. 78 | ![][335]<br>[Zangoose]<br>Lv. 78  | ![][395]<br>[Empoleon]<br>Lv. 78
+Psychic Corbin :material-alpha-s-circle-outline:    | ![][097]<br>[Hypno]<br>Lv. 78     | ![][475]<br>[Gallade]<br>Lv. 78   | ![][178]<br>[Xatu]<br>Lv. 78
+Black Belt Davon :material-alpha-s-circle-outline:  | ![][297]<br>[Hariyama]<br>Lv. 78  | ![][068]<br>[Machamp]<br>Lv. 78   | ![][057]<br>[Primeape]<br>Lv. 78
 
 --8<-- "includes/abilities.md"
 
@@ -45,8 +45,8 @@ Karateka Davon :material-alpha-s-circle-outline:  | ![][297]<br>[Hariyama]<br>Nv
 
 --8<-- "includes/natures.md"
 
-[^1]: Solo en la versión Complete
-[Entrenador guay Shade]: #ace-trainer-shade
+[^1]: Only in Complete version
+[Ace Trainer Shade]: #ace-trainer-shade
 [Sandslash]: ../../pokemons/028/
 [Primeape]: ../../pokemons/057/
 [Machamp]: ../../pokemons/068/

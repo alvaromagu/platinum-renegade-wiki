@@ -1,23 +1,23 @@
-# Ruta 208 {: #route-208 }
+# Route 208
 
-!!! note "Nota"
-    En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_208/).
+!!! note
+    There are trainer on this route. You can find out more [here](../../trainer_changes/route_208/).
 
 
-Zona                                         | Pokémon                        | &nbsp;                         | &nbsp;                         | &nbsp;                          | &nbsp;                       | &nbsp;
+Area                                         | Pokémon                        | &nbsp;                         | &nbsp;                         | &nbsp;                          | &nbsp;                       | &nbsp;
 ---                                          | ---                            | ---                            | ---                            | ---                             | ---                          | ---
-🌅<br>Mañana<br>Nv. 23 - 24                  | ![][400]<br>[Bibarel]<br>20%   | ![][315]<br>[Roselia]<br>20%   | ![][300]<br>[Skitty]<br>10%    | ![][039]<br>[Jigglypuff]<br>10% | ![][281]<br>[Kirlia]<br>10%  | ![][335]<br>[Zangoose]<br>10%
+🌅<br>Morning<br>Lv. 23 - 24                  | ![][400]<br>[Bibarel]<br>20%   | ![][315]<br>[Roselia]<br>20%   | ![][300]<br>[Skitty]<br>10%    | ![][039]<br>[Jigglypuff]<br>10% | ![][281]<br>[Kirlia]<br>10%  | ![][335]<br>[Zangoose]<br>10%
 &nbsp;                                       | ![][336]<br>[Seviper]<br>10%   | ![][235]<br>[Smeargle]<br>10%  | &nbsp;                         | &nbsp;                          | &nbsp;                       | &nbsp;
-🌞<br>Día<br>Nv. 23 - 24                      | ![][400]<br>[Bibarel]<br>20%   | ![][315]<br>[Roselia]<br>20%   | ![][300]<br>[Skitty]<br>10%    | ![][039]<br>[Jigglypuff]<br>10% | ![][281]<br>[Kirlia]<br>10%  | ![][335]<br>[Zangoose]<br>10%
+🌞<br>Day<br>Lv. 23 - 24                      | ![][400]<br>[Bibarel]<br>20%   | ![][315]<br>[Roselia]<br>20%   | ![][300]<br>[Skitty]<br>10%    | ![][039]<br>[Jigglypuff]<br>10% | ![][281]<br>[Kirlia]<br>10%  | ![][335]<br>[Zangoose]<br>10%
 &nbsp;                                       | ![][336]<br>[Seviper]<br>10%   | ![][235]<br>[Smeargle]<br>10%  | &nbsp;                         | &nbsp;                          | &nbsp;                       | &nbsp;
-🌙<br>Noche<br>Nv. 23 - 24                    | ![][400]<br>[Bibarel]<br>20%   | ![][315]<br>[Roselia]<br>20%   | ![][300]<br>[Skitty]<br>10%    | ![][039]<br>[Jigglypuff]<br>10% | ![][281]<br>[Kirlia]<br>10%  | ![][335]<br>[Zangoose]<br>10%
+🌙<br>Night<br>Lv. 23 - 24                    | ![][400]<br>[Bibarel]<br>20%   | ![][315]<br>[Roselia]<br>20%   | ![][300]<br>[Skitty]<br>10%    | ![][039]<br>[Jigglypuff]<br>10% | ![][281]<br>[Kirlia]<br>10%  | ![][335]<br>[Zangoose]<br>10%
 &nbsp;                                       | ![][336]<br>[Seviper]<br>10%   | ![][235]<br>[Smeargle]<br>10%  | &nbsp;                         | &nbsp;                          | &nbsp;                       | &nbsp;
-![][poke-radar]<br>Pokéradar<br>Nv. 23 - 24 | ![][206]<br>[Dunsparce]<br>22% | &nbsp;                         | &nbsp;                         | &nbsp;                          | &nbsp;                       | &nbsp;
-🌊<br>Surf<br>Nv. 20 - 40                     | ![][054]<br>[Psyduck]<br>90%   | ![][055]<br>[Golduck]<br>10%   | &nbsp;                         | &nbsp;                          | &nbsp;                       | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Nv. 10            | ![][129]<br>[Magikarp]<br>60%  | ![][118]<br>[Goldeen]<br>30%   | ![][223]<br>[Remoraid]<br>10%  | &nbsp;                          | &nbsp;                       | &nbsp;
-![][good-rod]<br>Caña Buena<br>Nv. 25          | ![][129]<br>[Magikarp]<br>60%  | ![][118]<br>[Goldeen]<br>30%   | ![][223]<br>[Remoraid]<br>10%  | &nbsp;                          | &nbsp;                       | &nbsp;
-![][super-rod]<br>Supercaña<br>Nv. 50        | ![][130]<br>[Gyarados]<br>60%  | ![][119]<br>[Seaking]<br>30%   | ![][224]<br>[Octillery]<br>10% | &nbsp;                          | &nbsp;                       | &nbsp;
-![][honey]<br>Árbol de miel<br>Nv. 23           | ![][420]<br>[Cherubi]<br>30%   | ![][285]<br>[Shroomish]<br>20% | ![][102]<br>[Exeggcute]<br>20% | ![][273]<br>[Seedot]<br>20%     | ![][114]<br>[Tangela]<br>10% | &nbsp;
+![][poke-radar]<br>Poké Radar<br>Lv. 23 - 24 | ![][206]<br>[Dunsparce]<br>22% | &nbsp;                         | &nbsp;                         | &nbsp;                          | &nbsp;                       | &nbsp;
+🌊<br>Surf<br>Lv. 20 - 40                     | ![][054]<br>[Psyduck]<br>90%   | ![][055]<br>[Golduck]<br>10%   | &nbsp;                         | &nbsp;                          | &nbsp;                       | &nbsp;
+![][old-rod]<br>Old Rod<br>Lv. 10            | ![][129]<br>[Magikarp]<br>60%  | ![][118]<br>[Goldeen]<br>30%   | ![][223]<br>[Remoraid]<br>10%  | &nbsp;                          | &nbsp;                       | &nbsp;
+![][good-rod]<br>Good Rod<br>Lv. 25          | ![][129]<br>[Magikarp]<br>60%  | ![][118]<br>[Goldeen]<br>30%   | ![][223]<br>[Remoraid]<br>10%  | &nbsp;                          | &nbsp;                       | &nbsp;
+![][super-rod]<br>Super Rod<br>Lv. 50        | ![][130]<br>[Gyarados]<br>60%  | ![][119]<br>[Seaking]<br>30%   | ![][224]<br>[Octillery]<br>10% | &nbsp;                          | &nbsp;                       | &nbsp;
+![][honey]<br>Honey Tree<br>Lv. 23           | ![][420]<br>[Cherubi]<br>30%   | ![][285]<br>[Shroomish]<br>20% | ![][102]<br>[Exeggcute]<br>20% | ![][273]<br>[Seedot]<br>20%     | ![][114]<br>[Tangela]<br>10% | &nbsp;
 
 [Jigglypuff]: ../../pokemons/039/
 [Psyduck]: ../../pokemons/054/

@@ -1,14 +1,14 @@
-# Puerta Pirita ~ B1F {: #oreburgh-gate-b1f }
+# Oreburgh Gate ~ B1F
 
-Zona                                  | Pokémon                       | &nbsp;                        | &nbsp;                       | &nbsp;
+Area                                  | Pokémon                       | &nbsp;                        | &nbsp;                       | &nbsp;
 ---                                   | ---                           | ---                           | ---                          | ---
-🌅<br>Mañana<br>Nv. 8 - 10            | ![][041]<br>[Zubat]<br>35%    | ![][074]<br>[Geodude]<br>35%  | ![][050]<br>[Diglett]<br>20% | ![][447]<br>[Riolu]<br>10%
-🌞<br>Día<br>Nv. 8 - 10                | ![][041]<br>[Zubat]<br>35%    | ![][074]<br>[Geodude]<br>35%  | ![][050]<br>[Diglett]<br>20% | ![][447]<br>[Riolu]<br>10%
-🌙<br>Noche<br>Nv. 8 - 10              | ![][041]<br>[Zubat]<br>35%    | ![][074]<br>[Geodude]<br>35%  | ![][050]<br>[Diglett]<br>20% | ![][447]<br>[Riolu]<br>10%
-🌊<br>Surf<br>Nv. 20 - 40              | ![][041]<br>[Zubat]<br>90%    | ![][042]<br>[Golbat]<br>10%   | &nbsp;                       | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Nv. 10     | ![][129]<br>[Magikarp]<br>65% | ![][339]<br>[Barboach]<br>35% | &nbsp;                       | &nbsp;
-![][good-rod]<br>Caña Buena<br>Nv. 25   | ![][129]<br>[Magikarp]<br>65% | ![][339]<br>[Barboach]<br>35% | &nbsp;                       | &nbsp;
-![][super-rod]<br>Supercaña<br>Nv. 50 | ![][130]<br>[Gyarados]<br>65% | ![][340]<br>[Whiscash]<br>35% | &nbsp;                       | &nbsp;
+🌅<br>Morning<br>Lv. 8 - 10            | ![][041]<br>[Zubat]<br>35%    | ![][074]<br>[Geodude]<br>35%  | ![][050]<br>[Diglett]<br>20% | ![][447]<br>[Riolu]<br>10%
+🌞<br>Day<br>Lv. 8 - 10                | ![][041]<br>[Zubat]<br>35%    | ![][074]<br>[Geodude]<br>35%  | ![][050]<br>[Diglett]<br>20% | ![][447]<br>[Riolu]<br>10%
+🌙<br>Night<br>Lv. 8 - 10              | ![][041]<br>[Zubat]<br>35%    | ![][074]<br>[Geodude]<br>35%  | ![][050]<br>[Diglett]<br>20% | ![][447]<br>[Riolu]<br>10%
+🌊<br>Surf<br>Lv. 20 - 40              | ![][041]<br>[Zubat]<br>90%    | ![][042]<br>[Golbat]<br>10%   | &nbsp;                       | &nbsp;
+![][old-rod]<br>Old Rod<br>Lv. 10     | ![][129]<br>[Magikarp]<br>65% | ![][339]<br>[Barboach]<br>35% | &nbsp;                       | &nbsp;
+![][good-rod]<br>Good Rod<br>Lv. 25   | ![][129]<br>[Magikarp]<br>65% | ![][339]<br>[Barboach]<br>35% | &nbsp;                       | &nbsp;
+![][super-rod]<br>Super Rod<br>Lv. 50 | ![][130]<br>[Gyarados]<br>65% | ![][340]<br>[Whiscash]<br>35% | &nbsp;                       | &nbsp;
 
 [Zubat]: ../../pokemons/041/
 [Golbat]: ../../pokemons/042/

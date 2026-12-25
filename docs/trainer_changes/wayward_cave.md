@@ -1,27 +1,27 @@
-# Cueva Extravío {: #wayward-cave }
+# Wayward Cave
 
-Entrenador                          | 1                                | 2                                 | 3                                | 4
+Trainer                          | 1                                | 2                                 | 3                                | 4
 ---                              | ---                              | ---                               | ---                              | ---
-[Entrenador Pokémon Mira]<br>![][mira] | ![][176]<br>[Togetic]<br>Nv. 27  | ![][093]<br>[Haunter]<br>Nv. 27   | ![][233]<br>[Porygon2]<br>Nv. 27 | ![][064]<br>[Kadabra]<br>Nv. 28
-Montañero Reginald                   | ![][051]<br>[Dugtrio]<br>Nv. 26  | &nbsp;                            | &nbsp;                           | &nbsp;
-Montañero Lorenzo                    | ![][111]<br>[Rhyhorn]<br>Nv. 25  | ![][185]<br>[Sudowoodo]<br>Nv. 25 | &nbsp;                           | &nbsp;
-Chica Cassidy                     | ![][300]<br>[Skitty]<br>Nv. 24   | ![][052]<br>[Meowth]<br>Nv. 24    | ![][133]<br>[Eevee]<br>Nv. 24    | &nbsp;
-Joven Wayne                  | ![][294]<br>[Loudred]<br>Nv. 25  | ![][020]<br>[Raticate]<br>Nv. 25  | &nbsp;                           | &nbsp;
-Dominguera Tori                   | ![][054]<br>[Psyduck]<br>Nv. 25  | ![][030]<br>[Nidorina]<br>Nv. 25  | &nbsp;                           | &nbsp;
-Campista Diego                     | ![][190]<br>[Aipom]<br>Nv. 25    | ![][033]<br>[Nidorino]<br>Nv. 25  | &nbsp;                           | &nbsp;
-Dominguera Ana                    | ![][314]<br>[Illumise]<br>Nv. 25 | ![][162]<br>[Furret]<br>Nv. 25    | &nbsp;                           | &nbsp;
-Campista Parker                    | ![][313]<br>[Volbeat]<br>Nv. 25  | ![][264]<br>[Linoone]<br>Nv. 25   | &nbsp;                           | &nbsp;
-Coleccionista Terry                  | ![][443]<br>[Gible]<br>Nv. 24    | ![][371]<br>[Bagon]<br>Nv. 24     | ![][444]<br>[Gabite]<br>Nv. 24   | &nbsp;
-Ruinamaníaco Gerald               | ![][104]<br>[Cubone]<br>Nv. 25   | ![][476]<br>[Probopass]<br>Nv. 25 | &nbsp;                           | &nbsp;
+[PKMN Trainer Mira]<br>![][mira] | ![][176]<br>[Togetic]<br>Lv. 27  | ![][093]<br>[Haunter]<br>Lv. 27   | ![][233]<br>[Porygon2]<br>Lv. 27 | ![][064]<br>[Kadabra]<br>Lv. 28
+Hiker Reginald                   | ![][051]<br>[Dugtrio]<br>Lv. 26  | &nbsp;                            | &nbsp;                           | &nbsp;
+Hiker Lorenzo                    | ![][111]<br>[Rhyhorn]<br>Lv. 25  | ![][185]<br>[Sudowoodo]<br>Lv. 25 | &nbsp;                           | &nbsp;
+Lass Cassidy                     | ![][300]<br>[Skitty]<br>Lv. 24   | ![][052]<br>[Meowth]<br>Lv. 24    | ![][133]<br>[Eevee]<br>Lv. 24    | &nbsp;
+Youngster Wayne                  | ![][294]<br>[Loudred]<br>Lv. 25  | ![][020]<br>[Raticate]<br>Lv. 25  | &nbsp;                           | &nbsp;
+Picnicker Tori                   | ![][054]<br>[Psyduck]<br>Lv. 25  | ![][030]<br>[Nidorina]<br>Lv. 25  | &nbsp;                           | &nbsp;
+Camper Diego                     | ![][190]<br>[Aipom]<br>Lv. 25    | ![][033]<br>[Nidorino]<br>Lv. 25  | &nbsp;                           | &nbsp;
+Picnicker Ana                    | ![][314]<br>[Illumise]<br>Lv. 25 | ![][162]<br>[Furret]<br>Lv. 25    | &nbsp;                           | &nbsp;
+Camper Parker                    | ![][313]<br>[Volbeat]<br>Lv. 25  | ![][264]<br>[Linoone]<br>Lv. 25   | &nbsp;                           | &nbsp;
+Collector Terry                  | ![][443]<br>[Gible]<br>Lv. 24    | ![][371]<br>[Bagon]<br>Lv. 24     | ![][444]<br>[Gabite]<br>Lv. 24   | &nbsp;
+Ruin Maniac Gerald               | ![][104]<br>[Cubone]<br>Lv. 25   | ![][476]<br>[Probopass]<br>Lv. 25 | &nbsp;                           | &nbsp;
 
-## Entrenador Pokémon Mira {: #pkmn-trainer-mira }
+## PKMN Trainer Mira
 
-![][mira]                        | Objeto                              | Naturaleza | Habilidad      | Movimientos
+![][mira]                        | Item                              | Nature | Ability      | Moves
 ---                              | ---                               | ---    | ---          | ---
-![][176]<br>[Togetic]<br>Nv. 27  | ![][sitrus-berry]<br>Baya Zidra | Modesta | Dicha | <ul><li>Brillo Mágico</li><li>Aire Afilado</li><li>Ovocuración</li><li>Beso Dulce</li></ul>
-![][093]<br>[Haunter]<br>Nv. 27  | ![][spell-tag]<br>Hechizo       | Activa  | Levitación     | <ul><li>Bola Sombra</li><li>Doble Equipo</li><li>Hipnosis</li><li>Maldición</li></ul>
-![][233]<br>[Porygon2]<br>Nv. 27 | ![][expert-belt]<br>Cinta Experto   | Serena   | Calco        | <ul><li>Triataque</li><li>Rayo Carga</li><li>Rayo Señal</li><li>Recuperación</li></ul>
-![][064]<br>[Kadabra]<br>Nv. 28  | ![][life-orb]<br>Vidasfera         | Modesta | Muro Mágico  | <ul><li>Psicorrayo</li><li>Hierba Lazo</li><li>Brillo Mágico</li><li>Recuperación</li></ul>
+![][176]<br>[Togetic]<br>Lv. 27  | ![][sitrus-berry]<br>Sitrus Berry | Modest | Serene Grace | <ul><li>Dazzling Gleam</li><li>Air Cutter</li><li>Soft-Boiled</li><li>Sweet Kiss</li></ul>
+![][093]<br>[Haunter]<br>Lv. 27  | ![][spell-tag]<br>Spell Tag       | Hasty  | Levitate     | <ul><li>Shadow Ball</li><li>Double Team</li><li>Hypnosis</li><li>Curse</li></ul>
+![][233]<br>[Porygon2]<br>Lv. 27 | ![][expert-belt]<br>Expert Belt   | Calm   | Trace        | <ul><li>Tri Attack</li><li>Charge Beam</li><li>Signal Beam</li><li>Recover</li></ul>
+![][064]<br>[Kadabra]<br>Lv. 28  | ![][life-orb]<br>Life Orb         | Modest | Magic Guard  | <ul><li>Psybeam</li><li>Grass Knot</li><li>Dazzling Gleam</li><li>Recover</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -29,7 +29,7 @@ Ruinamaníaco Gerald               | ![][104]<br>[Cubone]<br>Nv. 25   | ![][476]
 
 --8<-- "includes/natures.md"
 
-[Entrenador Pokémon Mira]: #pkmn-trainer-mira
+[PKMN Trainer Mira]: #pkmn-trainer-mira
 [Raticate]: ../../pokemons/020/
 [Nidorina]: ../../pokemons/030/
 [Nidorino]: ../../pokemons/033/

@@ -1,33 +1,33 @@
-# Ruta 205 ~ sur {: #route-205-south }
+# Route 205 ~ South
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_205__south/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_205__south/).
 
 
-Entrenador                                     | 1                                 | 2                                 | 3
+Trainer                                     | 1                                 | 2                                 | 3
 ---                                         | ---                               | ---                               | ---
-Montañero Daniel                                | ![][050]<br>[Diglett]<br>Nv. 15   | ![][410]<br>[Shieldon]<br>Nv. 15  | ![][322]<br>[Numel]<br>Nv. 15
-:repeat: [Dama Aroma Elizabeth](#rematches) | ![][152]<br>[Chikorita]<br>Nv. 16 | ![][001]<br>[Bulbasaur]<br>Nv. 16 | &nbsp;
-Campista Jacob                                | ![][077]<br>[Ponyta]<br>Nv. 15    | ![][179]<br>[Mareep]<br>Nv. 15    | ![][418]<br>[Buizel]<br>Nv. 15
-Dominguera Siena                             | ![][417]<br>[Pachirisu]<br>Nv. 17 | &nbsp;                            | &nbsp;
-Montañero Nicholas                              | ![][422]<br>[Shellos]<br>Nv. 16   | ![][095]<br>[Onix]<br>Nv. 16      | &nbsp;
-Luchadora Kelsey                          | ![][066]<br>[Machop]<br>Nv. 16    | ![][056]<br>[Mankey]<br>Nv. 16    | ![][307]<br>[Meditite]<br>Nv. 16
-:repeat: [Dominguera Karina](#rematches)     | ![][393]<br>[Piplup]<br>Nv. 16    | ![][390]<br>[Chimchar]<br>Nv. 16  | &nbsp;
-:repeat: [Campista Zackary](#rematches)       | ![][190]<br>[Aipom]<br>Nv. 15     | ![][287]<br>[Slakoth]<br>Nv. 15   | ![][276]<br>[Taillow]<br>Nv. 15
+Hiker Daniel                                | ![][050]<br>[Diglett]<br>Lv. 15   | ![][410]<br>[Shieldon]<br>Lv. 15  | ![][322]<br>[Numel]<br>Lv. 15
+:repeat: [Aroma Lady Elizabeth](#rematches) | ![][152]<br>[Chikorita]<br>Lv. 16 | ![][001]<br>[Bulbasaur]<br>Lv. 16 | &nbsp;
+Camper Jacob                                | ![][077]<br>[Ponyta]<br>Lv. 15    | ![][179]<br>[Mareep]<br>Lv. 15    | ![][418]<br>[Buizel]<br>Lv. 15
+Picnicker Siena                             | ![][417]<br>[Pachirisu]<br>Lv. 17 | &nbsp;                            | &nbsp;
+Hiker Nicholas                              | ![][422]<br>[Shellos]<br>Lv. 16   | ![][095]<br>[Onix]<br>Lv. 16      | &nbsp;
+Battle Girl Kelsey                          | ![][066]<br>[Machop]<br>Lv. 16    | ![][056]<br>[Mankey]<br>Lv. 16    | ![][307]<br>[Meditite]<br>Lv. 16
+:repeat: [Picnicker Karina](#rematches)     | ![][393]<br>[Piplup]<br>Lv. 16    | ![][390]<br>[Chimchar]<br>Lv. 16  | &nbsp;
+:repeat: [Camper Zackary](#rematches)       | ![][190]<br>[Aipom]<br>Lv. 15     | ![][287]<br>[Slakoth]<br>Lv. 15   | ![][276]<br>[Taillow]<br>Lv. 15
 
-## Revanchas {: #rematches }
+## Rematches
 
-Entrenador                                                  | 1                                | 2                                 | 3
+Trainer                                                  | 1                                | 2                                 | 3
 ---                                                      | ---                              | ---                               | ---
-Dama Aroma Elizabeth :material-numeric-3-circle-outline: | ![][153]<br>[Bayleef]<br>Nv. 27  | ![][002]<br>[Ivysaur]<br>Nv. 27   | &nbsp;
-Dama Aroma Elizabeth :material-numeric-5-circle-outline: | ![][154]<br>[Meganium]<br>Nv. 39 | ![][003]<br>[Venusaur]<br>Nv. 39  | &nbsp;
-Dama Aroma Elizabeth :material-alpha-c-circle-outline:   | ![][154]<br>[Meganium]<br>Nv. 71 | ![][003]<br>[Venusaur]<br>Nv. 71  | &nbsp;
-Campista Zackary :material-numeric-3-circle-outline:       | ![][190]<br>[Aipom]<br>Nv. 26    | ![][288]<br>[Vigoroth]<br>Nv. 26  | ![][277]<br>[Swellow]<br>Nv. 26
-Campista Zackary :material-numeric-5-circle-outline:       | ![][424]<br>[Ambipom]<br>Nv. 38  | ![][288]<br>[Vigoroth]<br>Nv. 38  | ![][277]<br>[Swellow]<br>Nv. 38
-Campista Zackary :material-alpha-c-circle-outline:         | ![][424]<br>[Ambipom]<br>Nv. 70  | ![][289]<br>[Slaking]<br>Nv. 70   | ![][277]<br>[Swellow]<br>Nv. 70
-Dominguera Karina :material-numeric-3-circle-outline:     | ![][394]<br>[Prinplup]<br>Nv. 27 | ![][391]<br>[Monferno]<br>Nv. 27  | &nbsp;
-Dominguera Karina :material-numeric-5-circle-outline:     | ![][395]<br>[Empoleon]<br>Nv. 39 | ![][392]<br>[Infernape]<br>Nv. 39 | &nbsp;
-Dominguera Karina :material-alpha-c-circle-outline:       | ![][395]<br>[Empoleon]<br>Nv. 71 | ![][392]<br>[Infernape]<br>Nv. 71 | &nbsp;
+Aroma Lady Elizabeth :material-numeric-3-circle-outline: | ![][153]<br>[Bayleef]<br>Lv. 27  | ![][002]<br>[Ivysaur]<br>Lv. 27   | &nbsp;
+Aroma Lady Elizabeth :material-numeric-5-circle-outline: | ![][154]<br>[Meganium]<br>Lv. 39 | ![][003]<br>[Venusaur]<br>Lv. 39  | &nbsp;
+Aroma Lady Elizabeth :material-alpha-c-circle-outline:   | ![][154]<br>[Meganium]<br>Lv. 71 | ![][003]<br>[Venusaur]<br>Lv. 71  | &nbsp;
+Camper Zackary :material-numeric-3-circle-outline:       | ![][190]<br>[Aipom]<br>Lv. 26    | ![][288]<br>[Vigoroth]<br>Lv. 26  | ![][277]<br>[Swellow]<br>Lv. 26
+Camper Zackary :material-numeric-5-circle-outline:       | ![][424]<br>[Ambipom]<br>Lv. 38  | ![][288]<br>[Vigoroth]<br>Lv. 38  | ![][277]<br>[Swellow]<br>Lv. 38
+Camper Zackary :material-alpha-c-circle-outline:         | ![][424]<br>[Ambipom]<br>Lv. 70  | ![][289]<br>[Slaking]<br>Lv. 70   | ![][277]<br>[Swellow]<br>Lv. 70
+Picnicker Karina :material-numeric-3-circle-outline:     | ![][394]<br>[Prinplup]<br>Lv. 27 | ![][391]<br>[Monferno]<br>Lv. 27  | &nbsp;
+Picnicker Karina :material-numeric-5-circle-outline:     | ![][395]<br>[Empoleon]<br>Lv. 39 | ![][392]<br>[Infernape]<br>Lv. 39 | &nbsp;
+Picnicker Karina :material-alpha-c-circle-outline:       | ![][395]<br>[Empoleon]<br>Lv. 71 | ![][392]<br>[Infernape]<br>Lv. 71 | &nbsp;
 
 [Bulbasaur]: ../../pokemons/001/
 [Ivysaur]: ../../pokemons/002/

@@ -1,16 +1,16 @@
-# Puerta Pirita {: #oreburgh-gate }
+# Oreburgh Gate
 
-Entrenador         | 1                               | 2                               | 3
+Trainer         | 1                               | 2                               | 3
 ---             | ---                             | ---                             | ---
-Campista Curtis   | ![][273]<br>[Seedot]<br>Nv. 10  | ![][050]<br>[Diglett]<br>Nv. 10 | &nbsp;
-Dominguera Diana | ![][293]<br>[Whismur]<br>Nv. 10 | ![][194]<br>[Wooper]<br>Nv. 10  | &nbsp;
-Veterano Grant   | ![][448]<br>[Lucario]<br>Nv. 45 | ![][076]<br>[Golem]<br>Nv. 45   | ![][398]<br>[Staraptor]<br>Nv. 45
+Camper Curtis   | ![][273]<br>[Seedot]<br>Lv. 10  | ![][050]<br>[Diglett]<br>Lv. 10 | &nbsp;
+Picnicker Diana | ![][293]<br>[Whismur]<br>Lv. 10 | ![][194]<br>[Wooper]<br>Lv. 10  | &nbsp;
+Veteran Grant   | ![][448]<br>[Lucario]<br>Lv. 45 | ![][076]<br>[Golem]<br>Lv. 45   | ![][398]<br>[Staraptor]<br>Lv. 45
 
-## Maestro de tipo {: #master-trainer }
+## Master Trainer
 
-Montañero Dexter<br>![][hiker]       | Objeto | Naturaleza | Habilidad      | Movimientos
+Hiker Dexter<br>![][hiker]       | Item | Nature | Ability      | Moves
 ---                              | ---  | ---    | ---          | ---
-![][195]<br>[Quagsire]<br>Nv. 85 | Ninguno | ?      | Absorbe Agua | <ul><li>Terremoto</li><li>Acua Cola</li><li>Puño Hielo</li><li>Recuperación</li></ul>
+![][195]<br>[Quagsire]<br>Lv. 85 | None | ?      | Water Absorb | <ul><li>Earthquake</li><li>Aqua Tail</li><li>Ice Punch</li><li>Recover</li></ul>
 
 --8<-- "includes/abilities.md"
 

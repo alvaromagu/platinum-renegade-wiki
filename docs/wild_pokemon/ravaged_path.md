@@ -1,14 +1,14 @@
-# Senda Desolada {: #ravaged-path }
+# Ravaged Path
 
-Zona                                  | Pokémon                       | &nbsp;                        | &nbsp;                      | &nbsp;                       | &nbsp;                         | &nbsp;
+Area                                  | Pokémon                       | &nbsp;                        | &nbsp;                      | &nbsp;                       | &nbsp;                         | &nbsp;
 ---                                   | ---                           | ---                           | ---                         | ---                          | ---                            | ---
-🌅<br>Mañana<br>Nv. 6 - 8             | ![][041]<br>[Zubat]<br>30%    | ![][074]<br>[Geodude]<br>20%  | ![][194]<br>[Wooper]<br>20% | ![][054]<br>[Psyduck]<br>10% | ![][027]<br>[Sandshrew]<br>10% | ![][296]<br>[Makuhita]<br>10%
-🌞<br>Día<br>Nv. 6 - 8                 | ![][041]<br>[Zubat]<br>30%    | ![][074]<br>[Geodude]<br>20%  | ![][194]<br>[Wooper]<br>20% | ![][054]<br>[Psyduck]<br>10% | ![][027]<br>[Sandshrew]<br>10% | ![][296]<br>[Makuhita]<br>10%
-🌙<br>Noche<br>Nv. 6 - 8               | ![][041]<br>[Zubat]<br>30%    | ![][074]<br>[Geodude]<br>20%  | ![][194]<br>[Wooper]<br>20% | ![][054]<br>[Psyduck]<br>10% | ![][027]<br>[Sandshrew]<br>10% | ![][296]<br>[Makuhita]<br>10%
-🌊<br>Surf<br>Nv. 20 - 40              | ![][194]<br>[Wooper]<br>90%   | ![][195]<br>[Quagsire]<br>10% | &nbsp;                      | &nbsp;                       | &nbsp;                         | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Nv. 10     | ![][129]<br>[Magikarp]<br>65% | ![][339]<br>[Barboach]<br>35% | &nbsp;                      | &nbsp;                       | &nbsp;                         | &nbsp;
-![][good-rod]<br>Caña Buena<br>Nv. 25   | ![][129]<br>[Magikarp]<br>65% | ![][339]<br>[Barboach]<br>35% | &nbsp;                      | &nbsp;                       | &nbsp;                         | &nbsp;
-![][super-rod]<br>Supercaña<br>Nv. 50 | ![][130]<br>[Gyarados]<br>65% | ![][340]<br>[Whiscash]<br>35% | &nbsp;                      | &nbsp;                       | &nbsp;                         | &nbsp;
+🌅<br>Morning<br>Lv. 6 - 8             | ![][041]<br>[Zubat]<br>30%    | ![][074]<br>[Geodude]<br>20%  | ![][194]<br>[Wooper]<br>20% | ![][054]<br>[Psyduck]<br>10% | ![][027]<br>[Sandshrew]<br>10% | ![][296]<br>[Makuhita]<br>10%
+🌞<br>Day<br>Lv. 6 - 8                 | ![][041]<br>[Zubat]<br>30%    | ![][074]<br>[Geodude]<br>20%  | ![][194]<br>[Wooper]<br>20% | ![][054]<br>[Psyduck]<br>10% | ![][027]<br>[Sandshrew]<br>10% | ![][296]<br>[Makuhita]<br>10%
+🌙<br>Night<br>Lv. 6 - 8               | ![][041]<br>[Zubat]<br>30%    | ![][074]<br>[Geodude]<br>20%  | ![][194]<br>[Wooper]<br>20% | ![][054]<br>[Psyduck]<br>10% | ![][027]<br>[Sandshrew]<br>10% | ![][296]<br>[Makuhita]<br>10%
+🌊<br>Surf<br>Lv. 20 - 40              | ![][194]<br>[Wooper]<br>90%   | ![][195]<br>[Quagsire]<br>10% | &nbsp;                      | &nbsp;                       | &nbsp;                         | &nbsp;
+![][old-rod]<br>Old Rod<br>Lv. 10     | ![][129]<br>[Magikarp]<br>65% | ![][339]<br>[Barboach]<br>35% | &nbsp;                      | &nbsp;                       | &nbsp;                         | &nbsp;
+![][good-rod]<br>Good Rod<br>Lv. 25   | ![][129]<br>[Magikarp]<br>65% | ![][339]<br>[Barboach]<br>35% | &nbsp;                      | &nbsp;                       | &nbsp;                         | &nbsp;
+![][super-rod]<br>Super Rod<br>Lv. 50 | ![][130]<br>[Gyarados]<br>65% | ![][340]<br>[Whiscash]<br>35% | &nbsp;                      | &nbsp;                       | &nbsp;                         | &nbsp;
 
 [Sandshrew]: ../../pokemons/027/
 [Zubat]: ../../pokemons/041/

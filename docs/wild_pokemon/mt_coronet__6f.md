@@ -1,16 +1,16 @@
-# Monte Corona ~ 6F {: #mt-coronet-6f }
+# Mt. Coronet ~ 6F
 
-!!! note "Nota"
-    En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/mt_coronet__6f/).
+!!! note
+    There are trainer on this route. You can find out more [here](../../trainer_changes/mt_coronet__6f/).
 
 
-Zona                        | Pokémon                       | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
+Area                        | Pokémon                       | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;                        | &nbsp;
 ---                         | ---                           | ---                           | ---                           | ---                           | ---                           | ---
-🌅<br>Mañana<br>Nv. 51 - 53 | ![][075]<br>[Graveler]<br>20% | ![][437]<br>[Bronzong]<br>20% | ![][035]<br>[Clefairy]<br>10% | ![][299]<br>[Nosepass]<br>10% | ![][358]<br>[Chimecho]<br>10% | ![][042]<br>[Golbat]<br>10%
+🌅<br>Morning<br>Lv. 51 - 53 | ![][075]<br>[Graveler]<br>20% | ![][437]<br>[Bronzong]<br>20% | ![][035]<br>[Clefairy]<br>10% | ![][299]<br>[Nosepass]<br>10% | ![][358]<br>[Chimecho]<br>10% | ![][042]<br>[Golbat]<br>10%
 &nbsp;                      | ![][375]<br>[Metang]<br>10%   | ![][338]<br>[Solrock]<br>5%   | ![][337]<br>[Lunatone]<br>5%  | &nbsp;                        | &nbsp;                        | &nbsp;
-🌞<br>Día<br>Nv. 51 - 53     | ![][075]<br>[Graveler]<br>20% | ![][437]<br>[Bronzong]<br>20% | ![][035]<br>[Clefairy]<br>10% | ![][299]<br>[Nosepass]<br>10% | ![][358]<br>[Chimecho]<br>10% | ![][042]<br>[Golbat]<br>10%
+🌞<br>Day<br>Lv. 51 - 53     | ![][075]<br>[Graveler]<br>20% | ![][437]<br>[Bronzong]<br>20% | ![][035]<br>[Clefairy]<br>10% | ![][299]<br>[Nosepass]<br>10% | ![][358]<br>[Chimecho]<br>10% | ![][042]<br>[Golbat]<br>10%
 &nbsp;                      | ![][375]<br>[Metang]<br>10%   | ![][338]<br>[Solrock]<br>5%   | ![][337]<br>[Lunatone]<br>5%  | &nbsp;                        | &nbsp;                        | &nbsp;
-🌙<br>Noche<br>Nv. 51 - 53   | ![][075]<br>[Graveler]<br>20% | ![][437]<br>[Bronzong]<br>20% | ![][035]<br>[Clefairy]<br>10% | ![][299]<br>[Nosepass]<br>10% | ![][358]<br>[Chimecho]<br>10% | ![][042]<br>[Golbat]<br>10%
+🌙<br>Night<br>Lv. 51 - 53   | ![][075]<br>[Graveler]<br>20% | ![][437]<br>[Bronzong]<br>20% | ![][035]<br>[Clefairy]<br>10% | ![][299]<br>[Nosepass]<br>10% | ![][358]<br>[Chimecho]<br>10% | ![][042]<br>[Golbat]<br>10%
 &nbsp;                      | ![][375]<br>[Metang]<br>10%   | ![][338]<br>[Solrock]<br>5%   | ![][337]<br>[Lunatone]<br>5%  | &nbsp;                        | &nbsp;                        | &nbsp;
 
 [Clefairy]: ../../pokemons/035/

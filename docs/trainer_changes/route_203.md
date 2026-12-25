@@ -1,62 +1,62 @@
-# Ruta 203 {: #route-203 }
+# Route 203
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/route_203/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/route_203/).
 
-=== "Planta"
-    Entrenador                          | 1                              | 2                                | 3
+=== "Grass"
+    Trainer                          | 1                              | 2                                | 3
     ---                              | ---                            | ---                              | ---
-    Entrenador Pokémon Israel<br>![][barry] | ![][396]<br>[Starly]<br>Nv. 10 | ![][446]<br>[Munchlax]<br>Nv. 10 | ![][390]<br>[Chimchar]<br>Nv. 11
-=== "Fuego"
-    Entrenador                          | 1                              | 2                                | 3
+    PKMN Trainer Barry<br>![][barry] | ![][396]<br>[Starly]<br>Lv. 10 | ![][446]<br>[Munchlax]<br>Lv. 10 | ![][390]<br>[Chimchar]<br>Lv. 11
+=== "Fire"
+    Trainer                          | 1                              | 2                                | 3
     ---                              | ---                            | ---                              | ---
-    Entrenador Pokémon Israel<br>![][barry] | ![][396]<br>[Starly]<br>Nv. 10 | ![][446]<br>[Munchlax]<br>Nv. 10 | ![][393]<br>[Piplup]<br>Nv. 11
-=== "Agua"
-    Entrenador                          | 1                              | 2                                | 3
+    PKMN Trainer Barry<br>![][barry] | ![][396]<br>[Starly]<br>Lv. 10 | ![][446]<br>[Munchlax]<br>Lv. 10 | ![][393]<br>[Piplup]<br>Lv. 11
+=== "Water"
+    Trainer                          | 1                              | 2                                | 3
     ---                              | ---                            | ---                              | ---
-    Entrenador Pokémon Israel<br>![][barry] | ![][396]<br>[Starly]<br>Nv. 10 | ![][446]<br>[Munchlax]<br>Nv. 10 | ![][387]<br>[Turtwig]<br>Nv. 11
+    PKMN Trainer Barry<br>![][barry] | ![][396]<br>[Starly]<br>Lv. 10 | ![][446]<br>[Munchlax]<br>Lv. 10 | ![][387]<br>[Turtwig]<br>Lv. 11
 
-Entrenador                                 | 1                                | 2                                 | 3
+Trainer                                 | 1                                | 2                                 | 3
 ---                                     | ---                              | ---                               | ---
-Joven Michael                       | ![][401]<br>[Kricketot]<br>Nv. 9 | ![][041]<br>[Zubat]<br>Nv. 9      | ![][019]<br>[Rattata]<br>Nv. 9
-:repeat: [Joven Dallas](#rematches) | ![][403]<br>[Shinx]<br>Nv. 10    | ![][027]<br>[Sandshrew]<br>Nv. 10 | &nbsp;
-Joven Sebastian                     | ![][296]<br>[Makuhita]<br>Nv. 10 | ![][066]<br>[Machop]<br>Nv. 10    | &nbsp;
-Chica Kaitlin                            | ![][021]<br>[Spearow]<br>Nv. 9   | ![][104]<br>[Cubone]<br>Nv. 9     | ![][298]<br>[Azurill]<br>Nv. 9
-:repeat: [Chica Madeline](#rematches)    | ![][054]<br>[Psyduck]<br>Nv. 10  | ![][191]<br>[Sunkern]<br>Nv. 10   | &nbsp;
+Youngster Michael                       | ![][401]<br>[Kricketot]<br>Lv. 9 | ![][041]<br>[Zubat]<br>Lv. 9      | ![][019]<br>[Rattata]<br>Lv. 9
+:repeat: [Youngster Dallas](#rematches) | ![][403]<br>[Shinx]<br>Lv. 10    | ![][027]<br>[Sandshrew]<br>Lv. 10 | &nbsp;
+Youngster Sebastian                     | ![][296]<br>[Makuhita]<br>Lv. 10 | ![][066]<br>[Machop]<br>Lv. 10    | &nbsp;
+Lass Kaitlin                            | ![][021]<br>[Spearow]<br>Lv. 9   | ![][104]<br>[Cubone]<br>Lv. 9     | ![][298]<br>[Azurill]<br>Lv. 9
+:repeat: [Lass Madeline](#rematches)    | ![][054]<br>[Psyduck]<br>Lv. 10  | ![][191]<br>[Sunkern]<br>Lv. 10   | &nbsp;
 
-## Revanchas {: #rematches }
+## Rematches
 
-Entrenador                                              | 1                               | 2                                 | 3                               | 4
+Trainer                                              | 1                               | 2                                 | 3                               | 4
 ---                                                  | ---                             | ---                               | ---                             | ---
-Joven Dallas :material-numeric-3-circle-outline: | ![][404]<br>[Luxio]<br>Nv. 27   | ![][028]<br>[Sandslash]<br>Nv. 27 | &nbsp;                          | &nbsp;
-Joven Dallas :material-numeric-5-circle-outline: | ![][404]<br>[Luxio]<br>Nv. 38   | ![][028]<br>[Sandslash]<br>Nv. 38 | ![][400]<br>[Bibarel]<br>Nv. 38 | &nbsp;
-Joven Dallas :material-alpha-c-circle-outline:   | ![][405]<br>[Luxray]<br>Nv. 69  | ![][028]<br>[Sandslash]<br>Nv. 69 | ![][400]<br>[Bibarel]<br>Nv. 69 | ![][076]<br>[Golem]<br>Nv. 69
-Chica Madeline :material-numeric-3-circle-outline:    | ![][054]<br>[Psyduck]<br>Nv. 26 | ![][191]<br>[Sunkern]<br>Nv. 26   | ![][427]<br>[Buneary]<br>Nv. 26 | &nbsp;
-Chica Madeline :material-numeric-5-circle-outline:    | ![][055]<br>[Golduck]<br>Nv. 38 | ![][192]<br>[Sunflora]<br>Nv. 38  | ![][428]<br>[Lopunny]<br>Nv. 38 | &nbsp;
-Chica Madeline :material-numeric-8-circle-outline:    | ![][055]<br>[Golduck]<br>Nv. 59 | ![][192]<br>[Sunflora]<br>Nv. 59  | ![][428]<br>[Lopunny]<br>Nv. 59 | &nbsp;
+Youngster Dallas :material-numeric-3-circle-outline: | ![][404]<br>[Luxio]<br>Lv. 27   | ![][028]<br>[Sandslash]<br>Lv. 27 | &nbsp;                          | &nbsp;
+Youngster Dallas :material-numeric-5-circle-outline: | ![][404]<br>[Luxio]<br>Lv. 38   | ![][028]<br>[Sandslash]<br>Lv. 38 | ![][400]<br>[Bibarel]<br>Lv. 38 | &nbsp;
+Youngster Dallas :material-alpha-c-circle-outline:   | ![][405]<br>[Luxray]<br>Lv. 69  | ![][028]<br>[Sandslash]<br>Lv. 69 | ![][400]<br>[Bibarel]<br>Lv. 69 | ![][076]<br>[Golem]<br>Lv. 69
+Lass Madeline :material-numeric-3-circle-outline:    | ![][054]<br>[Psyduck]<br>Lv. 26 | ![][191]<br>[Sunkern]<br>Lv. 26   | ![][427]<br>[Buneary]<br>Lv. 26 | &nbsp;
+Lass Madeline :material-numeric-5-circle-outline:    | ![][055]<br>[Golduck]<br>Lv. 38 | ![][192]<br>[Sunflora]<br>Lv. 38  | ![][428]<br>[Lopunny]<br>Lv. 38 | &nbsp;
+Lass Madeline :material-numeric-8-circle-outline:    | ![][055]<br>[Golduck]<br>Lv. 59 | ![][192]<br>[Sunflora]<br>Lv. 59  | ![][428]<br>[Lopunny]<br>Lv. 59 | &nbsp;
 
-## Entrenador Pokémon Israel {: #pkmn-trainer-barry }
+## PKMN Trainer Barry
 
-=== "Planta"
-    ![][barry]                       | Objeto                          | Naturaleza | Habilidad   | Movimientos
+=== "Grass"
+    ![][barry]                       | Item                          | Nature | Ability   | Moves
     ---                              | ---                           | ---    | ---       | ---
-    ![][396]<br>[Starly]<br>Nv. 10   | &nbsp;                        | ?      | Audaz  | <ul><li>Ataque Ala</li><li>Ataque Rápido</li>Gruñido<li></li></ul>
-    ![][446]<br>[Munchlax]<br>Nv. 10 | &nbsp;                        | ?      | Sebo | <ul><li>Placaje</li><li>Metrónomo</li><li>Amnesia</li><li>Tumba Rocas</li></ul>
-    ![][390]<br>[Chimchar]<br>Nv. 11 | ![][oran-berry]<br>Baya Aranja | ?      | Puño Férreo | <ul><li>Golpes Furia</li><li>Ascuas</li><li>Mofa</li></ul>
+    ![][396]<br>[Starly]<br>Lv. 10   | &nbsp;                        | ?      | Reckless  | <ul><li>Wing Attack</li><li>Quick Attack</li>Growl<li></li></ul>
+    ![][446]<br>[Munchlax]<br>Lv. 10 | &nbsp;                        | ?      | Thick Fat | <ul><li>Tackle</li><li>Metronome</li><li>Amnesia</li><li>Rock Tomb</li></ul>
+    ![][390]<br>[Chimchar]<br>Lv. 11 | ![][oran-berry]<br>Oran Berry | ?      | Iron Fist | <ul><li>Fury Swipes</li><li>Ember</li><li>Taunt</li></ul>
 
-=== "Fuego"
-    ![][barry]                       | Objeto                          | Naturaleza | Habilidad   | Movimientos
+=== "Fire"
+    ![][barry]                       | Item                          | Nature | Ability   | Moves
     ---                              | ---                           | ---    | ---       | ---
-    ![][396]<br>[Starly]<br>Nv. 10   | &nbsp;                        | ?      | Audaz  | <ul><li>Ataque Ala</li><li>Ataque Rápido</li>Gruñido<li></li></ul>
-    ![][446]<br>[Munchlax]<br>Nv. 10 | &nbsp;                        | ?      | Sebo | <ul><li>Placaje</li><li>Metrónomo</li><li>Amnesia</li><li>Tumba Rocas</li></ul>
-    ![][393]<br>[Piplup]<br>Nv. 11   | ![][oran-berry]<br>Baya Aranja | ?      | Torrente   | <ul><li>Hidropulso</li><li>Picotazo</li><li>Destructor</li></ul>
+    ![][396]<br>[Starly]<br>Lv. 10   | &nbsp;                        | ?      | Reckless  | <ul><li>Wing Attack</li><li>Quick Attack</li>Growl<li></li></ul>
+    ![][446]<br>[Munchlax]<br>Lv. 10 | &nbsp;                        | ?      | Thick Fat | <ul><li>Tackle</li><li>Metronome</li><li>Amnesia</li><li>Rock Tomb</li></ul>
+    ![][393]<br>[Piplup]<br>Lv. 11   | ![][oran-berry]<br>Oran Berry | ?      | Torrent   | <ul><li>Water Pulse</li><li>Peck</li><li>Pound</li></ul>
 
-=== "Agua"
-    ![][barry]                       | Objeto                          | Naturaleza | Habilidad   | Movimientos
+=== "Water"
+    ![][barry]                       | Item                          | Nature | Ability   | Moves
     ---                              | ---                           | ---    | ---       | ---
-    ![][396]<br>[Starly]<br>Nv. 10   | &nbsp;                        | ?      | Audaz  | <ul><li>Ataque Ala</li><li>Ataque Rápido</li>Gruñido<li></li></ul>
-    ![][446]<br>[Munchlax]<br>Nv. 10 | &nbsp;                        | ?      | Sebo | <ul><li>Placaje</li><li>Metrónomo</li><li>Amnesia</li><li>Tumba Rocas</li></ul>
-    ![][387]<br>[Turtwig]<br>Nv. 11  | ![][oran-berry]<br>Baya Aranja | ?      | Espesura  | <ul><li>Hoja Afilada</li><li>Maldición</li><li>Placaje</li></ul>
+    ![][396]<br>[Starly]<br>Lv. 10   | &nbsp;                        | ?      | Reckless  | <ul><li>Wing Attack</li><li>Quick Attack</li>Growl<li></li></ul>
+    ![][446]<br>[Munchlax]<br>Lv. 10 | &nbsp;                        | ?      | Thick Fat | <ul><li>Tackle</li><li>Metronome</li><li>Amnesia</li><li>Rock Tomb</li></ul>
+    ![][387]<br>[Turtwig]<br>Lv. 11  | ![][oran-berry]<br>Oran Berry | ?      | Overgrow  | <ul><li>Razor Leaf</li><li>Curse</li><li>Tackle</li></ul>
 
 
 [Rattata]: ../../pokemons/019/

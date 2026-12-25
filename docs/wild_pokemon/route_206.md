@@ -1,19 +1,19 @@
-# Ruta 206 {: #route-206 }
+# Route 206
 
-!!! note "Nota"
-    En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_206/).
+!!! note
+    There are trainer on this route. You can find out more [here](../../trainer_changes/route_206/).
 
 
-Zona                                         | Pokémon                      | &nbsp;                      | &nbsp;                      | &nbsp;                       | &nbsp;                       | &nbsp;
+Area                                         | Pokémon                      | &nbsp;                      | &nbsp;                      | &nbsp;                       | &nbsp;                       | &nbsp;
 ---                                          | ---                          | ---                         | ---                         | ---                          | ---                          | ---
-🌅<br>Mañana<br>Nv. 20 - 22                  | ![][434]<br>[Stunky]<br>20%  | ![][218]<br>[Slugma]<br>20% | ![][056]<br>[Mankey]<br>20% | ![][240]<br>[Magby]<br>10%   | ![][325]<br>[Spoink]<br>10%  | ![][322]<br>[Numel]<br>10%
+🌅<br>Morning<br>Lv. 20 - 22                  | ![][434]<br>[Stunky]<br>20%  | ![][218]<br>[Slugma]<br>20% | ![][056]<br>[Mankey]<br>20% | ![][240]<br>[Magby]<br>10%   | ![][325]<br>[Spoink]<br>10%  | ![][322]<br>[Numel]<br>10%
 &nbsp;                                       | ![][207]<br>[Gligar]<br>10%  | &nbsp;                      | &nbsp;                      | &nbsp;                       | &nbsp;                       | &nbsp;
-🌞<br>Día<br>Nv. 20 - 22                      | ![][434]<br>[Stunky]<br>20%  | ![][218]<br>[Slugma]<br>20% | ![][056]<br>[Mankey]<br>20% | ![][240]<br>[Magby]<br>10%   | ![][325]<br>[Spoink]<br>10%  | ![][322]<br>[Numel]<br>10%
+🌞<br>Day<br>Lv. 20 - 22                      | ![][434]<br>[Stunky]<br>20%  | ![][218]<br>[Slugma]<br>20% | ![][056]<br>[Mankey]<br>20% | ![][240]<br>[Magby]<br>10%   | ![][325]<br>[Spoink]<br>10%  | ![][322]<br>[Numel]<br>10%
 &nbsp;                                       | ![][207]<br>[Gligar]<br>10%  | &nbsp;                      | &nbsp;                      | &nbsp;                       | &nbsp;                       | &nbsp;
-🌙<br>Noche<br>Nv. 20 - 22                    | ![][434]<br>[Stunky]<br>20%  | ![][218]<br>[Slugma]<br>20% | ![][056]<br>[Mankey]<br>20% | ![][240]<br>[Magby]<br>10%   | ![][325]<br>[Spoink]<br>10%  | ![][322]<br>[Numel]<br>10%
+🌙<br>Night<br>Lv. 20 - 22                    | ![][434]<br>[Stunky]<br>20%  | ![][218]<br>[Slugma]<br>20% | ![][056]<br>[Mankey]<br>20% | ![][240]<br>[Magby]<br>10%   | ![][325]<br>[Spoink]<br>10%  | ![][322]<br>[Numel]<br>10%
 &nbsp;                                       | ![][207]<br>[Gligar]<br>10%  | &nbsp;                      | &nbsp;                      | &nbsp;                       | &nbsp;                       | &nbsp;
-![][poke-radar]<br>Pokéradar<br>Nv. 20 - 22 | ![][324]<br>[Torkoal]<br>22% | &nbsp;                      | &nbsp;                      | &nbsp;                       | &nbsp;                       | &nbsp;
-![][honey]<br>Árbol de miel<br>Nv. 21           | ![][415]<br>[Combee]<br>30%  | ![][412]<br>[Burmy]<br>20%  | ![][204]<br>[Pineco]<br>20% | ![][266]<br>[Silcoon]<br>10% | ![][268]<br>[Cascoon]<br>10% | ![][214]<br>[Heracross]<br>10%
+![][poke-radar]<br>Poké Radar<br>Lv. 20 - 22 | ![][324]<br>[Torkoal]<br>22% | &nbsp;                      | &nbsp;                      | &nbsp;                       | &nbsp;                       | &nbsp;
+![][honey]<br>Honey Tree<br>Lv. 21           | ![][415]<br>[Combee]<br>30%  | ![][412]<br>[Burmy]<br>20%  | ![][204]<br>[Pineco]<br>20% | ![][266]<br>[Silcoon]<br>10% | ![][268]<br>[Cascoon]<br>10% | ![][214]<br>[Heracross]<br>10%
 
 [Mankey]: ../../pokemons/056/
 [Pineco]: ../../pokemons/204/

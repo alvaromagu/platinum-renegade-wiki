@@ -1,25 +1,25 @@
-# Gimnasio de Ciudad Pradera {: #pastoria-gym }
+# Pastoria Gym
 
-Entrenador                    | 1                                 | 2                                  | 3                                 | 4                                | 5                                | 6
+Trainer                    | 1                                 | 2                                  | 3                                 | 4                                | 5                                | 6
 ---                        | ---                               | ---                                | ---                               | ---                              | ---                              | ---
-Bañista Jacky                | ![][400]<br>[Bibarel]<br>Nv. 39   | ![][008]<br>[Wartortle]<br>Nv. 39  | ![][364]<br>[Sealeo]<br>Nv. 39    | &nbsp;                           | &nbsp;                           | &nbsp;
-Pescador Walter           | ![][340]<br>[Whiscash]<br>Nv. 39  | ![][171]<br>[Lanturn]<br>Nv. 39    | ![][119]<br>[Seaking]<br>Nv. 39   | &nbsp;                           | &nbsp;                           | &nbsp;
-Marinero Damian              | ![][279]<br>[Pelipper]<br>Nv. 39  | ![][159]<br>[Croconaw]<br>Nv. 39   | ![][055]<br>[Golduck]<br>Nv. 39   | &nbsp;                           | &nbsp;                           | &nbsp;
-Bañista Caitlyn              | ![][184]<br>[Azumarill]<br>Nv. 39 | ![][259]<br>[Marshtomp]<br>Nv. 39  | ![][087]<br>[Dewgong]<br>Nv. 39   | &nbsp;                           | &nbsp;                           | &nbsp;
-Pescador Erick            | ![][457]<br>[Lumineon]<br>Nv. 39  | ![][073]<br>[Tentacruel]<br>Nv. 39 | ![][099]<br>[Kingler]<br>Nv. 39   | &nbsp;                           | &nbsp;                           | &nbsp;
-Marinero Samson              | ![][080]<br>[Slowbro]<br>Nv. 39   | ![][423]<br>[Gastrodon]<br>Nv. 39  | ![][226]<br>[Mantine]<br>Nv. 39   | &nbsp;                           | &nbsp;                           | &nbsp;
-[Líder Mananti]<br>![][wake] | ![][195]<br>[Quagsire]<br>Nv. 43  | ![][130]<br>[Gyarados]<br>Nv. 43   | ![][062]<br>[Poliwrath]<br>Nv. 43 | ![][272]<br>[Ludicolo]<br>Nv. 43 | ![][319]<br>[Sharpedo]<br>Nv. 43 | ![][419]<br>[Floatzel]<br>Nv. 44
+Tuber Jacky                | ![][400]<br>[Bibarel]<br>Lv. 39   | ![][008]<br>[Wartortle]<br>Lv. 39  | ![][364]<br>[Sealeo]<br>Lv. 39    | &nbsp;                           | &nbsp;                           | &nbsp;
+Fisherman Walter           | ![][340]<br>[Whiscash]<br>Lv. 39  | ![][171]<br>[Lanturn]<br>Lv. 39    | ![][119]<br>[Seaking]<br>Lv. 39   | &nbsp;                           | &nbsp;                           | &nbsp;
+Sailor Damian              | ![][279]<br>[Pelipper]<br>Lv. 39  | ![][159]<br>[Croconaw]<br>Lv. 39   | ![][055]<br>[Golduck]<br>Lv. 39   | &nbsp;                           | &nbsp;                           | &nbsp;
+Tuber Caitlyn              | ![][184]<br>[Azumarill]<br>Lv. 39 | ![][259]<br>[Marshtomp]<br>Lv. 39  | ![][087]<br>[Dewgong]<br>Lv. 39   | &nbsp;                           | &nbsp;                           | &nbsp;
+Fisherman Erick            | ![][457]<br>[Lumineon]<br>Lv. 39  | ![][073]<br>[Tentacruel]<br>Lv. 39 | ![][099]<br>[Kingler]<br>Lv. 39   | &nbsp;                           | &nbsp;                           | &nbsp;
+Sailor Samson              | ![][080]<br>[Slowbro]<br>Lv. 39   | ![][423]<br>[Gastrodon]<br>Lv. 39  | ![][226]<br>[Mantine]<br>Lv. 39   | &nbsp;                           | &nbsp;                           | &nbsp;
+[Leader Wake]<br>![][wake] | ![][195]<br>[Quagsire]<br>Lv. 43  | ![][130]<br>[Gyarados]<br>Lv. 43   | ![][062]<br>[Poliwrath]<br>Lv. 43 | ![][272]<br>[Ludicolo]<br>Lv. 43 | ![][319]<br>[Sharpedo]<br>Lv. 43 | ![][419]<br>[Floatzel]<br>Lv. 44
 
-## Líder Mananti {: #leader-wake }
+## Leader Wake
 
-![][wake]                         | Objeto                              | Naturaleza  | Habilidad      | Movimientos
+![][wake]                         | Item                              | Nature  | Ability      | Moves
 ---                               | ---                               | ---     | ---          | ---
-![][195]<br>[Quagsire]<br>Nv. 43  | ![][rindo-berry]<br>Baya Tamar   | Firme | Absorbe Agua | <ul><li>Acua Cola</li><li>Terremoto</li><li>Recuperación</li><li>Puño Hielo</li></ul>
-![][130]<br>[Gyarados]<br>Nv. 43  | ![][wacan-berry]<br>Baya Gualot   | Alegre   | Intimidación   | <ul><li>Acua Cola</li><li>Colmillo Hielo</li><li>Triturar</li><li>Danza Dragón</li></ul>
-![][062]<br>[Poliwrath]<br>Nv. 43 | ![][sitrus-berry]<br>Baya Zidra | Cauta | Absorbe Agua | <ul><li>Cascada</li><li>Puño Drenaje</li><li>Puño Hielo</li><li>Hipnosis</li></ul>
-![][272]<br>[Ludicolo]<br>Nv. 43  | ![][life-orb]<br>Vidasfera         | Modesta  | Nado Rápido   | <ul><li>Hidrobomba</li><li>Rayo Hielo</li><li>Energibola</li><li>Sorpresa</li></ul>
-![][319]<br>[Sharpedo]<br>Nv. 43  | ![][focus-sash]<br>Banda Aguante     | Ingenua   | Impulso  | <ul><li>Cascada</li><li>Triturar</li><li>Colmillo Hielo</li><li>Cabezazo Zen</li></ul>
-![][419]<br>[Floatzel]<br>Nv. 44  | ![][life-orb]<br>Vidasfera         | Ingenua   | Nado Rápido   | <ul><li>Acua Cola</li><li>Triturar</li><li>Puño Hielo</li><li>Acua Jet</li></ul>
+![][195]<br>[Quagsire]<br>Lv. 43  | ![][rindo-berry]<br>Rindo Berry   | Adamant | Water Absorb | <ul><li>Aqua Tail</li><li>Earthquake</li><li>Recover</li><li>Ice Punch</li></ul>
+![][130]<br>[Gyarados]<br>Lv. 43  | ![][wacan-berry]<br>Wacan Berry   | Jolly   | Intimidate   | <ul><li>Aqua Tail</li><li>Ice Fang</li><li>Crunch</li><li>Dragon Dance</li></ul>
+![][062]<br>[Poliwrath]<br>Lv. 43 | ![][sitrus-berry]<br>Sitrus Berry | Careful | Water Absorb | <ul><li>Waterfall</li><li>Drain Punch</li><li>Ice Punch</li><li>Hypnosis</li></ul>
+![][272]<br>[Ludicolo]<br>Lv. 43  | ![][life-orb]<br>Life Orb         | Modest  | Swift Swim   | <ul><li>Hydro Pump</li><li>Ice Beam</li><li>Energy Ball</li><li>Fake Out</li></ul>
+![][319]<br>[Sharpedo]<br>Lv. 43  | ![][focus-sash]<br>Focus Sash     | Naive   | Speed Boost  | <ul><li>Waterfall</li><li>Crunch</li><li>Ice Fang</li><li>Zen Headbutt</li></ul>
+![][419]<br>[Floatzel]<br>Lv. 44  | ![][life-orb]<br>Life Orb         | Naive   | Swift Swim   | <ul><li>Aqua Tail</li><li>Crunch</li><li>Ice Punch</li><li>Aqua Jet</li></ul>
 
 --8<-- "includes/abilities.md"
 
@@ -27,7 +27,7 @@ Marinero Samson              | ![][080]<br>[Slowbro]<br>Nv. 39   | ![][423]<br>[
 
 --8<-- "includes/natures.md"
 
-[Líder Mananti]: #leader-wake
+[Leader Wake]: #leader-wake
 [Wartortle]: ../../pokemons/008/
 [Golduck]: ../../pokemons/055/
 [Poliwrath]: ../../pokemons/062/

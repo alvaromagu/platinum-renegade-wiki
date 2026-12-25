@@ -1,23 +1,23 @@
-# Torre Perdida {: #lost-tower }
+# Lost Tower
 
-!!! note "Nota"
-    En esta zona hay Pokémon salvajes. Más información [aquí](../../wild_pokemon/lost_tower/).
+!!! note
+    There are wild Pokémon on this route. You can find out more [here](../../wild_pokemon/lost_tower/).
 
 
-Entrenador                 | 1                                | 2                                  | 3                                 | 4
+Trainer                 | 1                                | 2                                  | 3                                 | 4
 ---                     | ---                              | ---                                | ---                               | ---
-Joven Oliver        | ![][422]<br>[Shellos]<br>Nv. 31  | ![][339]<br>[Barboach]<br>Nv. 31   | ![][414]<br>[Mothim]<br>Nv. 31    | &nbsp;
-Pokéfan Leonard         | ![][311]<br>[Plusle]<br>Nv. 31   | ![][312]<br>[Minun]<br>Nv. 31      | ![][417]<br>[Pachirisu]<br>Nv. 31 | &nbsp;
-Calvo Kirby         | ![][173]<br>[Cleffa]<br>Nv. 33   | &nbsp;                             | &nbsp;                            | &nbsp;
-Pokéfan Rebekah         | ![][035]<br>[Clefairy]<br>Nv. 30 | ![][320]<br>[Wailmer]<br>Nv. 30    | ![][438]<br>[Bonsly]<br>Nv. 30    | ![][300]<br>[Skitty]<br>Nv. 30
-Pareja joven Mike & Nat | ![][198]<br>[Murkrow]<br>Nv. 33  | ![][200]<br>[Misdreavus]<br>Nv. 33 | &nbsp;                            | &nbsp;
-Hermana y padre Beth & Bob   | ![][077]<br>[Ponyta]<br>Nv. 33   | ![][180]<br>[Flaaffy]<br>Nv. 33    | &nbsp;                            | &nbsp;
+Youngster Oliver        | ![][422]<br>[Shellos]<br>Lv. 31  | ![][339]<br>[Barboach]<br>Lv. 31   | ![][414]<br>[Mothim]<br>Lv. 31    | &nbsp;
+Pokéfan Leonard         | ![][311]<br>[Plusle]<br>Lv. 31   | ![][312]<br>[Minun]<br>Lv. 31      | ![][417]<br>[Pachirisu]<br>Lv. 31 | &nbsp;
+Roughneck Kirby         | ![][173]<br>[Cleffa]<br>Lv. 33   | &nbsp;                             | &nbsp;                            | &nbsp;
+Pokéfan Rebekah         | ![][035]<br>[Clefairy]<br>Lv. 30 | ![][320]<br>[Wailmer]<br>Lv. 30    | ![][438]<br>[Bonsly]<br>Lv. 30    | ![][300]<br>[Skitty]<br>Lv. 30
+Young Couple Mike & Nat | ![][198]<br>[Murkrow]<br>Lv. 33  | ![][200]<br>[Misdreavus]<br>Lv. 33 | &nbsp;                            | &nbsp;
+Belle & Pa Beth & Bob   | ![][077]<br>[Ponyta]<br>Lv. 33   | ![][180]<br>[Flaaffy]<br>Lv. 33    | &nbsp;                            | &nbsp;
 
-## Maestro de tipo {: #master-trainer }
+## Master Trainer
 
-Psíquico ???<br>![][psychic_m]  | Objeto | Naturaleza | Habilidad | Movimientos
+Psychic ???<br>![][psychic_m]  | Item | Nature | Ability | Moves
 ---                            | ---  | ---    | ---     | ---
-![][094]<br>[Gengar]<br>Nv. 85 | Ninguno | ?      | ?       | <ul><li>Bola Sombra</li><li>Hipnosis</li><li>Resplandor</li><li>-</li></ul>
+![][094]<br>[Gengar]<br>Lv. 85 | None | ?      | ?       | <ul><li>Shadow Ball</li><li>Hypnosis</li><li>Luster Purge</li><li>-</li></ul>
 
 --8<-- "includes/abilities.md"
 

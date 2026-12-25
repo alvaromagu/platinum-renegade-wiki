@@ -1,19 +1,19 @@
-# Fuente Despedida {: #sendoff-spring }
+# Sendoff Spring
 
-!!! note "Nota"
-    En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/sendoff_spring/).
+!!! note
+    There are trainer on this route. You can find out more [here](../../trainer_changes/sendoff_spring/).
 
 
-Zona                                         | Pokémon                        | &nbsp;                       | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
+Area                                         | Pokémon                        | &nbsp;                       | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
 ---                                          | ---                            | ---                          | ---                           | ---                          | ---                           | ---
-🌅<br>Mañana<br>Nv. 53 - 54                  | ![][397]<br>[Staravia]<br>30%  | ![][400]<br>[Bibarel]<br>20% | ![][358]<br>[Chimecho]<br>20% | ![][338]<br>[Solrock]<br>10% | ![][337]<br>[Lunatone]<br>10% | ![][356]<br>[Dusclops]<br>10%
-🌞<br>Día<br>Nv. 53 - 54                      | ![][397]<br>[Staravia]<br>30%  | ![][400]<br>[Bibarel]<br>20% | ![][358]<br>[Chimecho]<br>20% | ![][338]<br>[Solrock]<br>10% | ![][337]<br>[Lunatone]<br>10% | ![][356]<br>[Dusclops]<br>10%
-🌙<br>Noche<br>Nv. 53 - 54                    | ![][397]<br>[Staravia]<br>30%  | ![][400]<br>[Bibarel]<br>20% | ![][358]<br>[Chimecho]<br>20% | ![][338]<br>[Solrock]<br>10% | ![][337]<br>[Lunatone]<br>10% | ![][356]<br>[Dusclops]<br>10%
-![][poke-radar]<br>Pokéradar<br>Nv. 53 - 54 | ![][202]<br>[Wobbuffet]<br>22% | &nbsp;                       | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
-🌊<br>Surf<br>Nv. 45 - 55                     | ![][055]<br>[Golduck]<br>100%  | &nbsp;                       | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
-![][old-rod]<br>Caña Vieja<br>Nv. 10            | ![][129]<br>[Magikarp]<br>100% | &nbsp;                       | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
-![][good-rod]<br>Caña Buena<br>Nv. 25          | ![][129]<br>[Magikarp]<br>100% | &nbsp;                       | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
-![][super-rod]<br>Supercaña<br>Nv. 50        | ![][130]<br>[Gyarados]<br>100% | &nbsp;                       | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
+🌅<br>Morning<br>Lv. 53 - 54                  | ![][397]<br>[Staravia]<br>30%  | ![][400]<br>[Bibarel]<br>20% | ![][358]<br>[Chimecho]<br>20% | ![][338]<br>[Solrock]<br>10% | ![][337]<br>[Lunatone]<br>10% | ![][356]<br>[Dusclops]<br>10%
+🌞<br>Day<br>Lv. 53 - 54                      | ![][397]<br>[Staravia]<br>30%  | ![][400]<br>[Bibarel]<br>20% | ![][358]<br>[Chimecho]<br>20% | ![][338]<br>[Solrock]<br>10% | ![][337]<br>[Lunatone]<br>10% | ![][356]<br>[Dusclops]<br>10%
+🌙<br>Night<br>Lv. 53 - 54                    | ![][397]<br>[Staravia]<br>30%  | ![][400]<br>[Bibarel]<br>20% | ![][358]<br>[Chimecho]<br>20% | ![][338]<br>[Solrock]<br>10% | ![][337]<br>[Lunatone]<br>10% | ![][356]<br>[Dusclops]<br>10%
+![][poke-radar]<br>Poké Radar<br>Lv. 53 - 54 | ![][202]<br>[Wobbuffet]<br>22% | &nbsp;                       | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
+🌊<br>Surf<br>Lv. 45 - 55                     | ![][055]<br>[Golduck]<br>100%  | &nbsp;                       | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
+![][old-rod]<br>Old Rod<br>Lv. 10            | ![][129]<br>[Magikarp]<br>100% | &nbsp;                       | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
+![][good-rod]<br>Good Rod<br>Lv. 25          | ![][129]<br>[Magikarp]<br>100% | &nbsp;                       | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
+![][super-rod]<br>Super Rod<br>Lv. 50        | ![][130]<br>[Gyarados]<br>100% | &nbsp;                       | &nbsp;                        | &nbsp;                       | &nbsp;                        | &nbsp;
 
 [Golduck]: ../../pokemons/055/
 [Magikarp]: ../../pokemons/129/

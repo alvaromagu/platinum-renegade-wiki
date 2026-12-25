@@ -1,14 +1,14 @@
-# Ruta 216 {: #route-216 }
+# Route 216
 
-!!! note "Nota"
-    En esta zona hay entrenadores. Más información [aquí](../../trainer_changes/route_216/).
+!!! note
+    There are trainer on this route. You can find out more [here](../../trainer_changes/route_216/).
 
-Zona                                         | Pokémon                       | &nbsp;                      | &nbsp;                        | &nbsp;                       | &nbsp;
+Area                                         | Pokémon                       | &nbsp;                      | &nbsp;                        | &nbsp;                       | &nbsp;
 ---                                          | ---                           | ---                         | ---                           | ---                          | ---
-🌅<br>Mañana<br>Nv. 18 - 20                  | ![][459]<br>[Snover]<br>30%   | ![][220]<br>[Swinub]<br>25% | ![][238]<br>[Smoochum]<br>20% | ![][361]<br>[Snorunt]<br>15% | ![][215]<br>[Sneasel]<br>10%
-🌞<br>Día<br>Nv. 18 - 20                      | ![][459]<br>[Snover]<br>30%   | ![][220]<br>[Swinub]<br>25% | ![][238]<br>[Smoochum]<br>20% | ![][361]<br>[Snorunt]<br>15% | ![][215]<br>[Sneasel]<br>10%
-🌙<br>Noche<br>Nv. 18 - 20                    | ![][459]<br>[Snover]<br>30%   | ![][220]<br>[Swinub]<br>25% | ![][238]<br>[Smoochum]<br>20% | ![][361]<br>[Snorunt]<br>15% | ![][215]<br>[Sneasel]<br>10%
-![][poke-radar]<br>Pokéradar<br>Nv. 18 - 20 | ![][225]<br>[Delibird]<br>22% | &nbsp;                      | &nbsp;                        | &nbsp;                       | &nbsp;
+🌅<br>Morning<br>Lv. 18 - 20                  | ![][459]<br>[Snover]<br>30%   | ![][220]<br>[Swinub]<br>25% | ![][238]<br>[Smoochum]<br>20% | ![][361]<br>[Snorunt]<br>15% | ![][215]<br>[Sneasel]<br>10%
+🌞<br>Day<br>Lv. 18 - 20                      | ![][459]<br>[Snover]<br>30%   | ![][220]<br>[Swinub]<br>25% | ![][238]<br>[Smoochum]<br>20% | ![][361]<br>[Snorunt]<br>15% | ![][215]<br>[Sneasel]<br>10%
+🌙<br>Night<br>Lv. 18 - 20                    | ![][459]<br>[Snover]<br>30%   | ![][220]<br>[Swinub]<br>25% | ![][238]<br>[Smoochum]<br>20% | ![][361]<br>[Snorunt]<br>15% | ![][215]<br>[Sneasel]<br>10%
+![][poke-radar]<br>Poké Radar<br>Lv. 18 - 20 | ![][225]<br>[Delibird]<br>22% | &nbsp;                      | &nbsp;                        | &nbsp;                       | &nbsp;
 
 [Sneasel]: ../../pokemons/215/
 [Swinub]: ../../pokemons/220/
